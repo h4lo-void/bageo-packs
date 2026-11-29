@@ -519,7 +519,7 @@
     "hint_matrix": "Вашият homeserver (напр. https://matrix.org), Token за достъп на изпращащия акаунт и ID на стая, в която акаунтът е влязъл (започва с !).",
     "hint_gmail": "Вашият Gmail адрес и парола за приложения (Google Акаунт → Сигурност → Потвърждаване в две стъпки → Пароли за приложения). Не обикновената ви парола.",
     "hint_apprise": "URL за известия на вашия Apprise API сървър, напр. http://host:8000/notify/KEY. Етикетът ограничава кои услуги да получават съобщението.",
-    "hint_webhook": "Всеки URL, който приема JSON POST със събитие, заглавие, текст и данни. Удобно за n8n, Home Assistant или собствени скриптове.",
+    "hint_webhook": "Всеки URL, който приема JSON POST с полета event, title, body и data. Удобно за n8n, Home Assistant или собствени скриптове.",
     "hint_teams": "В Teams: менюто … на канала → Workflows → „Post to a channel when a webhook request is received“, завършете стъпките и копирайте дадения URL. Старите конектори за Office 365 са спрени.",
     "hint_googlechat": "В Google Chat: отворете пространството → Приложения и интеграции → Webhooks → Добави webhook, после копирайте неговия URL. Изисква акаунт в Google Workspace.",
     "hint_rocketchat": "Администрация → Работно пространство → Интеграции → Нова → Входяща (Incoming): включете я, изберете канала и копирайте Webhook URL.",
