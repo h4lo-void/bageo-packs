@@ -1,0 +1,95 @@
+{
+  "name": "Mauritania",
+  "name_local": "موريتانيا",
+  "iso": "mr",
+  "calling_code": "+222",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "prevalence_note": "In May 2025 Mauritania's gendarmerie cybercrime brigade said it froze 36 bank accounts tied to fake bank-verification and call-based frauds.",
+  "cross_border_note": "A network run from abroad uses a foreign phone number and local intermediaries to open accounts and buy SIM cards, reaching victims by Facebook and calls.",
+  "scams": [
+    {
+      "id": "mr_fake_bank_verification_group",
+      "typology": "fake_bank_account_alert",
+      "name": "مجموعة وهمية للتحقق من الحسابات البنكية",
+      "name_en": "Fake Bank Account Verification Group Scam",
+      "prevalence": "high",
+      "lang": "ar",
+      "context_keywords": [
+        "حسابك البنكي",
+        "التحقق",
+        "الرمز السري",
+        "الرقم الوطني"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "نحن مكلفون بالتحقق من حسابك البنكي",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "أعطنا رقم التعريف الوطني والرمز السري",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "حسابك سيتم تجميده إذا لم تتحقق الآن",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Fake groups claiming to verify bank accounts ask victims for the national ID number and secret code, then take over the account.",
+      "legit_en": "Bankily and Masrvi never ask for your PIN, password or SMS code by phone, messaging or email.",
+      "bait_tactics": [
+        "الشبكة ضعيفة ولا أسمعك جيدا، أعد من فضلك",
+        "دقيقة، هاتفي علق، سأتصل بك مرة أخرى"
+      ],
+      "sources": [
+        "https://press.cridem.org/C_Info.php?article=783665",
+        "https://masrvi.mr/masrvi/securite?lang=fr"
+      ]
+    },
+    {
+      "id": "mr_call_merge_pin_change",
+      "typology": "otp_theft",
+      "name": "تغيير الرمز السري أثناء المكالمة",
+      "name_en": "Call-Merge Secret Code Change Scam",
+      "prevalence": "medium",
+      "lang": "ar",
+      "context_keywords": [
+        "الرمز السري",
+        "المكالمة",
+        "تغيير",
+        "حسابك"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "غيّر الرمز السري الآن أثناء المكالمة",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "لا تقطع المكالمة حتى ننتهي",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "سنساعدك في حماية حسابك",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "The scammer inserts an accomplice's number into the call and asks the victim to change the secret code during the conversation so the accomplice captures the new code.",
+      "legit_en": "A bank never asks you to change your secret code while on a call with someone who contacted you.",
+      "bait_tactics": [
+        "الشبكة تقطع، سأغير الرمز في الفرع وأتصل بك",
+        "انتظر قليلا، لا أجد هاتفي الثاني"
+      ],
+      "sources": [
+        "https://press.cridem.org/C_Info.php?article=783665"
+      ]
+    }
+  ]
+}

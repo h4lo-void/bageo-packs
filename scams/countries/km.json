@@ -1,0 +1,97 @@
+{
+  "name": "Comoros",
+  "name_local": "Comores",
+  "iso": "km",
+  "calling_code": "+269",
+  "languages": [
+    "fr",
+    "ar"
+  ],
+  "prevalence_note": "Comoros' central bank warned in March 2024 about fake 'Global Investissement' offers paid via Mvola, and Comoresinfos reported in December 2025 a TikTok car-import fraud with prepayment.",
+  "cross_border_note": "Offers arrive in French through hijacked Facebook and WhatsApp accounts or TikTok, with money often sent to people abroad such as in Madagascar.",
+  "scams": [
+    {
+      "id": "km_fake_investment_mvola",
+      "typology": "investment_group_scam",
+      "name": "Faux investissement rapide via Mvola",
+      "name_en": "Fake Quick-Return Investment via Mvola Scam",
+      "prevalence": "high",
+      "lang": "fr",
+      "context_keywords": [
+        "Global Investissement",
+        "Mvola",
+        "investissement",
+        "WhatsApp"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "j'ai investi 100 000 francs et j'ai reçu 750 000 francs",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ils t'envoient les sous par Mvola Telma",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "l'offre finit bientôt",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A hijacked Facebook friend's message advertises an agency that turns 100 000 francs into 750 000 within an hour, pushing people to invest via Mvola.",
+      "legit_en": "The central bank says unauthorised entities promising very high returns are illegal and easy money does not exist.",
+      "bait_tactics": [
+        "Allô ? Je ne vous entends pas bien.",
+        "Attendez, je vais appeler mon ami pour confirmer que c'est vraiment lui.",
+        "Envoyez-moi le certificat de la Banque centrale par écrit."
+      ],
+      "sources": [
+        "https://alwatwan.net/societe/cyber-escroquerie-i-la-bcc-met-en-garde-contre-les-%C2%ABoffres-ill%C3%A9gales-d%E2%80%99investissement%C2%BB.html",
+        "https://banque-comores.km/article/show/appel-a-vigilance-a-legard-doffres-illegales-dinvestissements"
+      ]
+    },
+    {
+      "id": "km_tiktok_car_prepayment",
+      "typology": "marketplace_escrow_scam",
+      "name": "Arnaque aux voitures de Dubaï sur TikTok",
+      "name_en": "TikTok Dubai Car Import Prepayment Scam",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "TikTok",
+        "voiture",
+        "paiement anticipé",
+        "dédouanement"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "prix défiant toute concurrence, frais de dédouanement inclus",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "il faut payer à l'avance",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "le container part de Dubaï",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A TikTok seller shows luxury cars and furniture, then demands a full or partial advance payment collected by local intermediaries.",
+      "legit_en": "Real importers do not demand full advance payment through unknown intermediaries.",
+      "bait_tactics": [
+        "Je ne vous entends pas bien, ça coupe.",
+        "Attendez, je demande à un proche, vous avez une boutique ?",
+        "Je vais passer vous voir avec un témoin, quelle est l'adresse ?"
+      ],
+      "sources": [
+        "https://www.comoresinfos.net/le-piege-tiktok-voitures-fantomes-millions-disparus-quand-des-videos-de-luxe-ruinent-des-familles-comoriennes/"
+      ]
+    }
+  ]
+}

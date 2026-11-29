@@ -1,0 +1,97 @@
+{
+  "name": "Bhutan",
+  "name_local": "འབྲུག",
+  "iso": "bt",
+  "calling_code": "+975",
+  "languages": [
+    "dz",
+    "en"
+  ],
+  "prevalence_note": "Bhutan Telecom (March 2025), the Royal Bhutan Police and BtCIRT warned that scammers impersonate Bhutan Telecom and the Government with fake rewards, prizes and cash gifts.",
+  "cross_border_note": "Scams arrive in English or Dzongkha through unexpected calls, SMS, WhatsApp and Telegram, sometimes from international numbers with official logos.",
+  "scams": [
+    {
+      "id": "bt_fake_bhutan_telecom_reward",
+      "typology": "fake_telecom",
+      "name": "Fake Bhutan Telecom Reward Call",
+      "name_en": "Fake Bhutan Telecom Reward and Giveaway Call Scam",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "Bhutan Telecom",
+        "reward",
+        "giveaway",
+        "OTP"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "you have won a reward from Bhutan Telecom",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "please share the OTP to claim your prize",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "click the link to claim your gift",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers and messages misuse Bhutan Telecom's logo and numbers to promise rewards and push victims to share banking details or OTPs.",
+      "legit_en": "Bhutan Telecom says it does not ask for banking credentials or OTPs and customers should call 1600.",
+      "bait_tactics": [
+        "Hello? I can't hear you well, the network is bad.",
+        "Wait, my phone is hanging, which office are you calling from?",
+        "Let me call the Bhutan Telecom helpline 1600 first."
+      ],
+      "sources": [
+        "https://www.bt.bt/scam-alert/",
+        "https://www.bhutantoday.bt/%f0%9d%90%8e%f0%9d%90%a7%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9e-%f0%9d%90%92%f0%9d%90%9c%f0%9d%90%9a%f0%9d%90%a6%f0%9d%90%ac-%f0%9d%90%92%f0%9d%90%a8%f0%9d%90%9a%f0%9d%90%ab-%f0%9d%90%80/"
+      ]
+    },
+    {
+      "id": "bt_fake_government_cash_gift",
+      "typology": "fake_government_subsidy",
+      "name": "Fake National Day Government Cash Gift",
+      "name_en": "Fake Government National Day Cash Gift Scam",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "National Day",
+        "cash prize",
+        "government gift",
+        "bank details"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "the government is giving cash to every citizen",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "fill in your bank details and OTP to receive",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "forward this message to your friends",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Messages and calls claim the Government, banks or mobile operators give cash prizes to all citizens and ask for personal details, OTPs or transfers.",
+      "legit_en": "The Government announces such events only through BBS and official websites and never asks for OTPs or bank details.",
+      "bait_tactics": [
+        "Hello? The line is breaking, can you repeat?",
+        "Wait, I am checking the BBS announcement, who are you?",
+        "Please send me the official notice in writing."
+      ],
+      "sources": [
+        "https://btcirt.bt/17thdecember-related-scams-alert/"
+      ]
+    }
+  ]
+}

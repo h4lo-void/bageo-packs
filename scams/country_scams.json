@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-11-29",
   "description": "Country-specific phone scam intelligence for Bageo AI call assistant. Powers country-contextualized keyword weighting, Gemini Flash-Lite regional semantic review, and localized Stall Mode bait tactics. Updated via tools/scam_intel/update_country_scams.py before releases.",
   "supported_countries": [
     "AD",
@@ -33,11 +33,15 @@
     "BO",
     "BR",
     "BS",
+    "BT",
+    "BW",
     "BY",
     "BZ",
     "CA",
     "CC",
     "CD",
+    "CF",
+    "CG",
     "CH",
     "CI",
     "CK",
@@ -47,11 +51,13 @@
     "CO",
     "CR",
     "CU",
+    "CV",
     "CW",
     "CX",
     "CY",
     "CZ",
     "DE",
+    "DJ",
     "DK",
     "DM",
     "DO",
@@ -66,6 +72,7 @@
     "FM",
     "FO",
     "FR",
+    "GA",
     "GB",
     "GD",
     "GE",
@@ -74,11 +81,14 @@
     "GH",
     "GI",
     "GL",
+    "GM",
     "GN",
     "GP",
+    "GQ",
     "GR",
     "GT",
     "GU",
+    "GW",
     "GY",
     "HK",
     "HN",
@@ -102,6 +112,7 @@
     "KG",
     "KH",
     "KI",
+    "KM",
     "KN",
     "KR",
     "KW",
@@ -112,6 +123,8 @@
     "LC",
     "LI",
     "LK",
+    "LR",
+    "LS",
     "LT",
     "LU",
     "LV",
@@ -129,11 +142,16 @@
     "MO",
     "MP",
     "MQ",
+    "MR",
     "MS",
+    "MT",
+    "MU",
+    "MV",
     "MW",
     "MX",
     "MY",
     "MZ",
+    "NA",
     "NC",
     "NE",
     "NF",
@@ -166,24 +184,30 @@
     "RW",
     "SA",
     "SB",
+    "SC",
     "SD",
     "SE",
     "SG",
     "SI",
     "SJ",
     "SK",
+    "SL",
     "SM",
     "SN",
     "SO",
     "SS",
+    "ST",
     "SV",
     "SX",
     "SY",
+    "SZ",
     "TC",
     "TD",
+    "TG",
     "TH",
     "TJ",
     "TL",
+    "TM",
     "TN",
     "TO",
     "TR",
@@ -198,8 +222,10 @@
     "VA",
     "VC",
     "VE",
+    "VG",
     "VI",
     "VN",
+    "VU",
     "WF",
     "WS",
     "XK",
@@ -4518,6 +4544,198 @@
         }
       ]
     },
+    "BT": {
+      "name": "Bhutan",
+      "name_local": "འབྲུག",
+      "iso": "bt",
+      "calling_code": "+975",
+      "languages": [
+        "dz",
+        "en"
+      ],
+      "prevalence_note": "Bhutan Telecom (March 2025), the Royal Bhutan Police and BtCIRT warned that scammers impersonate Bhutan Telecom and the Government with fake rewards, prizes and cash gifts.",
+      "cross_border_note": "Scams arrive in English or Dzongkha through unexpected calls, SMS, WhatsApp and Telegram, sometimes from international numbers with official logos.",
+      "scams": [
+        {
+          "id": "bt_fake_bhutan_telecom_reward",
+          "typology": "fake_telecom",
+          "name": "Fake Bhutan Telecom Reward Call",
+          "name_en": "Fake Bhutan Telecom Reward and Giveaway Call Scam",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "Bhutan Telecom",
+            "reward",
+            "giveaway",
+            "OTP"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "you have won a reward from Bhutan Telecom",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "please share the OTP to claim your prize",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "click the link to claim your gift",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers and messages misuse Bhutan Telecom's logo and numbers to promise rewards and push victims to share banking details or OTPs.",
+          "legit_en": "Bhutan Telecom says it does not ask for banking credentials or OTPs and customers should call 1600.",
+          "bait_tactics": [
+            "Hello? I can't hear you well, the network is bad.",
+            "Wait, my phone is hanging, which office are you calling from?",
+            "Let me call the Bhutan Telecom helpline 1600 first."
+          ],
+          "sources": [
+            "https://www.bt.bt/scam-alert/",
+            "https://www.bhutantoday.bt/%f0%9d%90%8e%f0%9d%90%a7%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9e-%f0%9d%90%92%f0%9d%90%9c%f0%9d%90%9a%f0%9d%90%a6%f0%9d%90%ac-%f0%9d%90%92%f0%9d%90%a8%f0%9d%90%9a%f0%9d%90%ab-%f0%9d%90%80/"
+          ]
+        },
+        {
+          "id": "bt_fake_government_cash_gift",
+          "typology": "fake_government_subsidy",
+          "name": "Fake National Day Government Cash Gift",
+          "name_en": "Fake Government National Day Cash Gift Scam",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "National Day",
+            "cash prize",
+            "government gift",
+            "bank details"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "the government is giving cash to every citizen",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "fill in your bank details and OTP to receive",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "forward this message to your friends",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Messages and calls claim the Government, banks or mobile operators give cash prizes to all citizens and ask for personal details, OTPs or transfers.",
+          "legit_en": "The Government announces such events only through BBS and official websites and never asks for OTPs or bank details.",
+          "bait_tactics": [
+            "Hello? The line is breaking, can you repeat?",
+            "Wait, I am checking the BBS announcement, who are you?",
+            "Please send me the official notice in writing."
+          ],
+          "sources": [
+            "https://btcirt.bt/17thdecember-related-scams-alert/"
+          ]
+        }
+      ]
+    },
+    "BW": {
+      "name": "Botswana",
+      "name_local": "Botswana",
+      "iso": "bw",
+      "calling_code": "+267",
+      "languages": [
+        "en",
+        "tn"
+      ],
+      "prevalence_note": "The Bank of Botswana (28 August 2025) and Botswana Police (2025) warned of calls from fake bank, shop and mobile-network representatives and of impersonation scams.",
+      "cross_border_note": "Callers use spoofed or unfamiliar numbers and phone calls, mostly in English, and often target pensioners.",
+      "scams": [
+        {
+          "id": "bw_fake_bank_rep_call",
+          "typology": "fake_bank_account_alert",
+          "name": "Fake bank representative call",
+          "name_en": "Fake Bank Representative Call Asking for Account Details",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "bank",
+            "account details",
+            "PIN",
+            "transaction"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I am calling from your bank, we need to verify your account details",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your account has been compromised",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please confirm your PIN so we can reverse the transaction",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers posing as bank representatives, shops or competition organisers get victims to divulge account details used to withdraw money.",
+          "legit_en": "The Bank of Botswana says account information should not be given to people you do not know and winners are never asked to pay a fee.",
+          "bait_tactics": [
+            "Sorry, the network is bad, I cannot hear you, say again?",
+            "Hold on, my phone is hanging, which branch are you calling from?"
+          ],
+          "sources": [
+            "https://bankofbotswana.bw/sites/default/files/press-release-files/Press%20Release%20%20-%20Alarming%20Rise%20in%20Financial%20Scams%20Targeting%20Banking%20and%20Mobile%20Money%20Platforms.pdf",
+            "https://www.mmegi.bw/news/dont-take-the-bait-police-warn-public/news"
+          ]
+        },
+        {
+          "id": "bw_impersonation_police_pension",
+          "typology": "fake_official",
+          "name": "Fake police or pension office impersonation call",
+          "name_en": "Police and Pension Impersonation Call Scam",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "police",
+            "pension",
+            "urgent",
+            "relative"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "This is the police, there is a problem with your account",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your pension needs urgent confirmation",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your relative has had an accident, send money now",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers pretend to be a bank, the police or a family member and use urgent stories such as an accident or an urgent pension confirmation.",
+          "legit_en": "A bank will never tell you to move money to a 'safe' or 'holding' account or pressure you into an immediate decision.",
+          "bait_tactics": [
+            "Sorry, I am not at home, who exactly are you?",
+            "Let me call my son first, he is next to me, please wait."
+          ],
+          "sources": [
+            "https://weekendpost.co.bw/stay-alert-stay-safe-outsmarting-banking-scammers-this-easter/"
+          ]
+        }
+      ]
+    },
     "BY": {
       "name": "Belarus",
       "name_local": "Беларусь",
@@ -5247,6 +5465,200 @@
           ],
           "sources": [
             "https://www.orange.cd/fr/assistance/je-souhaite-proteger-mon-compte-orange-money-des-arnaques-que-faire.html"
+          ]
+        }
+      ]
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "name_local": "Centrafrique",
+      "iso": "cf",
+      "calling_code": "+236",
+      "languages": [
+        "fr",
+        "sg"
+      ],
+      "prevalence_note": "Orange Centrafrique and Centrafrique Check warned in 2025 about fake Orange agents asking victims to dial codes and a fake 10 000 FCFA Orange independence-day offer.",
+      "cross_border_note": "Scammers call or message in French from unknown numbers posing as Orange staff, and spread fake offers through Facebook and WhatsApp groups.",
+      "scams": [
+        {
+          "id": "cf_fake_orange_agent_code",
+          "typology": "otp_theft",
+          "name": "Arnaque du faux agent Orange Money",
+          "name_en": "Fake Orange Money Agent Code Dialing Scam",
+          "prevalence": "high",
+          "lang": "fr",
+          "context_keywords": [
+            "Orange Money",
+            "code secret",
+            "agent Orange",
+            "réclamation"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "je suis agent Orange Money",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "composez ce code sur votre téléphone",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "tapez votre code secret pour valider",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller posing as an Orange agent says there is a claim or gain and tells the victim to dial a code or type their secret code, emptying the account.",
+          "legit_en": "Orange never asks for your secret code or to dial a code on request, and only calls from its customer service number.",
+          "bait_tactics": [
+            "Allô ? Je ne vous entends pas bien, ça coupe.",
+            "Attendez, mon téléphone est bloqué, quel numéro vous m'avez dit ?",
+            "Je vais passer à l'agence Orange pour vérifier, quel est votre nom ?"
+          ],
+          "sources": [
+            "https://www.orangerca.com/fr/assistance/comment-eviter-de-se-faire-arnaquer.html",
+            "https://www.radiondekeluka.org/40688-centrafrique-face-a-la-montee-d-escroquerie-la-police-appelle-a-la-prudence"
+          ]
+        },
+        {
+          "id": "cf_fake_orange_10000_offer",
+          "typology": "fake_telecom",
+          "name": "Fausse offre Orange de 10 000 F",
+          "name_en": "Fake Orange 10,000 F Independence Day Offer Scam",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "Orange Money",
+            "10 000 F",
+            "fête de l'indépendance",
+            "lien"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Orange offre 10 000 F à tous les utilisateurs",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "offre spéciale à l'occasion de la fête nationale",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "cliquez sur le lien pour recevoir",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A Facebook and WhatsApp message claims Orange gives 10 000 F to all Orange Money users and pushes recipients to open a link.",
+          "legit_en": "Orange says it only announces offers on official platforms and never asks you to pay to collect a prize.",
+          "bait_tactics": [
+            "Le lien ne s'ouvre pas chez moi, vous pouvez le renvoyer ?",
+            "Attendez, je demande à mon voisin qui a Orange Money.",
+            "Je vais d'abord vérifier à l'agence, c'est quel service ?"
+          ],
+          "sources": [
+            "https://centrafriquecheck.org/attention-au-faux-lien-pretendant-quorange-offre-10-000-f-pour-la-fete-de-lindependance/"
+          ]
+        }
+      ]
+    },
+    "CG": {
+      "name": "Republic of the Congo",
+      "name_local": "République du Congo",
+      "iso": "cg",
+      "calling_code": "+242",
+      "languages": [
+        "fr"
+      ],
+      "prevalence_note": "Congolese press and MTN Congo warned in 2025–2026 about fake mobile-money deposit SMS followed by 'wrong recipient' calls, and about a fake 'MTN subsidy' of 190 000 CFA.",
+      "cross_border_note": "Scams arrive in French as SMS, calls and WhatsApp links from ordinary mobile numbers, targeting MTN MoMo and Airtel Money users in Brazzaville.",
+      "scams": [
+        {
+          "id": "cg_momo_wrong_deposit",
+          "typology": "fake_telecom",
+          "name": "Arnaque du faux dépôt MoMo / Airtel Money",
+          "name_en": "MoMo Fake Deposit and Wrong Recipient Call Scam",
+          "prevalence": "very_high",
+          "lang": "fr",
+          "context_keywords": [
+            "Airtel Money",
+            "MoMo",
+            "faux dépôt",
+            "renvoyer l'argent"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "vous avez reçu 50.000 francs CFA dans votre compte",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "je me suis trompé de destinataire",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "renvoyez-moi l'argent s'il vous plaît",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A fake deposit SMS is followed by a call from a person saying they sent money to the wrong number and begging for a quick refund.",
+          "legit_en": "Mobile operators never ask clients to send money back by phone or give out their MoMo secret code.",
+          "bait_tactics": [
+            "Allô ? Je ne vous entends pas, ça coupe.",
+            "Attendez, mon téléphone bloque, comment je fais la transaction déjà ?",
+            "Donnez-moi le nom de l'agent, je vais vérifier au point MoMo."
+          ],
+          "sources": [
+            "https://www.vox.cg/la-police-a-mis-la-main-sur-deux-arnaqueurs-de-transferts-monetaires-electroniques/",
+            "https://www.adiac-congo.com/content/mobile-money-attention-arnaque-118235"
+          ]
+        },
+        {
+          "id": "cg_fake_mtn_subsidy",
+          "typology": "fake_telecom",
+          "name": "Fausse subvention MTN MoMo",
+          "name_en": "Fake MTN MoMo Subsidy Link Scam",
+          "prevalence": "high",
+          "lang": "fr",
+          "context_keywords": [
+            "subvention MTN",
+            "MoMo",
+            "WhatsApp",
+            "lien"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "j'ai vraiment eu 190 000 CFA",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "essaie aussi et vois si tu peux l'avoir",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "subvention de consommation MTN",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A viral WhatsApp message with a link promises a free 190 000 CFA 'MTN Mobile Money subsidy' and pushes people to click fast.",
+          "legit_en": "MTN Congo never contacts customers over WhatsApp about winnings and publishes offers only on its official channels.",
+          "bait_tactics": [
+            "Ah ? Envoie-moi d'abord la preuve, mon réseau est lent.",
+            "Le lien ne s'ouvre pas, tu peux l'écrire autrement ?",
+            "Je vais demander à mon agent MTN, attends."
+          ],
+          "sources": [
+            "https://factcheck-congo.org/2025/11/23/arnaque-momo-une-fausse-subvention-mtn-promet-190-000-cfa-attention-au-piege/",
+            "https://www.mtn.cg/sensibilisation-sur-les-arnaques-momo-partie-01/"
           ]
         }
       ]
@@ -6833,6 +7245,99 @@
         }
       ]
     },
+    "CV": {
+      "name": "Cabo Verde",
+      "name_local": "Cabo Verde",
+      "iso": "cv",
+      "calling_code": "+238",
+      "languages": [
+        "pt"
+      ],
+      "prevalence_note": "The Polícia Judiciária warned in January and February 2025 of fake SISP/Tele24 account-update calls and fake interest-free loan schemes.",
+      "cross_border_note": "Victims are first lured by Facebook or Messenger links, then called by someone claiming to be SISP, while loan payments are sent abroad by Western Union or MoneyGram.",
+      "scams": [
+        {
+          "id": "cv_fake_sisp_update_code",
+          "typology": "fake_bank_account_alert",
+          "name": "Telefonema falso da SISP para atualizar a conta",
+          "name_en": "Fake SISP Tele24 Account Update Call",
+          "prevalence": "high",
+          "lang": "pt",
+          "context_keywords": [
+            "SISP",
+            "Tele24",
+            "atualização",
+            "código"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Estou a ligar da SISP para atualizar a sua conta",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Vai receber um código de atualização, diga-me o código",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "A sua conta Tele24 precisa de ser atualizada",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "After a fake link, a caller claiming to be SISP says an update code will arrive by phone and asks the victim to read it out, giving access to the account.",
+          "legit_en": "No bank account update is carried out through Facebook, Messenger or other digital platforms.",
+          "bait_tactics": [
+            "Desculpe, a rede está fraca e não estou a ouvir bem, pode repetir?",
+            "Espere um momento, o telemóvel está a bloquear."
+          ],
+          "sources": [
+            "https://www.anacao.cv/noticia/2025/01/17/policia-judiciaria-alerta-para-fraude-envolvendo-atualizacao-de-contas-bancarias-via-link-falso/"
+          ]
+        },
+        {
+          "id": "cv_fake_interest_free_loan",
+          "typology": "loan_advance_fee",
+          "name": "Falso empréstimo sem juros com pagamento adiantado",
+          "name_en": "Fake Interest-Free Loan with Advance Payments",
+          "prevalence": "medium",
+          "lang": "pt",
+          "context_keywords": [
+            "empréstimo",
+            "sem juros",
+            "Western Union",
+            "registo do processo"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "O seu empréstimo sem juros foi aprovado",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Falta pagar o registo do processo",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Para desbloquear a transação precisa de enviar mais um valor",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Fake profiles of public figures or lenders advertise interest-free loans, then demand an initial payment abroad and keep asking for more.",
+          "legit_en": "Real lenders do not require upfront payments via Western Union or MoneyGram to register or unlock a loan.",
+          "bait_tactics": [
+            "Posso pagar depois de receber o dinheiro na minha conta?",
+            "Deixe-me falar com o meu banco primeiro e ligo-lhe de volta."
+          ],
+          "sources": [
+            "https://expressodasilhas.cv/pais/2025/02/07/pj-alerta-para-novos-esquemas-de-burla-em-cabo-verde/95553"
+          ]
+        }
+      ]
+    },
     "CW": {
       "name": "Curaçao",
       "name_local": "Kòrsou / Curaçao",
@@ -7430,6 +7935,143 @@
           ],
           "sources": [
             "https://www.polizei-beratung.de/themen-und-tipps/betrug/betrug-durch-falsche-polizisten/"
+          ]
+        }
+      ]
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "name_local": "جيبوتي",
+      "iso": "dj",
+      "calling_code": "+253",
+      "languages": [
+        "fr",
+        "ar"
+      ],
+      "prevalence_note": "Djibouti's national police cybercrime brigade (BLCC), Djibouti Telecom and D-Money issued public warnings in 2026 about WhatsApp job-task scams, a fake 'Prêts Djibouti Telecom' offer and PIN theft.",
+      "cross_border_note": "Fraudsters ring briefly from international numbers, then continue in French on WhatsApp and Telegram, paying small sums through Waafi or D-Money to gain trust.",
+      "scams": [
+        {
+          "id": "dj_whatsapp_task_job",
+          "typology": "investment_group_scam",
+          "name": "Arnaque aux tâches rémunérées sur WhatsApp",
+          "name_en": "WhatsApp Paid Task Job and Telegram Deposit Scam",
+          "prevalence": "very_high",
+          "lang": "fr",
+          "context_keywords": [
+            "tâches simples",
+            "WhatsApp",
+            "Telegram",
+            "Waafi"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "aimer des vidéos YouTube et laisser des avis",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "jusqu'à 50 000 DJF par jour",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "investissez sur Telegram pour débloquer vos gains",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "After a short call from an international number, a fake recruiter on WhatsApp offers easy paid tasks, sends a small payment, then demands deposits to unlock bigger earnings.",
+          "legit_en": "A real employer never asks you to pay or invest money to work or to withdraw earnings.",
+          "bait_tactics": [
+            "Allô ? Je ne vous entends pas, ça coupe.",
+            "Attendez, mon téléphone bloque, c'est quelle entreprise ?",
+            "Envoyez-moi d'abord l'offre par écrit, je vais en parler à ma famille."
+          ],
+          "sources": [
+            "https://fr.linkedin.com/posts/djiblive-tv_whatsapp-whatsapp-whatsapp-activity-7484651911913263104-vvP2"
+          ]
+        },
+        {
+          "id": "dj_fake_telecom_loans",
+          "typology": "fake_telecom",
+          "name": "Fausse offre de prêts Djibouti Telecom",
+          "name_en": "Fake Djibouti Telecom Loans Offer Scam",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "Djibouti Telecom",
+            "prêt",
+            "informations personnelles",
+            "offre"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Djibouti Telecom vous propose un prêt",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "envoyez vos informations personnelles pour recevoir le prêt",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "l'offre est valable aujourd'hui seulement",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A social media post invents a 'Prêts Djibouti Telecom' service to collect personal and financial information.",
+          "legit_en": "Djibouti Telecom says its products are announced only on official channels and it runs no such loan service.",
+          "bait_tactics": [
+            "Je ne vois pas bien le message, vous pouvez répéter ?",
+            "Attendez, je demande à la boutique Djibouti Telecom.",
+            "Donnez-moi votre nom et votre agence, je vous rappelle."
+          ],
+          "sources": [
+            "https://fr.linkedin.com/posts/djiboutitelecom_djiboutitelecom-alerte-fakenews-activity-7488533581418414080-nxy5"
+          ]
+        },
+        {
+          "id": "dj_dmoney_pin_theft",
+          "typology": "otp_theft",
+          "name": "Vol du code PIN D-Money",
+          "name_en": "D-Money PIN and Validation Code Theft Scam",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "D-Money",
+            "code PIN",
+            "code de validation",
+            "fausse offre"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "donnez-moi votre code PIN D-Money",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "j'ai besoin du code de validation que vous venez de recevoir",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "c'est le service D-Money, votre compte va être bloqué",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers and messages pose as D-Money and ask for the PIN or a validation code, often using a fake offer.",
+          "legit_en": "D-Money says never to share your PIN or validation codes and to call 25 25 if in doubt.",
+          "bait_tactics": [
+            "Allô ? Le réseau est mauvais, je vous entends mal.",
+            "Attendez, je vais rappeler le 25 25 pour vérifier.",
+            "Quel est votre nom et votre numéro d'agent ?"
+          ],
+          "sources": [
+            "https://fr.linkedin.com/posts/djiboutimoney_s%C3%A9curit%C3%A9-dmoney-fausseoffre-activity-7518272642236477440-LMMl"
           ]
         }
       ]
@@ -9519,6 +10161,102 @@
         }
       ]
     },
+    "GA": {
+      "name": "Gabon",
+      "name_local": "Gabon",
+      "iso": "ga",
+      "calling_code": "+241",
+      "languages": [
+        "fr"
+      ],
+      "prevalence_note": "Airtel Gabon and Gabonese media warned in 2025 about Airtel Money scammers who call claiming a mistaken transfer, and about fake Customs auction offers paid through Airtel Money.",
+      "cross_border_note": "Calls are in French from ordinary local mobile numbers by people posing as Airtel Money agents or senders, often pushing the victim to refund money at a mobile-money kiosk.",
+      "scams": [
+        {
+          "id": "ga_airtel_wrong_transfer",
+          "typology": "fake_telecom",
+          "name": "Arnaque du faux virement Airtel Money",
+          "name_en": "Airtel Money Mistaken Transfer Refund Call Scam",
+          "prevalence": "very_high",
+          "lang": "fr",
+          "context_keywords": [
+            "Airtel Money",
+            "virement par erreur",
+            "renvoyer l'argent",
+            "code de transaction"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "j'ai fait un virement par erreur sur votre compte",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "renvoyez-moi l'argent s'il vous plaît",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "je suis un agent Airtel Money",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "The caller says millions of CFA francs were sent to the victim's Airtel Money account by mistake and pressures them to send it back immediately.",
+          "legit_en": "Airtel never asks customers to refund a 'mistaken' transfer by phone or to share transaction codes.",
+          "bait_tactics": [
+            "Allô ? Je ne vous entends pas bien, le réseau est mauvais.",
+            "Attendez, mon téléphone bloque, vous pouvez répéter le montant et le nom ?",
+            "Je vais vérifier mon solde avec mon revendeur, je vous rappelle."
+          ],
+          "sources": [
+            "https://gabonmailinfos.com/escroquerie-a-damas-une-femme-piegee-par-une-arnaque-telephonique-de-3-millions-de-francs-cfa/",
+            "https://gabon-info.com/2025/03/12/gabon-les-arnaques-a-airtel-money-en-recul-mais-la-vigilance-reste-de-mise/"
+          ]
+        },
+        {
+          "id": "ga_fake_customs_auction",
+          "typology": "fake_official",
+          "name": "Fausse vente aux enchères des Douanes",
+          "name_en": "Fake Customs Auction Registration Payment Scam",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "vente aux enchères",
+            "Douanes",
+            "inscription",
+            "Airtel Money"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "inscrivez-vous à la vente aux enchères des Douanes",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "payez les frais d'inscription par Airtel Money",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "les Douanes vendent des véhicules à bas prix",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Messages and callers claim Customs is running an auction and ask participants to register by paying through Airtel Money.",
+          "legit_en": "Real Customs auctions are announced only on the official Gabon Customs website, and Airtel says it has no link to this offer.",
+          "bait_tactics": [
+            "Allô ? Ça coupe, vous pouvez répéter le nom du service ?",
+            "Attendez, je cherche un stylo, quel est le numéro de l'annonce ?",
+            "Je préfère passer au bureau des Douanes, quelle est l'adresse ?"
+          ],
+          "sources": [
+            "https://gabonflashinfo.com/airtel-gabon-met-en-garde-contre-une-arnaque-liee-a-de-fausses-ventes-aux-encheres"
+          ]
+        }
+      ]
+    },
     "GB": {
       "name": "United Kingdom",
       "name_local": "United Kingdom",
@@ -10619,6 +11357,100 @@
         }
       ]
     },
+    "GM": {
+      "name": "Gambia",
+      "name_local": "The Gambia",
+      "iso": "gm",
+      "calling_code": "+220",
+      "languages": [
+        "en"
+      ],
+      "prevalence_note": "The Gambia Bankers' Association (advisory dated 29 September 2026) and Foroyaa (13 October 2025) describe impersonation calls and Wave PIN phishing.",
+      "cross_border_note": "Calls come from anonymous or spoofed numbers in English, claiming to be a bank or mobile-money agent.",
+      "scams": [
+        {
+          "id": "gm_fake_bank_account_blocked",
+          "typology": "fake_bank_account_alert",
+          "name": "Fake bank call about blocked account",
+          "name_en": "Fake Bank Account Blocked Verification Call",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "bank",
+            "account blocked",
+            "PIN",
+            "OTP"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Your account has been blocked, verify your details to avoid closure",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please tell me the OTP you just received",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Move your money to a safe account",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller says the account is blocked, compromised or will be closed and presses the victim to verify details and share a PIN or OTP.",
+          "legit_en": "Banks never ask you to share your PIN, online banking password or OTP by phone, text, email or message.",
+          "bait_tactics": [
+            "Sorry, I cannot hear you, which bank branch are you calling from?",
+            "Hold on, my phone is hanging."
+          ],
+          "sources": [
+            "https://gambankers.gm/news/advisory-your-bank-will-never-ask-for-your-pin-password-or-one-time-passcode"
+          ]
+        },
+        {
+          "id": "gm_wave_pin_phishing",
+          "typology": "otp_theft",
+          "name": "Wave PIN phishing call",
+          "name_en": "Wave Mobile Money PIN Phishing Call",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "Wave",
+            "PIN",
+            "mobile money",
+            "mistake"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I am calling from Wave customer service, give me your PIN",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "I sent money to you by mistake, please send the code to reverse it",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your Wave account will be suspended",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "An anonymous caller tricks the user into sharing a Wave PIN and drains the account within minutes, or claims money was sent by mistake.",
+          "legit_en": "A mobile-money provider never needs your PIN or one-time code, and no genuine reversal requires you to read out a code.",
+          "bait_tactics": [
+            "Sorry, the network is bad, can you say that again?",
+            "Let me go to the Wave agent shop and I will come back to you."
+          ],
+          "sources": [
+            "https://foroyaa.net/rising-cyber-threats-alarm-gambians/",
+            "https://gambankers.gm/news/advisory-your-bank-will-never-ask-for-your-pin-password-or-one-time-passcode"
+          ]
+        }
+      ]
+    },
     "GN": {
       "name": "Guinea",
       "name_local": "Guinée",
@@ -10761,6 +11593,62 @@
           "sources": [
             "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/escroqueries-livraison-colis",
             "https://www.mondialrelay.fr/phishing-mondial-relay/arnaques-en-cours/"
+          ]
+        }
+      ]
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "name_local": "Guinea Ecuatorial",
+      "iso": "gq",
+      "calling_code": "+240",
+      "languages": [
+        "es",
+        "fr"
+      ],
+      "prevalence_note": "GETESA publicly denied viral fake 'free data' bonus offers in April 2025 (and January 2024), and in December 2025 the Prime Minister met operators about rising digital scams.",
+      "cross_border_note": "Fake offers spread in Spanish via social networks and WhatsApp links using the GETESA name; operators say abandoned WhatsApp sessions on recycled numbers are also abused.",
+      "scams": [
+        {
+          "id": "gq_fake_getesa_bonus",
+          "typology": "fake_telecom",
+          "name": "Falso bono de datos GETESA",
+          "name_en": "Fake GETESA Free Data Bonus Link Scam",
+          "prevalence": "high",
+          "lang": "es",
+          "context_keywords": [
+            "GETESA",
+            "datos gratis",
+            "bono",
+            "enlace"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "GETESA ofrece 50 GB de datos gratis",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "bono de celebración de GETESA",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "haga clic en el enlace para reclamar su regalo",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A viral message offers 50 GB of free data and airtime in the name of GETESA and urges people to click a link before the offer expires.",
+          "legit_en": "GETESA says it communicates only through its official website and its own SMS and has no link to such promotions.",
+          "bait_tactics": [
+            "Hola, no le oigo bien, se corta la llamada.",
+            "Espere, mi teléfono se ha quedado bloqueado, ¿cómo se llama usted?",
+            "Voy a pasar por la oficina de GETESA a comprobarlo, ¿qué número de oferta es?"
+          ],
+          "sources": [
+            "https://realequatorialguinea.com/tecnologia/getesa-desmiente-la-publicacion-viralizada-sobre-bono-de-celebracion-de-pascua/",
+            "https://realequatorialguinea.com/tecnologia/getesa-alerta-a-la-poblacion-y-desmiente-un-mensaje-que-circula-en-redes-donde-ofrece-20-gb-de-datos-gratuitos/"
           ]
         }
       ]
@@ -11201,6 +12089,101 @@
           ],
           "sources": [
             "https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams"
+          ]
+        }
+      ]
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "name_local": "Guiné-Bissau",
+      "iso": "gw",
+      "calling_code": "+245",
+      "languages": [
+        "pt"
+      ],
+      "prevalence_note": "Guinea-Bissau's Polícia Judiciária issued public alerts about WhatsApp impersonation of relatives asking for money for 'rituals', and a fraudulent 'roots' business scheme (page dates not shown).",
+      "cross_border_note": "Scammers approach in Portuguese or Creole through WhatsApp and phone calls, pretending to be relatives abroad or a French businessman, with phone contacts supplied by an insider.",
+      "scams": [
+        {
+          "id": "gw_whatsapp_relative_ritual",
+          "typology": "loan_advance_fee",
+          "name": "Burla do falso familiar e do ritual",
+          "name_en": "Fake Relative Money-Transfer Ritual Payment Scam",
+          "prevalence": "high",
+          "lang": "pt",
+          "context_keywords": [
+            "WhatsApp",
+            "familiar no estrangeiro",
+            "vidente",
+            "ritual"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "vou enviar-te dinheiro mas primeiro fala com o vidente",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "o ritual tem de ser feito hoje",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "já enviei o dinheiro, aqui está o recibo",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A fake relative abroad promises to send money but first sends the victim to a 'seer' who demands urgent paid rituals, then shows forged transfer receipts.",
+          "legit_en": "Real relatives and banks never require paying a seer or fees before a transfer arrives, and a transfer can be checked at the bank.",
+          "bait_tactics": [
+            "Estou sem rede, a chamada está a cortar, podes repetir?",
+            "Espera, o telemóvel bloqueou, qual é o nome do vidente?",
+            "Vou ao banco ver se o dinheiro chegou e depois falo contigo."
+          ],
+          "sources": [
+            "https://www.pjguinebissau.com/artigos/alerta-a-populacao-novo-esquema-de-burla-identificado-pela-policia-judiciaria/"
+          ]
+        },
+        {
+          "id": "gw_roots_business",
+          "typology": "marketplace_escrow_scam",
+          "name": "Burla das raízes do empresário francês",
+          "name_en": "French Businessman Roots Purchase Business Scam",
+          "prevalence": "medium",
+          "lang": "pt",
+          "context_keywords": [
+            "raízes",
+            "empresário francês",
+            "negócio",
+            "contactos telefónicos"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "o empresário francês compra as raízes",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "é uma oportunidade de negócio garantida",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "tem de pagar antes para fechar o negócio",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers pitch a business deal where a French businessman supposedly buys 'roots', selecting victims whose phone numbers were supplied by an insider.",
+          "legit_en": "The Polícia Judiciária states these claims are false and asks people not to pay or share personal data without verification.",
+          "bait_tactics": [
+            "Não estou a ouvir bem, a chamada está a cortar.",
+            "Espere, estou a procurar uma caneta, qual é o seu nome completo?",
+            "Prefiro falar pessoalmente na Polícia Judiciária, onde fica?"
+          ],
+          "sources": [
+            "https://www.pjguinebissau.com/artigos/alerta-publico-atencao-a-esquema-de-burla/"
           ]
         }
       ]
@@ -14895,6 +15878,103 @@
         }
       ]
     },
+    "KM": {
+      "name": "Comoros",
+      "name_local": "Comores",
+      "iso": "km",
+      "calling_code": "+269",
+      "languages": [
+        "fr",
+        "ar"
+      ],
+      "prevalence_note": "Comoros' central bank warned in March 2024 about fake 'Global Investissement' offers paid via Mvola, and Comoresinfos reported in December 2025 a TikTok car-import fraud with prepayment.",
+      "cross_border_note": "Offers arrive in French through hijacked Facebook and WhatsApp accounts or TikTok, with money often sent to people abroad such as in Madagascar.",
+      "scams": [
+        {
+          "id": "km_fake_investment_mvola",
+          "typology": "investment_group_scam",
+          "name": "Faux investissement rapide via Mvola",
+          "name_en": "Fake Quick-Return Investment via Mvola Scam",
+          "prevalence": "high",
+          "lang": "fr",
+          "context_keywords": [
+            "Global Investissement",
+            "Mvola",
+            "investissement",
+            "WhatsApp"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "j'ai investi 100 000 francs et j'ai reçu 750 000 francs",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "ils t'envoient les sous par Mvola Telma",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "l'offre finit bientôt",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A hijacked Facebook friend's message advertises an agency that turns 100 000 francs into 750 000 within an hour, pushing people to invest via Mvola.",
+          "legit_en": "The central bank says unauthorised entities promising very high returns are illegal and easy money does not exist.",
+          "bait_tactics": [
+            "Allô ? Je ne vous entends pas bien.",
+            "Attendez, je vais appeler mon ami pour confirmer que c'est vraiment lui.",
+            "Envoyez-moi le certificat de la Banque centrale par écrit."
+          ],
+          "sources": [
+            "https://alwatwan.net/societe/cyber-escroquerie-i-la-bcc-met-en-garde-contre-les-%C2%ABoffres-ill%C3%A9gales-d%E2%80%99investissement%C2%BB.html",
+            "https://banque-comores.km/article/show/appel-a-vigilance-a-legard-doffres-illegales-dinvestissements"
+          ]
+        },
+        {
+          "id": "km_tiktok_car_prepayment",
+          "typology": "marketplace_escrow_scam",
+          "name": "Arnaque aux voitures de Dubaï sur TikTok",
+          "name_en": "TikTok Dubai Car Import Prepayment Scam",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "TikTok",
+            "voiture",
+            "paiement anticipé",
+            "dédouanement"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "prix défiant toute concurrence, frais de dédouanement inclus",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "il faut payer à l'avance",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "le container part de Dubaï",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A TikTok seller shows luxury cars and furniture, then demands a full or partial advance payment collected by local intermediaries.",
+          "legit_en": "Real importers do not demand full advance payment through unknown intermediaries.",
+          "bait_tactics": [
+            "Je ne vous entends pas bien, ça coupe.",
+            "Attendez, je demande à un proche, vous avez une boutique ?",
+            "Je vais passer vous voir avec un témoin, quelle est l'adresse ?"
+          ],
+          "sources": [
+            "https://www.comoresinfos.net/le-piege-tiktok-voitures-fantomes-millions-disparus-quand-des-videos-de-luxe-ruinent-des-familles-comoriennes/"
+          ]
+        }
+      ]
+    },
     "KN": {
       "name": "Saint Kitts and Nevis",
       "name_local": "Saint Kitts and Nevis",
@@ -16654,6 +17734,113 @@
           "sources": [
             "https://www.cbsl.gov.lk/en/be-scam-proof-new",
             "https://www.cbsl.gov.lk/en/digital-scams"
+          ]
+        }
+      ]
+    },
+    "LR": {
+      "name": "Liberia",
+      "name_local": "Liberia",
+      "iso": "lr",
+      "calling_code": "+231",
+      "languages": [
+        "en"
+      ],
+      "prevalence_note": "On 29 December 2025 the Central Bank of Liberia warned the public about the unlicensed BAYTEX 'digital susu' investment scheme.",
+      "cross_border_note": "The scheme was promoted online and by flyers in English and takes deposits through Orange Money and Lonestar Cell MTN Mobile Money.",
+      "scams": [
+        {
+          "id": "lr_baytex_digital_susu",
+          "typology": "investment_group_scam",
+          "name": "Fake digital susu investment group",
+          "name_en": "BAYTEX Unlicensed Digital Susu Investment Scheme",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "digital susu",
+            "investment",
+            "Orange Money",
+            "guaranteed returns"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Join our digital susu and deposit from LRD 1,000 on Orange Money or MTN Mobile Money",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "You will get a guaranteed return of 8 to 16 percent",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Our licensed traders use AI to keep your money safe",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A group offers 'safe trading' with guaranteed returns, claims funds are protected by blockchain and collects deposits by mobile money.",
+          "legit_en": "The Central Bank says it has not licensed any digital susu group guaranteeing returns and urges verification with the Bank first.",
+          "bait_tactics": [
+            "Can I withdraw part of my money first to test it?",
+            "Let me ask the Central Bank to confirm your licence, then I will pay."
+          ],
+          "sources": [
+            "https://www.liberianobserver.com/business/cbl-warns-public-against-baytex-unlicensed-digital-susu-operators/article_5bbff568-5ff9-43f6-9c9a-b55a9af33ab7.html"
+          ]
+        }
+      ]
+    },
+    "LS": {
+      "name": "Lesotho",
+      "name_local": "Lesotho",
+      "iso": "ls",
+      "calling_code": "+266",
+      "languages": [
+        "st",
+        "en"
+      ],
+      "prevalence_note": "In May 2025 Vodacom Lesotho warned that more than 20 people had been duped by fake Vodacom-staff phone deals paid through M-Pesa.",
+      "cross_border_note": "Scammers approach victims on Facebook and by phone, usually in English or Sesotho, and take payment by M-Pesa.",
+      "scams": [
+        {
+          "id": "ls_fake_vodacom_phone_deal",
+          "typology": "marketplace_escrow_scam",
+          "name": "Fake Vodacom staff phone deal paid by M-Pesa",
+          "name_en": "Fake Vodacom Staff Discounted Phone Deal",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "Vodacom",
+            "phone",
+            "M-Pesa",
+            "discount"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I work at Vodacom and I can get you a phone at a very low price",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "These phones come through a backdoor deal",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Send the payment on M-Pesa first",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Fraudsters pose as Vodacom employees selling discounted phones through 'backdoor' deals, collect an M-Pesa payment and cut off contact.",
+          "legit_en": "Vodacom says it does not sell devices through backdoor deals; purchases must be made at authorised stores or online.",
+          "bait_tactics": [
+            "Can I pay when I collect the phone at the Vodacom shop?",
+            "Let me ask the shop first, I will call you back."
+          ],
+          "sources": [
+            "https://lesotho.co.ls/2025/05/vodacom-lesotho-warns-public-against-rising-phone-scam-targeting-customers-online/"
           ]
         }
       ]
@@ -19255,6 +20442,101 @@
         }
       ]
     },
+    "MR": {
+      "name": "Mauritania",
+      "name_local": "موريتانيا",
+      "iso": "mr",
+      "calling_code": "+222",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "prevalence_note": "In May 2025 Mauritania's gendarmerie cybercrime brigade said it froze 36 bank accounts tied to fake bank-verification and call-based frauds.",
+      "cross_border_note": "A network run from abroad uses a foreign phone number and local intermediaries to open accounts and buy SIM cards, reaching victims by Facebook and calls.",
+      "scams": [
+        {
+          "id": "mr_fake_bank_verification_group",
+          "typology": "fake_bank_account_alert",
+          "name": "مجموعة وهمية للتحقق من الحسابات البنكية",
+          "name_en": "Fake Bank Account Verification Group Scam",
+          "prevalence": "high",
+          "lang": "ar",
+          "context_keywords": [
+            "حسابك البنكي",
+            "التحقق",
+            "الرمز السري",
+            "الرقم الوطني"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "نحن مكلفون بالتحقق من حسابك البنكي",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "أعطنا رقم التعريف الوطني والرمز السري",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "حسابك سيتم تجميده إذا لم تتحقق الآن",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Fake groups claiming to verify bank accounts ask victims for the national ID number and secret code, then take over the account.",
+          "legit_en": "Bankily and Masrvi never ask for your PIN, password or SMS code by phone, messaging or email.",
+          "bait_tactics": [
+            "الشبكة ضعيفة ولا أسمعك جيدا، أعد من فضلك",
+            "دقيقة، هاتفي علق، سأتصل بك مرة أخرى"
+          ],
+          "sources": [
+            "https://press.cridem.org/C_Info.php?article=783665",
+            "https://masrvi.mr/masrvi/securite?lang=fr"
+          ]
+        },
+        {
+          "id": "mr_call_merge_pin_change",
+          "typology": "otp_theft",
+          "name": "تغيير الرمز السري أثناء المكالمة",
+          "name_en": "Call-Merge Secret Code Change Scam",
+          "prevalence": "medium",
+          "lang": "ar",
+          "context_keywords": [
+            "الرمز السري",
+            "المكالمة",
+            "تغيير",
+            "حسابك"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "غيّر الرمز السري الآن أثناء المكالمة",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "لا تقطع المكالمة حتى ننتهي",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "سنساعدك في حماية حسابك",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "The scammer inserts an accomplice's number into the call and asks the victim to change the secret code during the conversation so the accomplice captures the new code.",
+          "legit_en": "A bank never asks you to change your secret code while on a call with someone who contacted you.",
+          "bait_tactics": [
+            "الشبكة تقطع، سأغير الرمز في الفرع وأتصل بك",
+            "انتظر قليلا، لا أجد هاتفي الثاني"
+          ],
+          "sources": [
+            "https://press.cridem.org/C_Info.php?article=783665"
+          ]
+        }
+      ]
+    },
     "MS": {
       "name": "Montserrat",
       "name_local": "Montserrat",
@@ -19298,6 +20580,341 @@
           ],
           "sources": [
             "https://www.eccb-centralbank.org/news/eccb-advises-citizens-and-residents-to-protect-themselves-against-financial-scams"
+          ]
+        }
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "name_local": "Malta",
+      "iso": "mt",
+      "calling_code": "+356",
+      "languages": [
+        "mt",
+        "en"
+      ],
+      "prevalence_note": "Malta Police warned in 2025 of spoofed-number calls from fake bank fraud departments, fake Police Cyber Crime Unit officers and fake Revolut staff.",
+      "cross_border_note": "Callers use spoofed local Maltese numbers, often speak fluent Maltese and follow up an SMS/WhatsApp link with a phone call.",
+      "scams": [
+        {
+          "id": "mt_fake_bank_fraud_dept_link",
+          "typology": "fake_bank_account_alert",
+          "name": "Telefonata foloz mid-dipartiment tal-frodi tal-bank bil-link",
+          "name_en": "Fake Bank Fraud Department Call with Cancel-Transaction Link",
+          "prevalence": "high",
+          "lang": "mt",
+          "context_keywords": [
+            "bank",
+            "dipartiment tal-frodi",
+            "transazzjonijiet",
+            "link"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Qed insejjaħlek mid-dipartiment tal-frodi tal-bank",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Użajt l-iPhone tiegħek biex għamilt transazzjoni dalwaqt?",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Ser tirċievi link, ikklikkjah biex inwaqqfu t-transazzjonijiet",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Dawn it-transazzjonijiet taf bihom?",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller posing as a bank fraud officer, who uses the victim's first name, asks about unrecognised transactions and sends a link to a fake bank site to 'stop' them.",
+          "legit_en": "A real bank never asks you to log in through a link sent during a call.",
+          "bait_tactics": [
+            "Skużani, it-telefon qed jaqta' u ma nisimgħekx sew.",
+            "Ftit ftit, qed infittex il-karta, ma nistax insib il-kont f'daqqa.",
+            "Tista' terġa' tgħidli liema fergħa tal-bank qed tkellimni minnha?"
+          ],
+          "sources": [
+            "https://tvmnews.mt/en/news/police-warn-public-of-ongoing-scam-involving-fake-bank-calls-and-messages/",
+            "https://newsbook.com.mt/en/police-issue-warning-over-banking-fraud-scam/"
+          ]
+        },
+        {
+          "id": "mt_fake_police_cybercrime_card",
+          "typology": "fake_official",
+          "name": "Telefonata foloz mill-unit tas-Cyber Crime tal-Pulizija dwar il-karta",
+          "name_en": "Fake Police Cyber Crime Unit Call About Expiring Bank Card",
+          "prevalence": "medium",
+          "lang": "mt",
+          "context_keywords": [
+            "pulizija",
+            "Cyber Crime",
+            "karta tal-bank",
+            "tiskadi"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Qed insejjaħlek mill-unit tas-Cyber Crime tal-Pulizija",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Il-karta tal-bank tiegħek ser tiskadi",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Jeħtieġ id-dettalji tal-karta tiegħek fuq it-telefon",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A spoofed local number rings and the caller claims to be from the Police Cyber Crime Unit, says the bank card is about to expire and asks for card details.",
+          "legit_en": "The police never ask for bank details over the phone.",
+          "bait_tactics": [
+            "Skużani, ma nisimgħekx sew, ir-rete hija ħażina.",
+            "Ħallini nsib il-karta, għandi t-telefon mitluq."
+          ],
+          "sources": [
+            "https://netnews.com.mt/2025/05/10/il-pulizija-twissi-kontra-telefonati-frawdolenti/"
+          ]
+        },
+        {
+          "id": "mt_fake_revolut_spoofed_call",
+          "typology": "fake_bank_account_alert",
+          "name": "Fake Revolut call from a Maltese number",
+          "name_en": "Fake Revolut Suspicious Activity Call",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "Revolut",
+            "suspicious activity",
+            "account",
+            "secure"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "We have detected suspicious activity on your account",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "You need to act quickly to secure your account",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "This is Revolut calling",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A call appears to come from a local Maltese number and the caller says suspicious activity was detected, pressing the victim to act fast.",
+          "legit_en": "Revolut does not call clients; it informs them through the app and never asks for full PIN, password or one-time codes.",
+          "bait_tactics": [
+            "Sorry, my phone is freezing, can you hold on a moment?",
+            "The signal is bad, which department did you say you are from?"
+          ],
+          "sources": [
+            "https://www.facebook.com/themaltapoliceforce/posts/-public-awareness-notice-scam-calls-impersonating-revolut-we-would-like-to-alert/892051366789027/"
+          ]
+        }
+      ]
+    },
+    "MU": {
+      "name": "Mauritius",
+      "name_local": "Maurice",
+      "iso": "mu",
+      "calling_code": "+230",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "prevalence_note": "In September 2025 Absa Mauritius, MCB and SBM publicly warned about fraudsters impersonating banks on WhatsApp calls, video calls and messages.",
+      "cross_border_note": "Fraudsters mostly use WhatsApp voice or video calls with a bank logo, in French, and the numbers change frequently.",
+      "scams": [
+        {
+          "id": "mu_fake_bank_whatsapp_call",
+          "typology": "fake_bank_account_alert",
+          "name": "Faux appel WhatsApp de la banque",
+          "name_en": "Fake Bank WhatsApp Call Asking for OTP and PIN",
+          "prevalence": "high",
+          "lang": "fr",
+          "context_keywords": [
+            "banque",
+            "WhatsApp",
+            "code OTP",
+            "compte"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Je vous appelle de la part de votre banque",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Nous avons détecté une transaction suspecte sur votre compte",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Pouvez-vous me confirmer le code OTP que vous venez de recevoir ?",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Votre compte va être bloqué",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "The caller says they are from the bank on WhatsApp voice or video, cites a suspicious transaction and asks for the OTP, PIN or card number.",
+          "legit_en": "Absa states it never calls, SMSes or WhatsApps to request account details, card information, OTP or PIN.",
+          "bait_tactics": [
+            "Excusez-moi, la connexion est mauvaise, je ne vous entends pas bien.",
+            "Un instant, mon téléphone se bloque, pouvez-vous répéter le nom de votre agence ?"
+          ],
+          "sources": [
+            "https://www.absabank.mu/en/article-hub/press-releases/fraud-warning/",
+            "https://lexpress.mu/s/les-banques-mettent-en-garde-et-rappellent-les-bons-reflexes-549135"
+          ]
+        },
+        {
+          "id": "mu_fake_parcel_unpaid_bill",
+          "typology": "fake_customs_parcel",
+          "name": "Faux message colis ou facture impayée",
+          "name_en": "Fake Parcel and Unpaid Bill Alert",
+          "prevalence": "low",
+          "lang": "fr",
+          "context_keywords": [
+            "colis",
+            "facture impayée",
+            "lien",
+            "compte bancaire"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Votre colis est en attente de livraison",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Vous avez une facture impayée",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Cliquez sur ce lien pour régler",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Messages announce a parcel, an unpaid bill or a bank account problem and push the victim to click a link quickly.",
+          "legit_en": "SBM says such messages are never a real emergency; verify by contacting the bank directly.",
+          "bait_tactics": [
+            "Je suis en déplacement, je regarde ça plus tard.",
+            "Pouvez-vous m'envoyer le numéro de suivi complet ?"
+          ],
+          "sources": [
+            "https://lexpress.mu/s/les-banques-mettent-en-garde-et-rappellent-les-bons-reflexes-549135"
+          ]
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "name_local": "ދިވެހިރާއްޖެ",
+      "iso": "mv",
+      "calling_code": "+960",
+      "languages": [
+        "dv",
+        "en"
+      ],
+      "prevalence_note": "Maldives Police warned in January and April 2025 about flash-call OTP theft and Viber calls impersonating the Housing Development Corporation.",
+      "cross_border_note": "Scammers use flash calls (missed calls) and Viber calls or messages from unfamiliar numbers, in Dhivehi.",
+      "scams": [
+        {
+          "id": "mv_flash_call_code_theft",
+          "typology": "otp_theft",
+          "name": "ފްލޭޝް ކޯލް ކޯޑް ހޯދުން",
+          "name_en": "Flash Call Verification Digits Theft",
+          "prevalence": "medium",
+          "lang": "dv",
+          "context_keywords": [
+            "ފްލޭޝް ކޯލް",
+            "ބޭންކް",
+            "ވެރިފިކޭޝަން",
+            "އޯޓީޕީ"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "ފްލޭޝް ކޯލްގެ ފަހު ނަންބަރުތައް ކިޔައިދީ",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "ވެރިފިކޭޝަން ކޯޑް ދެއްވާ",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "ތިޔަ އެކައުންޓް ވެރިފައި ކުރަން ޖެހޭ",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller or message claims to be a bank or service provider and asks for the last digits of a missed flash call as 'authentication'.",
+          "legit_en": "Banks never ask you to read out the last digits of a flash call or any verification number.",
+          "bait_tactics": [
+            "ސިގްނަލް ރަނގަޅެއް ނޫން، އަނެއްކާ ވިދާޅުވޭ",
+            "ފޯނު ހުއްޓިގެން އަދި ނަންބަރު ނުފެނޭ"
+          ],
+          "sources": [
+            "https://www.plus.mv/english/police-issue-warning-over-flash-call-scam-targeting-financial-accounts/"
+          ]
+        },
+        {
+          "id": "mv_fake_hdc_viber",
+          "typology": "fake_official",
+          "name": "ވައިބަރުން އެޗްޑީސީގެ ނަމުގައި ގުޅުން",
+          "name_en": "Fake Housing Development Corporation Viber Call",
+          "prevalence": "low",
+          "lang": "dv",
+          "context_keywords": [
+            "އެޗްޑީސީ",
+            "ވައިބަރ",
+            "ޖީމެއިލް",
+            "ވެރިފިކޭޝަން"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "އެޗްޑީސީ އިން ގުޅަނީ",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "ތިޔަ ޖީމެއިލް އެކައުންޓަށް ވެރިފިކޭޝަން ކޯޑެއް ލިބޭނެ، އެ ކޯޑް ދެއްވާ",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "ނަންބަރު ވެރިފައި ކުރަން ޖެހޭ",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Viber calls and messages under HDC's name and branding ask recipients to 'verify numbers', leading to requests for Gmail login details.",
+          "legit_en": "HDC does not communicate officially via Viber and never asks for Gmail credentials or verification codes.",
+          "bait_tactics": [
+            "ޓަކައި ނުއިވޭ، ސިގްނަލް ދަށް",
+            "ކޯޑް އަދި ނާދެއެވެ، ދެން ގުޅާނަން"
+          ],
+          "sources": [
+            "https://www.plus.mv/english/police-warn-of-scam-impersonating-hdc-on-viber/"
           ]
         }
       ]
@@ -20046,6 +21663,101 @@
             "https://consumidor.incm.gov.mz/video/como-se-prevenir-de-fraude-do-tipo-physhing/",
             "https://fraude-denuncias.pgr.gov.mz/home",
             "https://www.bancomoc.mz/pt/media/noticias/bm-e-pgr-assinam-memorando-de-entendimento-em-materia-de-fraudes-1/"
+          ]
+        }
+      ]
+    },
+    "NA": {
+      "name": "Namibia",
+      "name_local": "Namibia",
+      "iso": "na",
+      "calling_code": "+264",
+      "languages": [
+        "en",
+        "af"
+      ],
+      "prevalence_note": "Namibian Police and the Bank of Namibia (2025) report voice phishing as the most widespread offence, with callers posing as bank fraud departments.",
+      "cross_border_note": "Scammers phone from unknown numbers, mostly in English, already knowing the victim's name and bank.",
+      "scams": [
+        {
+          "id": "na_fake_bank_fraud_dept_call",
+          "typology": "fake_bank_account_alert",
+          "name": "Fake bank fraud department call",
+          "name_en": "Fake Bank Fraud Department Voice Phishing Call",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "bank",
+            "fraud department",
+            "OTP",
+            "account"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "We are calling from the fraud department of your bank",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please follow my instructions on your banking app",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please give me the OTP we just sent you",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers pretend to be the bank's fraud department, greet victims by name and walk them through steps that let them move money.",
+          "legit_en": "Namibian police say banks never ask for PINs, passwords or one-time pins; never share banking details by phone.",
+          "bait_tactics": [
+            "Sorry, I am driving and cannot hear you, can you repeat the name of the bank?",
+            "Hold on, my phone is hanging, one moment."
+          ],
+          "sources": [
+            "https://www.namibiansun.com/crime/fraudster-impersonates-bank-official-to-steal-n60-0002025-04-15",
+            "https://www.namibian.com.na/namibians-swindled-of-n210m-as-bank-card-fraud-and-sim-scams-escalate/"
+          ]
+        },
+        {
+          "id": "na_fake_police_bank_problem",
+          "typology": "fake_official",
+          "name": "Fake police officer call about bank account problem",
+          "name_en": "Fake Police Officer Bank Account Problem Call",
+          "prevalence": "low",
+          "lang": "en",
+          "context_keywords": [
+            "police",
+            "bank account",
+            "police station",
+            "banking details"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I am a Chief Inspector from the police",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Come to the police station to fix a problem with your bank account",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please confirm your banking details",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller identifying as a police officer invites the victim to the police station about a bank-account problem and asks for banking details.",
+          "legit_en": "Police advise the public to verify the authenticity of such calls with their banks and not to disclose banking details.",
+          "bait_tactics": [
+            "Sorry, which police station did you say? I cannot hear well.",
+            "I will phone the station myself, give me a moment."
+          ],
+          "sources": [
+            "https://observer24.com.na/scammers-impersonating-nampol/"
           ]
         }
       ]
@@ -24478,6 +26190,106 @@
         }
       ]
     },
+    "SC": {
+      "name": "Seychelles",
+      "name_local": "Seychelles",
+      "iso": "sc",
+      "calling_code": "+248",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "prevalence_note": "CERT-SC (June 2025) and the Seychelles Bankers Association (March 2025) warned of WhatsApp calls impersonating bank staff and fake loan offers.",
+      "cross_border_note": "Calls come over WhatsApp with a local bank's logo as the profile picture, in English or French, and the number is not a local bank line.",
+      "scams": [
+        {
+          "id": "sc_whatsapp_bank_fraud_dept",
+          "typology": "fake_bank_account_alert",
+          "name": "WhatsApp call from the bank's fraud department",
+          "name_en": "WhatsApp Bank Fraud Department Call Scam",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "bank",
+            "fraud department",
+            "WhatsApp",
+            "card number"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I am calling from the fraud department of your bank",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your account will be blocked, I need to verify your card",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please confirm the remaining digits of your card number",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Please read me the code we just sent you",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "The caller claims to be from bank fraud or cybersecurity, gives the first digits of the card as 'proof' and asks for the rest, CVV and OTP.",
+          "legit_en": "A legitimate bank never asks for your full card number, CVV, PIN, online password or OTP.",
+          "bait_tactics": [
+            "Sorry, the line is breaking up, can you repeat that?",
+            "Hold on, my phone is hanging, which branch are you calling from?"
+          ],
+          "sources": [
+            "https://cert-sc.sc/alerts/whatsapp-call-bank-scams/",
+            "https://sba.org.sc/public-notice-scam/"
+          ]
+        },
+        {
+          "id": "sc_social_media_loan_offer",
+          "typology": "loan_sales",
+          "name": "Fake bank loan offer via social media or WhatsApp call",
+          "name_en": "Fake Bank Loan Offer via Social Media and WhatsApp",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "loan",
+            "bank",
+            "social media",
+            "WhatsApp"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "We can approve your loan today",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "I am calling on behalf of the bank about your loan offer",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Send me your card details to process the loan",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Advertisements or WhatsApp calls offer easy loans in the name of a bank and ask for banking details.",
+          "legit_en": "The Bankers Association says no bank makes loan offers through social media and banks follow risk-based lending.",
+          "bait_tactics": [
+            "Sorry, I cannot hear you properly, can you say the bank name again?",
+            "Let me find my papers, can I call you back in a minute?"
+          ],
+          "sources": [
+            "https://sba.org.sc/public-notice-scam/"
+          ]
+        }
+      ]
+    },
     "SD": {
       "name": "Sudan",
       "name_local": "السودان",
@@ -25563,6 +27375,100 @@
         }
       ]
     },
+    "SL": {
+      "name": "Sierra Leone",
+      "name_local": "Sierra Leone",
+      "iso": "sl",
+      "calling_code": "+232",
+      "languages": [
+        "en"
+      ],
+      "prevalence_note": "In 2025 the Judiciary warned of an Orange Money scam using a judge's photo on WhatsApp, and Orange urged reporting of suspicious calls.",
+      "cross_border_note": "Scammers contact victims by WhatsApp and phone in English and request payment through Orange Money.",
+      "scams": [
+        {
+          "id": "sl_judge_impersonation_orange_money",
+          "typology": "fake_official",
+          "name": "Fake judge Orange Money request",
+          "name_en": "Judge Impersonation Orange Money Extortion",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "judge",
+            "Orange Money",
+            "WhatsApp",
+            "urgent"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "This is a judge, I need Orange Money sent urgently",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Send the money now and keep this between us",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Do not tell anyone about this request",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A fraudster uses a judge's WhatsApp profile photo and a mobile number to extort money from people under false pretenses via Orange Money.",
+          "legit_en": "The Judiciary says no judicial official is involved in any such activity and urges the public to verify suspicious communications.",
+          "bait_tactics": [
+            "Sorry, I cannot hear well, I will come to the court to see you.",
+            "Let me ask my lawyer first, I will call you back."
+          ],
+          "sources": [
+            "https://www.sierraleonemonitor.com/judiciary-fraudster-hannah-bonnies-scam/"
+          ]
+        },
+        {
+          "id": "sl_fake_orange_customer_call",
+          "typology": "fake_telecom",
+          "name": "Fake Orange customer care call",
+          "name_en": "Fake Orange Customer Care Call",
+          "prevalence": "low",
+          "lang": "en",
+          "context_keywords": [
+            "Orange",
+            "Orange Money",
+            "customer care",
+            "PIN"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I am calling from Orange customer care about your Orange Money",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "I need your PIN to fix the problem",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your account will be blocked",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Orange urged customers to report deceptive calls or texts targeting mobile users; the text of the notice does not describe the exact script.",
+          "legit_en": "Orange says never share personal or financial details with unsolicited callers.",
+          "bait_tactics": [
+            "Sorry, the line is bad, which Orange shop are you in?",
+            "Wait, let me check my phone, it is hanging."
+          ],
+          "sources": [
+            "https://thetimes-sierraleone.com/orange-urges-immediate-action-against-suspicious-calls-and-messages/",
+            "https://www.orange.sl/en/scamlandingpage.html"
+          ]
+        }
+      ]
+    },
     "SM": {
       "name": "San Marino",
       "name_local": "San Marino",
@@ -26003,6 +27909,101 @@
         }
       ]
     },
+    "ST": {
+      "name": "São Tomé and Príncipe",
+      "name_local": "São Tomé e Príncipe",
+      "iso": "st",
+      "calling_code": "+239",
+      "languages": [
+        "pt"
+      ],
+      "prevalence_note": "Unitel STP warned in January 2025 about a fake benefits offer, and the Presidency warned of fraudulent messages in the President's name asking for CVs and passport copies (article date not shown).",
+      "cross_border_note": "Scams reach people in Portuguese through messages, WhatsApp and calls from unknown numbers using the names of Unitel STP or the Presidency.",
+      "scams": [
+        {
+          "id": "st_fake_unitel_offer",
+          "typology": "fake_telecom",
+          "name": "Falsa oferta da Unitel STP",
+          "name_en": "Fake Unitel STP Benefits Offer Scam",
+          "prevalence": "medium",
+          "lang": "pt",
+          "context_keywords": [
+            "Unitel STP",
+            "oferta",
+            "benefícios",
+            "dados pessoais"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "a Unitel STP está a oferecer benefícios",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "clique no link para receber a oferta",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "envie os seus dados para receber",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A fake online offer claims Unitel STP is giving customers benefits and asks for personal or financial details.",
+          "legit_en": "Unitel STP says the offer is not authorised and customers should verify only through its official channels.",
+          "bait_tactics": [
+            "Estou com pouca rede, pode repetir?",
+            "Espere, o telemóvel bloqueou, de que serviço é?",
+            "Vou à loja da Unitel STP confirmar, qual é o seu nome?"
+          ],
+          "sources": [
+            "https://www.linkedin.com/posts/pauloleema_alertafalso-unitelstp-seguran%C3%A7aonline-activity-7289621988258508801-2hyD"
+          ]
+        },
+        {
+          "id": "st_fake_presidency_documents",
+          "typology": "fake_official",
+          "name": "Falsas mensagens em nome do Presidente",
+          "name_en": "Fake Presidency Message Requesting Passport and CV Scam",
+          "prevalence": "medium",
+          "lang": "pt",
+          "context_keywords": [
+            "Presidência da República",
+            "currículo",
+            "cópia do passaporte",
+            "emprego"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "por orientação do Presidente da República",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "envie o seu currículo e cópia do passaporte",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "tem de enviar os documentos hoje",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Unknown senders claim to act on the President's orders and ask for CVs and passport copies under false pretexts.",
+          "legit_en": "The Presidency says it never requests personal documents through informal or unverified channels.",
+          "bait_tactics": [
+            "Não percebi bem, a chamada está a falhar, repita por favor.",
+            "Espere, vou procurar o passaporte, qual é o seu nome e cargo?",
+            "Prefiro ir ao gabinete da Presidência, qual é o endereço?"
+          ],
+          "sources": [
+            "https://e-global.pt/noticias/lusofonia/sao-tome-e-principe/sao-tome-e-principe-presidente-alerta-para-mensagens-fraudulentas-em-nome-do-chefe-de-estado/"
+          ]
+        }
+      ]
+    },
     "SV": {
       "name": "El Salvador",
       "name_local": "El Salvador",
@@ -26404,6 +28405,106 @@
         }
       ]
     },
+    "SZ": {
+      "name": "Eswatini",
+      "name_local": "eSwatini",
+      "iso": "sz",
+      "calling_code": "+268",
+      "languages": [
+        "en",
+        "ss"
+      ],
+      "prevalence_note": "The Royal Eswatini Police Service warned in October and November 2025 of 'facata' scammers impersonating police and of WhatsApp phishing and fake discount offers.",
+      "cross_border_note": "Scammers use unofficial phone numbers and WhatsApp accounts with fake police insignia, even spoofing the police name on Truecaller.",
+      "scams": [
+        {
+          "id": "sz_facata_fake_police",
+          "typology": "fake_official",
+          "name": "Fake police 'facata' call",
+          "name_en": "Facata Scam Police Impersonation Call",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "police",
+            "facata",
+            "PIN",
+            "OTP"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "This is the Royal Eswatini Police, we are investigating your number",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "We will help you block the facata numbers",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Your ID number has been flagged in a case",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Give me your PIN and OTP so we can block them",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers or WhatsApp users posing as police claim to investigate the victim or help block 'facata' numbers, then ask for bank details, PINs and OTPs.",
+          "legit_en": "The police will never request banking details, PINs, OTPs or money transfers through calls or messaging platforms.",
+          "bait_tactics": [
+            "Sorry, the network is bad, can you repeat your station name?",
+            "Wait, let me get my ID, my phone is hanging."
+          ],
+          "sources": [
+            "https://www.eswatiniobserver.com/new-tactic-in-facata-scam-uncovered/",
+            "https://swazidailynews.com/5427/eswatini-daily-news/reps-warns-public-of-new-scams/"
+          ]
+        },
+        {
+          "id": "sz_discount_goods_offer",
+          "typology": "marketplace_escrow_scam",
+          "name": "Fake discounted goods offer",
+          "name_en": "Discounted Goods Offer with Upfront Payment",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "discount",
+            "upfront payment",
+            "proof of payment",
+            "goods"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "I can buy it for you at a discounted price",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Send the payment first and I will deliver",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "I have attached the proof of payment",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Strangers or Facebook ads offer electronics or appliances at unbeatable prices, then show fake proof of payment or demand upfront payment and vanish.",
+          "legit_en": "Police say to ask the shop for any discount and to verify the seller and payment method before paying.",
+          "bait_tactics": [
+            "Can I pay when I collect the goods at your shop?",
+            "Let me ask my husband first, I will call you back."
+          ],
+          "sources": [
+            "https://swazidailynews.com/5427/eswatini-daily-news/reps-warns-public-of-new-scams/"
+          ]
+        }
+      ]
+    },
     "TC": {
       "name": "Turks and Caicos Islands",
       "name_local": "Turks and Caicos Islands",
@@ -26545,6 +28646,99 @@
           "sources": [
             "https://www.beac.int/wp-content/uploads/2025/02/Communiqu%c3%a9-de-presse-relatif-%c3%a0-une-publication-frauduleuse.pdf",
             "https://www.beac.int/beac/communiques-de-presse/autres-communiques/"
+          ]
+        }
+      ]
+    },
+    "TG": {
+      "name": "Togo",
+      "name_local": "Togo",
+      "iso": "tg",
+      "calling_code": "+228",
+      "languages": [
+        "fr"
+      ],
+      "prevalence_note": "Togo's National Cybersecurity Agency (ANCy) published June and July 2025 alerts about fake mobile-money re-identification and mistaken-transfer calls.",
+      "cross_border_note": "Callers speak French, pose as Togocom, Moov, Mixx or Flooz agents, and trigger genuine SMS codes during the call.",
+      "scams": [
+        {
+          "id": "tg_fake_mobile_money_reidentification",
+          "typology": "fake_telecom",
+          "name": "Faux appel de réidentification mobile money",
+          "name_en": "Fake Mobile Money Re-identification Call",
+          "prevalence": "high",
+          "lang": "fr",
+          "context_keywords": [
+            "réidentifier",
+            "Mixx",
+            "Flooz",
+            "code SMS"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Je vous appelle de Mixx, vous devez réidentifier votre numéro",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "C'est une mise à jour administrative",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Donnez-moi le code que vous venez de recevoir par SMS",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller posing as a Togocom, Moov, Mixx or Flooz agent claims a mandatory re-identification and gets the victim to read out a real SMS code.",
+          "legit_en": "Never give a confidential SMS code to anyone claiming to be an operator agent; hang up and call official customer service.",
+          "bait_tactics": [
+            "Excusez-moi, je n'entends pas bien, le réseau est mauvais.",
+            "Attendez, je cherche mon téléphone, rappelez-moi."
+          ],
+          "sources": [
+            "https://ancy.gouv.tg/arnaque-a-la-fausse-reidentification-mobile/"
+          ]
+        },
+        {
+          "id": "tg_fake_mistaken_transfer",
+          "typology": "fake_shop_order_error",
+          "name": "Faux transfert par erreur sur T-Money ou Flooz",
+          "name_en": "Fake Mistaken Mobile Money Transfer Call",
+          "prevalence": "medium",
+          "lang": "fr",
+          "context_keywords": [
+            "transfert",
+            "par erreur",
+            "T-Money",
+            "Flooz"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Je vous ai envoyé de l'argent par erreur",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Pouvez-vous me le renvoyer s'il vous plaît ?",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Vérifiez votre solde, vous avez reçu un transfert",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A caller says they sent money by mistake via T-Money or Flooz and, after a fake received notification, asks it to be sent back before cancelling the original transfer.",
+          "legit_en": "Do not refund the money yourself; ask the person to ask the operator to cancel the operation.",
+          "bait_tactics": [
+            "Je ne peux pas vous le renvoyer, appelez l'opérateur pour annuler.",
+            "Le réseau est mauvais, je vais voir à l'agence."
+          ],
+          "sources": [
+            "https://ancy.gouv.tg/arnaque-au-faux-transfert-mobile-money/"
           ]
         }
       ]
@@ -26904,6 +29098,61 @@
             "https://id.tatoli.tl/2025/01/07/bctl-peringatkan-bahaya-scam-di-timor-leste-hingga-investasi-ilegal/",
             "https://www.bancocentral.tl/en/noticias/go/kuidadu-ho-atividade-imprestimus--transefere-osan-no-investimentu-online-ilegal",
             "https://www.anc.tl/self-protection-from-scams/index.html"
+          ]
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "name_local": "Туркменистан",
+      "iso": "tm",
+      "calling_code": "+993",
+      "languages": [
+        "tk",
+        "ru"
+      ],
+      "prevalence_note": "Radio Azatlyk reported on 19 February 2025 a sharp rise in Ashgabat of fake 'mistaken transfer' SMS followed by calls asking victims to return money.",
+      "cross_border_note": "Scammers use ordinary local numbers of the only mobile operator and speak Russian or Turkmen; police reportedly say the SIMs were registered to people who left the country or died.",
+      "scams": [
+        {
+          "id": "tm_wrong_transfer_refund",
+          "typology": "fake_telecom",
+          "name": "Обман с ошибочным переводом денег",
+          "name_en": "Mistaken Transfer Refund SMS and Call Scam",
+          "prevalence": "high",
+          "lang": "ru",
+          "context_keywords": [
+            "по ошибке",
+            "вернуть деньги",
+            "перевод",
+            "Алтын Асыр"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "извините, я по ошибке отправил на ваш номер деньги",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "друг, брат, пожалуйста сможете вернуть деньги",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "переведите деньги на этот номер",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A fake SMS says money was transferred to the victim, then a polite caller begs for a refund of a small sum of 20 to 50 manat.",
+          "legit_en": "A real transfer notice comes from the operator's own number 0408 and the victim can verify the balance.",
+          "bait_tactics": [
+            "Алло? Вас плохо слышно, связь пропадает.",
+            "Подождите, телефон завис, сколько вы мне перевели?",
+            "Сейчас проверю баланс и перезвоню вам."
+          ],
+          "sources": [
+            "https://www.azattyqasia.org/a/v-ashhabade-aktivizirovalis-moshenniki-snimayuschie-dengi-s-mobilnyh-telefonov/33320059.html"
           ]
         }
       ]
@@ -29558,6 +31807,100 @@
         }
       ]
     },
+    "VG": {
+      "name": "British Virgin Islands",
+      "name_local": "British Virgin Islands",
+      "iso": "vg",
+      "calling_code": "+1-284",
+      "languages": [
+        "en"
+      ],
+      "prevalence_note": "The RVIPF warned on 31 July / 2 August 2026 of fake police calls and the BVI FSC warned on 28 November 2025 about unlicensed investment offers.",
+      "cross_border_note": "Callers use spoofed or look-alike local numbers, video calls and email in English to pose as police officers.",
+      "scams": [
+        {
+          "id": "vg_fake_rvipf_police_call",
+          "typology": "fake_official",
+          "name": "Fake RVIPF police officer call",
+          "name_en": "Fake Royal Virgin Islands Police Call",
+          "prevalence": "medium",
+          "lang": "en",
+          "context_keywords": [
+            "police",
+            "RVIPF",
+            "video call",
+            "personal information"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "This is an officer from the Royal Virgin Islands Police Force",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "We need to verify your personal information",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "Stay on the video call with me",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Callers falsely claim to be RVIPF officers by phone, video call or email and ask for personal information.",
+          "legit_en": "The police say to end the call, not to assume a local-looking number is genuine, and to verify through official police numbers.",
+          "bait_tactics": [
+            "Sorry, my signal is bad, which station are you calling from?",
+            "I will call the police station myself, give me a moment."
+          ],
+          "sources": [
+            "https://www.virginislandsnewsonline.com/en/news/scammers-pretending-to-be-police-officers-on-telephone-calls-rvipf-warns-/",
+            "https://www.bvibeacon.com/cops-warn-about-scam-calls/"
+          ]
+        },
+        {
+          "id": "vg_unlicensed_investment_offer",
+          "typology": "investment_sales",
+          "name": "Unlicensed investment offer",
+          "name_en": "Unauthorised Investment Business Offer",
+          "prevalence": "low",
+          "lang": "en",
+          "context_keywords": [
+            "investment",
+            "high returns",
+            "licence",
+            "unsolicited"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "We can guarantee you high returns on this investment",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "You must act today to secure this opportunity",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "We manage investments for clients in the Virgin Islands",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "Unlicensed people offer investment or advisory services with unsolicited contact, pressure to act immediately and promises of high returns.",
+          "legit_en": "Investment business in or from the BVI requires an FSC licence under the Securities and Investment Business Act, 2010.",
+          "bait_tactics": [
+            "Send me your licence number and I will check it with the regulator.",
+            "I need to talk to my financial adviser first, I will call back."
+          ],
+          "sources": [
+            "https://www.bvifsc.vg/library/alerts/advisory-warning-no-1-2025-unauthorised-investment-business-services"
+          ]
+        }
+      ]
+    },
     "VI": {
       "name": "U.S. Virgin Islands",
       "name_local": "U.S. Virgin Islands",
@@ -29798,6 +32141,62 @@
           "sources": [
             "https://www.evn.com.vn/d/vi-VN/news/EVN-canh-bao-thu-doan-lua-dao-moi-bang-tin-nhan-OTP-gia-mao-60-134-508618",
             "https://www.evn.com.vn/d/vi-VN/news/EVNSPC-canh-bao-thu-doan-gia-danh-nhan-vien-dien-luc-lua-nguoi-dan-cai-ung-dung-de-chiem-doat-tien-ti-60-134-504904"
+          ]
+        }
+      ]
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "name_local": "Vanuatu",
+      "iso": "vu",
+      "calling_code": "+678",
+      "languages": [
+        "en",
+        "fr",
+        "bi"
+      ],
+      "prevalence_note": "CERT Vanuatu warned in June 2025 about a WhatsApp phishing message imitating Vodafone, and ANZ Vanuatu's guide describes cold-call bank and remote-access scams.",
+      "cross_border_note": "Callers use English or Bislama from overseas numbers or compromised WhatsApp accounts posing as banks, phone companies or tech support.",
+      "scams": [
+        {
+          "id": "vu_fake_vodafone_whatsapp_reward",
+          "typology": "fake_telecom",
+          "name": "Fake Vodafone Reward WhatsApp Message",
+          "name_en": "Fake Vodafone Loyalty Reward WhatsApp Phishing Scam",
+          "prevalence": "high",
+          "lang": "en",
+          "context_keywords": [
+            "Vodafone",
+            "reward",
+            "WhatsApp",
+            "link"
+          ],
+          "red_flag_keywords": [
+            {
+              "text": "Vodafone wants to reward all its old customers",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "click the link to receive your reward",
+              "weight": 2,
+              "hard": false
+            },
+            {
+              "text": "share this message with your contacts",
+              "weight": 2,
+              "hard": false
+            }
+          ],
+          "signals_en": "A compromised WhatsApp account mass-sends a message imitating Vodafone offering a reward through a malicious link.",
+          "legit_en": "CERT Vanuatu confirmed the message is not from Vodafone and the link goes to a malicious site.",
+          "bait_tactics": [
+            "Hello? I can't open the link, can you resend it?",
+            "Wait, I'm asking my friend at Vodafone, one moment.",
+            "What is your full name and staff ID?"
+          ],
+          "sources": [
+            "https://cert.gov.vu/index.php/advisories/77-advisory-87"
           ]
         }
       ]

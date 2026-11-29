@@ -1,0 +1,93 @@
+{
+  "name": "Cabo Verde",
+  "name_local": "Cabo Verde",
+  "iso": "cv",
+  "calling_code": "+238",
+  "languages": [
+    "pt"
+  ],
+  "prevalence_note": "The Polícia Judiciária warned in January and February 2025 of fake SISP/Tele24 account-update calls and fake interest-free loan schemes.",
+  "cross_border_note": "Victims are first lured by Facebook or Messenger links, then called by someone claiming to be SISP, while loan payments are sent abroad by Western Union or MoneyGram.",
+  "scams": [
+    {
+      "id": "cv_fake_sisp_update_code",
+      "typology": "fake_bank_account_alert",
+      "name": "Telefonema falso da SISP para atualizar a conta",
+      "name_en": "Fake SISP Tele24 Account Update Call",
+      "prevalence": "high",
+      "lang": "pt",
+      "context_keywords": [
+        "SISP",
+        "Tele24",
+        "atualização",
+        "código"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Estou a ligar da SISP para atualizar a sua conta",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Vai receber um código de atualização, diga-me o código",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "A sua conta Tele24 precisa de ser atualizada",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "After a fake link, a caller claiming to be SISP says an update code will arrive by phone and asks the victim to read it out, giving access to the account.",
+      "legit_en": "No bank account update is carried out through Facebook, Messenger or other digital platforms.",
+      "bait_tactics": [
+        "Desculpe, a rede está fraca e não estou a ouvir bem, pode repetir?",
+        "Espere um momento, o telemóvel está a bloquear."
+      ],
+      "sources": [
+        "https://www.anacao.cv/noticia/2025/01/17/policia-judiciaria-alerta-para-fraude-envolvendo-atualizacao-de-contas-bancarias-via-link-falso/"
+      ]
+    },
+    {
+      "id": "cv_fake_interest_free_loan",
+      "typology": "loan_advance_fee",
+      "name": "Falso empréstimo sem juros com pagamento adiantado",
+      "name_en": "Fake Interest-Free Loan with Advance Payments",
+      "prevalence": "medium",
+      "lang": "pt",
+      "context_keywords": [
+        "empréstimo",
+        "sem juros",
+        "Western Union",
+        "registo do processo"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "O seu empréstimo sem juros foi aprovado",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Falta pagar o registo do processo",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Para desbloquear a transação precisa de enviar mais um valor",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Fake profiles of public figures or lenders advertise interest-free loans, then demand an initial payment abroad and keep asking for more.",
+      "legit_en": "Real lenders do not require upfront payments via Western Union or MoneyGram to register or unlock a loan.",
+      "bait_tactics": [
+        "Posso pagar depois de receber o dinheiro na minha conta?",
+        "Deixe-me falar com o meu banco primeiro e ligo-lhe de volta."
+      ],
+      "sources": [
+        "https://expressodasilhas.cv/pais/2025/02/07/pj-alerta-para-novos-esquemas-de-burla-em-cabo-verde/95553"
+      ]
+    }
+  ]
+}

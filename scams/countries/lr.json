@@ -1,0 +1,53 @@
+{
+  "name": "Liberia",
+  "name_local": "Liberia",
+  "iso": "lr",
+  "calling_code": "+231",
+  "languages": [
+    "en"
+  ],
+  "prevalence_note": "On 29 December 2025 the Central Bank of Liberia warned the public about the unlicensed BAYTEX 'digital susu' investment scheme.",
+  "cross_border_note": "The scheme was promoted online and by flyers in English and takes deposits through Orange Money and Lonestar Cell MTN Mobile Money.",
+  "scams": [
+    {
+      "id": "lr_baytex_digital_susu",
+      "typology": "investment_group_scam",
+      "name": "Fake digital susu investment group",
+      "name_en": "BAYTEX Unlicensed Digital Susu Investment Scheme",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "digital susu",
+        "investment",
+        "Orange Money",
+        "guaranteed returns"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Join our digital susu and deposit from LRD 1,000 on Orange Money or MTN Mobile Money",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "You will get a guaranteed return of 8 to 16 percent",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Our licensed traders use AI to keep your money safe",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A group offers 'safe trading' with guaranteed returns, claims funds are protected by blockchain and collects deposits by mobile money.",
+      "legit_en": "The Central Bank says it has not licensed any digital susu group guaranteeing returns and urges verification with the Bank first.",
+      "bait_tactics": [
+        "Can I withdraw part of my money first to test it?",
+        "Let me ask the Central Bank to confirm your licence, then I will pay."
+      ],
+      "sources": [
+        "https://www.liberianobserver.com/business/cbl-warns-public-against-baytex-unlicensed-digital-susu-operators/article_5bbff568-5ff9-43f6-9c9a-b55a9af33ab7.html"
+      ]
+    }
+  ]
+}

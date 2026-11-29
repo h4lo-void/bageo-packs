@@ -1,0 +1,94 @@
+{
+  "name": "Maldives",
+  "name_local": "ދިވެހިރާއްޖެ",
+  "iso": "mv",
+  "calling_code": "+960",
+  "languages": [
+    "dv",
+    "en"
+  ],
+  "prevalence_note": "Maldives Police warned in January and April 2025 about flash-call OTP theft and Viber calls impersonating the Housing Development Corporation.",
+  "cross_border_note": "Scammers use flash calls (missed calls) and Viber calls or messages from unfamiliar numbers, in Dhivehi.",
+  "scams": [
+    {
+      "id": "mv_flash_call_code_theft",
+      "typology": "otp_theft",
+      "name": "ފްލޭޝް ކޯލް ކޯޑް ހޯދުން",
+      "name_en": "Flash Call Verification Digits Theft",
+      "prevalence": "medium",
+      "lang": "dv",
+      "context_keywords": [
+        "ފްލޭޝް ކޯލް",
+        "ބޭންކް",
+        "ވެރިފިކޭޝަން",
+        "އޯޓީޕީ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ފްލޭޝް ކޯލްގެ ފަހު ނަންބަރުތައް ކިޔައިދީ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ވެރިފިކޭޝަން ކޯޑް ދެއްވާ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ތިޔަ އެކައުންޓް ވެރިފައި ކުރަން ޖެހޭ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller or message claims to be a bank or service provider and asks for the last digits of a missed flash call as 'authentication'.",
+      "legit_en": "Banks never ask you to read out the last digits of a flash call or any verification number.",
+      "bait_tactics": [
+        "ސިގްނަލް ރަނގަޅެއް ނޫން، އަނެއްކާ ވިދާޅުވޭ",
+        "ފޯނު ހުއްޓިގެން އަދި ނަންބަރު ނުފެނޭ"
+      ],
+      "sources": [
+        "https://www.plus.mv/english/police-issue-warning-over-flash-call-scam-targeting-financial-accounts/"
+      ]
+    },
+    {
+      "id": "mv_fake_hdc_viber",
+      "typology": "fake_official",
+      "name": "ވައިބަރުން އެޗްޑީސީގެ ނަމުގައި ގުޅުން",
+      "name_en": "Fake Housing Development Corporation Viber Call",
+      "prevalence": "low",
+      "lang": "dv",
+      "context_keywords": [
+        "އެޗްޑީސީ",
+        "ވައިބަރ",
+        "ޖީމެއިލް",
+        "ވެރިފިކޭޝަން"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "އެޗްޑީސީ އިން ގުޅަނީ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ތިޔަ ޖީމެއިލް އެކައުންޓަށް ވެރިފިކޭޝަން ކޯޑެއް ލިބޭނެ، އެ ކޯޑް ދެއްވާ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ނަންބަރު ވެރިފައި ކުރަން ޖެހޭ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Viber calls and messages under HDC's name and branding ask recipients to 'verify numbers', leading to requests for Gmail login details.",
+      "legit_en": "HDC does not communicate officially via Viber and never asks for Gmail credentials or verification codes.",
+      "bait_tactics": [
+        "ޓަކައި ނުއިވޭ، ސިގްނަލް ދަށް",
+        "ކޯޑް އަދި ނާދެއެވެ، ދެން ގުޅާނަން"
+      ],
+      "sources": [
+        "https://www.plus.mv/english/police-warn-of-scam-impersonating-hdc-on-viber/"
+      ]
+    }
+  ]
+}

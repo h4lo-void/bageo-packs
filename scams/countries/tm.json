@@ -1,0 +1,55 @@
+{
+  "name": "Turkmenistan",
+  "name_local": "Туркменистан",
+  "iso": "tm",
+  "calling_code": "+993",
+  "languages": [
+    "tk",
+    "ru"
+  ],
+  "prevalence_note": "Radio Azatlyk reported on 19 February 2025 a sharp rise in Ashgabat of fake 'mistaken transfer' SMS followed by calls asking victims to return money.",
+  "cross_border_note": "Scammers use ordinary local numbers of the only mobile operator and speak Russian or Turkmen; police reportedly say the SIMs were registered to people who left the country or died.",
+  "scams": [
+    {
+      "id": "tm_wrong_transfer_refund",
+      "typology": "fake_telecom",
+      "name": "Обман с ошибочным переводом денег",
+      "name_en": "Mistaken Transfer Refund SMS and Call Scam",
+      "prevalence": "high",
+      "lang": "ru",
+      "context_keywords": [
+        "по ошибке",
+        "вернуть деньги",
+        "перевод",
+        "Алтын Асыр"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "извините, я по ошибке отправил на ваш номер деньги",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "друг, брат, пожалуйста сможете вернуть деньги",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "переведите деньги на этот номер",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A fake SMS says money was transferred to the victim, then a polite caller begs for a refund of a small sum of 20 to 50 manat.",
+      "legit_en": "A real transfer notice comes from the operator's own number 0408 and the victim can verify the balance.",
+      "bait_tactics": [
+        "Алло? Вас плохо слышно, связь пропадает.",
+        "Подождите, телефон завис, сколько вы мне перевели?",
+        "Сейчас проверю баланс и перезвоню вам."
+      ],
+      "sources": [
+        "https://www.azattyqasia.org/a/v-ashhabade-aktivizirovalis-moshenniki-snimayuschie-dengi-s-mobilnyh-telefonov/33320059.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Mauritius",
+  "name_local": "Maurice",
+  "iso": "mu",
+  "calling_code": "+230",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "prevalence_note": "In September 2025 Absa Mauritius, MCB and SBM publicly warned about fraudsters impersonating banks on WhatsApp calls, video calls and messages.",
+  "cross_border_note": "Fraudsters mostly use WhatsApp voice or video calls with a bank logo, in French, and the numbers change frequently.",
+  "scams": [
+    {
+      "id": "mu_fake_bank_whatsapp_call",
+      "typology": "fake_bank_account_alert",
+      "name": "Faux appel WhatsApp de la banque",
+      "name_en": "Fake Bank WhatsApp Call Asking for OTP and PIN",
+      "prevalence": "high",
+      "lang": "fr",
+      "context_keywords": [
+        "banque",
+        "WhatsApp",
+        "code OTP",
+        "compte"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Je vous appelle de la part de votre banque",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Nous avons détecté une transaction suspecte sur votre compte",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Pouvez-vous me confirmer le code OTP que vous venez de recevoir ?",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Votre compte va être bloqué",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "The caller says they are from the bank on WhatsApp voice or video, cites a suspicious transaction and asks for the OTP, PIN or card number.",
+      "legit_en": "Absa states it never calls, SMSes or WhatsApps to request account details, card information, OTP or PIN.",
+      "bait_tactics": [
+        "Excusez-moi, la connexion est mauvaise, je ne vous entends pas bien.",
+        "Un instant, mon téléphone se bloque, pouvez-vous répéter le nom de votre agence ?"
+      ],
+      "sources": [
+        "https://www.absabank.mu/en/article-hub/press-releases/fraud-warning/",
+        "https://lexpress.mu/s/les-banques-mettent-en-garde-et-rappellent-les-bons-reflexes-549135"
+      ]
+    },
+    {
+      "id": "mu_fake_parcel_unpaid_bill",
+      "typology": "fake_customs_parcel",
+      "name": "Faux message colis ou facture impayée",
+      "name_en": "Fake Parcel and Unpaid Bill Alert",
+      "prevalence": "low",
+      "lang": "fr",
+      "context_keywords": [
+        "colis",
+        "facture impayée",
+        "lien",
+        "compte bancaire"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Votre colis est en attente de livraison",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Vous avez une facture impayée",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Cliquez sur ce lien pour régler",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Messages announce a parcel, an unpaid bill or a bank account problem and push the victim to click a link quickly.",
+      "legit_en": "SBM says such messages are never a real emergency; verify by contacting the bank directly.",
+      "bait_tactics": [
+        "Je suis en déplacement, je regarde ça plus tard.",
+        "Pouvez-vous m'envoyer le numéro de suivi complet ?"
+      ],
+      "sources": [
+        "https://lexpress.mu/s/les-banques-mettent-en-garde-et-rappellent-les-bons-reflexes-549135"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Guinea-Bissau",
+  "name_local": "Guiné-Bissau",
+  "iso": "gw",
+  "calling_code": "+245",
+  "languages": [
+    "pt"
+  ],
+  "prevalence_note": "Guinea-Bissau's Polícia Judiciária issued public alerts about WhatsApp impersonation of relatives asking for money for 'rituals', and a fraudulent 'roots' business scheme (page dates not shown).",
+  "cross_border_note": "Scammers approach in Portuguese or Creole through WhatsApp and phone calls, pretending to be relatives abroad or a French businessman, with phone contacts supplied by an insider.",
+  "scams": [
+    {
+      "id": "gw_whatsapp_relative_ritual",
+      "typology": "loan_advance_fee",
+      "name": "Burla do falso familiar e do ritual",
+      "name_en": "Fake Relative Money-Transfer Ritual Payment Scam",
+      "prevalence": "high",
+      "lang": "pt",
+      "context_keywords": [
+        "WhatsApp",
+        "familiar no estrangeiro",
+        "vidente",
+        "ritual"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "vou enviar-te dinheiro mas primeiro fala com o vidente",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "o ritual tem de ser feito hoje",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "já enviei o dinheiro, aqui está o recibo",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A fake relative abroad promises to send money but first sends the victim to a 'seer' who demands urgent paid rituals, then shows forged transfer receipts.",
+      "legit_en": "Real relatives and banks never require paying a seer or fees before a transfer arrives, and a transfer can be checked at the bank.",
+      "bait_tactics": [
+        "Estou sem rede, a chamada está a cortar, podes repetir?",
+        "Espera, o telemóvel bloqueou, qual é o nome do vidente?",
+        "Vou ao banco ver se o dinheiro chegou e depois falo contigo."
+      ],
+      "sources": [
+        "https://www.pjguinebissau.com/artigos/alerta-a-populacao-novo-esquema-de-burla-identificado-pela-policia-judiciaria/"
+      ]
+    },
+    {
+      "id": "gw_roots_business",
+      "typology": "marketplace_escrow_scam",
+      "name": "Burla das raízes do empresário francês",
+      "name_en": "French Businessman Roots Purchase Business Scam",
+      "prevalence": "medium",
+      "lang": "pt",
+      "context_keywords": [
+        "raízes",
+        "empresário francês",
+        "negócio",
+        "contactos telefónicos"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "o empresário francês compra as raízes",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "é uma oportunidade de negócio garantida",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "tem de pagar antes para fechar o negócio",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers pitch a business deal where a French businessman supposedly buys 'roots', selecting victims whose phone numbers were supplied by an insider.",
+      "legit_en": "The Polícia Judiciária states these claims are false and asks people not to pay or share personal data without verification.",
+      "bait_tactics": [
+        "Não estou a ouvir bem, a chamada está a cortar.",
+        "Espere, estou a procurar uma caneta, qual é o seu nome completo?",
+        "Prefiro falar pessoalmente na Polícia Judiciária, onde fica?"
+      ],
+      "sources": [
+        "https://www.pjguinebissau.com/artigos/alerta-publico-atencao-a-esquema-de-burla/"
+      ]
+    }
+  ]
+}

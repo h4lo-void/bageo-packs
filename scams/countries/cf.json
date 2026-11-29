@@ -1,0 +1,97 @@
+{
+  "name": "Central African Republic",
+  "name_local": "Centrafrique",
+  "iso": "cf",
+  "calling_code": "+236",
+  "languages": [
+    "fr",
+    "sg"
+  ],
+  "prevalence_note": "Orange Centrafrique and Centrafrique Check warned in 2025 about fake Orange agents asking victims to dial codes and a fake 10 000 FCFA Orange independence-day offer.",
+  "cross_border_note": "Scammers call or message in French from unknown numbers posing as Orange staff, and spread fake offers through Facebook and WhatsApp groups.",
+  "scams": [
+    {
+      "id": "cf_fake_orange_agent_code",
+      "typology": "otp_theft",
+      "name": "Arnaque du faux agent Orange Money",
+      "name_en": "Fake Orange Money Agent Code Dialing Scam",
+      "prevalence": "high",
+      "lang": "fr",
+      "context_keywords": [
+        "Orange Money",
+        "code secret",
+        "agent Orange",
+        "réclamation"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "je suis agent Orange Money",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "composez ce code sur votre téléphone",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "tapez votre code secret pour valider",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller posing as an Orange agent says there is a claim or gain and tells the victim to dial a code or type their secret code, emptying the account.",
+      "legit_en": "Orange never asks for your secret code or to dial a code on request, and only calls from its customer service number.",
+      "bait_tactics": [
+        "Allô ? Je ne vous entends pas bien, ça coupe.",
+        "Attendez, mon téléphone est bloqué, quel numéro vous m'avez dit ?",
+        "Je vais passer à l'agence Orange pour vérifier, quel est votre nom ?"
+      ],
+      "sources": [
+        "https://www.orangerca.com/fr/assistance/comment-eviter-de-se-faire-arnaquer.html",
+        "https://www.radiondekeluka.org/40688-centrafrique-face-a-la-montee-d-escroquerie-la-police-appelle-a-la-prudence"
+      ]
+    },
+    {
+      "id": "cf_fake_orange_10000_offer",
+      "typology": "fake_telecom",
+      "name": "Fausse offre Orange de 10 000 F",
+      "name_en": "Fake Orange 10,000 F Independence Day Offer Scam",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "Orange Money",
+        "10 000 F",
+        "fête de l'indépendance",
+        "lien"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Orange offre 10 000 F à tous les utilisateurs",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "offre spéciale à l'occasion de la fête nationale",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "cliquez sur le lien pour recevoir",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A Facebook and WhatsApp message claims Orange gives 10 000 F to all Orange Money users and pushes recipients to open a link.",
+      "legit_en": "Orange says it only announces offers on official platforms and never asks you to pay to collect a prize.",
+      "bait_tactics": [
+        "Le lien ne s'ouvre pas chez moi, vous pouvez le renvoyer ?",
+        "Attendez, je demande à mon voisin qui a Orange Money.",
+        "Je vais d'abord vérifier à l'agence, c'est quel service ?"
+      ],
+      "sources": [
+        "https://centrafriquecheck.org/attention-au-faux-lien-pretendant-quorange-offre-10-000-f-pour-la-fete-de-lindependance/"
+      ]
+    }
+  ]
+}

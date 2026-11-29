@@ -1,0 +1,100 @@
+{
+  "name": "Seychelles",
+  "name_local": "Seychelles",
+  "iso": "sc",
+  "calling_code": "+248",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "prevalence_note": "CERT-SC (June 2025) and the Seychelles Bankers Association (March 2025) warned of WhatsApp calls impersonating bank staff and fake loan offers.",
+  "cross_border_note": "Calls come over WhatsApp with a local bank's logo as the profile picture, in English or French, and the number is not a local bank line.",
+  "scams": [
+    {
+      "id": "sc_whatsapp_bank_fraud_dept",
+      "typology": "fake_bank_account_alert",
+      "name": "WhatsApp call from the bank's fraud department",
+      "name_en": "WhatsApp Bank Fraud Department Call Scam",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "bank",
+        "fraud department",
+        "WhatsApp",
+        "card number"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I am calling from the fraud department of your bank",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your account will be blocked, I need to verify your card",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please confirm the remaining digits of your card number",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please read me the code we just sent you",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "The caller claims to be from bank fraud or cybersecurity, gives the first digits of the card as 'proof' and asks for the rest, CVV and OTP.",
+      "legit_en": "A legitimate bank never asks for your full card number, CVV, PIN, online password or OTP.",
+      "bait_tactics": [
+        "Sorry, the line is breaking up, can you repeat that?",
+        "Hold on, my phone is hanging, which branch are you calling from?"
+      ],
+      "sources": [
+        "https://cert-sc.sc/alerts/whatsapp-call-bank-scams/",
+        "https://sba.org.sc/public-notice-scam/"
+      ]
+    },
+    {
+      "id": "sc_social_media_loan_offer",
+      "typology": "loan_sales",
+      "name": "Fake bank loan offer via social media or WhatsApp call",
+      "name_en": "Fake Bank Loan Offer via Social Media and WhatsApp",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "loan",
+        "bank",
+        "social media",
+        "WhatsApp"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "We can approve your loan today",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "I am calling on behalf of the bank about your loan offer",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Send me your card details to process the loan",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Advertisements or WhatsApp calls offer easy loans in the name of a bank and ask for banking details.",
+      "legit_en": "The Bankers Association says no bank makes loan offers through social media and banks follow risk-based lending.",
+      "bait_tactics": [
+        "Sorry, I cannot hear you properly, can you say the bank name again?",
+        "Let me find my papers, can I call you back in a minute?"
+      ],
+      "sources": [
+        "https://sba.org.sc/public-notice-scam/"
+      ]
+    }
+  ]
+}

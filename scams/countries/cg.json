@@ -1,0 +1,97 @@
+{
+  "name": "Republic of the Congo",
+  "name_local": "République du Congo",
+  "iso": "cg",
+  "calling_code": "+242",
+  "languages": [
+    "fr"
+  ],
+  "prevalence_note": "Congolese press and MTN Congo warned in 2025–2026 about fake mobile-money deposit SMS followed by 'wrong recipient' calls, and about a fake 'MTN subsidy' of 190 000 CFA.",
+  "cross_border_note": "Scams arrive in French as SMS, calls and WhatsApp links from ordinary mobile numbers, targeting MTN MoMo and Airtel Money users in Brazzaville.",
+  "scams": [
+    {
+      "id": "cg_momo_wrong_deposit",
+      "typology": "fake_telecom",
+      "name": "Arnaque du faux dépôt MoMo / Airtel Money",
+      "name_en": "MoMo Fake Deposit and Wrong Recipient Call Scam",
+      "prevalence": "very_high",
+      "lang": "fr",
+      "context_keywords": [
+        "Airtel Money",
+        "MoMo",
+        "faux dépôt",
+        "renvoyer l'argent"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "vous avez reçu 50.000 francs CFA dans votre compte",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "je me suis trompé de destinataire",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "renvoyez-moi l'argent s'il vous plaît",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A fake deposit SMS is followed by a call from a person saying they sent money to the wrong number and begging for a quick refund.",
+      "legit_en": "Mobile operators never ask clients to send money back by phone or give out their MoMo secret code.",
+      "bait_tactics": [
+        "Allô ? Je ne vous entends pas, ça coupe.",
+        "Attendez, mon téléphone bloque, comment je fais la transaction déjà ?",
+        "Donnez-moi le nom de l'agent, je vais vérifier au point MoMo."
+      ],
+      "sources": [
+        "https://www.vox.cg/la-police-a-mis-la-main-sur-deux-arnaqueurs-de-transferts-monetaires-electroniques/",
+        "https://www.adiac-congo.com/content/mobile-money-attention-arnaque-118235"
+      ]
+    },
+    {
+      "id": "cg_fake_mtn_subsidy",
+      "typology": "fake_telecom",
+      "name": "Fausse subvention MTN MoMo",
+      "name_en": "Fake MTN MoMo Subsidy Link Scam",
+      "prevalence": "high",
+      "lang": "fr",
+      "context_keywords": [
+        "subvention MTN",
+        "MoMo",
+        "WhatsApp",
+        "lien"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "j'ai vraiment eu 190 000 CFA",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "essaie aussi et vois si tu peux l'avoir",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "subvention de consommation MTN",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A viral WhatsApp message with a link promises a free 190 000 CFA 'MTN Mobile Money subsidy' and pushes people to click fast.",
+      "legit_en": "MTN Congo never contacts customers over WhatsApp about winnings and publishes offers only on its official channels.",
+      "bait_tactics": [
+        "Ah ? Envoie-moi d'abord la preuve, mon réseau est lent.",
+        "Le lien ne s'ouvre pas, tu peux l'écrire autrement ?",
+        "Je vais demander à mon agent MTN, attends."
+      ],
+      "sources": [
+        "https://factcheck-congo.org/2025/11/23/arnaque-momo-une-fausse-subvention-mtn-promet-190-000-cfa-attention-au-piege/",
+        "https://www.mtn.cg/sensibilisation-sur-les-arnaques-momo-partie-01/"
+      ]
+    }
+  ]
+}
