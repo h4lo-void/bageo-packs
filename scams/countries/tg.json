@@ -1,0 +1,93 @@
+{
+  "name": "Togo",
+  "name_local": "Togo",
+  "iso": "tg",
+  "calling_code": "+228",
+  "languages": [
+    "fr"
+  ],
+  "prevalence_note": "Togo's National Cybersecurity Agency (ANCy) published June and July 2025 alerts about fake mobile-money re-identification and mistaken-transfer calls.",
+  "cross_border_note": "Callers speak French, pose as Togocom, Moov, Mixx or Flooz agents, and trigger genuine SMS codes during the call.",
+  "scams": [
+    {
+      "id": "tg_fake_mobile_money_reidentification",
+      "typology": "fake_telecom",
+      "name": "Faux appel de réidentification mobile money",
+      "name_en": "Fake Mobile Money Re-identification Call",
+      "prevalence": "high",
+      "lang": "fr",
+      "context_keywords": [
+        "réidentifier",
+        "Mixx",
+        "Flooz",
+        "code SMS"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Je vous appelle de Mixx, vous devez réidentifier votre numéro",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "C'est une mise à jour administrative",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Donnez-moi le code que vous venez de recevoir par SMS",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller posing as a Togocom, Moov, Mixx or Flooz agent claims a mandatory re-identification and gets the victim to read out a real SMS code.",
+      "legit_en": "Never give a confidential SMS code to anyone claiming to be an operator agent; hang up and call official customer service.",
+      "bait_tactics": [
+        "Excusez-moi, je n'entends pas bien, le réseau est mauvais.",
+        "Attendez, je cherche mon téléphone, rappelez-moi."
+      ],
+      "sources": [
+        "https://ancy.gouv.tg/arnaque-a-la-fausse-reidentification-mobile/"
+      ]
+    },
+    {
+      "id": "tg_fake_mistaken_transfer",
+      "typology": "fake_telecom",
+      "name": "Faux transfert par erreur sur T-Money ou Flooz",
+      "name_en": "Fake Mistaken Mobile Money Transfer Call",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "transfert",
+        "par erreur",
+        "T-Money",
+        "Flooz"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Je vous ai envoyé de l'argent par erreur",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Pouvez-vous me le renvoyer s'il vous plaît ?",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Vérifiez votre solde, vous avez reçu un transfert",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller says they sent money by mistake via T-Money or Flooz and, after a fake received notification, asks it to be sent back before cancelling the original transfer.",
+      "legit_en": "Do not refund the money yourself; ask the person to ask the operator to cancel the operation.",
+      "bait_tactics": [
+        "Attendez, je ne vois pas encore le message sur mon téléphone, le réseau est très lent.",
+        "Le réseau est mauvais, je vais voir à l'agence."
+      ],
+      "sources": [
+        "https://ancy.gouv.tg/arnaque-au-faux-transfert-mobile-money/"
+      ]
+    }
+  ]
+}

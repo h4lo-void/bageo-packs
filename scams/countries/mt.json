@@ -1,0 +1,141 @@
+{
+  "name": "Malta",
+  "name_local": "Malta",
+  "iso": "mt",
+  "calling_code": "+356",
+  "languages": [
+    "mt",
+    "en"
+  ],
+  "prevalence_note": "Malta Police warned in 2025 of spoofed-number calls from fake bank fraud departments, fake Police Cyber Crime Unit officers and fake Revolut staff.",
+  "cross_border_note": "Callers use spoofed local Maltese numbers, often speak fluent Maltese and follow up an SMS/WhatsApp link with a phone call.",
+  "scams": [
+    {
+      "id": "mt_fake_bank_fraud_dept_link",
+      "typology": "fake_bank_account_alert",
+      "name": "Telefonata falza mid-dipartiment tal-frodi tal-bank bil-link",
+      "name_en": "Fake Bank Fraud Department Call with Cancel-Transaction Link",
+      "prevalence": "high",
+      "lang": "mt",
+      "context_keywords": [
+        "bank",
+        "dipartiment tal-frodi",
+        "transazzjonijiet",
+        "link"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Qed insejjaħlek mid-dipartiment tal-frodi tal-bank",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Għamilt transazzjoni bl-iPhone tiegħek ftit ilu?",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Ser tirċievi link, ikklikkjah biex inwaqqfu t-transazzjonijiet",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Trid tittrasferixxi l-flus tiegħek f'kont sikur",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller posing as a bank fraud officer, who uses the victim's first name, asks about unrecognised transactions and sends a link to a fake bank site to 'stop' them.",
+      "legit_en": "A real bank never asks you to log in through a link sent during a call.",
+      "bait_tactics": [
+        "Skużani, it-telefon qed jaqta' u ma nisimgħekx sew.",
+        "Ftit ftit, qed infittex il-karta, ma nistax insib il-kont f'daqqa.",
+        "Tista' terġa' tgħidli liema fergħa tal-bank qed tkellimni minnha?"
+      ],
+      "sources": [
+        "https://tvmnews.mt/en/news/police-warn-public-of-ongoing-scam-involving-fake-bank-calls-and-messages/",
+        "https://newsbook.com.mt/en/police-issue-warning-over-banking-fraud-scam/"
+      ]
+    },
+    {
+      "id": "mt_fake_police_cybercrime_card",
+      "typology": "fake_official",
+      "name": "Telefonata falza mill-unit tas-Cyber Crime tal-Pulizija dwar il-karta",
+      "name_en": "Fake Police Cyber Crime Unit Call About Expiring Bank Card",
+      "prevalence": "medium",
+      "lang": "mt",
+      "context_keywords": [
+        "pulizija",
+        "Cyber Crime",
+        "karta tal-bank",
+        "tiskadi"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Qed insejjaħlek mill-unit tas-Cyber Crime tal-Pulizija",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Il-karta tal-bank tiegħek ser tiskadi",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Jeħtieġ id-dettalji tal-karta tiegħek fuq it-telefon",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A spoofed local number rings and the caller claims to be from the Police Cyber Crime Unit, says the bank card is about to expire and asks for card details.",
+      "legit_en": "The police never ask for bank details over the phone.",
+      "bait_tactics": [
+        "Skużani, ma nisimgħekx sew, ir-rete hija ħażina.",
+        "Ħallini nsib il-karta, it-telefon qed jeħel."
+      ],
+      "sources": [
+        "https://netnews.com.mt/2025/05/10/il-pulizija-twissi-kontra-telefonati-frawdolenti/"
+      ]
+    },
+    {
+      "id": "mt_fake_revolut_spoofed_call",
+      "typology": "fake_bank_account_alert",
+      "name": "Fake Revolut call from a Maltese number",
+      "name_en": "Fake Revolut Suspicious Activity Call",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "Revolut",
+        "suspicious activity",
+        "account",
+        "secure"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "We have detected suspicious activity on your account",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "You need to act quickly to secure your account",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "This is Revolut calling",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A call appears to come from a local Maltese number and the caller says suspicious activity was detected, pressing the victim to act fast.",
+      "legit_en": "Revolut does not call clients; it informs them through the app and never asks for full PIN, password or one-time codes.",
+      "bait_tactics": [
+        "Sorry, my phone is freezing, can you hold on a moment?",
+        "The signal is bad, which department did you say you are from?"
+      ],
+      "sources": [
+        "https://www.facebook.com/themaltapoliceforce/posts/-public-awareness-notice-scam-calls-impersonating-revolut-we-would-like-to-alert/892051366789027/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Vanuatu",
+  "name_local": "Vanuatu",
+  "iso": "vu",
+  "calling_code": "+678",
+  "languages": [
+    "en",
+    "fr",
+    "bi"
+  ],
+  "prevalence_note": "CERT Vanuatu warned in June 2025 about a WhatsApp phishing message imitating Vodafone, and ANZ Vanuatu's guide describes cold-call bank and remote-access scams.",
+  "cross_border_note": "Callers use English or Bislama from overseas numbers or compromised WhatsApp accounts posing as banks, phone companies or tech support.",
+  "scams": [
+    {
+      "id": "vu_fake_vodafone_whatsapp_reward",
+      "typology": "fake_telecom",
+      "name": "Fake Vodafone Reward WhatsApp Message",
+      "name_en": "Fake Vodafone Loyalty Reward WhatsApp Phishing Scam",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "Vodafone",
+        "reward",
+        "WhatsApp",
+        "link"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Vodafone wants to reward all its old customers",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "give me the code we sent you to receive your reward",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "send me your mobile money details to receive your reward",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A compromised WhatsApp account mass-sends a message imitating Vodafone offering a reward through a malicious link.",
+      "legit_en": "CERT Vanuatu confirmed the message is not from Vodafone and the link goes to a malicious site.",
+      "bait_tactics": [
+        "Hello? I can't open the link, can you resend it?",
+        "Wait, I'm asking my friend at Vodafone, one moment.",
+        "What is your full name and staff ID?"
+      ],
+      "sources": [
+        "https://cert.gov.vu/index.php/advisories/77-advisory-87"
+      ]
+    }
+  ]
+}

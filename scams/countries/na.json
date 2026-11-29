@@ -1,0 +1,95 @@
+{
+  "name": "Namibia",
+  "name_local": "Namibia",
+  "iso": "na",
+  "calling_code": "+264",
+  "languages": [
+    "en",
+    "af"
+  ],
+  "prevalence_note": "Namibian Police and the Bank of Namibia (2025) report voice phishing as the most widespread offence, with callers posing as bank fraud departments.",
+  "cross_border_note": "Scammers phone from unknown numbers, mostly in English, already knowing the victim's name and bank.",
+  "scams": [
+    {
+      "id": "na_fake_bank_fraud_dept_call",
+      "typology": "fake_bank_account_alert",
+      "name": "Fake bank fraud department call",
+      "name_en": "Fake Bank Fraud Department Voice Phishing Call",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "bank",
+        "fraud department",
+        "OTP",
+        "account"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "We are calling from the fraud department of your bank",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please follow my instructions on your banking app",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please give me the OTP we just sent you",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers pretend to be the bank's fraud department, greet victims by name and walk them through steps that let them move money.",
+      "legit_en": "Namibian police say banks never ask for PINs, passwords or one-time pins; never share banking details by phone.",
+      "bait_tactics": [
+        "Sorry, I am driving and cannot hear you, can you repeat the name of the bank?",
+        "Hold on, my phone is hanging, one moment."
+      ],
+      "sources": [
+        "https://www.namibiansun.com/crime/fraudster-impersonates-bank-official-to-steal-n60-0002025-04-15",
+        "https://www.namibian.com.na/namibians-swindled-of-n210m-as-bank-card-fraud-and-sim-scams-escalate/"
+      ]
+    },
+    {
+      "id": "na_fake_police_bank_problem",
+      "typology": "fake_official",
+      "name": "Fake police officer call about bank account problem",
+      "name_en": "Fake Police Officer Bank Account Problem Call",
+      "prevalence": "low",
+      "lang": "en",
+      "context_keywords": [
+        "police",
+        "bank account",
+        "police station",
+        "banking details"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I am a Chief Inspector from the police",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Come to the police station to fix a problem with your bank account",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please confirm your banking details",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller identifying as a police officer invites the victim to the police station about a bank-account problem and asks for banking details.",
+      "legit_en": "Police advise the public to verify the authenticity of such calls with their banks and not to disclose banking details.",
+      "bait_tactics": [
+        "Sorry, which police station did you say? I cannot hear well.",
+        "Wait, let me look for my glasses, I cannot see my phone properly."
+      ],
+      "sources": [
+        "https://observer24.com.na/scammers-impersonating-nampol/"
+      ]
+    }
+  ]
+}

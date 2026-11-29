@@ -1,0 +1,96 @@
+{
+  "name": "Gabon",
+  "name_local": "Gabon",
+  "iso": "ga",
+  "calling_code": "+241",
+  "languages": [
+    "fr"
+  ],
+  "prevalence_note": "Airtel Gabon and Gabonese media warned in 2025 about Airtel Money scammers who call claiming a mistaken transfer, and about fake Customs auction offers paid through Airtel Money.",
+  "cross_border_note": "Calls are in French from ordinary local mobile numbers by people posing as Airtel Money agents or senders, often pushing the victim to refund money at a mobile-money kiosk.",
+  "scams": [
+    {
+      "id": "ga_airtel_wrong_transfer",
+      "typology": "fake_telecom",
+      "name": "Arnaque du faux virement Airtel Money",
+      "name_en": "Airtel Money Mistaken Transfer Refund Call Scam",
+      "prevalence": "very_high",
+      "lang": "fr",
+      "context_keywords": [
+        "Airtel Money",
+        "virement par erreur",
+        "renvoyer l'argent",
+        "code de transaction"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "j'ai fait un virement par erreur sur votre compte",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "renvoyez-moi l'argent s'il vous plaît",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "je suis un agent Airtel Money",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "The caller says millions of CFA francs were sent to the victim's Airtel Money account by mistake and pressures them to send it back immediately.",
+      "legit_en": "Airtel never asks customers to refund a 'mistaken' transfer by phone or to share transaction codes.",
+      "bait_tactics": [
+        "Allô ? Je ne vous entends pas bien, le réseau est mauvais.",
+        "Attendez, mon téléphone bloque, vous pouvez répéter le montant et le nom ?",
+        "Je vais vérifier mon solde avec mon revendeur, je vous rappelle."
+      ],
+      "sources": [
+        "https://gabonmailinfos.com/escroquerie-a-damas-une-femme-piegee-par-une-arnaque-telephonique-de-3-millions-de-francs-cfa/",
+        "https://gabon-info.com/2025/03/12/gabon-les-arnaques-a-airtel-money-en-recul-mais-la-vigilance-reste-de-mise/"
+      ]
+    },
+    {
+      "id": "ga_fake_customs_auction",
+      "typology": "fake_official",
+      "name": "Fausse vente aux enchères des Douanes",
+      "name_en": "Fake Customs Auction Registration Payment Scam",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "vente aux enchères",
+        "Douanes",
+        "inscription",
+        "Airtel Money"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "inscrivez-vous à la vente aux enchères des Douanes",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "payez les frais d'inscription par Airtel Money",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "les Douanes vendent des véhicules à bas prix",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Messages and callers claim Customs is running an auction and ask participants to register by paying through Airtel Money.",
+      "legit_en": "Real Customs auctions are announced only on the official Gabon Customs website, and Airtel says it has no link to this offer.",
+      "bait_tactics": [
+        "Allô ? Ça coupe, vous pouvez répéter le nom du service ?",
+        "Attendez, je cherche un stylo, quel est le numéro de l'annonce ?",
+        "Je préfère passer au bureau des Douanes, quelle est l'adresse ?"
+      ],
+      "sources": [
+        "https://gabonflashinfo.com/airtel-gabon-met-en-garde-contre-une-arnaque-liee-a-de-fausses-ventes-aux-encheres"
+      ]
+    }
+  ]
+}

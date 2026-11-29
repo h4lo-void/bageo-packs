@@ -1,0 +1,95 @@
+{
+  "name": "Botswana",
+  "name_local": "Botswana",
+  "iso": "bw",
+  "calling_code": "+267",
+  "languages": [
+    "en",
+    "tn"
+  ],
+  "prevalence_note": "The Bank of Botswana (28 August 2025) and Botswana Police (2025) warned of calls from fake bank, shop and mobile-network representatives and of impersonation scams.",
+  "cross_border_note": "Callers use spoofed or unfamiliar numbers and phone calls, mostly in English, and often target pensioners.",
+  "scams": [
+    {
+      "id": "bw_fake_bank_rep_call",
+      "typology": "fake_bank_account_alert",
+      "name": "Fake bank representative call",
+      "name_en": "Fake Bank Representative Call Asking for Account Details",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "bank",
+        "account details",
+        "PIN",
+        "transaction"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I am calling from your bank, we need to verify your account details",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your account has been compromised",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please confirm your PIN so we can reverse the transaction",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers posing as bank representatives, shops or competition organisers get victims to divulge account details used to withdraw money.",
+      "legit_en": "The Bank of Botswana says account information should not be given to people you do not know and winners are never asked to pay a fee.",
+      "bait_tactics": [
+        "Sorry, the network is bad, I cannot hear you, say again?",
+        "Hold on, my phone is hanging, which branch are you calling from?"
+      ],
+      "sources": [
+        "https://bankofbotswana.bw/sites/default/files/press-release-files/Press%20Release%20%20-%20Alarming%20Rise%20in%20Financial%20Scams%20Targeting%20Banking%20and%20Mobile%20Money%20Platforms.pdf",
+        "https://www.mmegi.bw/news/dont-take-the-bait-police-warn-public/news"
+      ]
+    },
+    {
+      "id": "bw_impersonation_police_pension",
+      "typology": "fake_official",
+      "name": "Fake police or pension office impersonation call",
+      "name_en": "Police and Pension Impersonation Call Scam",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "police",
+        "pension",
+        "urgent",
+        "relative"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "This is the police, there is a problem with your account",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your pension needs urgent confirmation",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your relative has had an accident, send money now",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers pretend to be a bank, the police or a family member and use urgent stories such as an accident or an urgent pension confirmation.",
+      "legit_en": "The police and pension offices never ask for urgent money transfers or account verification by phone, and never demand immediate payment because a relative has had an accident.",
+      "bait_tactics": [
+        "Sorry, I am not at home, who exactly are you?",
+        "Let me call my son first, he is next to me, please wait."
+      ],
+      "sources": [
+        "https://weekendpost.co.bw/stay-alert-stay-safe-outsmarting-banking-scammers-this-easter/"
+      ]
+    }
+  ]
+}

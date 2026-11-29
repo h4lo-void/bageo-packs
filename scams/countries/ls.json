@@ -1,0 +1,54 @@
+{
+  "name": "Lesotho",
+  "name_local": "Lesotho",
+  "iso": "ls",
+  "calling_code": "+266",
+  "languages": [
+    "st",
+    "en"
+  ],
+  "prevalence_note": "In May 2025 Vodacom Lesotho warned that more than 20 people had been duped by fake Vodacom-staff phone deals paid through M-Pesa.",
+  "cross_border_note": "Scammers approach victims on Facebook and by phone, usually in English or Sesotho, and take payment by M-Pesa.",
+  "scams": [
+    {
+      "id": "ls_fake_vodacom_phone_deal",
+      "typology": "marketplace_escrow_scam",
+      "name": "Fake Vodacom staff phone deal paid by M-Pesa",
+      "name_en": "Fake Vodacom Staff Discounted Phone Deal",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "Vodacom",
+        "phone",
+        "M-Pesa",
+        "discount"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I work at Vodacom and I can get you a phone at a very low price",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "These phones come through a backdoor deal",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Send the payment on M-Pesa first",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Fraudsters pose as Vodacom employees selling discounted phones through 'backdoor' deals, collect an M-Pesa payment and cut off contact.",
+      "legit_en": "Vodacom says it does not sell devices through backdoor deals; purchases must be made at authorised stores or online.",
+      "bait_tactics": [
+        "Can I pay when I collect the phone at the Vodacom shop?",
+        "Let me ask the shop first, I will call you back."
+      ],
+      "sources": [
+        "https://lesotho.co.ls/2025/05/vodacom-lesotho-warns-public-against-rising-phone-scam-targeting-customers-online/"
+      ]
+    }
+  ]
+}

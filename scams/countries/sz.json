@@ -1,0 +1,100 @@
+{
+  "name": "Eswatini",
+  "name_local": "eSwatini",
+  "iso": "sz",
+  "calling_code": "+268",
+  "languages": [
+    "en",
+    "ss"
+  ],
+  "prevalence_note": "The Royal Eswatini Police Service warned in October and November 2025 of 'facata' scammers impersonating police and of WhatsApp phishing and fake discount offers.",
+  "cross_border_note": "Scammers use unofficial phone numbers and WhatsApp accounts with fake police insignia, even spoofing the police name on Truecaller.",
+  "scams": [
+    {
+      "id": "sz_facata_fake_police",
+      "typology": "fake_official",
+      "name": "Fake police 'facata' call",
+      "name_en": "Facata Scam Police Impersonation Call",
+      "prevalence": "high",
+      "lang": "en",
+      "context_keywords": [
+        "police",
+        "facata",
+        "PIN",
+        "OTP"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "This is the Royal Eswatini Police, we are investigating your number",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "We will help you block the facata numbers",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your ID number has been flagged in a case",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Give me your PIN and OTP so we can block them",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers or WhatsApp users posing as police claim to investigate the victim or help block 'facata' numbers, then ask for bank details, PINs and OTPs.",
+      "legit_en": "The police will never request banking details, PINs, OTPs or money transfers through calls or messaging platforms.",
+      "bait_tactics": [
+        "Sorry, the network is bad, can you repeat your station name?",
+        "Wait, let me get my ID, my phone is hanging."
+      ],
+      "sources": [
+        "https://www.eswatiniobserver.com/new-tactic-in-facata-scam-uncovered/",
+        "https://swazidailynews.com/5427/eswatini-daily-news/reps-warns-public-of-new-scams/"
+      ]
+    },
+    {
+      "id": "sz_discount_goods_offer",
+      "typology": "marketplace_escrow_scam",
+      "name": "Fake discounted goods offer",
+      "name_en": "Discounted Goods Offer with Upfront Payment",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "discount",
+        "upfront payment",
+        "proof of payment",
+        "goods"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I can buy it for you at a discounted price",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Send the payment first and I will deliver",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "I have attached the proof of payment",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Strangers or Facebook ads offer electronics or appliances at unbeatable prices, then show fake proof of payment or demand upfront payment and vanish.",
+      "legit_en": "Police say to ask the shop for any discount and to verify the seller and payment method before paying.",
+      "bait_tactics": [
+        "Can I pay when I collect the goods at your shop?",
+        "Let me ask my husband first, I will call you back."
+      ],
+      "sources": [
+        "https://swazidailynews.com/5427/eswatini-daily-news/reps-warns-public-of-new-scams/"
+      ]
+    }
+  ]
+}

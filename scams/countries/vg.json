@@ -1,0 +1,94 @@
+{
+  "name": "British Virgin Islands",
+  "name_local": "British Virgin Islands",
+  "iso": "vg",
+  "calling_code": "+1-284",
+  "languages": [
+    "en"
+  ],
+  "prevalence_note": "The RVIPF warned on 31 July / 2 August 2026 of fake police calls and the BVI FSC warned on 28 November 2025 about unlicensed investment offers.",
+  "cross_border_note": "Callers use spoofed or look-alike local numbers, video calls and email in English to pose as police officers.",
+  "scams": [
+    {
+      "id": "vg_fake_rvipf_police_call",
+      "typology": "fake_official",
+      "name": "Fake RVIPF police officer call",
+      "name_en": "Fake Royal Virgin Islands Police Call",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "police",
+        "RVIPF",
+        "video call",
+        "personal information"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "This is an officer from the Royal Virgin Islands Police Force",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "We need to verify your personal information",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Stay on the video call with me",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers falsely claim to be RVIPF officers by phone, video call or email and ask for personal information.",
+      "legit_en": "The police say to end the call, not to assume a local-looking number is genuine, and to verify through official police numbers.",
+      "bait_tactics": [
+        "Sorry, my signal is bad, which station are you calling from?",
+        "Wait, let me look for my glasses, I cannot read anything without them."
+      ],
+      "sources": [
+        "https://www.virginislandsnewsonline.com/en/news/scammers-pretending-to-be-police-officers-on-telephone-calls-rvipf-warns-/",
+        "https://www.bvibeacon.com/cops-warn-about-scam-calls/"
+      ]
+    },
+    {
+      "id": "vg_unlicensed_investment_offer",
+      "typology": "investment_sales",
+      "name": "Unlicensed investment offer",
+      "name_en": "Unauthorised Investment Business Offer",
+      "prevalence": "low",
+      "lang": "en",
+      "context_keywords": [
+        "investment",
+        "high returns",
+        "licence",
+        "unsolicited"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "We can guarantee you high returns on this investment",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "You must act today to secure this opportunity",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "We manage investments for clients in the Virgin Islands",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Unlicensed people offer investment or advisory services with unsolicited contact, pressure to act immediately and promises of high returns.",
+      "legit_en": "Investment business in or from the BVI requires an FSC licence under the Securities and Investment Business Act, 2010.",
+      "bait_tactics": [
+        "Wait, my internet is slow right now, can you explain again how the returns work?",
+        "I need to talk to my financial adviser first, I will call back."
+      ],
+      "sources": [
+        "https://www.bvifsc.vg/library/alerts/advisory-warning-no-1-2025-unauthorised-investment-business-services"
+      ]
+    }
+  ]
+}

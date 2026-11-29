@@ -1,0 +1,94 @@
+{
+  "name": "Gambia",
+  "name_local": "The Gambia",
+  "iso": "gm",
+  "calling_code": "+220",
+  "languages": [
+    "en"
+  ],
+  "prevalence_note": "The Gambia Bankers' Association (advisory dated 29 September 2026) and Foroyaa (13 October 2025) describe impersonation calls and Wave PIN phishing.",
+  "cross_border_note": "Calls come from anonymous or spoofed numbers in English, claiming to be a bank or mobile-money agent.",
+  "scams": [
+    {
+      "id": "gm_fake_bank_account_blocked",
+      "typology": "fake_bank_account_alert",
+      "name": "Fake bank call about blocked account",
+      "name_en": "Fake Bank Account Blocked Verification Call",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "bank",
+        "account blocked",
+        "PIN",
+        "OTP"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Your account has been blocked, verify your details to avoid closure",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Please tell me the OTP you just received",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Move your money to a safe account",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A caller says the account is blocked, compromised or will be closed and presses the victim to verify details and share a PIN or OTP.",
+      "legit_en": "Banks never ask you to share your PIN, online banking password or OTP by phone, text, email or message.",
+      "bait_tactics": [
+        "Sorry, I cannot hear you, which bank branch are you calling from?",
+        "Hold on, my phone is hanging."
+      ],
+      "sources": [
+        "https://gambankers.gm/news/advisory-your-bank-will-never-ask-for-your-pin-password-or-one-time-passcode"
+      ]
+    },
+    {
+      "id": "gm_wave_pin_phishing",
+      "typology": "otp_theft",
+      "name": "Wave PIN phishing call",
+      "name_en": "Wave Mobile Money PIN Phishing Call",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "Wave",
+        "PIN",
+        "mobile money",
+        "mistake"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I am calling from Wave customer service, give me your PIN",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "I sent money to you by mistake, please send the code to reverse it",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your Wave account will be suspended",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "An anonymous caller tricks the user into sharing a Wave PIN and drains the account within minutes, or claims money was sent by mistake.",
+      "legit_en": "A mobile-money provider never needs your PIN or one-time code, and no genuine reversal requires you to read out a code.",
+      "bait_tactics": [
+        "Sorry, the network is bad, can you say that again?",
+        "Let me go to the Wave agent shop and I will come back to you."
+      ],
+      "sources": [
+        "https://foroyaa.net/rising-cyber-threats-alarm-gambians/",
+        "https://gambankers.gm/news/advisory-your-bank-will-never-ask-for-your-pin-password-or-one-time-passcode"
+      ]
+    }
+  ]
+}

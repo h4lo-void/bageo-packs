@@ -1,0 +1,137 @@
+{
+  "name": "Djibouti",
+  "name_local": "جيبوتي",
+  "iso": "dj",
+  "calling_code": "+253",
+  "languages": [
+    "fr",
+    "ar"
+  ],
+  "prevalence_note": "Djibouti's national police cybercrime brigade (BLCC), Djibouti Telecom and D-Money issued public warnings in 2026 about WhatsApp job-task scams, a fake 'Prêts Djibouti Telecom' offer and PIN theft.",
+  "cross_border_note": "Fraudsters ring briefly from international numbers, then continue in French on WhatsApp and Telegram, paying small sums through Waafi or D-Money to gain trust.",
+  "scams": [
+    {
+      "id": "dj_whatsapp_task_job",
+      "typology": "investment_group_scam",
+      "name": "Arnaque aux tâches rémunérées sur WhatsApp",
+      "name_en": "WhatsApp Paid Task Job and Telegram Deposit Scam",
+      "prevalence": "very_high",
+      "lang": "fr",
+      "context_keywords": [
+        "tâches simples",
+        "WhatsApp",
+        "Telegram",
+        "Waafi"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "aimer des vidéos YouTube et laisser des avis",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "jusqu'à 50 000 DJF par jour",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "investissez sur Telegram pour débloquer vos gains",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "After a short call from an international number, a fake recruiter on WhatsApp offers easy paid tasks, sends a small payment, then demands deposits to unlock bigger earnings.",
+      "legit_en": "A real employer never asks you to pay or invest money to work or to withdraw earnings.",
+      "bait_tactics": [
+        "Allô ? Je ne vous entends pas, ça coupe.",
+        "Attendez, mon téléphone bloque, c'est quelle entreprise ?",
+        "Envoyez-moi d'abord l'offre par écrit, je vais en parler à ma famille."
+      ],
+      "sources": [
+        "https://fr.linkedin.com/posts/djiblive-tv_whatsapp-whatsapp-whatsapp-activity-7484651911913263104-vvP2"
+      ]
+    },
+    {
+      "id": "dj_fake_telecom_loans",
+      "typology": "fake_telecom",
+      "name": "Fausse offre de prêts Djibouti Telecom",
+      "name_en": "Fake Djibouti Telecom Loans Offer Scam",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "Djibouti Telecom",
+        "prêt",
+        "informations personnelles",
+        "offre"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "Djibouti Telecom vous propose un prêt",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "envoyez vos informations personnelles pour recevoir le prêt",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "l'offre de prêt Djibouti Telecom est valable aujourd'hui seulement",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A social media post invents a 'Prêts Djibouti Telecom' service to collect personal and financial information.",
+      "legit_en": "Djibouti Telecom says its products are announced only on official channels and it runs no such loan service.",
+      "bait_tactics": [
+        "Je ne vois pas bien le message, vous pouvez répéter ?",
+        "Attendez, le réseau coupe, vous êtes de quelle agence exactement ?",
+        "Donnez-moi votre nom et votre agence, je vous rappelle."
+      ],
+      "sources": [
+        "https://fr.linkedin.com/posts/djiboutitelecom_djiboutitelecom-alerte-fakenews-activity-7488533581418414080-nxy5"
+      ]
+    },
+    {
+      "id": "dj_dmoney_pin_theft",
+      "typology": "otp_theft",
+      "name": "Vol du code PIN D-Money",
+      "name_en": "D-Money PIN and Validation Code Theft Scam",
+      "prevalence": "medium",
+      "lang": "fr",
+      "context_keywords": [
+        "D-Money",
+        "code PIN",
+        "code de validation",
+        "fausse offre"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "donnez-moi votre code PIN D-Money",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "j'ai besoin du code de validation que vous venez de recevoir",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "c'est le service D-Money, votre compte va être bloqué",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers and messages pose as D-Money and ask for the PIN or a validation code, often using a fake offer.",
+      "legit_en": "D-Money says never to share your PIN or validation codes and to call 25 25 if in doubt.",
+      "bait_tactics": [
+        "Allô ? Le réseau est mauvais, je vous entends mal.",
+        "Attendez, je cherche mon autre téléphone, celui-ci bloque.",
+        "Quel est votre nom et votre numéro d'agent ?"
+      ],
+      "sources": [
+        "https://fr.linkedin.com/posts/djiboutimoney_s%C3%A9curit%C3%A9-dmoney-fausseoffre-activity-7518272642236477440-LMMl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Sierra Leone",
+  "name_local": "Sierra Leone",
+  "iso": "sl",
+  "calling_code": "+232",
+  "languages": [
+    "en"
+  ],
+  "prevalence_note": "In 2025 the Judiciary warned of an Orange Money scam using a judge's photo on WhatsApp, and Orange urged reporting of suspicious calls.",
+  "cross_border_note": "Scammers contact victims by WhatsApp and phone in English and request payment through Orange Money.",
+  "scams": [
+    {
+      "id": "sl_judge_impersonation_orange_money",
+      "typology": "fake_official",
+      "name": "Fake judge Orange Money request",
+      "name_en": "Judge Impersonation Orange Money Extortion",
+      "prevalence": "medium",
+      "lang": "en",
+      "context_keywords": [
+        "judge",
+        "Orange Money",
+        "WhatsApp",
+        "urgent"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "This is a judge, I need Orange Money sent urgently",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Send the money now and keep this between us",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Do not tell anyone about this request",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A fraudster uses a judge's WhatsApp profile photo and a mobile number to extort money from people under false pretenses via Orange Money.",
+      "legit_en": "The Judiciary says no judicial official is involved in any such activity and urges the public to verify suspicious communications.",
+      "bait_tactics": [
+        "Sorry, I cannot hear well, I will come to the court to see you.",
+        "Let me ask my lawyer first, I will call you back."
+      ],
+      "sources": [
+        "https://www.sierraleonemonitor.com/judiciary-fraudster-hannah-bonnies-scam/"
+      ]
+    },
+    {
+      "id": "sl_fake_orange_customer_call",
+      "typology": "fake_telecom",
+      "name": "Fake Orange customer care call",
+      "name_en": "Fake Orange Customer Care Call",
+      "prevalence": "low",
+      "lang": "en",
+      "context_keywords": [
+        "Orange",
+        "Orange Money",
+        "customer care",
+        "PIN"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "I am calling from Orange customer care about your Orange Money",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "I need your PIN to fix the problem",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "Your account will be blocked",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Caller poses as Orange customer care claiming an issue with Orange Money and asks for the subscriber's PIN to unblock or fix the account.",
+      "legit_en": "Orange says never share personal or financial details with unsolicited callers.",
+      "bait_tactics": [
+        "Sorry, the line is bad, which Orange shop are you in?",
+        "Wait, let me check my phone, it is hanging."
+      ],
+      "sources": [
+        "https://thetimes-sierraleone.com/orange-urges-immediate-action-against-suspicious-calls-and-messages/",
+        "https://www.orange.sl/en/scamlandingpage.html"
+      ]
+    }
+  ]
+}

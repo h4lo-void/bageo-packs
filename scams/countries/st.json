@@ -1,0 +1,95 @@
+{
+  "name": "São Tomé and Príncipe",
+  "name_local": "São Tomé e Príncipe",
+  "iso": "st",
+  "calling_code": "+239",
+  "languages": [
+    "pt"
+  ],
+  "prevalence_note": "Unitel STP warned in January 2025 about a fake benefits offer, and the Presidency warned of fraudulent messages in the President's name asking for CVs and passport copies (article date not shown).",
+  "cross_border_note": "Scams reach people in Portuguese through messages, WhatsApp and calls from unknown numbers using the names of Unitel STP or the Presidency.",
+  "scams": [
+    {
+      "id": "st_fake_unitel_offer",
+      "typology": "fake_telecom",
+      "name": "Falsa oferta da Unitel STP",
+      "name_en": "Fake Unitel STP Benefits Offer Scam",
+      "prevalence": "medium",
+      "lang": "pt",
+      "context_keywords": [
+        "Unitel STP",
+        "oferta",
+        "benefícios",
+        "dados pessoais"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "a Unitel STP está a oferecer benefícios",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "diga-me o código que recebeu para receber a oferta",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "envie os seus dados para receber",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A fake online offer claims Unitel STP is giving customers benefits and asks for personal or financial details.",
+      "legit_en": "Unitel STP says the offer is not authorised and customers should verify only through its official channels.",
+      "bait_tactics": [
+        "Estou com pouca rede, pode repetir?",
+        "Espere, o telemóvel bloqueou, de que serviço é?",
+        "Vou à loja da Unitel STP confirmar, qual é o seu nome?"
+      ],
+      "sources": [
+        "https://www.linkedin.com/posts/pauloleema_alertafalso-unitelstp-seguran%C3%A7aonline-activity-7289621988258508801-2hyD"
+      ]
+    },
+    {
+      "id": "st_fake_presidency_documents",
+      "typology": "fake_official",
+      "name": "Falsas mensagens em nome do Presidente",
+      "name_en": "Fake Presidency Message Requesting Passport and CV Scam",
+      "prevalence": "medium",
+      "lang": "pt",
+      "context_keywords": [
+        "Presidência da República",
+        "currículo",
+        "cópia do passaporte",
+        "emprego"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "por orientação do Presidente da República",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "envie o seu currículo e cópia do passaporte",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "tem de enviar os documentos hoje",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Unknown senders claim to act on the President's orders and ask for CVs and passport copies under false pretexts.",
+      "legit_en": "The Presidency says it never requests personal documents through informal or unverified channels.",
+      "bait_tactics": [
+        "Não percebi bem, a chamada está a falhar, repita por favor.",
+        "Espere, vou procurar o passaporte, qual é o seu nome e cargo?",
+        "Prefiro ir ao gabinete da Presidência, qual é o endereço?"
+      ],
+      "sources": [
+        "https://e-global.pt/noticias/lusofonia/sao-tome-e-principe/sao-tome-e-principe-presidente-alerta-para-mensagens-fraudulentas-em-nome-do-chefe-de-estado/"
+      ]
+    }
+  ]
+}

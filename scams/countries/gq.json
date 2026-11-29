@@ -1,0 +1,56 @@
+{
+  "name": "Equatorial Guinea",
+  "name_local": "Guinea Ecuatorial",
+  "iso": "gq",
+  "calling_code": "+240",
+  "languages": [
+    "es",
+    "fr"
+  ],
+  "prevalence_note": "GETESA publicly denied viral fake 'free data' bonus offers in April 2025 (and January 2024), and in December 2025 the Prime Minister met operators about rising digital scams.",
+  "cross_border_note": "Fake offers spread in Spanish via social networks and WhatsApp links using the GETESA name; operators say abandoned WhatsApp sessions on recycled numbers are also abused.",
+  "scams": [
+    {
+      "id": "gq_fake_getesa_bonus",
+      "typology": "fake_telecom",
+      "name": "Falso bono de datos GETESA",
+      "name_en": "Fake GETESA Free Data Bonus Link Scam",
+      "prevalence": "high",
+      "lang": "es",
+      "context_keywords": [
+        "GETESA",
+        "datos gratis",
+        "bono",
+        "enlace"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "GETESA ofrece datos gratis",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "bono de celebración de GETESA",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "dé sus datos personales para reclamar el bono de GETESA",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "A viral message offers 50 GB of free data and airtime in the name of GETESA and urges people to click a link before the offer expires.",
+      "legit_en": "GETESA says it communicates only through its official website and its own SMS and has no link to such promotions.",
+      "bait_tactics": [
+        "Hola, no le oigo bien, se corta la llamada.",
+        "Espere, mi teléfono se ha quedado bloqueado, ¿cómo se llama usted?",
+        "Voy a pasar por la oficina de GETESA a comprobarlo, ¿qué número de oferta es?"
+      ],
+      "sources": [
+        "https://realequatorialguinea.com/tecnologia/getesa-desmiente-la-publicacion-viralizada-sobre-bono-de-celebracion-de-pascua/",
+        "https://realequatorialguinea.com/tecnologia/getesa-alerta-a-la-poblacion-y-desmiente-un-mensaje-que-circula-en-redes-donde-ofrece-20-gb-de-datos-gratuitos/"
+      ]
+    }
+  ]
+}
