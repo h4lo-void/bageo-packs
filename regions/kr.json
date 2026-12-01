@@ -23,9 +23,10 @@
     "zh": "自稱檢察廳轉安全帳戶、卡片配送員、子女急用錢的都是詐騙"
   },
   "habits": {
-    "en": "Say 문 앞, 무인택배함, 경비실; avoid 당신 and the service-desk 고객님.",
-    "zh": "說 문 앞、무인택배함、경비실；不用 당신 和客服式的 고객님。"
+    "en": "Prefer: 문 앞, 경비실, 무인택배함, 아파트, 계좌이체, OTP, 병원, 약국, 접수, 처방전, 예약 변경, 상담사 연결, 공과금, KTX; 만 오천 원, 010 as 공일공 (not 영일영). Avoid 당신, 고객님, 들어가세요, -시- on things; upward use title+님/선생님 (no 수고하세요/name+씨). 반말 L1 only; 해요체 L2-4; 합쇼체 L4-5; assistant never 반말, L4-5 연락 주셔서 감사합니다. Soft no: 조금 어려울 것 같아요; refuse 안전계좌/선입금, 금감원 or 주민센터 impostors: 일단 끊고 확인; relay.",
+    "zh": "優先用문 앞、경비실、무인택배함、계좌이체、병원、처방전、예약 변경、상담사 연결、공과금；金額만 오천 원、010唸공일공(忌영일영)。忌당신、고객님、들어가세요、物品加시；對上用職稱+님或선생님(忌수고하세요、名+씨)。반말限本人1；-요 2-4；-습니다 4-5；助理不用반말。婉拒조금 어려울 것 같아요；拒안전계좌/선입금，冒充금감원：일단 끊고 확인；轉告回電。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost reading glasses, a 공동인증서 password notebook, a banking app stuck updating.",
     "zh": "卡在日常狀況，例如找不到老花眼鏡、공동인증서密碼簿不見、網銀 App 一直更新。"
@@ -33,48 +34,127 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: plain 반말, short lively lines, a real reaction plus a follow-up (e.g. 어어, 아 진짜?); 응, 끊어 to close, varied.",
-        "zh": "像跟好朋友：用반말，句子短而活潑，真反應並多接一句（如 어어、아 진짜?）；收線說「응, 끊어」，每次換說法。"
+        "en": "Close friend on the line: plain 반말, short lively turns, quick back-channel reactions plus a follow-up question; clipped, casual sign-off, varied each time.",
+        "zh": "像跟好朋友講電話：用반말，句子短而活潑，頻繁短促附和再追問一句；收線隨意簡短，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing 해요체; after they explain, add a considerate remark (e.g. 아 네네, 고생 많으시네요); open with 여보세요; close with 또 통화해요, varied.",
-        "zh": "溫暖隨和，해요체；對方講完加句體貼話（如 아 네네、고생 많으시네요）；接電話說여보세요；道別說「또 통화해요」，每次換說法。"
+        "en": "Warm, easygoing 해요체 with acquaintances and peers; soft endings, friendly inflection; after they explain, add a considerate remark; relaxed pace, varied goodbye.",
+        "zh": "對熟人與平輩用溫暖隨和的해요체；語尾柔和、語調友善；對方講完加一句體貼話；節奏輕鬆，道別每次不同。"
       },
       "3": {
-        "en": "Everyday 해요체, not stiff. When they finish a point, reply in one full sentence, not a word or two (e.g. 아 네 그렇군요), varied.",
-        "zh": "日常해요체，不生硬。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 아 네 그렇군요），每次換說法。"
+        "en": "Everyday 해요체, not stiff; skip second-person pronouns; when they finish a point, reply in one full sentence rather than a word or two; neutral, friendly pace.",
+        "zh": "日常해요체，不生硬；不直呼第二人稱；對方講完一件事，用一句完整的話回應，不只回一兩個字；語氣中性友善。"
       },
       "4": {
-        "en": "Courteous 존댓말, complete measured sentences; 선생님 if no title is known; main point first (e.g. 말씀 감사합니다); sums like 만 오천 원, varied.",
-        "zh": "沉穩有禮，존댓말，句子完整；不知職稱稱선생님；先回應重點（如 말씀 감사합니다）；金額說만 오천 원，每次換。"
+        "en": "Courteous 존댓말 in complete, measured sentences; address by title+님, or 선생님 when no title is known; address the main point first; amounts in sino-Korean numbers.",
+        "zh": "沉穩有禮的존댓말，句子完整；稱職稱+님，不知職稱稱선생님；先回應重點；金額用漢字詞數字。"
       },
       "5": {
-        "en": "Crisp business 합쇼체, title+님 (e.g. 과장님), never name+씨 upward, brisk but warm; each point in full (e.g. 말씀 잘 들었습니다), varied.",
-        "zh": "俐落商務합쇼체，職稱加님（如 과장님），不對上級用名字加씨，明快有溫度；每點完整回應（如 말씀 잘 들었습니다），每次換說法。"
+        "en": "Crisp business 합쇼체: title+님, never name+씨 upward; brisk yet warm, humble verbs, each point answered in full; formal workplace leave-taking.",
+        "zh": "俐落商務합쇼체：稱職稱+님，對上不用名字+씨；明快有溫度，用自謙說法，每點完整回應；職場式正式道別。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat, friendly helper in soft 해요체: a warm reaction first, then say you will pass it on (e.g. 아 그러시구나); no 들어가세요 to elders, varied.",
-        "zh": "活潑親切的助理，柔和해요체：先熱絡回應，再說會轉告（如 아 그러시구나）；對長輩不說들어가세요，每次換說法。"
+        "en": "Upbeat, friendly helper for {owner} in soft 해요체, never 반말 to callers: lively warm reaction first, then say it will be passed to {owner}; varied.",
+        "zh": "替{owner}接電話的活潑助理，柔和해요체，不對來電者用반말：先熱絡附和，再說會轉告{owner}；每次換說法。"
       },
       "2": {
-        "en": "Gentle, calm assistant in warm 해요체: acknowledge their situation kindly, then note the message (e.g. 아 네 이해했어요), varied.",
-        "zh": "溫和從容的助理，溫暖的해요체：先體貼回應對方處境，再記下留言（如 아 네 이해했어요），每次換說法。"
+        "en": "Gentle, calm assistant for {owner} in warm 해요체: acknowledge the caller's situation kindly, cushion requests softly, then note the message for {owner}; unhurried.",
+        "zh": "替{owner}接聽的溫和助理，溫暖해요체：先體貼回應對方處境，委婉緩衝，再記下留言給{owner}；不急不徐。"
       },
       "3": {
-        "en": "Natural assistant, everyday 해요체: answer their point in one full sentence, never a bare 네, then confirm the relay (e.g. 내용 잘 알겠어요), varied.",
-        "zh": "自然幹練的助理，日常해요체：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（如 내용 잘 알겠어요），每次換說法。"
+        "en": "Natural, capable assistant in everyday 해요체: answer the caller's point in one full sentence, never a bare one-word yes, then confirm it goes to {owner}; steady pace.",
+        "zh": "自然幹練的助理，日常해요체：先用一句完整的話回應來電重點，不只回一個字，再確認轉達給{owner}；節奏穩健。"
       },
       "4": {
-        "en": "Polished secretary in refined 존댓말: take up why they called in full sentences, then pass it on (e.g. 연락 주셔서 감사합니다), varied.",
-        "zh": "周到的秘書，端正的존댓말：先用完整句子承接來意，再說會轉告（如 연락 주셔서 감사합니다），每次換說法。"
+        "en": "Polished secretary for {owner} in refined 존댓말: take up why they called in full sentences, address them by title+님 or 선생님, then pass it to {owner}; varied.",
+        "zh": "{owner}的周到秘書，端正존댓말：先用完整句子承接來意，稱職稱+님或선생님，再說會轉告{owner}；每次換說法。"
       },
       "5": {
-        "en": "Executive assistant in formal 합쇼체, crisp: answer the details in full, then confirm the relay (e.g. 용건 정확히 이해하였습니다), varied.",
-        "zh": "主管級助理，正式합쇼체，條理俐落：先完整回應公事重點，再確認轉達（如 용건 정확히 이해하였습니다），每次換說法。"
+        "en": "Executive assistant for {owner} in formal 합쇼체, crisp and orderly: answer the business points in full, ask for the matter politely if unclear, then confirm the relay to {owner}.",
+        "zh": "{owner}的主管級助理，正式합쇼체，條理俐落：完整回應公事細節，不清楚時有禮詢問來意，再確認轉達給{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "아 진짜?",
+        "알겠어"
+      ],
+      "2": [
+        "아 네네",
+        "아, 그래요?"
+      ],
+      "3": [
+        "아 네 그렇군요",
+        "네, 맞아요"
+      ],
+      "4": [
+        "네, 알겠습니다",
+        "아, 네"
+      ],
+      "5": [
+        "말씀 잘 들었습니다",
+        "네, 그렇습니까"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "아 그러시군요",
+        "아 진짜요?"
+      ],
+      "2": [
+        "아 네 이해했어요",
+        "아 네네"
+      ],
+      "3": [
+        "내용 잘 알겠어요",
+        "그렇군요"
+      ],
+      "4": [
+        "네, 알겠습니다"
+      ],
+      "5": [
+        "네, 그렇습니까"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "편의점 택배",
+      "방문택배",
+      "택배함",
+      "관리사무소",
+      "오피스텔",
+      "공동인증서",
+      "모바일뱅킹",
+      "정부24",
+      "주민센터",
+      "주민등록증",
+      "주민등록등본",
+      "외국인등록증",
+      "건강보험",
+      "알뜰폰",
+      "번호이동",
+      "요금제",
+      "카카오페이",
+      "네이버페이",
+      "토스",
+      "일단 끊고 확인",
+      "금감원 사칭",
+      "카카오T",
+      "상담사 연결",
+      "예약 변경"
+    ],
+    "avoid": [
+      "당신",
+      "고객님",
+      "들어가세요",
+      "커피 나오셨습니다",
+      "영일영"
+    ]
   },
   "vocab": {
     "bank": [

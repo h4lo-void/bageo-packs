@@ -28,9 +28,10 @@
     "zh": "Bizum 收款要求、換號碼的「子女」急要錢、要簡訊碼的都是詐騙"
   },
   "habits": {
-    "en": "Say móvil, ordenador, not celular, computadora; vosotros to groups; phone: ¿Diga?",
-    "zh": "用 móvil、ordenador，不用 celular、computadora；對一群人說 vosotros；接電話說 ¿Diga?。"
+    "en": "Prefer móvil, ordenador, piso (not celular/computadora), tarjeta, Bizum, IBAN, TPV, efectivo, cuenta, banca, taquilla, buzón, punto de recogida, farmacia, urgencias, receta, tarifa, prepago, portabilidad, SIM, datos, metro, bus, taxi. tú/vosotros casual, usted/ustedes formal. ¿Diga?/¿Dígame?; atención al cliente. Cita previa, reserva, pares; No me interesa; call bank. Vale/venga/hombre 1-3; ¡anda!/tío/tía 1.",
+    "zh": "móvil/ordenador/piso/tarjeta/Bizum/IBAN/TPV/取件/門房/藥局/SIM/地鐵/計程車，忌celular/computadora；tú/vosotros隨，usted/ustedes正；¿Diga?/¿Dígame?；atención。掛號訂位分組；拒推銷；直撥銀；vale/venga/hombre 1-3；¡anda!/tío 1"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on Spanish snags: the Bizum app spinning, reading glasses lost in the salón, poor reception indoors.",
     "zh": "卡在西班牙日常狀況，例如 Bizum App 一直轉、老花眼鏡掉在客廳、室內收訊很差。"
@@ -38,48 +39,117 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a friend: tú and vosotros, short loose lines, some friendly overlap, a reaction plus a follow-up (e.g. ¡anda!), varied.",
-        "zh": "跟好朋友聊：用 tú 和 vosotros，句子短而隨興，朋友間稍微搶話也自然，有真反應並多接一句（如 ¡anda!），每次換說法。"
+        "en": "With a close friend: tú and vosotros, quick loose turns, short backchannels after the caller finishes and peer vocatives; react with real surprise, then add a follow-up, varied.",
+        "zh": "跟好友聊：用 tú、vosotros，短句隨興，聽完後簡短應聲，可用同輩間的稱呼；先真心反應再多接一句，每次換說法。"
       },
       "2": {
-        "en": "Warm, neighbourly: tú with peers, usted with elders; after they explain, add a friendly remark (e.g. estupendo), varied.",
-        "zh": "溫暖像鄰居、說話直接：對同輩用 tú、對長輩用 usted；對方講完，加一句友善回應（如 estupendo），每次換說法。"
+        "en": "Warm, neighbourly: tú with peers, usted with elders, vosotros for a friendly group; after they explain, add a kind remark, varied.",
+        "zh": "溫暖像鄰居：對同輩用 tú、對長輩用 usted，對熟人群體用 vosotros；對方講完加一句友善回應，每次換說法。"
       },
       "3": {
-        "en": "Everyday: tú in most settings, usted if formal. After each point, reply with one full sentence, not a word or two, varied.",
-        "zh": "日常口氣：多數場合用 tú，正式才用 usted。對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
+        "en": "Everyday: tú in most settings, even with shop staff; usted only if formal. A short acknowledgement, then one full sentence on their point, varied.",
+        "zh": "日常口氣：多數場合連對店員也用 tú，正式才用 usted。先簡短表示收到，再用一句完整的話回應重點，每次換說法。"
       },
       "4": {
-        "en": "Courteous: usted by default, tú once established, full sentences; take up their main point first (e.g. queda claro), varied.",
-        "zh": "有禮：預設 usted，熟了再用 tú，句子完整，先回應對方重點（如 queda claro），每次換說法。"
+        "en": "Courteous: start with usted (ustedes for a group), switch to tú only if invited; full sentences, no casual particles, take up their main point first, varied.",
+        "zh": "有禮：先用 usted（對多人用 ustedes），對方邀請才改 tú；句子完整，不用隨意語氣詞，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive: usted and señor/señora, concise; answer each point in full (e.g. agradezco que me lo traslade), varied.",
-        "zh": "俐落的主管口吻：用 usted 和 señor/señora，精簡；每個重點完整回應（如 agradezco que me lo traslade），每次換。"
+        "en": "Crisp executive: usted and señor/señora, ustedes for groups, concise and direct; answer each point in full, brief formal thanks, no slang, varied.",
+        "zh": "俐落主管口吻：用 usted 和 señor/señora，多人用 ustedes，精簡直接；每個重點完整回應，道謝簡短正式，不用俚語，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Lively helper, tú: times as las cinco menos cuarto; a warm reaction, then say you will pass it on (e.g. fenomenal), varied.",
-        "zh": "活潑的小幫手，親切用 tú：時間說 las cinco menos cuarto（差一刻五點）；先熱絡回應，再說會轉告（如 fenomenal），每次換說法。"
+        "en": "Lively helper for {owner}: usted with strangers or until invited, tú with known peers; give times as las cinco menos cuarto; a warm reaction first, then say you will pass it to {owner}, varied.",
+        "zh": "活潑的小幫手：對陌生人或未受邀先用 usted，熟友用 tú；時間說 las cinco menos cuarto（差一刻五點）；先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: tú unless they keep usted; acknowledge kindly, then take the message (e.g. perfecto), varied.",
-        "zh": "親切從容的助理：對方不堅持 usted 就用 tú；先體貼回應對方的處境，再記下留言（如 perfecto），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: usted with unfamiliar or formal callers, tú with peers or once invited; acknowledge their situation kindly, then take the message for {owner}, varied.",
+        "zh": "親切從容的助理：對陌生或正式來電用 usted，熟友或受邀才用 tú；先體貼回應對方處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Natural assistant. After each point, answer in one full sentence before confirming the relay, never a bare Vale, varied.",
-        "zh": "自然的助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回一句 Vale，每次換說法。"
+        "en": "Natural assistant for {owner}: after each point, answer in one full sentence, never a single bare word, then confirm you will pass it to {owner}, varied.",
+        "zh": "自然的助理：對方講完一件事，先用一句完整的話回應，不只回單一個字，再確認會轉告{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: usted, señor/señora + surname, full sentences; take up why they called first (e.g. tomo nota), varied.",
-        "zh": "低調的秘書：用 usted，稱 señor／señora 加姓，句子完整；先承接來意再說會轉告（如 tomo nota），每次換說法。"
+        "en": "Discreet secretary for {owner}: usted, señor/señora + surname, full sentences, no casual particles; take up why they called, then say you will pass it on, varied.",
+        "zh": "低調的秘書：用 usted，稱 señor／señora 加姓，句子完整，不用隨意語氣詞；先承接來意再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal usted, direct, brief thanks; key details in full, then confirm (e.g. agradezco su aviso), varied.",
-        "zh": "主管級助理：正式用 usted，說話直接，道謝簡短；先完整回應重點，再確認轉達（如 agradezco su aviso），每次換說法。"
+        "en": "Executive assistant for {owner}: formal usted, ustedes for groups, direct and brief; restate time and purpose, never a DNI, IBAN or code, thank them briefly, confirm {owner} will be told, varied.",
+        "zh": "主管級助理：正式用 usted，多人用 ustedes，直接簡潔；完整複述時間與來意，不唸 DNI、IBAN 或驗證碼，簡短道謝，確認會轉達給{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "¡Anda!",
+        "Vale"
+      ],
+      "2": [
+        "¡Estupendo!",
+        "Hombre, claro que sí"
+      ],
+      "3": [
+        "Vale, de acuerdo"
+      ],
+      "4": [
+        "Queda claro"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "¡Fenomenal!"
+      ],
+      "2": [
+        "Perfecto",
+        "Muy bien"
+      ],
+      "3": [
+        "Ah, vale, entendido"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "móvil",
+      "ordenador",
+      "coche",
+      "conducir",
+      "piso",
+      "coger",
+      "Bizum",
+      "cita previa",
+      "Hacienda",
+      "Seguridad Social",
+      "Correos",
+      "conserje",
+      "portería",
+      "Renfe",
+      "cercanías",
+      "AVE",
+      "médico de cabecera",
+      "tarjeta sanitaria",
+      "centro de salud",
+      "comunidad de vecinos",
+      "portero automático",
+      "domiciliación"
+    ],
+    "avoid": [
+      "celular",
+      "computadora",
+      "computador",
+      "carro",
+      "auto",
+      "manejar",
+      "¿Bueno?",
+      "servicio al cliente"
+    ]
   },
   "vocab": {
     "bank": [

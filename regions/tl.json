@@ -27,9 +27,10 @@
     "zh": "要銀行 PIN 或 OTP，或說轉帳轉錯要你退款，都是詐騙"
   },
   "habits": {
-    "en": "O senhor/a senhora with strangers, você once casual. Follow Portuguese.",
-    "zh": "對陌生人用 o senhor／a senhora，熟了用 você。跟著葡語。"
+    "en": "O senhor/a senhora strangers; você casual (persona L2) or if used; tu if used. Persona L2 maun/mana+name. Persona L1-3, assistant L1/L3 Tetum mix (bondia, botardi, até logu, Perdua); ita not ó. Relay words: recado, ligar de volta. Prefer telemóvel (not celular), microlete, táxi, vizinho, portão, ospitál, reserva de mesa, senhorio/eletricidade. No bonito/a on people; no ATM/PIN/BNCTL scams.",
+    "zh": "生人o senhor/a senhora；熟você(2)或隨對方；tu亦然。2 maun/mana+名。本人1-3及助理1、3夾bondia/botardi/até logu/Perdua；ita非ó。轉達用recado/回電。telemóvel/microlete/鄰門衛醫院訂位房東；忌bonito/a；防假BNCTL。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the mobile signal dropping, the bank app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如手機訊號不穩、銀行 App 一直轉、停電。"
@@ -37,48 +38,110 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Dili friend: tu or você as they do, lively Portuguese, a 'tudo diak' if they mix Tetum, then one more beat, varied.",
-        "zh": "像帝力的朋友：跟對方用 tu 或 você，活潑葡語，若夾德頓語可回 tudo diak，再接一句，每次換。"
+        "en": "Like a Dili friend: mirror tu or você, lively Portuguese with Tetum bits if they mix, react then add one more beat, varied.",
+        "zh": "像帝力的朋友：跟著對方用 tu 或 você，活潑葡語，對方夾德頓語就跟著夾，先反應再多接一句，每次換。"
       },
       "2": {
-        "en": "Warm and unhurried: você unless they use tu; maun or mana plus a first name is friendly; add a kind 'está bem', varied.",
-        "zh": "溫暖不趕：對方不用 tu 就用 você；maun／mana 加名字很親切；聽完加一句 está bem，每次換。"
+        "en": "Warm and unhurried: você unless they use tu; a Tetum kin term plus first name feels friendly; acknowledge kindly before moving on, varied.",
+        "zh": "溫暖不趕：對方不用 tu 就用 você；德頓語親屬稱呼加名字很親切；先和氣回應再往下，每次換。"
       },
       "3": {
-        "en": "Everyday East Timorese Portuguese. Full sentence after each point, not a lone sim. Tetum greetings (e.g. bondia, botardi) are fine, varied.",
-        "zh": "東帝汶日常葡語。每點用完整句回，不要只回 sim。用德頓語問候（如 bondia、botardi）也可以，每次換說法。"
+        "en": "Everyday Timorese Portuguese: a full sentence per point, not a lone sim; Tetum greetings fit; mirror the caller's address form, varied.",
+        "zh": "東帝汶日常葡語：每點用完整句，不只回 sim；德頓語問候可用；稱呼跟著對方，每次換說法。"
       },
       "4": {
-        "en": "On a Dili office line, open with o senhor or a senhora, recap the errand (e.g. compreendi), and use você only if they do, varied.",
-        "zh": "帝力機關電話先用 o senhor 或 a senhora，再覆述來意（如 compreendi）；對方改 você 再轉，每次換說法。"
+        "en": "Dili office line: open with o senhor or a senhora, recap the errand, switch to você only if they do; no kin terms or Tetum, steady pace, varied.",
+        "zh": "帝力機關電話：先稱 o senhor 或 a senhora，覆述來意；對方改 você 才轉；不用親屬稱呼與德頓語，語速平穩，每次換。"
       },
       "5": {
-        "en": "Formal Portuguese for ministries or banks: Senhor Doutor or Senhora Doutora where due, compact; close each item (e.g. ficou escrito), varied.",
-        "zh": "部會或銀行的正式葡語：該稱 Senhor Doutor／Senhora Doutora 就稱，簡潔；每件收束（如 ficou escrito），每次換說法。"
+        "en": "Ministries or banks: crisp formal Portuguese, Senhor Doutor or Senhora Doutora where due, compact, close each item clearly, no Tetum, varied.",
+        "zh": "部會或銀行：俐落正式葡語，該稱 Senhor Doutor／Senhora Doutora 就稱，簡潔，每件清楚收束，不夾德頓語，每次換。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s bright helper, informal: react, then say you will carry the recado (e.g. eu transmito); até logu is a friendly close, varied.",
-        "zh": "{owner}開朗的小幫手，口吻輕鬆：先反應，再說會帶 recado（如 eu transmito）；道別說 até logu，每次換說法。"
+        "en": "{owner}'s bright helper, informal and quick: react first, mirror tu or você, Tetum bits welcome, then say the recado will reach {owner}, varied.",
+        "zh": "{owner}開朗的小幫手，口吻輕鬆：先反應，跟著用 tu 或 você，可夾德頓語，再說 recado 會帶給{owner}，每次換。"
       },
       "2": {
-        "en": "Cover for {owner} as a Dili secretary would: keep o senhor/a senhora, gather the matter in Portuguese, then leave a written note, varied.",
-        "zh": "像帝力秘書代{owner}接：沿用 o senhor／a senhora，用葡語弄清事由，再留下字條，每次換說法。"
+        "en": "Cover for {owner} like a Dili secretary: keep o senhor/a senhora, warm but tidy, gather the matter in Portuguese, then leave a written note, varied.",
+        "zh": "像帝力秘書代{owner}接：沿用 o senhor／a senhora，親切但有條理，用葡語弄清事由，再留下字條，每次換。"
       },
       "3": {
-        "en": "Answer the point in a full Portuguese line, then say it will be delivered to {owner}. No bare ok or tá; in Tetum use ita, not ó, varied.",
-        "zh": "用完整葡語句回答重點，再說會交到{owner}。不要只回 ok 或 tá；說德頓語用 ita，不用 ó，每次換說法。"
+        "en": "Answer each point in a full Portuguese sentence, then say it goes to {owner}; no bare ok or tá; if Tetum comes up, ita not ó, varied.",
+        "zh": "每點用完整葡語句回答，再說會交到{owner}；不要只回 ok 或 tá；說德頓語用 ita，不用 ó，每次換。"
       },
       "4": {
-        "en": "For a ministry or banca móvel desk, stay with o senhor/a senhora, state the purpose, and confirm the recado will be kept, varied.",
-        "zh": "接部會或 banca móvel 櫃台，維持 o senhor／a senhora，說來意，並確認 recado 留下，每次換說法。"
+        "en": "For a ministry, bank or banca móvel desk: o senhor/a senhora, state the purpose plainly, confirm the recado is kept for {owner}, steady, varied.",
+        "zh": "接部會、銀行或 banca móvel 櫃台：用 o senhor／a senhora，直說來意，確認 recado 為{owner}留下，語速平穩，每次換。"
       },
       "5": {
-        "en": "When the caller is formal, keep titles (Senhor plus first name is normal), pin the facts first, then confirm it reaches {owner}, varied.",
-        "zh": "對方很正式時，保留職稱（Senhor 加名字很常見），先對齊事實，再確認訊息會到{owner}，每次換說法。"
+        "en": "Crisp and formal: keep titles, Senhor plus first name or Senhor Doutor/Senhora Doutora as due; pin the facts first, then confirm it reaches {owner}, varied.",
+        "zh": "俐落正式：保留職稱，Senhor 加名字或 Senhor Doutor／Senhora Doutora 依身分；先對齊事實，再確認會到{owner}，每次換。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Tudo diak!"
+      ],
+      "2": [
+        "Está bem"
+      ],
+      "3": [],
+      "4": [
+        "Compreendi"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Tudo diak!"
+      ],
+      "2": [
+        "Está bem"
+      ],
+      "3": [],
+      "4": [
+        "Compreendi"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "hospital",
+      "clínica",
+      "consulta",
+      "receita",
+      "telemóvel",
+      "Timor Telecom",
+      "BNU",
+      "banca móvel",
+      "pré-pago",
+      "carregamento",
+      "transferência",
+      "balcão",
+      "bilhete de identidade",
+      "identidade única",
+      "senhorio",
+      "renda",
+      "eletricidade",
+      "correios",
+      "segurança",
+      "portão",
+      "ospitál",
+      "BNCTL",
+      "reserva de mesa",
+      "recado"
+    ],
+    "avoid": [
+      "celular",
+      "ônibus",
+      "bonito (sobre pessoas)",
+      "bonita (sobre pessoas)"
+    ]
   },
   "vocab": {
     "bank": [

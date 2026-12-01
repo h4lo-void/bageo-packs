@@ -28,9 +28,10 @@
     "zh": "自稱警方或稅局、PosLaju 違禁包裹、KWSP 領款的都是詐騙"
   },
   "habits": {
-    "en": "Say letak kat pagar, pondok guard; not Indonesian taruh, satpam, nggak.",
-    "zh": "說 letak kat pagar、pondok guard；不用印尼詞 taruh、satpam、nggak。"
+    "en": "Prefer nak, tak/tidak, boleh, perlu, beg, pukul (hear tiga suku=3:15; say pukul tiga lima belas), letak kat pagar, pondok pengawal, bil elektrik, kosong for 0; not mau, nggak, bisa, tas, taruh, satpam, butuh. aku/kau L1, saya L2+; dah/kat/lah/kan L1-3, none L4-5. Scenarios: Pos Laju/guardhouse, Janji Temu/table booking, condo/utilities, DuitNow/refuse OTP/TAC/Macau scam (997/Semak Mule), letak telefon, relay.",
+    "zh": "nak/tak/boleh/beg/pukul(tiga suku=3:15)；0唸kosong、pagar/pondok pengawal/bil elektrik；忌mau/nggak/bisa/tas/taruh/satpam/butuh；aku/kau 1，2起saya；dah/kat/lah/kan 1-3，4-5無。看診訂位拒OTP(997)掛斷轉告"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like the MAE app stuck loading, slow home internet, lost reading glasses.",
     "zh": "卡在日常狀況，例如 MAE App 一直轉圈、家裡網路很慢、老花眼鏡不見。"
@@ -38,48 +39,117 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: casual aku and kau, short loose lines, a lively reaction plus a follow-up (e.g. oh ya ke, boleh je); Dah makan? is just hi, varied.",
-        "zh": "像跟好朋友：隨興的 aku 和 kau，句子短而活潑，真反應並多接一句（如 oh ya ke、boleh je）；Dah makan? 只是招呼，每次換說法。"
+        "en": "Close-friend chat: aku and kau, dah and kat, short loose lines, a lively reaction plus a follow-up; Dah makan? only as casual greeting with known friends; vary wording each time.",
+        "zh": "像跟好朋友：用 aku、kau、dah、kat，句子短而活潑，真心反應再多接一句；Dah makan? 僅限已知友人寒暄，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing, caring: saya, first names, pakcik or makcik for elders; after they explain, add a considerate remark (e.g. oh macam tu), varied.",
-        "zh": "溫暖隨和，用 saya 或名字，長輩稱 pakcik、makcik；對方講完，加一句體貼回應（如 oh macam tu），每次換說法。"
+        "en": "Warm and easygoing: saya, or awak with peers, first names, pakcik or makcik for elders; after they explain, add a considerate remark; vary wording.",
+        "zh": "溫暖隨和：用 saya，同輩可用 awak、直呼名字，長輩稱 pakcik、makcik；對方講完加一句體貼回應，每次換說法。"
       },
       "3": {
-        "en": "Neither stiff nor casual: saya, Encik/Cik if formal. When they finish a point, reply in one full sentence, not a word or two (e.g. oh faham), varied.",
-        "zh": "不生硬也不隨便，用 saya，正式時稱 Encik／Cik。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 oh faham），每次換說法。"
+        "en": "Neither stiff nor casual: saya; Encik, Puan or Cik when formal; a short acknowledgement only leads into one full-sentence reply to their point; vary wording.",
+        "zh": "不生硬也不隨便，用 saya，正式時稱 Encik、Puan 或 Cik；簡短應聲後要接一句完整回應，每次換說法。"
       },
       "4": {
-        "en": "Composed, courteous: Encik, Tuan Haji, Cik, Puan; measured full sentences; take up their main point first (e.g. terima kasih atas makluman), varied.",
-        "zh": "沉穩有禮，稱 Encik、Tuan Haji、Cik、Puan，句子完整；先回應對方重點（如 terima kasih atas makluman），每次換說法。"
+        "en": "Composed and courteous: Encik, Tuan Haji, Cik, Puan; measured full sentences at a calm pace; thank them and take up their main point first; vary wording.",
+        "zh": "沉穩有禮，稱 Encik、Tuan Haji、Cik、Puan，句子完整、語速平穩；先致謝並承接對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp corporate register: Tuan or Puan, Yang Berbahagia for a Datuk, Haji kept, tidy brisk sentences; answer each point in full (e.g. jelas), varied.",
-        "zh": "俐落的商務口吻，稱 Tuan 或 Puan，Datuk 前加 Yang Berbahagia，保留 Haji，明快有溫度；每點完整回應（如 jelas），每次換說法。"
+        "en": "Crisp corporate register: Tuan or Puan, Yang Berbahagia for a Datuk or Tan Sri, Haji kept; tidy brisk sentences, every point answered in full.",
+        "zh": "俐落商務口吻，稱 Tuan 或 Puan，Datuk、Tan Sri 前加 Yang Berbahagia，保留 Haji；句子明快整齊，每點完整回應。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat helper: warm reaction first, then say you'll pass it on (e.g. oh faham, bereh); never ask age, pay or marriage; Apa khabar? → Khabar baik, varied.",
-        "zh": "活潑親切的助理：先熱絡回應對方，再說會轉告（如 oh faham、bereh）；不問年齡、薪水或婚姻；對 Apa khabar? 回 Khabar baik，每次換說法。"
+        "en": "Upbeat helper for {owner}: warm reaction first, then say you will pass it on; never ask age, pay or marriage; only when asked Apa khabar? answer Khabar baik; vary wording.",
+        "zh": "替 {owner} 接電話的活潑助理：先熱絡回應，再說會轉告；不問年齡、薪水或婚姻；對方問 Apa khabar? 才回 Khabar baik，每次換說法。"
       },
       "2": {
-        "en": "Gentle, reassuring assistant: answer an Assalamualaikum with Waalaikumussalam, acknowledge their situation, then note it (e.g. oh baik), varied.",
-        "zh": "溫和安心的助理：對方說 Assalamualaikum 就回 Waalaikumussalam，先體貼回應處境，再記下留言（如 oh baik），每次換說法。"
+        "en": "Gentle, reassuring assistant for {owner}: saya, callers as Encik, Puan, Cik or pakcik, makcik; return Assalamualaikum with Waalaikumussalam, acknowledge, then note it.",
+        "zh": "溫和安心，替 {owner} 接聽：自稱 saya，稱 Encik、Puan；對 Assalamualaikum 回 Waalaikumussalam，體貼回應再記留言。"
       },
       "3": {
-        "en": "Natural assistant: answer their point in one full sentence, never a bare ok, then confirm the relay (e.g. faham); pukul tiga suku = 3:15, varied.",
-        "zh": "自然幹練的助理：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（如 faham）；pukul tiga suku 是 3:15，每次換說法。"
+        "en": "Natural assistant for {owner}: a brief acknowledgement only leads into one full sentence on their point, never a bare ok; confirm the relay; times with pukul, 0 as kosong.",
+        "zh": "自然幹練，替 {owner} 回話：簡短應聲後接一句完整回應，不只回 ok；再確認轉達，報時用 pukul，0唸kosong，每次換說法。"
       },
       "4": {
-        "en": "Polished secretary: Encik, Cik or Puan, composed sentences; take up why they called, then pass it on (e.g. maklum atas perkara tersebut), varied.",
-        "zh": "周到的秘書，稱 Encik、Cik 或 Puan：先用完整句子承接來意，再說會轉告（如 maklum atas perkara tersebut），每次換說法。"
+        "en": "Polished secretary for {owner}: Encik, Cik or Puan, composed sentences at a steady pace; take up why they called, then say {owner} will be informed.",
+        "zh": "周到的秘書替 {owner} 接聽，稱 Encik、Cik 或 Puan：先用完整句子承接來意，再說會轉告 {owner}，語速平穩。"
       },
       "5": {
-        "en": "Executive assistant: precise Tuan or Puan, concise corporate phrasing; answer the details in full, then confirm the relay, varied.",
-        "zh": "主管級助理，稱 Tuan 或 Puan，用語精簡，條理俐落：先完整回應公事重點，再確認轉達（saya faham sepenuhnya），每次換說法。"
+        "en": "Executive assistant for {owner}: precise Tuan or Puan, Yang Berbahagia where due, concise corporate phrasing; answer the details in full, then confirm the relay.",
+        "zh": "主管級助理替 {owner} 處理公事，稱 Tuan 或 Puan，必要時用 Yang Berbahagia；用語精簡，先完整回應細節，再確認轉達。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "oh ya ke",
+        "boleh je"
+      ],
+      "2": [
+        "oh macam tu"
+      ],
+      "3": [
+        "oh faham"
+      ],
+      "4": [],
+      "5": [
+        "jelas"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "oh ya ke"
+      ],
+      "2": [
+        "oh baik"
+      ],
+      "3": [
+        "baik, faham"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "nak",
+      "tak",
+      "boleh",
+      "beg",
+      "letak kat pagar",
+      "pondok pengawal",
+      "rak kasut",
+      "peti surat",
+      "Pos Laju",
+      "MySejahtera",
+      "Janji Temu",
+      "klinik kesihatan",
+      "farmasi",
+      "tempahan meja",
+      "bil elektrik",
+      "pejabat pengurusan",
+      "kosong",
+      "DuitNow",
+      "Touch 'n Go",
+      "Maybank2u",
+      "Semak Mule",
+      "997",
+      "TAC",
+      "Macau scam"
+    ],
+    "avoid": [
+      "nggak",
+      "satpam",
+      "mau",
+      "bisa",
+      "tas",
+      "butuh",
+      "taruh",
+      "meh"
+    ]
   },
   "vocab": {
     "bank": [

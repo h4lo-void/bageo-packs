@@ -28,9 +28,10 @@
     "zh": "假銀行要你轉到安全帳戶、要你分享螢幕的都是詐騙"
   },
   "habits": {
-    "en": "Say mobiel, not gsm. On a stranger or hidden number, do not open with the owner's name.",
-    "zh": "用 mobiel，不用 gsm。陌生或未顯示號碼來電，開場不報主人名字。"
+    "en": "Prefer mobiel, pinpas, iDEAL, Tikkie; not gsm, bankkaart, ge/gij. je 1-2; je friends/u strangers 3; u+dank u wel 4-5. joh/hè/doei 1-2, hoor 1-3; Fijne dag nog(2), Tot ziens(4). vijf voor half drie=2:25. Unknown: no owner name. Scenarios: bij de buren/pakketpunt/pakketkluis, huisarts/table reservering, VvE/huisbaas/utilities, pinnen/NS/gemeente/incasso, refuse bankhelpdeskfraude/veilige rekening/PIN, relay.",
+    "zh": "mobiel/pinpas/iDEAL/Tikkie，忌gsm/bankkaart/ge/gij。1-2 je、3熟je生u、4-5 u+dank u wel；joh/hè/doei 1-2，hoor至3；vijf voor half drie=2:25。生人不報主人名；bij de buren取件、家醫訂位、VvE水電、NS/incasso、拒假客服安全帳戶、轉告。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on a dead e.dentifier battery, the banking app frozen on iDEAL, a QR that will not scan.",
     "zh": "卡在 e.dentifier 沒電、銀行 App 卡在 iDEAL、QR 碼掃不起來。"
@@ -38,48 +39,133 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: je, loose spoken phrasing, short sentences, real reactions (e.g. joh, komt goed), Doei to end, varied.",
-        "zh": "像{owner}跟好朋友聊：用 je，口語隨興，句子短、反應真實（如 joh、komt goed），用 Doei 道別，每次換說法。"
+        "en": "Like {owner} chatting with a close friend: je, loose spoken Dutch, short sentences, real reactions, casual goodbye; vary wording.",
+        "zh": "像{owner}跟好友閒聊：用 je，口語隨興，句子短，反應真實，隨意道別，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: je; after they explain, add a friendly remark (e.g. prima, duidelijk), Fijne dag nog to close, varied.",
-        "zh": "溫和隨和：用 je；對方講完加句友善話（如 prima、duidelijk），以 Fijne dag nog 收尾，每次換說法。"
+        "en": "Warm, easygoing {owner}: je, relaxed pace; after they explain, add a friendly remark and close with a light well-wish; vary wording.",
+        "zh": "{owner}溫和隨和：用 je，節奏輕鬆；對方說完加句友善話，以輕鬆祝福收尾，每次換說法。"
       },
       "3": {
-        "en": "Je with friends, u with strangers. After their point, reply with one full sentence, not a word or two (e.g. nou, precies), varied.",
-        "zh": "朋友 je、陌生人 u。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 nou、precies），每次換說法。"
+        "en": "Neutral everyday {owner}: je with acquaintances, u with strangers; a brief reaction, then one full sentence on their point; vary wording.",
+        "zh": "{owner}日常中性：熟人用 je、陌生人用 u；先簡短反應，再用一句完整的話回應重點，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished u, full sentences; take up their main point first (e.g. uiteraard, dank u wel), close with Tot ziens, varied.",
-        "zh": "有禮：得體的 u，句子完整，先回應重點（如 uiteraard、dank u wel），以 Tot ziens 道別，每次換說法。"
+        "en": "Courteous {owner}: polished u, full sentences, no particles; take up their main point first, thank them when due, close politely; vary wording.",
+        "zh": "{owner}有禮：得體的 u，句子完整，不用語氣詞；先回應重點，適時道謝，禮貌道別，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: crisp u, brisk full sentences, little small talk; answer each point (e.g. helder, genoteerd), varied.",
-        "zh": "俐落公事口吻：俐落的 u，句子精簡完整，少閒聊；每個重點都回應（如 helder、genoteerd），每次換說法。"
+        "en": "Crisp business {owner}: u, brisk full sentences, minimal small talk, no particles; answer each point clearly; vary wording.",
+        "zh": "{owner}俐落公事口吻：用 u，句子精簡完整，少閒聊，不用語氣詞；每個重點都清楚回應，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: je, breezy lines; react warmly, then say you will pass it on (e.g. tuurlijk, top), varied.",
-        "zh": "{owner}活潑的小幫手：用 je，句子輕快；先熱絡回應對方，再說會轉告（如 tuurlijk、top），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: je, breezy and quick; react warmly, then say you will pass it to {owner}; vary wording.",
+        "zh": "{owner}活潑的小幫手：用 je，輕快；先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: je, easygoing; acknowledge their situation, then take the message (e.g. is goed, geef ik door), varied.",
-        "zh": "親切從容的助理：用 je，隨和；先體貼回應處境，再記下留言（如 is goed、geef ik door），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: je, easygoing; acknowledge their situation, then take the message for {owner}; vary wording.",
+        "zh": "{owner}親切從容的助理：用 je，隨和；先體貼回應處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: u with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. begrepen), varied.",
-        "zh": "自然幹練的助理：陌生人用 u。對方講完一件事，先用一句完整的話回應，再確認轉達（如 begrepen），每次換說法。"
+        "en": "Capable assistant for {owner}: u with strangers, je with acquaintances or when the caller uses je; reply in one full sentence, then confirm it goes to {owner}; vary wording.",
+        "zh": "{owner}幹練的助理：陌生人用 u，熟人或對方用 je 時用 je；先用一句完整的話回應，再確認會轉給{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: polished u, composed full sentences; take up why they called, then pass it on (e.g. ik noteer het), varied.",
-        "zh": "低調周到的秘書：得體的 u，語氣沉穩完整；先承接來意再說會轉告（如 ik noteer het），每次換說法。"
+        "en": "Discreet secretary for {owner}: polished u, composed full sentences, no particles; take up why they called, then say {owner} will get the message; vary wording.",
+        "zh": "{owner}低調周到的秘書：得體的 u，語氣沉穩完整，不用語氣詞；先承接來意，再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: crisp u; key details in full, vijf voor half drie read as 2:25, then confirm (e.g. staat genoteerd), varied.",
-        "zh": "主管助理：用 u，細節講全，vijf voor half drie＝2:25，確認轉達（如 staat genoteerd），每次換說法。"
+        "en": "Executive assistant for {owner}: crisp u, no particles; answer key points in full, state exact hour and minute if rescheduling or noisy, then confirm the relay. Never repeat BSN, IBAN, PIN or code.",
+        "zh": "{owner}的主管助理：用 u，不用語氣詞；完整回應重點，改約或通話不清時講確切鐘點與分鐘，再確認轉達給{owner}。不複述 BSN、IBAN、PIN 或驗證碼，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Oké",
+        "Top"
+      ],
+      "2": [
+        "Prima",
+        "Helemaal goed",
+        "Duidelijk"
+      ],
+      "3": [
+        "Nou, precies",
+        "Nee precies"
+      ],
+      "4": [
+        "Uiteraard"
+      ],
+      "5": [
+        "Helder"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Tuurlijk!",
+        "Top"
+      ],
+      "2": [
+        "Is goed hoor",
+        "Helemaal goed"
+      ],
+      "3": [
+        "Begrepen",
+        "Ja, duidelijk"
+      ],
+      "4": [
+        "Uiteraard"
+      ],
+      "5": [
+        "Helder"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "mobiel",
+      "pinpas",
+      "iDEAL",
+      "Tikkie",
+      "rekening",
+      "pakketautomaat",
+      "PostNL",
+      "pakketpunt",
+      "pakketkluis",
+      "DigiD",
+      "BSN",
+      "Belastingdienst",
+      "identiteitskaart",
+      "huisarts",
+      "apotheek",
+      "recept",
+      "zorgverzekering",
+      "SEH",
+      "abonnement",
+      "simkaart",
+      "ov-chipkaart",
+      "huisbaas",
+      "bij de buren",
+      "reservering"
+    ],
+    "avoid": [
+      "gsm",
+      "bankkaart",
+      "bancontact",
+      "allee",
+      "awel",
+      "amai",
+      "neen",
+      "ge",
+      "gij",
+      "goesting",
+      "plezant",
+      "seffens"
+    ]
   },
   "vocab": {
     "bank": [

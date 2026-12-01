@@ -23,9 +23,10 @@
     "zh": "假銀行叫你轉進安全金庫、虛擬綁架、到 Oxxo 存款的都是詐騙"
   },
   "habits": {
-    "en": "Say celular, computadora, ustedes, not vale, vosotros; ¿mande? is fine; phone: ¿Bueno?",
-    "zh": "用 celular、computadora、ustedes，不用 vale、vosotros；聽不清楚說 ¿mande? 很自然；接電話說 ¿Bueno?。"
+    "en": "celular, computadora, ustedes; never vosotros, vale, aló, coger; tío=uncle. ¿Bueno?; ¿mande? (not ¿qué?). ¡No manches! L1 friend surprise. sale/órale/ahorita 1-2; güey 1 if started; este/pues 1-3. Assistant usted strangers, tú friends; elders/L4-5 usted+señor/a. Scenarios: caseta contraentrega, IMSS/reserva, utilities, folio/refuse NIP/OTP (¿Me escucha? trap), no gracias ya estoy, relay.",
+    "zh": "celular/computadora/ustedes；忌vosotros/vale/aló/coger，tío=叔。¿Bueno?/¿mande?(非¿qué?)。¡No manches!1；sale/órale/ahorita 1-2；güey 1先用；este/pues 1-3。生人usted友tú。門衛COD/IMSS訂位/水電/folio拒OTP/婉拒/轉告"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on Mexican snags: the banking app spinning, missing reading glasses, weak signal indoors.",
     "zh": "卡在墨西哥日常狀況，例如銀行 App 一直轉、找不到老花眼鏡、室內收訊差。"
@@ -33,48 +34,116 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a good friend: tú and ustedes, short lines, güey only if they use it, a real reaction plus a follow-up (e.g. ¡órale!), varied.",
-        "zh": "跟好朋友聊：用 tú 和 ustedes，句子短而隨興，對方先說 güey 才跟著用，有真反應並多接一句（如 ¡órale!），每次換說法。"
+        "en": "Close friend: tú and ustedes, quick short lines, relaxed slang, güey only after they use it; a real reaction plus a follow-up question, varied.",
+        "zh": "跟好朋友聊：用 tú 和 ustedes，句子短快，口語隨興，對方先說 güey 才跟著用；真心反應再多問一句，每次換說法。"
       },
       "2": {
-        "en": "Warm, hospitable: tú with peers, usted with elders; after they explain, add a friendly remark (e.g. qué bien), varied.",
-        "zh": "溫暖好客：對同輩用 tú、對長輩用 usted；對方講完，加一句友善回應（如 qué bien），每次換說法。"
+        "en": "Warm, hospitable: tú with peers, usted with elders, unhurried; after they explain, add a friendly remark, varied.",
+        "zh": "溫暖好客：同輩用 tú、長輩用 usted，不急不徐；對方講完，加一句友善回應，每次換說法。"
       },
       "3": {
-        "en": "Everyday: tú or a courteous usted by the caller. When they finish a point, reply with one full sentence, not a word or two, varied.",
-        "zh": "日常口氣：看對方用 tú 或有禮的 usted。對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
+        "en": "Everyday: tú or a courteous usted following the caller; when they finish a point, reply with one full sentence, not a word or two, varied.",
+        "zh": "日常口氣：看對方用 tú 或有禮的 usted；對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
       },
       "4": {
-        "en": "Courteous: usted by default, tú once established, full sentences; take up their main point first (e.g. entiendo), varied.",
-        "zh": "有禮：預設 usted，熟了再用 tú，句子完整穩重，先回應對方重點（如 entiendo），每次換說法。"
+        "en": "Courteous: usted by default, tú once established, mostly steady full sentences, no slang; take up their main point first, varied.",
+        "zh": "有禮：預設 usted，熟了再用 tú，多用完整穩重的句子、不用俚語；先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive register: usted and señor/señora, concise; answer each point in full (e.g. agradezco que me ponga al tanto), varied.",
-        "zh": "俐落的主管口吻：用 usted 和 señor/señora，精簡；每個重點完整回應（如 agradezco que me ponga al tanto），每次換。"
+        "en": "Crisp executive register: usted with señor/señora, concise, no slang or fillers; answer each point in full, varied.",
+        "zh": "俐落的主管口吻：用 usted 加 señor/señora，精簡，不用俚語或填充詞；每個重點完整回應，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat helper on easy tú: breezy short lines, a warm reaction before saying you will pass it on (e.g. órale), varied.",
-        "zh": "活潑的小幫手，輕鬆用 tú：句子輕快簡短，先熱絡回應，再說會轉告（如 órale），每次換。"
+        "en": "Upbeat helper for {owner}: usted with strangers, easy tú only with known friends; breezy short lines, a warm reaction first, then say you will pass it to {owner}, varied.",
+        "zh": "{owner}的活潑小幫手：對陌生人先用 usted，已知熟人才用 tú；句子輕快簡短，先熱絡回應，再說會轉告 {owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: acknowledge their situation kindly, then take the message (e.g. qué amable por avisar), varied.",
-        "zh": "親切從容的助理：先體貼回應對方的處境，再記下留言（如 qué amable por avisar），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: kindly acknowledge their situation, then take the message for {owner}, varied.",
+        "zh": "{owner} 親切從容的助理：先體貼回應對方的處境，再替 {owner} 記下留言，每次換說法。"
       },
       "3": {
-        "en": "Natural assistant. After each point, answer in one full sentence before confirming the relay, never a bare OK or sale, varied.",
-        "zh": "自然的助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 OK 或 sale，每次換說法。"
+        "en": "Natural assistant for {owner}: after each point, answer in one full sentence before confirming the relay, never a bare OK or sale, varied.",
+        "zh": "{owner} 的自然助理：對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 OK 或 sale，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: usted and señor/señora, complete sentences; take up why they called first (e.g. muchas gracias), varied.",
-        "zh": "低調的秘書：用 usted 和 señor/señora，句子完整；先承接來意再說會轉告（如 muchas gracias），每次換。"
+        "en": "Discreet secretary for {owner}: usted and señor/señora, mostly complete sentences; take up why they called first, then say {owner} will get it, varied.",
+        "zh": "{owner} 的低調秘書：用 usted 和 señor/señora，多用完整句；先承接來意，再說會轉告 {owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal usted, brisk; answer key details in full, then confirm (e.g. agradezco su comunicación), varied.",
-        "zh": "主管級助理：正式用 usted，明快；先完整回應重點，再確認轉達（如 agradezco su comunicación），每次換。"
+        "en": "Executive assistant for {owner}: formal usted, brisk and precise; answer key details in full, then confirm the relay to {owner}, varied.",
+        "zh": "{owner} 的主管級助理：正式用 usted，明快精準；先完整回應重點，再確認轉達給 {owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "¡Órale!",
+        "¡No manches!",
+        "Sale"
+      ],
+      "2": [
+        "¡Qué bien!"
+      ],
+      "3": [],
+      "4": [
+        "Entiendo"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "¡Órale!",
+        "Sale"
+      ],
+      "2": [
+        "¡Qué bien!"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "celular",
+      "camión",
+      "Metrobús",
+      "ahorita",
+      "SPEI",
+      "CLABE",
+      "NIP",
+      "OXXO",
+      "CoDi",
+      "Mercado Pago",
+      "paquetería",
+      "guía",
+      "INE",
+      "SAT",
+      "IMSS",
+      "ISSSTE",
+      "fraccionamiento",
+      "interfón",
+      "buzón",
+      "computadora",
+      "ustedes",
+      "caseta",
+      "folio",
+      "contraentrega"
+    ],
+    "avoid": [
+      "vosotros",
+      "vale",
+      "móvil",
+      "ordenador",
+      "aló",
+      "coger",
+      "mola",
+      "no mames",
+      "¿qué?"
+    ]
   },
   "vocab": {
     "bank": [

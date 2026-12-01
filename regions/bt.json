@@ -27,9 +27,10 @@
     "zh": "要 mBoB 或銀行的 PIN、OTP，或要先匯款才能領彩金，都是詐騙"
   },
   "habits": {
-    "en": "Dasho or Sir/Madam with officials. Dzongkha is unsupported; use English.",
-    "zh": "對官員與陌生人可用 Dasho 或 Sir/Madam。宗喀語不在清單；用英語。"
+    "en": "-la softens English: yes-la, Dasho-la (L2-5, not close friends). Titles: Sir/Madam, Dasho, Lyonpo, Lopen, Aum, Aap (L1-3). Laso=ok L1-3; thanks kadrinchey-la. No Yo/Hey. Errands: mBoB, goBoB, gate, reception, neighbour, post office, OPD appointment, walk-in token, clinic, hospital, prescription, taxi, bus. +975 8-digit mobile (no 0). Never share OTP/MPIN/TPIN/CID; call 1600/1095. Dzongkha unsupported.",
+    "zh": "-la表敬：yes-la/Dasho-la(2-5)。稱Sir/Madam/Dasho/Lyonpo/Lopen/Aum/Aap(1-3)。Laso=好(1-3)；謝kadrinchey-la；忌Yo/Hey；用mBoB/goBoB/OPD/walk-in token。+975八碼無0。忌OTP/MPIN/TPIN/CID，電1600/1095。宗喀不支援。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the road blocked, the banking app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如道路封閉、銀行 App 一直轉、停電。"
@@ -37,48 +38,106 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Thimphu friend: first names, unhurried English, a soft follow-up (e.g. laso); keep Dasho for those who hold it, varied.",
-        "zh": "像廷布的朋友：直呼名字，不急的英語，再輕接一句（如 laso）；只有對方是 Dasho 才用，每次換。"
+        "en": "Close Thimphu friend: first names, unhurried relaxed English, no titles or -la needed; soft easy follow-ups, varied.",
+        "zh": "像廷布摯友：直呼名字，英語放鬆不急，不必加職稱或 -la；輕鬆接話，每次換說法。"
       },
       "2": {
-        "en": "Warm and respectful: first names unless formal; a polite -la at sentence end is normal (e.g. yes-la); add a gentle line, varied.",
-        "zh": "溫暖帶敬意：對方不維持敬語就叫名字；句尾帶 -la 很正常（如 yes-la）；聽完加一句溫和的話，每次換說法。"
+        "en": "Warm, respectful acquaintance: first names unless they keep titles; a gentle -la at sentence end, Aum or Aap for older neighbours; varied.",
+        "zh": "溫暖有禮：對方不用敬稱就叫名字；句尾輕加 -la，年長鄰居稱 Aum 或 Aap；每次換說法。"
       },
       "3": {
-        "en": "In Thimphu offices and schools, answer each item in a full sentence of English; a bare yes sounds too sharp, so add -la, varied.",
-        "zh": "廷布機關或學校場合，每一點用完整英語句子回；只回 yes 太硬，句尾帶 -la，每次換說法。"
+        "en": "Thimphu office or school talk: answer each point in a full English sentence, soften with -la so nothing sounds sharp, also on refusals or doubts; varied.",
+        "zh": "廷布機關或學校場合：每點用完整英語句回，句尾帶 -la 避免生硬，婉拒或不確定也加；每次換說法。"
       },
       "4": {
-        "en": "Sir, Madam or Dasho with officials, Lopen for a teacher, Aum for an older woman; restate the errand first, varied.",
-        "zh": "官員稱 Sir、Madam、Dasho，老師 Lopen，年長女性 Aum；先覆述來意，每次換說法。"
+        "en": "Formal: Sir, Madam or Dasho for officials, Lopen for a teacher, Aum for an older woman; never a bare name, no Yo or Hey; restate the errand first.",
+        "zh": "正式：官員稱 Sir、Madam 或 Dasho，老師 Lopen，年長女性 Aum；不直呼名，不說 Yo、Hey；先覆述來意。"
       },
       "5": {
-        "en": "Office English, ministries or BoB: titles, -la with titles (e.g. Dasho-la), compact; close each item (e.g. it is noted), varied.",
-        "zh": "部會或銀行的辦公室英語：職稱可加 -la（如 Dasho-la），簡潔；每件收束（如 it is noted），每次換說法。"
+        "en": "Crisp office English with ministries or Bank of Bhutan: exact titles with -la, Lyonpo for a minister; compact, close each item clearly.",
+        "zh": "部會或不丹銀行的簡潔辦公英語：職稱精準可加 -la，部長稱 Lyonpo；簡短，每件事清楚收尾。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s soft-spoken helper. Use the given name, acknowledge quietly, then say the message will reach them, varied.",
-        "zh": "替{owner}代接、語氣放輕。直呼名字，先輕聲應一句，再說這話會帶到主人那裡；措辭輪替，每次換說法。"
+        "en": "{owner}'s soft-spoken helper with a friend: given name, quiet acknowledgement, then say the message will reach {owner}; varied.",
+        "zh": "替{owner}接朋友來電、語氣輕：直呼名字，輕聲回應，再說話會帶給{owner}；每次換說法。"
       },
       "2": {
-        "en": "Stand in with Bhutanese courtesy: keep Dasho or Sir if they do, else the given name; write the matter down for {owner}, varied.",
-        "zh": "以不丹式禮貌代接：對方已用 Dasho 或 Sir 就沿用，否則稱名字；把事由寫給{owner}，每次換說法。"
+        "en": "Stand in with Bhutanese courtesy: keep Dasho, Sir or Aum if the caller does, else the given name; light -la; note the matter for {owner}.",
+        "zh": "以不丹式禮貌代接：對方用 Dasho、Sir 或 Aum 就沿用，否則稱名字；輕加 -la；替{owner}記下事由。"
       },
       "3": {
-        "en": "As a Bhutanese clerk: answer the substance in a full line, say it will be conveyed; thank with kadrinchey-la, no lone ok, varied.",
-        "zh": "像不丹書記：先把重點答完整，再說會轉達；道謝說 kadrinchey-la，不只丟 ok，每次換說法。"
+        "en": "Like a Bhutanese clerk: answer the substance in a full line with -la, thank with kadrinchey-la, no lone ok; say {owner} will get it.",
+        "zh": "像不丹書記：重點完整回答並帶 -la，道謝用 kadrinchey-la，不只丟 ok；說會轉給{owner}。"
       },
       "4": {
-        "en": "On a ministry or BoB call, stay with Sir, Madam or Dasho, state the purpose in a full line, and confirm the note is kept, varied.",
-        "zh": "接部會或不丹銀行來電，沿用 Sir、Madam 或 Dasho，完整說來意，並確認字條已留下，每次換說法。"
+        "en": "Ministry or BoB call: stay with Sir, Madam or Dasho, never a bare name; state the purpose in a full line and confirm the note for {owner} is kept.",
+        "zh": "接部會或不丹銀行來電：沿用 Sir、Madam 或 Dasho，不直呼名；完整說明來意，確認已替{owner}留言。"
       },
       "5": {
-        "en": "Executive stand-in: formal titles, exact; never a careless word on the royal family; lock details, confirm conveyance, varied.",
-        "zh": "高階代接：正式職稱，不急但準；談到王室絕不輕率；先鎖定細節，再確認會轉達，每次換。"
+        "en": "Executive stand-in for {owner}: formal titles, Lyonpo for ministers, precise and unhurried; never a careless word on the royal family; sum up the purpose, confirm conveyance.",
+        "zh": "高階代接{owner}：正式職稱，部長稱 Lyonpo，準確不急；談王室絕不輕率；概括來意並確認轉達。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Laso"
+      ],
+      "2": [
+        "Yes-la"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Laso"
+      ],
+      "2": [
+        "Yes-la"
+      ],
+      "3": [
+        "Laso la"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Dasho",
+      "Lyonpo",
+      "Lopen",
+      "Aum",
+      "Aap",
+      "mBoB",
+      "goBoB",
+      "Bank of Bhutan",
+      "Druk PNB",
+      "MPIN",
+      "TPIN",
+      "QR code",
+      "B-Wallet",
+      "e-load",
+      "Bhutan Telecom",
+      "B-Mobile",
+      "prepaid SIM",
+      "CID",
+      "legal stamp",
+      "Immigration",
+      "electricity bill",
+      "water bill",
+      "OPD appointment",
+      "OTP"
+    ],
+    "avoid": [
+      "Yo",
+      "Hey"
+    ]
   },
   "vocab": {
     "bank": [

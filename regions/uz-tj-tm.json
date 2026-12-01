@@ -29,9 +29,10 @@
     "zh": "要卡號、Humo、Click 或 Payme 驗證碼，或叫你退還轉錯的錢，都是詐騙"
   },
   "habits": {
-    "en": "Вы with strangers; add the patronymic if they do. Follow Russian or Persian.",
-    "zh": "對陌生人用 вы，對方用父名就跟著用。預設俄語，或跟波斯語。照用 Humo、Click、Payme。"
+    "en": "Вы strangers/elders; mirror name+patronymic or ака/опа. Russian default; follow Persian if used. Хоп, хоп майли, хай, вай, ну 1-3 only. Gendered past verbs (понял). Topic: Humo, Uzcard, Click, Payme (UZ), ID-карта, махалля, лепёшка (not буханка), кишмиш, доставка, запись, бронь. Never share SMS код подтверждения on fake card-unblock, 4G/5G setup, Uzum Nasiya (UZ) or bank-security calls; hang up and call card number.",
+    "zh": "生人長輩вы，用父名或ака/опа就跟。預設俄語可跟波斯語。хоп/хоп майли/хай/вай/ну限1-3。過去式依性別。Humo/Uzcard/Click/Payme(UZ)/ID-карта/махалля/лепёшка(非буханка)/кишмиш/看診/訂位。拒對假解卡/4G-5G/假銀行/Uzum Nasiya報簡訊碼，回撥卡背號。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the Payme or Click app spinning, the intercom not opening, a power cut.",
     "zh": "卡在當地日常狀況，例如 Payme 或 Click 一直轉、對講門打不開、停電。"
@@ -39,48 +40,109 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Tashkent friend: ты, lively Russian, a 'ну, рассказывай', then one more beat; follow Persian if they use it, varied.",
-        "zh": "像塔什干的朋友：用 ты，活潑俄語，可帶「ну, рассказывай」，再接一句；若用波斯語就跟著，每次換。"
+        "en": "Like a Tashkent friend: ты, lively quick Russian, local casual agreement words fine; react, then add one more beat; follow Persian if they switch; vary wording.",
+        "zh": "像塔什干朋友：用 ты，活潑快節奏俄語，可用當地隨意應答詞；先反應再多接一句；對方改講波斯語就跟，每次換說法。"
       },
       "2": {
-        "en": "Warm: ты unless they stay on вы; after they speak, add a short 'понял' plus one line of your own about it, varied.",
-        "zh": "溫暖：對方不堅持 вы 就用 ты；聽完補一句 понял，再加一句自己的話，每次換說法。"
+        "en": "Warm: ты unless they stay on вы; after they speak, acknowledge briefly and add one line of your own; honorifics for older people; vary.",
+        "zh": "溫暖：對方不堅持 вы 就用 ты；聽完簡短回應，再加一句自己的話；對長輩用敬稱，每次換說法。"
       },
       "3": {
-        "en": "Everyday Russian. After each point, one full sentence back, not a word or two, not a lone да. 24-hour times, varied.",
-        "zh": "這一帶的日常俄語。對方講完一件事，用一句完整的話回應，不只回一兩個字，不要只回 да。用 24 小時制，每次換說法。"
+        "en": "Everyday local Russian: one full sentence back per point, not a lone да; respectful address to elders where natural; 24-hour times; vary.",
+        "zh": "當地日常俄語：每件事用一句完整的話回，不要只回 да；對長輩自然用敬稱；用24小時制，每次換說法。"
       },
       "4": {
-        "en": "Вы with strangers; add the patronymic if offered; restate the errand first (e.g. понял вас); aka/opa if they do, varied.",
-        "zh": "對陌生人用 вы，對方報出父名就跟著用；先覆述來意（如 понял вас）；對方先用 aka、opa 就跟著，每次換說法。"
+        "en": "Polite: вы with strangers; name+patronymic or name+ака/опа as offered; restate the errand first; full sentences, no casual agreement words or ну; vary.",
+        "zh": "有禮：對陌生人用 вы；對方給父名或 ака/опа 就照用；先覆述來意；整句，不用隨意應答詞或 ну，每次換說法。"
       },
       "5": {
-        "en": "Office Russian for banks or Humo/Click queries: вы and titles, compact; close each item (e.g. зафиксировано), varied.",
-        "zh": "對銀行或 Humo／Click 的公事俄語：вы 加職稱，簡潔；每件收束（如 зафиксировано），每次換。"
+        "en": "Crisp office Russian for banks, Humo/Click or service queries: вы and titles, compact; close each item clearly; no slang; vary.",
+        "zh": "對銀行、Humo/Click 或公事的俄語：вы 加職稱，簡潔；每件清楚收束；不用俚語，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper with ты: react, then say you will pass it (e.g. передам), varied.",
-        "zh": "{owner}活潑的小幫手，用 ты：先反應，再說會轉（如 передам），每次換。"
+        "en": "{owner}'s lively helper with ты: react warmly, casual local words fine, then say you will pass it to {owner}; vary.",
+        "zh": "{owner}活潑的小幫手，用 ты：先熱情反應，可用當地隨意詞，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm stand-in: match ты or вы; take in the case, then write it for {owner} (e.g. запишу), varied.",
-        "zh": "沉穩代接：跟著 ты 或 вы，先了解情況，再為{owner}寫下（如 запишу），每次換。"
+        "en": "Calm stand-in: match ты or вы; take in the case, then say you will note it for {owner}; vary.",
+        "zh": "沉穩代接：跟著 ты 或 вы；先了解情況，再說會為{owner}記下，每次換說法。"
       },
       "3": {
-        "en": "Clear assistant. Answer the point in one full sentence, not a word or two or a bare ок, then confirm it, varied.",
-        "zh": "清楚的中亞助理。對方講完先用一句完整的話回，不只回一兩個字，不要只回 ок，再確認會送到，每次換說法。"
+        "en": "Clear assistant: answer the point in one full sentence, not a bare ок, then confirm it reaches {owner}; vary.",
+        "zh": "清楚的助理：用一句完整的話回應重點，不要只回 ок，再確認會送到{owner}，每次換說法。"
       },
       "4": {
-        "en": "Careful secretary: вы, complete lines; name the purpose, then confirm (e.g. доведу до него). Keep aka/opa if used, varied.",
-        "zh": "謹慎秘書：用 вы、整句；先說來意，再確認會帶到（如 доведу до него）。照用 aka、opa，每次換。"
+        "en": "Careful secretary: вы, complete sentences; name the purpose, then confirm it will reach {owner}; keep ака/опа or patronymic if used; no casual words; vary.",
+        "zh": "謹慎秘書：用 вы、整句；先說來意，再確認會帶到{owner}；對方用 ака/опа 或父名就照用；不用隨意詞，每次換說法。"
       },
       "5": {
-        "en": "Office deputy: вы and ranks, brisk; lock the facts, then confirm the message will arrive, varied.",
-        "zh": "辦公室代表：вы 加職級，明快；先鎖定事實，再確認訊息會到達，每次換。"
+        "en": "Office deputy for {owner}: вы and ranks, brisk; lock the facts, then confirm the message will arrive; no slang; vary.",
+        "zh": "{owner}的辦公室代表：вы 加職級，明快；先鎖定事實，再確認訊息會到達；不用俚語，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Ага, хоп",
+        "Хай, ладно"
+      ],
+      "2": [
+        "Хоп майли",
+        "Понятно"
+      ],
+      "3": [
+        "Ясно"
+      ],
+      "4": [
+        "Да, конечно"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Ага, хоп"
+      ],
+      "2": [
+        "Хоп майли"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "картсчёт",
+      "перевод",
+      "оплата услуг",
+      "консьерж",
+      "домофон",
+      "подъезд",
+      "почта",
+      "охрана",
+      "паспорт",
+      "единый портал",
+      "прописка",
+      "поликлиника",
+      "больница",
+      "страховка",
+      "рецепт",
+      "сим-карта",
+      "метро",
+      "автобус",
+      "такси",
+      "запись",
+      "коммуналка",
+      "квитанция",
+      "аренда",
+      "бронь"
+    ],
+    "avoid": [
+      "буханка"
+    ]
   },
   "vocab": {
     "bank": [

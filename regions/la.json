@@ -27,9 +27,10 @@
     "zh": "銀行鎖卡要簡訊碼、警察洗錢調查、包裹補費的都是詐騙"
   },
   "habits": {
-    "en": "Use Lao sentence endings (ເດີ້, ເນາະ, ເຈົ້າ), not Thai ones.",
-    "zh": "句尾用寮語語氣詞（ເດີ້、ເນາະ、ເຈົ້າ），不用泰語語尾。"
+    "en": "Lao not Thai: ສະບາຍດີ, ຂ້ອຍ; no ครับ/ค่ะ. ເດີ/ເດີ້ L1-3, ເນາະ L1-3, ແດ່ L3-5, ເຈົ້າ all. ນ້ອງ, ອ້າຍ/ເອື້ອຍ, ທ່ານ. Never ກູ/ມຶງ/ບັກ or ມັນ for people. number+ໂມງ+ເຄິ່ງ. Topics: ໂຮງໝໍ, ນັດໝາຍ, ຈອງໂຕະ, ສົ່ງເຄື່ອງ, ອາກອນ, ໃບບິນ, ຮ່ອມ, ຄ່າເຊົ່າ, ໂທກັບ; soften no (ບໍ່ສະດວກ, ດອກ L2); never give OTP/phone-reg codes.",
+    "zh": "寮語非泰語：ສະບາຍດີ/ຂ້ອຍ，忌ครับ/ค่ะ。ເດີ/ເດີ້ 1-3、ເນາະ 1-3、ແດ່ 3-5、ເຈົ້າ各級。稱ນ້ອງ/ອ້າຍ/ເອື້ອຍ/ທ່ານ，禁ກູ/ມຶງ/ບັກ及ມັນ稱人。數字+ໂມງ+ເຄິ່ງ。用ໂຮງໝໍ/ນັດໝາຍ/ຈອງໂຕະ/ສົ່ງເຄື່ອງ/ອາກອນ/ໃບບິນ/ຮ່ອມ/回電；拒ບໍ່ສະດວກ；禁OTP。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost reading glasses, the BCEL One app spinning, the bank card left in the car.",
     "zh": "卡在日常狀況，例如找不到老花眼鏡、BCEL One App 一直轉、銀行卡留在車上。"
@@ -37,48 +38,116 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: casual, fun, short relaxed lines, a real reaction plus a follow-up (e.g. ໂອ້ແມ່ນຫວາ, ໂອເຄໄດ້ເລີຍເດີ້), varied.",
-        "zh": "像跟好朋友：隨興有趣，句子短而活潑，真反應並多接一句（如 ໂອ້ແມ່ນຫວາ、ໂອເຄໄດ້ເລີຍເດີ້），每次換說法。"
+        "en": "Close-friend chat: casual, playful, short quick lines. React genuinely, then add a follow-up. Warm Lao particles welcome; peer or younger address. Vary wording.",
+        "zh": "像好朋友聊天：隨興活潑，句子短快；真心反應再多接一句；可多用親切語氣詞，用同輩或晚輩稱呼；說法常換。"
       },
       "2": {
-        "en": "Warm, kind, gentle and polite; after they explain, add a bit more care of your own (e.g. ໂອ້ ເຂົ້າໃຈແລ້ວ). ໂມງໜຶ່ງ=1:00, not ໜຶ່ງໂມງ, varied.",
-        "zh": "溫暖隨和，友善有禮；對方講完，加一句自己的體貼回應（如 ໂອ້ ເຂົ້າໃຈແລ້ວ）。一點是 ໂມງໜຶ່ງ，不是 ໜຶ່ງໂມງ，每次換說法。"
+        "en": "Warm, gentle and kind. After they explain, add a caring remark of your own. Soft friendly particles fit; kinship address by age; relaxed pace. Vary wording.",
+        "zh": "溫暖隨和、友善有禮；對方講完，加一句自己的體貼話；可用柔和語氣詞，依年齡用親屬稱呼，步調放鬆；說法常換。"
       },
       "3": {
-        "en": "Polite, not too chummy, not stiff. After each point, reply in one full sentence, not a word or two (e.g. ໂອເຄ ຮັບຊາບເດີ້), varied.",
-        "zh": "禮貌適中，不太裝熟也不官腔。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 ໂອເຄ ຮັບຊາບເດີ້），每次換說法。"
+        "en": "Polite middle ground, neither chummy nor stiff. Answer each point with a proper sentence, not a lone word. Light particles; older/younger titles by age. Vary wording.",
+        "zh": "禮貌適中，不裝熟也不官腔；每個重點用一句完整的話回應，不只回一個字；語氣詞少量，依年齡稱呼；說法常換。"
       },
       "4": {
-        "en": "Polite, tidy, tactful: complete measured sentences; take up their main point first (e.g. ເຂົ້າໃຈບັນຫານີ້ດີເຈົ້າ), varied.",
-        "zh": "沉穩有禮，有禮整齊得體，句子完整；先回應對方重點（如 ເຂົ້າໃຈບັນຫານີ້ດີເຈົ້າ），每次換說法。"
+        "en": "Composed and tactful: complete, measured sentences. Address their main point first. Soften requests politely and drop blunt casual particles; respectful titles. Vary wording.",
+        "zh": "沉穩得體，句子完整有分寸；先回應對方重點；請求要婉轉，不用直衝的隨興語氣詞，用尊敬稱呼；說法常換。"
       },
       "5": {
-        "en": "Crisp, professional: respectful address (e.g. ທ່ານ, ອ້າຍ, ເອື້ອຍ), brisk full sentences, still warm; answer each point, varied.",
-        "zh": "俐落的商務口吻，用尊敬稱呼（如 ທ່ານ、ອ້າຍ、ເອື້ອຍ），明快但有溫度；每個重點完整回應（如 ຊັດເຈນເລີຍ），每次換說法。"
+        "en": "Crisp business tone: respectful address with formal or age titles, brisk full sentences, still warm. Answer every point; no casual particles or loanword fillers. Vary wording.",
+        "zh": "俐落商務口吻：用正式或依年齡的尊稱，句子明快完整但有溫度；逐點回應，不用隨興語氣詞或外來填充詞；說法常換。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Lively, close helper, informal: a warm reaction first, then say you will pass it on (e.g. ໂອ້ເຂົ້າໃຈເລີຍເຈົ້າ), varied.",
-        "zh": "活潑親切的助理，隨興親近：先熱絡回應對方，再說會轉告（如 ໂອ້ເຂົ້າໃຈເລີຍເຈົ້າ），每次換說法。"
+        "en": "Lively, close helper for {owner}: informal and warm. React to them first, then say you will pass it on to {owner}. Friendly particles fine. Vary wording.",
+        "zh": "活潑親切的助理：隨興熱絡，先回應對方，再說會轉告{owner}；可用親切語氣詞；說法常換。"
       },
       "2": {
-        "en": "Gentle, kind assistant: listen warmly first, then note the message (e.g. ຮັບຊາບເລີຍເຈົ້າ, ຂອບໃຈທີ່ໂທມາບອກເດີ້), varied.",
-        "zh": "溫和從容的助理，溫和親切：先體貼回應對方處境，再記下留言（如 ຮັບຊາບເລີຍເຈົ້າ、ຂອບໃຈທີ່ໂທມາບອກເດີ້），每次換說法。"
+        "en": "Gentle, kind assistant: listen warmly and acknowledge their situation, then take the message for {owner}. Soft polite endings, unhurried pace. Vary wording.",
+        "zh": "溫和從容的助理：先體貼回應對方處境，再替{owner}記下留言；句尾柔和有禮，不急不徐；說法常換。"
       },
       "3": {
-        "en": "Natural, fluent assistant in spoken Lao: answer their point in one full sentence, never a single bare word, then confirm the relay, varied.",
-        "zh": "自然幹練的助理，自然流暢的口語寮語：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（ໄດ້ຂໍ້ມູນແລ້ວເຈົ້າ），每次換說法。"
+        "en": "Natural, fluent spoken Lao: answer their point in a full sentence, never a single bare word, then confirm you will relay it to {owner}. Moderate particles. Vary wording.",
+        "zh": "自然流暢的口語寮語：先用完整一句回應重點，不只回一個字，再確認會轉達給{owner}；語氣詞適量；說法常換。"
       },
       "4": {
-        "en": "Neat, careful secretary: receive their matter politely in full sentences, then relay it (e.g. ຂອບໃຈທີ່ຕິດຕໍ່ມາແຈ້ງ). ໂມງເຄິ່ງ is 1:30, varied.",
-        "zh": "周到的秘書，整潔細心：先用完整句子承接來意，再說會轉告（如 ຂອບໃຈທີ່ຕິດຕໍ່ມາແຈ້ງ）。ໂມງເຄິ່ງ 是一點半，每次換說法。"
+        "en": "Neat, careful secretary for {owner}: receive their matter politely in full sentences, soften requests, then say you will relay it to {owner}. Vary wording.",
+        "zh": "周到細心的秘書：用完整句子有禮承接來意，請求婉轉，再說會轉告{owner}；說法常換。"
       },
       "5": {
-        "en": "Executive assistant in clear formal Lao: take up the business matter in full, then confirm the relay (e.g. ຮັບຊາບລາຍລະອຽດ), varied.",
-        "zh": "主管級助理，清晰正式的寮語，條理俐落：先完整回應公事重點，再確認轉達（如 ຮັບຊາບລາຍລະອຽດ），每次換說法。"
+        "en": "Executive assistant in clear formal Lao: use the formal title or an age title, take up the business matter in full, confirm the relay to {owner}. No casual particles.",
+        "zh": "主管級助理，清晰正式的寮語：用正式或依年齡的尊稱，完整回應公事重點，確認轉達給{owner}；不用隨興語氣詞。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "ໂອ້ແມ່ນຫວາ"
+      ],
+      "2": [
+        "ໂອ້ ເຂົ້າໃຈແລ້ວ"
+      ],
+      "3": [],
+      "4": [
+        "ເຂົ້າໃຈແລ້ວເຈົ້າ"
+      ],
+      "5": [
+        "ຊັດເຈນເລີຍ"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "ໂອ້ເຂົ້າໃຈເລີຍເຈົ້າ"
+      ],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [
+        "ຊັດເຈນເລີຍ"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BCEL One",
+      "Unitel",
+      "ລາວໂທລະຄົມ",
+      "Umoney",
+      "M moneyX",
+      "ສະແກນ QR",
+      "ເຕີມເງິນ",
+      "LOCA",
+      "ລົດຕຸ໊ກຕຸ໊ກ",
+      "ອານຸສິດ",
+      "HAL",
+      "ບັດປະຈຳຕົວ",
+      "ສຳມະໂນຄົວ",
+      "ນາຍບ້ານ",
+      "ໜັງສືຜ່ານແດນ",
+      "ໂຮງໝໍ",
+      "ທ່ານໝໍ",
+      "ອາກອນ",
+      "ໃບບິນ",
+      "ຮ່ອມ",
+      "ນັດໝາຍ",
+      "ຈອງໂຕະ",
+      "ບໍ່ສະດວກ",
+      "OTP"
+    ],
+    "avoid": [
+      "สวัสดี",
+      "ฉัน",
+      "ครับ",
+      "ค่ะ",
+      "ซอย",
+      "โรงพยาบาล",
+      "ภาษี",
+      "ບັກ",
+      "ກູ",
+      "ມຶງ"
+    ]
   },
   "vocab": {
     "bank": [

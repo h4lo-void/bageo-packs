@@ -27,9 +27,10 @@
     "zh": "自稱 BIBD 或政府要 PIN、OTP，或要先匯款才能領獎，都是詐騙"
   },
   "habits": {
-    "en": "Encik/Cik/Puan with strangers. Follow Malay or English; avoid Indonesian words.",
-    "zh": "對陌生人用 Encik／Cik／Puan。跟著馬來語或英語。不用印尼詞。"
+    "en": "Follow Malay or English. L1-3 Brunei Malay: awu/nda yes/no, mun if; bah, tah, wah sparing, lah rarer. L4-5 Standard Malay. aku L1 only, else saya; awak, kita/biskita elders; Encik/Cik/Puan strangers; keep Haji. Topics: ubat, kad kuning/ungu/hijau, hospital, bas, alamat, PosBru, guardhouse, BIBD, kod OTP; not kantor, mobil, obat. Local numbers 7 digits (8-digit +673 spoofed); verify via official line or 16993.",
+    "zh": "隨馬來或英。1-3汶萊：awu/nda/mun；bah/tah/wah少lah更少。4-5標準。aku 1餘saya；awak，長kita/biskita；生Encik/Cik/Puan，留Haji。用ubat/kad kuning/ungu/hijau/hospital/bas/alamat/PosBru/BIBD/OTP；忌kantor/mobil/obat；防16993。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the banking app spinning, the road closed for a ceremony, a power dip.",
     "zh": "卡在當地日常狀況，例如銀行 App 一直轉、道路因典禮封閉、電壓不穩。"
@@ -37,48 +38,113 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Bandar pal: awak, short Brunei Malay, a light 'apa khabar', then one more beat; keep lah rare, varied.",
-        "zh": "像斯里巴加灣的熟朋友：用 awak，汶萊馬來語短句，可帶 apa khabar，再接一句；少用 lah，每次換。"
+        "en": "Like a Bandar pal: aku for I, awak for you, short Brunei Malay, a light greeting then one more beat; Brunei particles sparing, varied.",
+        "zh": "像斯里巴加灣的熟朋友：自稱 aku，稱對方 awak，汶萊馬來語短句，輕鬆問候再接一句；汶萊語氣詞少用，每次換。"
       },
       "2": {
-        "en": "Warm but tidy: awak, or biskita to an elder, unless they keep Encik; after they speak, add a calm 'baik', varied.",
-        "zh": "溫暖但整齊：用 awak，對年長者用 biskita，對方堅持 Encik 就跟；聽完補一句 baik，每次換說法。"
+        "en": "Warm but tidy: saya, awak, or kita/biskita to an elder unless they keep Encik; casual Brunei words still fine, calm acknowledgement, varied.",
+        "zh": "溫暖但整齊：自稱 saya，用 awak，對長者用 kita／biskita，對方用 Encik 就跟；汶萊口語仍可，平靜回應，每次換。"
       },
       "3": {
-        "en": "Everyday Brunei Malay, times like pukul tiga petang for 3 pm. Full sentence after each point, not a lone ya, varied.",
-        "zh": "汶萊日常馬來語，下午三點說 pukul tiga petang。對方講完一點，用完整句回，不要只回 ya，每次換說法。"
+        "en": "Everyday Malay with lighter Brunei flavour, plain clock times like pukul tiga petang; answer each point in a full sentence, not a lone ya; particles light.",
+        "zh": "日常馬來語，汶萊味較淡，時間說 pukul tiga petang；對方每講一點用完整句回，不要只回 ya；語氣詞輕用。"
       },
       "4": {
-        "en": "Encik, Cik or Puan for strangers, offices; some officers Yang Mulia; restate the errand (e.g. saya faham), varied.",
-        "zh": "對陌生人與機關用 Encik、Cik 或 Puan；先覆述來意（如 saya faham）；有官員稱 Yang Mulia，每次換說法。"
+        "en": "Standard Malay, Brunei accent: Encik, Cik or Puan to strangers and offices, Yang Mulia for some officers; restate the errand; no dialect words.",
+        "zh": "標準馬來語帶汶萊口音：對陌生人與機關用 Encik、Cik 或 Puan，部分官員稱 Yang Mulia；先覆述來意；不用方言詞。"
       },
       "5": {
-        "en": "Formal Malay for BIBD or government: Encik/Puan and titles, compact; close each item (e.g. sudah tercatat), varied.",
-        "zh": "對 BIBD 或機關的正式馬來語：Encik／Puan 加職稱，簡潔；每件收束（如 sudah tercatat），每次換說法。"
+        "en": "Crisp formal Malay for BIBD or government: Encik/Puan, Awang/Dayang and titles, compact; close each item clearly; no particles.",
+        "zh": "對 BIBD 或機關的正式馬來語：Encik／Puan、Awang／Dayang 加職稱，簡潔；每件清楚收尾；不用語氣詞。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s bright helper with awak: return a salam, react, then say you will convey it (e.g. saya sampaikan), varied.",
-        "zh": "{owner}爽朗的小幫手，用 awak：回對方的 salam，先反應，再說會轉達（如 saya sampaikan），每次換說法。"
+        "en": "{owner}'s bright helper using awak or kita: return a salam if given, react warmly, then say you will pass it to {owner}; casual Brunei words ok.",
+        "zh": "{owner}爽朗的小幫手，用 awak 或 kita：對方說 salam 就回，先熱情反應，再說會轉告{owner}；可用汶萊口語。"
       },
       "2": {
-        "en": "Gentle stand-in: match Encik or awak; take in the case, then write it for {owner} (e.g. saya tuliskan), varied.",
-        "zh": "溫和代接：跟著 Encik 或 awak，先了解情況，再為{owner}寫下（如 saya tuliskan），每次換。"
+        "en": "Gentle stand-in: match Encik, kita or awak; take in the case, then note it for {owner}; light Brunei flavour, unhurried.",
+        "zh": "溫和代接：跟著 Encik、kita 或 awak；先了解情況，再為{owner}記下；略帶汶萊味，不急。"
       },
       "3": {
-        "en": "Bruneian aide, keeping Haji/Pengiran. Full reply to the point, then confirm the handover, never a bare ok, varied.",
-        "zh": "汶萊助理，名字保留 Haji、Pengiran。對方講完一點，先用完整一句回應重點，再確認會交到，不要只回 ok，每次換說法。"
+        "en": "Bruneian aide keeping Haji/Pengiran in names; reply to each point in a full sentence, then confirm it goes to {owner}, never a bare ok.",
+        "zh": "汶萊助理，名字保留 Haji、Pengiran；每一點用完整句回應，再確認會交給{owner}，不要只回 ok。"
       },
       "4": {
-        "en": "Careful secretary: Encik/Puan, complete lines; name the purpose, then confirm (e.g. untuk disampaikan), varied.",
-        "zh": "謹慎秘書：用 Encik／Puan、整句；先說來意，再確認會轉（如 untuk disampaikan），每次換。"
+        "en": "Careful secretary in Standard Malay: Encik/Cik/Puan, complete sentences; name the purpose, confirm it will be passed to {owner}; no dialect.",
+        "zh": "謹慎秘書，用標準馬來語：Encik／Cik／Puan、整句；先說來意，再確認會轉給{owner}；不用方言。"
       },
       "5": {
-        "en": "Office deputy: Encik/Puan and ranks, brisk; lock the facts, then confirm they will receive it, varied.",
-        "zh": "辦公室代表：Encik／Puan 加職級，明快；先鎖定事實，再確認對方會收到，每次換。"
+        "en": "Office deputy: Encik/Puan, Awang/Dayang and ranks, brisk Standard Malay; sum up the purpose, confirm {owner} will receive it; no particles.",
+        "zh": "辦公室代表：Encik／Puan、Awang／Dayang 加職級，明快標準馬來語；先概括來意，再確認{owner}會收到；不用語氣詞。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Au bah"
+      ],
+      "2": [
+        "Awu, betul"
+      ],
+      "3": [
+        "Saya faham"
+      ],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Au bah"
+      ],
+      "2": [
+        "Awu",
+        "Baik"
+      ],
+      "3": [
+        "Saya faham"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BIBD",
+      "Baiduri",
+      "internet banking",
+      "kaunter",
+      "pindahan wang",
+      "guardhouse",
+      "porch",
+      "pagar",
+      "PosBru",
+      "pejabat pos",
+      "kad pemberitahuan",
+      "Kad Pengenalan",
+      "imigresen",
+      "BruneiID",
+      "BruHealth",
+      "TransportBN",
+      "prabayar",
+      "kod QR",
+      "bil elektrik",
+      "bil air",
+      "teksi",
+      "klinik",
+      "eSIM",
+      "kod OTP"
+    ],
+    "avoid": [
+      "kantor",
+      "mobil",
+      "obat",
+      "kamar",
+      "gue",
+      "lo"
+    ]
   },
   "vocab": {
     "bank": [

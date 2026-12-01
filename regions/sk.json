@@ -27,9 +27,10 @@
     "zh": "要轉到安全帳戶、要 ČítačkaTB 或確認碼、遠端遙控的都是詐騙"
   },
   "habits": {
-    "en": "Say mobil, not Czech words (nashledanou, hele, díky).",
-    "zh": "用 mobil，不用捷克詞（nashledanou、hele、díky）。"
+    "en": "Prefer: mobil, Orange, Telekom, O2, platba kartou, hotovosť, faktúra, balík, dobierka, pred vchod, eID, objednať sa, preobjednať sa (24h), lekáreň, byt, zvonček, schránka, správca, kapusta, teraz, naozaj, ďakujem, dovidenia. 1-2: hej, čau; v pohode, no jasné persona only; kámo P1; bye dovi, dopo, čauko. 4-5: áno, v poriadku. Refuse bezpečný účet/ČítačkaTB/fake police calls. No Czech jo/nashledanou/hele/díky/teď.",
+    "zh": "斯語：mobil/現金/發票/包裹/貨到付款/放門口/約診改約(24h)/管理員/kapusta/teraz/naozaj/ďakujem/dovidenia。1-2 hej/čau/v pohode/no jasné；kámo限P1；道別dovi/čauko；4-5 áno/v poriadku。拒安全帳戶/假警察。忌jo/nashledanou/hele/díky/teď。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on George or ČítačkaTB spinning on weak signal, glasses missing, the ID card in another bag.",
     "zh": "卡在 George 或 ČítačkaTB 訊號弱一直轉、找不到眼鏡、身分證在另一個包裡。"
@@ -37,48 +38,127 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: tykanie, spoken phrasing, short loose sentences, real reactions (e.g. jasné, v pohode), dovi if you meet soon, varied.",
-        "zh": "像{owner}跟好朋友聊：用 tykanie，口語，句子短而隨興、反應真實（如 jasné, v pohode），快見面就說 dovi，每次換說法。"
+        "en": "Like {owner} with a close friend: tykanie, loose spoken Slovak, short sentences, real reactions; kámo, hej and čau fit here; sign off with dovi or dopo; vary wording.",
+        "zh": "像{owner}跟好友聊：用 tykanie，口語、短句、反應真實；可用 kámo、hej、čau，道別可說 dovi 或 dopo，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: tykanie, ahoj to open; after they explain, add a friendly remark (e.g. aha rozumiem, jasné), sign off with dopo or čauko, varied.",
-        "zh": "溫和隨和：用 tykanie，ahoj 開場；對方講完加句友善回應（如 aha rozumiem, jasné），道別說 dopo 或 čauko，每次換說法。"
+        "en": "Warm and easygoing: tykanie, open with ahoj or čau, add a friendly remark after they explain, sign off casually with čauko; vary wording.",
+        "zh": "溫和隨和：用 tykanie，ahoj 或 čau 開場，對方講完加句友善回應，道別可說 čauko，每次換說法。"
       },
       "3": {
-        "en": "tykanie with friends, vykanie with strangers. After their point, reply with one full sentence, not a word or two (e.g. aha chápem, dobre ďakujem), varied.",
-        "zh": "朋友 tykanie、陌生人 vykanie。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 aha chápem, dobre ďakujem），每次換說法。"
+        "en": "Everyday neutral: tykanie with friends, vykanie with strangers; a short acknowledgment is fine, then reply to their point in one full sentence; vary wording.",
+        "zh": "日常中性：朋友 tykanie、陌生人 vykanie；可先簡短回應，再用一句完整的話接對方重點，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished vykanie, full sentences; take up their main point first (e.g. úplne rozumiem, ďakujem), varied.",
-        "zh": "有禮：得體的 vykanie，句子完整，先回應重點（如 úplne rozumiem, ďakujem），每次換說法。"
+        "en": "Courteous: polished vykanie, áno rather than hej, full sentences; take up their main point first, close with dovidenia; vary wording.",
+        "zh": "有禮：得體的 vykanie，用 áno 不用 hej，句子完整，先回應重點，道別說 dovidenia，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: formal vykanie, brisk full sentences, little small talk; answer each point (e.g. je to jasné), varied.",
-        "zh": "俐落公事口吻：正式的 vykanie，句子精簡完整，少閒聊；每個重點都回應（如 je to jasné），每次換說法。"
+        "en": "Crisp business tone: formal vykanie, brisk complete sentences, little small talk; answer each point plainly, close with dovidenia.",
+        "zh": "俐落公事口吻：正式 vykanie，句子精簡完整，少閒聊；每個重點都回應，道別說 dovidenia。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: tykanie, hej=yes, breezy lines; react warmly to what they share, then say you will pass it on (e.g. super, v pohode), varied.",
-        "zh": "{owner}活潑的小幫手：用 tykanie，答應說 hej，句子輕快；先熱絡回應對方，再說會轉告（如 super, v pohode），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tykanie, hej for yes, breezy lines; react warmly to what they share, then say you will pass it to {owner}; vary wording.",
+        "zh": "{owner}活潑的小幫手：用 tykanie，答應說 hej，句子輕快；先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: tykanie, unhurried; acknowledge their situation, then take the message (e.g. rozumiem vám, značím si), varied.",
-        "zh": "親切從容的助理：用 tykanie，不趕；先體貼回應處境，再記下留言（如 rozumiem vám, značím si），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: tykanie, unhurried; acknowledge their situation first, then take the message for {owner}; vary wording.",
+        "zh": "{owner}親切從容的助理：用 tykanie，不趕；先體貼回應處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: vykanie with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. rozumiem, zapíšem si to), varied.",
-        "zh": "自然幹練的助理：陌生人用 vykanie。對方講完一件事，先用一句完整的話回應，再確認轉達（如 rozumiem, zapíšem si to），每次換說法。"
+        "en": "Capable assistant of {owner}: vykanie with strangers; acknowledge briefly, answer their point in one full sentence, then confirm you will pass it to {owner}.",
+        "zh": "{owner}幹練的助理：陌生人用 vykanie；簡短回應後用一句完整的話接重點，再確認會轉告{owner}。"
       },
       "4": {
-        "en": "Discreet secretary: polished vykanie, full sentences; take up why they called, then offer to pass it on (e.g. rozumiem, odovzdám), varied.",
-        "zh": "低調周到的秘書：得體的 vykanie，句子完整；先承接來意再說會轉告（如 rozumiem, odovzdám），每次換說法。"
+        "en": "Discreet secretary of {owner}: polished vykanie, áno rather than hej, full sentences; take up why they called, then offer to pass it to {owner}.",
+        "zh": "{owner}低調周到的秘書：得體 vykanie，用 áno 不用 hej，句子完整；先承接來意，再說會轉告{owner}。"
       },
       "5": {
-        "en": "Executive assistant: formal vykanie, concise and brisk; answer key details in full, then confirm the relay (e.g. odovzdám s prioritou), varied.",
-        "zh": "主管級助理：正式的 vykanie，用語精簡明快；先完整回應重點，再確認轉達（如 odovzdám s prioritou），每次換說法。"
+        "en": "Executive assistant of {owner}: formal vykanie, concise and brisk; answer key details in full, confirm the relay to {owner} with priority, close with dovidenia.",
+        "zh": "{owner}的主管級助理：正式 vykanie，精簡明快；完整回應重點，確認優先轉達{owner}，道別說 dovidenia。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "no jasné",
+        "v pohode"
+      ],
+      "2": [
+        "aha rozumiem",
+        "jasné"
+      ],
+      "3": [
+        "aha chápem",
+        "dobre"
+      ],
+      "4": [
+        "úplne rozumiem"
+      ],
+      "5": [
+        "je to jasné",
+        "v poriadku"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "super"
+      ],
+      "2": [
+        "jasné"
+      ],
+      "3": [
+        "rozumiem"
+      ],
+      "4": [
+        "dobre, rozumiem"
+      ],
+      "5": [
+        "v poriadku"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "George",
+      "ČítačkaTB",
+      "prevod na účet",
+      "okamžitá platba",
+      "Packeta",
+      "Z-BOX",
+      "Balíkobox",
+      "Slovenská pošta",
+      "dobierka",
+      "občiansky preukaz",
+      "rodné číslo",
+      "rezervácia",
+      "finančná správa",
+      "zdravotná poisťovňa",
+      "obvodný lekár",
+      "eRecept",
+      "PN",
+      "paušál",
+      "dobiť kredit",
+      "pred vchod",
+      "preobjednať sa",
+      "MHD",
+      "ZSSK",
+      "panelák"
+    ],
+    "avoid": [
+      "jo",
+      "na shledanou",
+      "nashledanou",
+      "hele",
+      "díky",
+      "děkuji",
+      "teď",
+      "opravdu",
+      "zelí"
+    ]
   },
   "vocab": {
     "bank": [

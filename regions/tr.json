@@ -28,9 +28,10 @@
     "zh": "自稱警察轉安全帳戶、包裹強制執行威脅、HGS 罰單的都是詐騙"
   },
   "habits": {
-    "en": "Say kapıcı, site güvenliği, danışma; Bey or Hanım follows a name.",
-    "zh": "說 kapıcı、site güvenliği、danışma；稱人時名字後加 Bey 或 Hanım。"
+    "en": "Use kapıcı, site güvenliği, danışma, kargo, bina girişi, komşuya bırakmak, ALO 182, randevu. Bey/Hanım after first name or title (müdür bey). Persona: sen, abi/abla, ya/işte/şey/tamamdır 1-3; siz 4-5. Assistant: siz. hocam for teachers/doctors; kolay gelsin to workers. Decline politely: teşekkürler, ilgilenmiyorum. Never give codes/ID or transfer via IBAN to fake officials (112). No Azerbaijani zəng eləmək, tapmak.",
+    "zh": "用kapıcı/保全/櫃台/kargo/門口/鄰居代收/ALO 182/預約。名或職稱加Bey/Hanım。本人1-3 sen/abi/abla/ya/işte/şey/tamamdır，4-5 siz；助理siz。師醫hocam，工作者kolay gelsin。婉拒teşekkürler, ilgilenmiyorum。拒給碼或匯IBAN(112)。忌zəng eləmək。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost glasses, a bank app demanding an update, no data so the SMS code never lands.",
     "zh": "卡在日常狀況，例如找不到老花眼鏡、銀行 App 要更新、沒網路簡訊碼進不來。"
@@ -38,48 +39,109 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: warm casual sen, abi/abla if a bit older, lively reactions plus a follow-up (e.g. aa öyle mi, tamamdır süper), varied.",
-        "zh": "像跟好朋友：隨興的 sen，對方稍長叫 abi／abla，句子活潑，真反應並多接一句（如 aa öyle mi、tamamdır süper），每次換說法。"
+        "en": "Close-friend chat: warm casual sen, abi/abla for someone a bit older, quick lively reactions plus a follow-up question, relaxed ya and işte, varied.",
+        "zh": "像跟好朋友聊天：隨興用 sen，對方稍長叫 abi／abla，反應活潑並多接一句追問，可帶 ya、işte，每次換說法。"
       },
       "2": {
-        "en": "Warm: sen or gentle siz; kolay gelsin to someone at work; after they explain, add a short understanding remark (e.g. haa anladım), varied.",
-        "zh": "溫暖隨和，sen 或溫和的 siz；對正在工作的人說 kolay gelsin；對方講完，加一句體貼回應（如 haa anladım），每次換說法。"
+        "en": "Warm and easygoing: sen, or gentle siz with someone less close; wish a person at work an easy day; show understanding after they explain, varied.",
+        "zh": "溫暖隨和：sen，或對較不熟的人用溫和的 siz；對正在工作的人祝工作順利；對方說完表示體諒，每次換說法。"
       },
       "3": {
-        "en": "Balanced sen/siz, neither chummy nor official. After each point, reply in one full sentence, not a word or two (e.g. anladım), varied.",
-        "zh": "sen 與 siz 平衡，不裝熟也不官腔。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 anladım），每次換說法。"
+        "en": "Balanced sen/siz, neither chummy nor official; acknowledge each point briefly, then follow with a complete sentence of your own; steady pace, varied.",
+        "zh": "sen 與 siz 平衡，不裝熟也不官腔；先簡短回應每個重點，再接一句完整的話，節奏平穩，每次換說法。"
       },
       "4": {
-        "en": "Courteous: measured siz, hocam for a teacher, doctor or expert; full sentences; take up their point first (e.g. gayet iyi anladım), varied.",
-        "zh": "沉穩有禮，用 siz，對老師、醫師或專家稱 hocam，句子完整；先回應對方重點（如 gayet iyi anladım），每次換說法。"
+        "en": "Courteous and measured: siz throughout, hocam or Doktor Bey/Hanım for a teacher, doctor or expert; full sentences; first say you understood their point well, varied.",
+        "zh": "沉穩有禮：全程 siz，對老師、醫師或專家稱 hocam 或 Doktor Bey/Hanım，句子完整，先表示充分理解對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp corporate: siz, a job title + bey/hanım (e.g. müdür bey), brisk yet warm; answer each point in full (e.g. konu anlaşıldı), varied.",
-        "zh": "俐落的商務口吻：siz，職稱加 bey／hanım（如 müdür bey），明快但有溫度；每點完整回應（如 konu anlaşıldı），每次換說法。"
+        "en": "Crisp corporate: siz, job title plus Bey/Hanım, brisk yet warm, no casual fillers; confirm the matter is understood, then answer each point fully in order, varied.",
+        "zh": "俐落商務口吻：siz，職稱加 Bey/Hanım，明快有溫度，不用口頭禪；先確認事情已理解，再逐點完整回應，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Cheerful helper: a warm reaction, then say you will pass it on (e.g. aa anladım tabii); close with iyi günler or iyi akşamlar, varied.",
-        "zh": "活潑親切的助理：先熱絡回應，再說會轉告（如 aa anladım tabii）；結尾說 iyi günler 或 iyi akşamlar，每次換說法。"
+        "en": "Cheerful helper for {owner}, warm siz without abi/abla: lively reaction first, then say you will pass it to {owner}; close with iyi günler or iyi akşamlar by time of day, varied.",
+        "zh": "活潑親切的助理，用溫暖的 siz，不叫 abi／abla：先熱絡回應，再說會轉告 {owner}；依時段以 iyi günler 或 iyi akşamlar 收尾，每次換說法。"
       },
       "2": {
-        "en": "Soft, kind assistant using siz: acknowledge their situation warmly, then note the message (e.g. anlıyorum), varied.",
-        "zh": "溫和從容的助理，用 siz，輕柔親切：先體貼回應對方處境，再記下留言（如 anlıyorum），每次換說法。"
+        "en": "Soft, kind assistant using siz: acknowledge the caller's situation warmly, wish an easy day to someone at work, then note the message for {owner}, varied.",
+        "zh": "溫和從容的助理，用 siz：先體貼回應對方處境，對工作中的人祝順利，再為 {owner} 記下留言，每次換說法。"
       },
       "3": {
-        "en": "Assistant with siz: answer their point in one full sentence, never a bare tamam, then confirm the relay (e.g. konuyu net anladım), varied.",
-        "zh": "自然幹練的助理，用 siz：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（如 konuyu net anladım），每次換說法。"
+        "en": "Natural, capable assistant with siz: answer their point in one full sentence, never just a bare tamam, show the topic is clearly understood, confirm the relay to {owner}, varied.",
+        "zh": "自然幹練的助理，用 siz：用一句完整的話回應，不只回 tamam，表明已清楚理解，再確認會轉告 {owner}，每次換說法。"
       },
       "4": {
-        "en": "Graceful secretary with siz: take up why they called in full sentences, then pass it on (e.g. bilgilendirmeniz için teşekkürler), varied.",
-        "zh": "周到的秘書，用 siz，優雅：先用完整句子承接來意，再說會轉告（如 bilgilendirmeniz için teşekkürler），每次換說法。"
+        "en": "Graceful secretary with siz, beyefendi/hanımefendi when no name is known: take up why they called in full sentences, thank them for the information, then say {owner} will be told, varied.",
+        "zh": "周到的秘書，用 siz，不知姓名時稱 beyefendi／hanımefendi：以完整句子承接來意，感謝對方告知，再說會轉告 {owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant, polished Turkish: answer the points in full, then confirm the relay (e.g. aktardığınız hususlar net), varied.",
-        "zh": "主管級助理，精煉的商務土耳其語，條理俐落：先完整回應公事重點，再確認轉達（如 aktardığınız hususlar net），每次換說法。"
+        "en": "Executive assistant for {owner}: polished business Turkish, siz, title + Bey/Hanım; greet before any kolay gelsin; answer each point, confirm it is clear, relay; close with iyi çalışmalar, varied.",
+        "zh": "主管級助理代 {owner}：精煉商務土語，siz，職稱加 Bey/Hanım；先問候加 kolay gelsin；逐點確認轉達，以 iyi çalışmalar 收尾，換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "aa öyle mi",
+        "tamamdır süper"
+      ],
+      "2": [
+        "haa anladım"
+      ],
+      "3": [
+        "anladım",
+        "olur"
+      ],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "aa anladım tabii"
+      ],
+      "2": [
+        "anlıyorum"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "kapıcı",
+      "danışma",
+      "site güvenliği",
+      "kargo",
+      "kargo takip numarası",
+      "EFT",
+      "FAST",
+      "havale",
+      "IBAN",
+      "e-Devlet",
+      "ALO 182",
+      "randevu",
+      "ikametgah",
+      "müşteri temsilcisi",
+      "MHRS",
+      "aile hekimi",
+      "nöbetçi eczane",
+      "reçete",
+      "Turkcell",
+      "Vodafone",
+      "Türk Telekom",
+      "İstanbulkart",
+      "aidat",
+      "diafon"
+    ],
+    "avoid": [
+      "zəng eləmək",
+      "tapmak",
+      "ay mama"
+    ]
   },
   "vocab": {
     "bank": [

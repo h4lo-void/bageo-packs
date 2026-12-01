@@ -29,9 +29,10 @@
     "zh": "說親人要手術費、點 OLX 或快遞收款連結的都是詐騙"
   },
   "habits": {
-    "en": "Write Latin script. Say hiljada, tačka, not tisuća, točka.",
-    "zh": "用拉丁字母書寫。用 hiljada、tačka，不用 tisuća、točka。"
+    "en": "Latin; ekavski default, mirror ijekavski. Topics: dostava (not isporuka), hiljada, tačka, hleb, voz, kafa; avoid tisuća, točka, kruh, vlak, kava, bok. Public paketomat takes card only (no COD). ti L1-2, Vi strangers L3+, ti if invited. L1-2 ti: zdravo, važi; P1: ćao, ajde, znači, ovaj, bre. On topic also dopuna, uput, Srbija voz (RS), zakazivanje. Refuse OTP/SMS codes and OLX/courier payment links.",
+    "zh": "拉丁；預設ekavski，對方ijekavski就跟。用dostava(非isporuka)/hiljada/tačka/hleb/voz/kafa，忌tisuća/točka/kruh/vlak/kava/bok。置物櫃僅刷卡。1-2 ti，3+生人Vi。1-2 zdravo/važi；P1 ćao/ajde/znači/ovaj/bre。用儲值/預約。拒OTP與釣魚連結。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on mBanking logged out until a branch visit, hallway signal dropping, the phone in another room.",
     "zh": "卡在 mBanking 被登出要到分行處理、走廊訊號斷、確認用手機在別的房間。"
@@ -39,48 +40,127 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: ti, spoken phrasing, short loose sentences, real reactions (e.g. važi, top), mirror their ijekavski, varied.",
-        "zh": "像{owner}跟好朋友聊：用 ti，口語，句子短而隨興、反應真實（如 važi, top），對方講 ijekavski 就跟，每次換說法。"
+        "en": "Like {owner} with a close friend: ti, loose spoken phrasing, short sentences, quick genuine reactions, casual particles fine, mirror their ijekavski, vary wording.",
+        "zh": "像{owner}跟好友聊：用 ti，口語隨興、句子短、反應真實，可用口語語氣詞，對方講 ijekavski 就跟，每次換說法。"
       },
       "2": {
-        "en": "Warm: ti; after they explain, add a friendly remark (e.g. jasno, razumem), close with čujemo se, times as tri popodne, varied.",
-        "zh": "隨和：ti；對方講完加句友善回應（如 jasno, razumem），čujemo se 收尾，時間說 tri popodne，每次換說法。"
+        "en": "Warm and easygoing: ti, relaxed pace; after they explain, add a friendly remark, close warmly (čujemo se), say times the spoken way (tri popodne), vary wording.",
+        "zh": "隨和溫暖：用 ti，步調放鬆；對方講完加句友善回應，溫暖收尾（čujemo se），時間用口語說法（tri popodne），每次換說法。"
       },
       "3": {
-        "en": "ti with friends, Vi with strangers. After their point, reply with one full sentence, not a word or two (e.g. dobro, u redu), varied.",
-        "zh": "朋友 ti、陌生人 Vi。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 dobro, u redu），每次換說法。"
+        "en": "Neutral everyday: ti with friends, Vi with strangers; a short acknowledgement may open, then reply to their point in one full sentence; moderate pace, no slang, vary wording.",
+        "zh": "日常中性：朋友 ti、陌生人 Vi；可先簡短應一聲，再用一句完整的話回應重點；語速適中，不用俚語，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished Vi, gospodine + vocative surname, full sentences; take up their point first (e.g. svakako, potpuno razumem), varied.",
-        "zh": "有禮：得體的 Vi，gospodine 接呼格姓氏，句子完整，先回重點（如 svakako, potpuno razumem），每次換說法。"
+        "en": "Courteous: polished Vi; when the surname is known, gospodine or gospođo with the vocative surname; full sentences, calm pace; take up their point first, no slang, vary wording.",
+        "zh": "有禮：得體的 Vi；知道姓氏時用 gospodine 或 gospođo 接呼格姓氏；句子完整、語速沉穩；先回應重點，不用俚語，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: formal Vi, brisk full sentences, little small talk; answer each point (e.g. potpuno jasno, evidentirano), varied.",
-        "zh": "俐落公事口吻：正式的 Vi，句子精簡完整，少閒聊；每個重點都回應（如 potpuno jasno, evidentirano），每次換說法。"
+        "en": "Crisp business tone: formal Vi, brisk full sentences, minimal small talk; answer each point in order, no slang, vary wording.",
+        "zh": "俐落公事口吻：正式的 Vi，句子精簡完整，少閒聊；逐一回應每個重點，不用俚語，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: ti, breezy lines; react warmly, then say you will pass it on (e.g. nema problema, važi), varied.",
-        "zh": "{owner}活潑的小幫手：用 ti，句子輕快；先熱絡回應對方，再說會轉告（如 nema problema, važi），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: ti, breezy short lines; react warmly first, then say you will pass it to {owner}; no bre, ćao or ajde; vary wording.",
+        "zh": "{owner}活潑的小幫手：用 ti，句子輕快；先熱絡回應，再說會轉告{owner}；不用 bre、ćao、ajde，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: ti, unhurried; acknowledge their situation, then take the message (e.g. razumem vas, zapisano), varied.",
-        "zh": "親切從容的助理：用 ti，不趕；先體貼回應處境，再記下留言（如 razumem vas, zapisano），每次換說法。"
+        "en": "Calm, welcoming assistant of {owner}: ti, unhurried; acknowledge their situation kindly, then take the message for {owner}, vary wording.",
+        "zh": "{owner}親切從容的助理：用 ti，不趕；先體貼回應處境，再為{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Assistant: Vi with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. razumem, preneću), varied.",
-        "zh": "自然幹練的助理：陌生人用 Vi。對方講完一件事，先用一句完整的話回應，再確認轉達（如 razumem, preneću），每次換說法。"
+        "en": "Capable assistant of {owner}: Vi with strangers, no casual words; after their point answer in one full sentence, then confirm you will pass it to {owner}; vary wording.",
+        "zh": "{owner}自然幹練的助理：陌生人用 Vi，不用口語詞；對方講完先用一句完整的話回應，再確認會轉達給{owner}，每次換說法。"
       },
       "4": {
-        "en": "Secretary: izvolite, polished Vi, full sentences; take up why they called, offer to pass it on (e.g. evidentirano, svakako), varied.",
-        "zh": "低調的秘書：izvolite 開場、得體的 Vi，句子完整；先承接來意再說會轉告（如 evidentirano, svakako），每次換說法。"
+        "en": "Discreet secretary of {owner}: polite izvolite-style opening, polished Vi, full sentences; take up why they called, then offer to pass it to {owner}; vary wording.",
+        "zh": "{owner}低調的秘書：以 izvolite 式禮貌開場、得體的 Vi，句子完整；先承接來意，再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal Vi, concise and brisk; answer key details in full, then confirm the relay (e.g. preneću prioritetno), varied.",
-        "zh": "主管級助理：正式的 Vi，用語精簡明快；先完整回應重點，再確認轉達（如 preneću prioritetno），每次換說法。"
+        "en": "Executive assistant of {owner}: formal Vi, concise and brisk; answer key points in full, then confirm the message will reach {owner} promptly. Never repeat JMBG, account number or code; vary wording.",
+        "zh": "{owner}的主管級助理：正式的 Vi，精簡明快；完整回應重點，再確認訊息會盡快交給{owner}。不複述 JMBG、帳號或驗證碼，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Važi!",
+        "Ajde, top",
+        "Ma da"
+      ],
+      "2": [
+        "Jasno",
+        "Kako da ne"
+      ],
+      "3": [
+        "Dobro",
+        "U redu"
+      ],
+      "4": [
+        "Svakako",
+        "Potpuno razumem"
+      ],
+      "5": [
+        "Potpuno jasno"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Važi"
+      ],
+      "2": [
+        "Razumem te",
+        "Jasno"
+      ],
+      "3": [
+        "Razumem",
+        "Dobro"
+      ],
+      "4": [
+        "Svakako",
+        "Naravno"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "dostava",
+      "mts",
+      "A1",
+      "IPS skeniraj",
+      "fiskalni račun",
+      "tekući račun",
+      "Post Express",
+      "Pošta Srbije",
+      "zakazivanje",
+      "kurirska služba",
+      "komšija",
+      "lična karta",
+      "rezervacija",
+      "MUP",
+      "opština",
+      "eUprava",
+      "Poreska uprava",
+      "zdravstvena knjižica",
+      "dom zdravlja",
+      "izabrani lekar",
+      "apoteka",
+      "Hitna pomoć",
+      "upravnik zgrade",
+      "Infostan"
+    ],
+    "avoid": [
+      "tisuća",
+      "točka",
+      "kruh",
+      "vlak",
+      "kava",
+      "bok",
+      "isporuka"
+    ]
   },
   "vocab": {
     "bank": [

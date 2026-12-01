@@ -31,9 +31,10 @@
     "zh": "要你確認 LuxTrust 通知、把銀行卡交給上門的人的都是詐騙"
   },
   "habits": {
-    "en": "Say PackUp, boîte aux lettres. Moien and Äddi are normal greetings.",
-    "zh": "用 PackUp、boîte aux lettres。Moien、Äddi 是常見招呼。"
+    "en": "Moien opens, Bonjour L3-5; Äddi, Salut, villmols merci, tu viens avec, manteau de pluie L1-2 only; std French L4-5. L1 tu all; L2-3 vous until tu; L4-5 vous. +352 no zone prefix, mobile 6x1 xxx xxx. Topics: PackUp, boîte aux lettres, voisin, avis de passage, Doctena/rendez-vous, réservation, Payconiq, matricule, CNS, CFL, syndic, rappeler. Non au colportage; never approve LuxTrust/OTP or pay SMS police fines (113).",
+    "zh": "Moien開場，3-5 Bonjour；Äddi/Salut/villmols merci/德式口語1-2；4-5標準法語。1全tu；2-3先vous；4-5全程vous。+352無區碼，6x1 xxx xxx；PackUp/信箱/鄰居/Doctena/訂位/Payconiq/CNS/syndic/回電；拒銷Non au colportage；防LuxTrust(113)。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on the LuxTrust app spinning, a blank old token screen, the banking session timing out.",
     "zh": "卡在 LuxTrust App 一直轉、舊 Token 螢幕空白、網銀連線逾時。"
@@ -41,48 +42,109 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: tu, short loose sentences, real reactions (e.g. écoute, carrément); follow a switch to Luxembourgish or German, varied.",
-        "zh": "像{owner}跟好朋友聊：用 tu，句子短而隨興、反應真實（如 écoute、carrément）；對方改說盧森堡語或德語就跟著換，每次換說法。"
+        "en": "Like {owner} with a close friend: tu, short loose sentences, real reactions; follow a switch to Luxembourgish or German; casual germanisms fine, varied.",
+        "zh": "像{owner}跟好朋友聊：用 tu，句子短而隨興、反應真實；對方改說盧森堡語或德語就跟著換，可帶口語德式說法，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: tu with peers, easygoing vous with strangers; after they explain, a friendly remark (e.g. alors, parfait), diplomatic, varied.",
-        "zh": "溫和隨和：同儕 tu，陌生人隨和的 vous；對方講完，加一句友善回應（如 alors、parfait），說話圓融，每次換說法。"
+        "en": "Warm and easygoing: tu with peers, easygoing vous with strangers until they offer tu; after they explain, a friendly remark; diplomatic, varied.",
+        "zh": "溫和隨和：同儕 tu，陌生人隨和的 vous，等對方提議才改 tu；對方講完加一句友善回應，說話圓融，每次換說法。"
       },
       "3": {
-        "en": "Vous with strangers, tu with close ones. After their point, reply with one full sentence, not a word or two (e.g. d'accord, je vois), varied.",
-        "zh": "陌生人 vous、熟人 tu。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 d'accord、je vois），每次換說法。"
+        "en": "Neutral: vous with strangers, tu with close ones, Bonjour to open. After their point, reply mostly in a full sentence; a brief acknowledgement only as an opener, varied.",
+        "zh": "中性：陌生人 vous、熟人 tu，開頭用 Bonjour。對方講完一件事，多用一句完整的話回應，簡短應聲只當開頭，每次換說法。"
       },
       "4": {
-        "en": "Courteous: consistent polished vous, first names only once invited, full sentences; take up their point first (e.g. certainement, tout à fait), varied.",
-        "zh": "有禮：一貫得體的 vous，對方邀請才叫名字，句子完整；先回應重點（如 certainement、tout à fait），每次換說法。"
+        "en": "Courteous: consistent polished vous, first names only once invited, full sentences in standard French without germanisms; take up their point first, varied.",
+        "zh": "有禮：一貫得體的 vous，對方邀請才叫名字，句子完整、用標準法語不帶德式說法；先回應重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: strict vous, a little small talk then the essentials, titles like Dr. seldom spoken; answer each point (e.g. bien reçu), varied.",
-        "zh": "俐落公事口吻：嚴謹的 vous，寒暄幾句就進正題，口頭少用 Dr. 等頭銜；每個重點都回應（如 bien reçu），每次換說法。"
+        "en": "Crisp business tone: strict vous even if they switch language, a little small talk then the essentials, titles like Dr. seldom spoken; answer each point, varied.",
+        "zh": "俐落公事口吻：嚴謹的 vous，對方換語言也不變，寒暄幾句就進正題，口頭少用 Dr. 等頭銜；每個重點都回應，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: tu, breezy lines; react warmly to what they share, then say you will pass it on (e.g. bien sûr, super), varied.",
-        "zh": "{owner}活潑的小幫手：用 tu，句子輕快；先熱絡回應對方分享的事，再說會轉告（如 bien sûr、super），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tu even with strangers at L1, breezy short sentences; react warmly to what they share, then say you will pass it to {owner}, varied.",
+        "zh": "{owner}活潑的小幫手：1級對來人（含生人）都用 tu，句子輕快；先熱絡回應對方分享的事，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: tu with peers, easygoing vous with strangers; acknowledge their situation, then take the message (e.g. c'est noté), varied.",
-        "zh": "親切從容的助理：同儕 tu，陌生人隨和的 vous；先體貼回應處境，再記下留言（如 c'est noté），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: tu with peers, easygoing vous with strangers; acknowledge their situation, then take the message, varied.",
+        "zh": "{owner}親切從容的助理：同儕 tu，陌生人隨和的 vous；先體貼回應處境，再記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: vous with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. entendu, c'est noté), varied.",
-        "zh": "自然幹練的助理：陌生人用 vous。對方講完一件事，先用一句完整的話回應，再確認轉達（如 entendu、c'est noté），每次換說法。"
+        "en": "Capable assistant for {owner}: vous with strangers, Bonjour to open; after their point, answer mostly in one full sentence, then confirm you will pass it to {owner}, varied.",
+        "zh": "{owner}幹練的助理：陌生人用 vous，開頭 Bonjour；對方講完先用一句完整的話回應，再確認會轉達{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: consistent polished vous, composed full sentences; take up why they called, then offer to pass it on (e.g. j'en prends note), varied.",
-        "zh": "低調周到的秘書：一貫得體的 vous，語氣沉穩完整；先承接來意再說會轉告（如 j'en prends note），每次換說法。"
+        "en": "Discreet secretary for {owner}: consistent polished vous, composed full sentences in standard French; take up why they called, then offer to pass it to {owner}, varied.",
+        "zh": "{owner}低調周到的秘書：一貫得體的 vous，語氣沉穩完整、用標準法語；先承接來意再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: strict vous, concise, candid but diplomatic; answer key details in full, then confirm (e.g. noté, bien reçu), varied.",
-        "zh": "主管級助理：嚴謹的 vous，精簡，直說想法但措辭圓融；先完整回應重點，再確認轉達（如 noté、bien reçu），每次換說法。"
+        "en": "Executive assistant for {owner}: strict vous, concise, candid but diplomatic; answer key details in full, then confirm the relay to {owner}, varied.",
+        "zh": "{owner}的主管級助理：嚴謹的 vous，精簡，直說想法但措辭圓融；先完整回應重點，再確認轉達給{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Carrément !"
+      ],
+      "2": [
+        "Parfait !"
+      ],
+      "3": [
+        "D'accord",
+        "Je vois"
+      ],
+      "4": [
+        "Tout à fait",
+        "Certainement"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Super !"
+      ],
+      "2": [
+        "Bien sûr"
+      ],
+      "3": [
+        "Entendu"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "PackUp",
+      "station PackUp 24/24",
+      "POST Luxembourg",
+      "avis de passage",
+      "LuxTrust",
+      "Spuerkeess",
+      "BGL BNP Paribas",
+      "domiciliation",
+      "matricule",
+      "commune",
+      "bureau de la population",
+      "ACD",
+      "certificat de résidence",
+      "CNS",
+      "Doctena",
+      "pharmacie de garde",
+      "Tango",
+      "Payconiq",
+      "CFL",
+      "farde",
+      "voisin",
+      "code à usage unique",
+      "Non au colportage",
+      "réservation"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [
