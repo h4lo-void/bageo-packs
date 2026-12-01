@@ -1035,7 +1035,7 @@
     },
     "console.err_load": {
       "status": "ai_checked",
-      "back": "Loading failed: {msg}"
+      "back": "Could not load. Reload the page and try again."
     },
     "console.err_network": {
       "status": "ai_checked",
@@ -1179,7 +1179,7 @@
     },
     "console.export_csv": {
       "status": "ai_checked",
-      "back": "Export to CSV"
+      "back": "Download as a spreadsheet"
     },
     "console.load_more": {
       "status": "ai_checked",
@@ -1729,8 +1729,7 @@
     },
     "console.d_json": {
       "status": "ai_checked",
-      "back": "Download JSON file",
-      "note": "check: L08-untranslated"
+      "back": "Download raw record"
     },
     "console.d_tech": {
       "status": "ai_checked",
@@ -2087,7 +2086,7 @@
     },
     "console.err_contacts_save_failed": {
       "status": "ai_checked",
-      "back": "The contacts could not be written to the disk."
+      "back": "The contacts could not be saved. Try again."
     },
     "console.err_need_gemini_key": {
       "status": "ai_checked",
@@ -2147,7 +2146,7 @@
     },
     "console.save_failed": {
       "status": "ai_checked",
-      "back": "Saving failed: {msg}"
+      "back": "Could not save. Try again."
     },
     "console.range_err": {
       "status": "ai_checked",
@@ -2675,7 +2674,7 @@
     },
     "console.f_stall_model": {
       "status": "ai_checked",
-      "back": "Model for these calls"
+      "back": "Model to keep them in conversation"
     },
     "console.f_stall_model_h": {
       "status": "ai_checked",
@@ -2772,7 +2771,7 @@
     },
     "console.f_reject_voice_h": {
       "status": "ai_checked",
-      "back": "The announcement is spoken in the language you chose above."
+      "back": "The announcement is spoken in the language you selected above. After choosing a voice, press \"Save changes\"."
     },
     "console.rv_same": {
       "status": "ai_checked",
@@ -2857,7 +2856,7 @@
     },
     "console.rc_env_h": {
       "status": "ai_checked",
-      "back": "The bot and the chat of TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID. TELEGRAM_CONTROL_USERS restricts who can give commands."
+      "back": "This bot was configured when Bageo started. To change it, change it there."
     },
     "console.rc_errands": {
       "status": "ai_checked",
@@ -3017,8 +3016,7 @@
     },
     "console.hint_webhook": {
       "status": "ai_checked",
-      "back": "Any address that accepts a JSON POST request with the fields event, title, body and data. Handy for n8n, Home Assistant or your own scripts.",
-      "note": "check: L08-untranslated"
+      "back": "Paste the address the service gives you and notifications will go there. Useful for n8n, Home Assistant or your own scripts."
     },
     "console.hint_teams": {
       "status": "ai_checked",
@@ -3090,11 +3088,11 @@
     },
     "console.f_public_url_h": {
       "status": "ai_checked",
-      "back": "The links in notifications use this address. Empty = the gray address; with Docker or for access outside the home, type your own."
+      "back": "Links in notifications use this address. When you open Bageo outside your home, enter an address that works from there."
     },
     "console.use_this_url": {
       "status": "ai_checked",
-      "back": "Using the address of this page: {url}"
+      "back": "Fill in the address of this page: {url}"
     },
     "console.g_summary_d": {
       "status": "ai_checked",
@@ -3287,11 +3285,11 @@
     },
     "console.usb_noadb": {
       "status": "ai_checked",
-      "back": "adb was not found"
+      "back": "This computer cannot yet set up phones connected with USB"
     },
     "console.usb_noadb_d": {
       "status": "ai_checked",
-      "back": "Phones on USB are not set up automatically. Install the Android platform-tools or set ADB_BIN."
+      "back": "Instead pair the phones over Wi-Fi or see the setup guide to add the USB tool."
     },
     "console.usb_error": {
       "status": "ai_checked",
@@ -3888,7 +3886,7 @@
     },
     "console.err_invalid_id": {
       "status": "ai_checked",
-      "back": "This ID is not valid."
+      "back": "The item was not found. Reload the page and try again."
     },
     "console.err_sms_not_retryable": {
       "status": "ai_checked",
@@ -3932,7 +3930,7 @@
     },
     "console.err_save_failed": {
       "status": "ai_checked",
-      "back": "The writing of the settings to the disk was not possible."
+      "back": "The settings could not be saved. Try again."
     },
     "console.err_empty_body": {
       "status": "ai_checked",
@@ -4270,12 +4268,11 @@
     },
     "console.er_pre_ok": {
       "status": "ai_checked",
-      "back": "Add and call"
+      "back": "Call with these details"
     },
     "console.er_pre_go": {
       "status": "ai_checked",
-      "back": "Call anyway",
-      "note": "fixed: keeps 'anyway'"
+      "back": "Skip, ask during the call"
     },
     "console.er_pre_sim": {
       "status": "ai_checked",
@@ -5286,10 +5283,6 @@
     "console.bk_unit_copies": {
       "status": "ai_checked",
       "back": "copies"
-    },
-    "console.bk_calls": {
-      "status": "ai_checked",
-      "back": "With call files, recordings and SMS"
     },
     "console.bk_calls_h": {
       "status": "ai_checked",
@@ -6777,6 +6770,66 @@
     "console.ph_link_unchecked": {
       "status": "ai_checked",
       "back": "The connection was not verified: update the Bageo app on this phone"
+    },
+    "console.bk_auto_has": {
+      "status": "ai_checked",
+      "back": "What is saved: {items}"
+    },
+    "console.bk_auto_keys_h": {
+      "status": "ai_checked",
+      "back": "If it is turned off, after a restore you will have to enter your keys and passwords again."
+    },
+    "console.bk_auto_ok": {
+      "status": "ai_checked",
+      "back": "Save"
+    },
+    "console.bk_auto_title": {
+      "status": "ai_checked",
+      "back": "What should automatic copies save?"
+    },
+    "console.bk_pick": {
+      "status": "ai_checked",
+      "back": "Choose items"
+    },
+    "console.bk_run_ok": {
+      "status": "ai_checked",
+      "back": "Backup"
+    },
+    "console.bk_run_title": {
+      "status": "ai_checked",
+      "back": "What do you want to copy this time?"
+    },
+    "console.bl_mode_h": {
+      "status": "ai_checked",
+      "back": "Applied immediately; there is no need to press \"Save changes\"."
+    },
+    "console.er_pre_dial": {
+      "status": "ai_checked",
+      "back": "Call anyway"
+    },
+    "console.ex_manage": {
+      "status": "ai_checked",
+      "back": "Manage languages"
+    },
+    "console.sms_receive": {
+      "status": "ai_checked",
+      "back": "Receive SMS messages from the phone"
+    },
+    "console.sms_receive_h": {
+      "status": "ai_checked",
+      "back": "Off: SMS received by the phone are not saved and there is no notification. SMS that Bageo sends on your behalf, such as booking replies, are still sent."
+    },
+    "console.upd_check_bageo": {
+      "status": "ai_checked",
+      "back": "Check for a new Bageo"
+    },
+    "console.upd_check_data": {
+      "status": "ai_checked",
+      "back": "Check for data updates"
+    },
+    "console.upd_title": {
+      "status": "ai_checked",
+      "back": "Updates"
     }
   }
 }
