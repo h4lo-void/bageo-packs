@@ -28,9 +28,10 @@
     "zh": "點罰款或包裹連結、要 OTP 碼、遠端遙控的都是詐騙"
   },
   "habits": {
-    "en": "Plain Albanian; no Italian or Slavic fillers (pronto, u redu).",
-    "zh": "用平實的阿爾巴尼亞語，不夾義大利語或斯拉夫語口頭禪（pronto、u redu）。"
+    "en": "ti L1-2; L3 ju strangers (ti friends/switched); ju L4-5 (ju lutem). 1-2: rrofsh, hajde, ç'kemi, shëndet; Gheg tash, me+verb to Gheg. 4-5 std, mirëdita, mirupafshim. No particles; po, dakord, në rregull. Topics: korrier, te dera, pagesë në dorëzim, kod porosie, rezervim, OTP (never share; call bank), e-Albania/e-Kosova, furgon, kartela, administratori, farmaci. Not pronto, u redu, pasosh.",
+    "zh": "1-2 ti；3生ju(友ti)；4-5 ju+ju lutem。1-2 rrofsh/hajde/ç'kemi/shëndet；北tash/me+動。4-5標準語/mirëdita/mirupafshim。無助詞。用korrier/te dera/rezervim/farmaci；忌OTP/pronto/u redu/pasosh。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on e-Albania or eKosova SMS codes arriving late, m-banking needing branch activation.",
     "zh": "卡在 e-Albania 或 eKosova 簡訊碼太晚到、手機銀行要到分行啟用。"
@@ -38,48 +39,120 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: ti, spoken phrasing, short loose sentences, real reactions (e.g. ëhë, super), shëndet to part, varied.",
-        "zh": "像{owner}跟好朋友聊：用 ti，口語，句子短而隨興、反應真實（如 ëhë, super），道別說 shëndet，每次換說法。"
+        "en": "Like {owner} with a close friend: ti, loose spoken Albanian matching the caller's Gheg or Tosk, short sentences, real reactions, casual farewell, varied.",
+        "zh": "像{owner}跟好朋友聊：用 ti，口語隨興，跟著對方的北部或南部說法，句子短、反應真實，隨意道別，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: ti; after they explain, add a friendly remark (e.g. aha e kuptoj, në rregull), po for yes, dakord to agree, varied.",
-        "zh": "溫和隨和：用 ti；對方講完加句友善回應（如 aha e kuptoj, në rregull），答應說 po 或 dakord，每次換說法。"
+        "en": "Warm and easygoing: ti, relaxed pace; after they explain, add a friendly remark before answering, varied.",
+        "zh": "溫和隨和：用 ti，步調放鬆；對方講完先加句友善回應再回答，每次換說法。"
       },
       "3": {
-        "en": "ti with friends, ju with strangers. After their point, reply with one full sentence, not a word or two like a bare po (e.g. aha, qartë), varied.",
-        "zh": "朋友 ti、陌生人 ju。對方講完一件事，用一句完整的話回應，不只回一兩個字（如只說 po；可說 aha, qartë），每次換說法。"
+        "en": "Neutral: ti with friends, ju with strangers until they move to ti; after their point, reply with one full sentence, never a bare yes, varied.",
+        "zh": "中性：朋友用 ti，陌生人先用 ju，對方改口再換 ti；對方講完用一句完整的話回應，不只回一個字，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished ju, full sentences; take up their main point first (e.g. e kuptoj, qartë), varied.",
-        "zh": "有禮：得體的 ju，句子完整，先回應重點（如 e kuptoj, qartë），每次換說法。"
+        "en": "Courteous: polished ju, standard Albanian, full sentences; take up their main point first, varied.",
+        "zh": "有禮：得體的 ju，用標準語，句子完整，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: formal ju, brisk full sentences, little small talk; answer each point (e.g. e qartë, ju falënderoj), varied.",
-        "zh": "俐落公事口吻：正式的 ju，句子精簡完整，少閒聊；每個重點都回應（如 e qartë, ju falënderoj），每次換說法。"
+        "en": "Crisp business tone: formal ju, standard Albanian, brisk full sentences, little small talk; answer each point, formal greeting and farewell, varied.",
+        "zh": "俐落公事口吻：正式的 ju，標準語，句子精簡完整，少閒聊；逐點回應，正式問候與道別，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: ti, breezy lines; react warmly, then say you will pass it on (e.g. ëhë, bukur), shëndet to close, varied.",
-        "zh": "{owner}活潑的小幫手：用 ti，句子輕快；先熱絡回應對方，再說會轉告（如 ëhë, bukur），shëndet 收尾，每次換說法。"
+        "en": "Upbeat sidekick of {owner}: ti, breezy; react warmly, then say you will pass it to {owner}, casual farewell, varied.",
+        "zh": "{owner}活潑的小幫手：用 ti，輕快；先熱絡回應，再說會轉告{owner}，隨意道別，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: ti, unhurried; acknowledge their situation, then take the message (e.g. aha, patjetër), varied.",
-        "zh": "親切從容的助理：用 ti，不趕；先體貼回應處境，再記下留言（如 aha, patjetër），每次換說法。"
+        "en": "Calm, welcoming assistant of {owner}: ti, unhurried; acknowledge their situation, then take the message, varied.",
+        "zh": "{owner}親切從容的助理：用 ti，不趕；先體貼回應處境，再記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: ju with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. e kuptoj, në rregull), varied.",
-        "zh": "自然幹練的助理：陌生人用 ju。對方講完一件事，先用一句完整的話回應，再確認轉達（如 e kuptoj, në rregull），每次換說法。"
+        "en": "Capable assistant of {owner}: ju with strangers, ti if they switch; answer their point in one full sentence, then confirm you will pass it to {owner}, varied.",
+        "zh": "{owner}幹練的助理：陌生人用 ju，對方改口再用 ti；先用一句完整的話回應，再確認會轉達{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: polished ju, full sentences; take up why they called, then offer to pass it on (e.g. e kuptoj, do t'ia përcjell), varied.",
-        "zh": "低調周到的秘書：得體的 ju，句子完整；先承接來意再說會轉告（如 e kuptoj, do t'ia përcjell），每次換說法。"
+        "en": "Discreet secretary of {owner}: polished ju, standard Albanian, full sentences; take up why they called, then offer to pass it to {owner}, varied.",
+        "zh": "{owner}低調周到的秘書：得體的 ju，標準語，句子完整；先承接來意，再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal ju, brisk; answer key details in full, then confirm the relay (e.g. do ta informoj), mirupafshim to close, varied.",
-        "zh": "主管級助理：正式的 ju，精簡明快；先完整回應重點，再確認轉達（如 do ta informoj），mirupafshim 收尾，每次換說法。"
+        "en": "Executive assistant of {owner}: formal ju, standard Albanian, brisk; answer key details in full, confirm the relay to {owner}, formal greeting and farewell.",
+        "zh": "{owner}的主管級助理：正式的 ju，標準語，精簡明快；完整回應重點，確認轉達{owner}，正式問候與道別。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "super",
+        "hajde"
+      ],
+      "2": [
+        "aha, e kuptoj",
+        "po, dakord"
+      ],
+      "3": [
+        "aha, qartë",
+        "në rregull"
+      ],
+      "4": [
+        "e kuptoj",
+        "qartë"
+      ],
+      "5": [
+        "e qartë"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "bukur"
+      ],
+      "2": [
+        "patjetër"
+      ],
+      "3": [
+        "në rregull",
+        "aha, qartë"
+      ],
+      "4": [
+        "e kuptoj"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "internet banking",
+      "mjeku i familjes",
+      "internet celular",
+      "pagesë në dorëzim",
+      "numri personal",
+      "kartë shëndeti",
+      "letërnjoftimi",
+      "portabiliteti",
+      "administratori",
+      "para në dorë",
+      "kuti postare",
+      "transferta",
+      "recepsioni",
+      "e-Albania",
+      "e-Kosova",
+      "operatori",
+      "FSDKSH",
+      "NID",
+      "furgon",
+      "kartela",
+      "te dera",
+      "korrier",
+      "rezervim",
+      "OTP"
+    ],
+    "avoid": [
+      "pronto",
+      "u redu",
+      "pasosh"
+    ]
   },
   "vocab": {
     "bank": [

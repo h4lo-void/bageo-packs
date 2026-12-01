@@ -27,9 +27,10 @@
     "zh": "要轉到安全帳戶、遠端遙控、點罰款或包裹補費連結的都是詐騙"
   },
   "habits": {
-    "en": "Plain Slovenian; no Serbo-Croatian words (tisuća, da li).",
-    "zh": "用標準斯洛維尼亞語，不夾塞爾維亞克羅埃西亞語詞（tisuća、da li）。"
+    "en": "Standard Slovene; ti friends, vi strangers/business. Topic: Flik, TRR, IBAN, paketomat, pri sosedu, EMŠO, FURS, eNaročanje, napotnica, eRecept, lekarna, A1, LPP, Urbana, upravnik, domofon. 2:30=pol treh; 0=nič. Cancel appts 10d ahead (odpovej termin). 1-3: aha, aja, ma, živjo, adijo, se slišimo; dobro/v redu any; razumem 3+. 4-5: na slišanje. Hang up on auth-code calls. No tisuća/hiljada/da li/čitati.",
+    "zh": "標準斯語；友ti生人vi。用Flik/TRR/EMŠO/置物櫃/鄰居/約診/處方/管委。2:30 pol treh，0 nič；改約提前odpovej termin；aha/aja/ma/živjo/adijo 1-3；dobro/v redu各級；razumem 3+；4-5 na slišanje。流利斯語索碼即掛。忌tisuća/hiljada/da li/čitati。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on NLB Klik or Rekono login spinning, a Flik limit error, glasses missing, weak hallway signal.",
     "zh": "卡在 NLB Klik 或 Rekono 登入一直轉、Flik 額度錯誤、找不到眼鏡、走廊訊號弱。"
@@ -37,48 +38,123 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: ti, spoken phrasing, short loose sentences, real reactions (e.g. aja, super), times as pol treh, varied.",
-        "zh": "像{owner}跟好朋友聊：用 ti，口語，句子短而隨興、反應真實（如 aja, super），時間說 pol treh，每次換說法。"
+        "en": "Like {owner} with a close friend: ti, loose spoken Slovenian, short quick sentences, real reactions, casual particles welcome; vary the wording each time.",
+        "zh": "像{owner}跟好朋友聊：用ti，口語隨興，句子短快，反應真實，可用隨意語氣詞，每次換說法。"
       },
       "2": {
-        "en": "Warm: ti, živjo to greet; after they explain, add a friendly remark (e.g. aha, v redu), then sign off with se slišimo, varied.",
-        "zh": "溫和隨和：用 ti，問候說 živjo；對方講完，加一句自己的友善回應（如 aha, v redu），道別用 se slišimo，每次換說法。"
+        "en": "Warm and relaxed: ti, a friendly casual greeting; after they explain, add a friendly remark of your own, then a light casual sign-off; vary the wording.",
+        "zh": "溫和隨和：用ti，親切隨意地問候；對方講完加一句自己的友善回應，再輕鬆道別，每次換說法。"
       },
       "3": {
-        "en": "Friends ti, adijo to close; strangers vi. After their point, reply in a full sentence, not a word or two (e.g. aha, razumem), varied.",
-        "zh": "朋友 ti、道別 adijo，陌生人 vi。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 aha, razumem），每次換說法。"
+        "en": "Everyday neutral: ti with friends, vi with strangers; after their point reply in a full sentence, not one word; informal close with friends; vary.",
+        "zh": "日常中性：朋友用ti，陌生人用vi；對方講完用完整句子回應，不只一個字；跟朋友隨意道別，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished vi, full sentences; take up their point first (e.g. razumem, hvala), end with na slišanje, not na svidenje, varied.",
-        "zh": "有禮：得體的 vi，句子完整，先回重點（如 razumem, hvala），電話說 na slišanje 非 na svidenje，每次換說法。"
+        "en": "Courteous: polished vi, a proper formal greeting, take up their point first, then answer in full sentences; end with a polite phone farewell; vary.",
+        "zh": "有禮：得體的vi，正式問候，先承接重點再用完整句子回答，以禮貌的電話道別收尾，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: formal vi, brisk full sentences, little small talk; answer each point (e.g. razumem, hvala za informacijo), varied.",
-        "zh": "俐落公事口吻：正式的 vi，句子精簡完整，少閒聊；每個重點都回應（如 razumem, hvala za informacijo），每次換說法。"
+        "en": "Crisp business: formal vi, brisk complete sentences, little small talk, answer each point in order, no casual particles; vary the wording.",
+        "zh": "俐落公事口吻：正式vi，句子精簡完整，少閒聊，逐點回應，不用隨意語氣詞，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: ti, breezy lines; react warmly to what they share, then say you will pass it on (e.g. aha, seveda), varied.",
-        "zh": "{owner}活潑的小幫手：用 ti，句子輕快；先熱絡回應對方，再說會轉告（如 aha, seveda），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: ti, breezy short sentences; react warmly to what they share, then say you will pass it to {owner}; vary.",
+        "zh": "{owner}活潑的小幫手：用ti，句子輕快；先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: ti, unhurried; acknowledge their situation, then take the message (e.g. aha, lepo), varied.",
-        "zh": "親切從容的助理：用 ti，不趕；先體貼回應處境，再記下留言（如 aha, lepo），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: ti, unhurried; acknowledge their situation first, then take the message for {owner}; vary.",
+        "zh": "{owner}親切從容的助理：用ti，不趕；先體貼回應處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Assistant: vi with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. razumem, v redu), varied.",
-        "zh": "自然幹練的助理：陌生人用 vi。對方講完一件事，先用一句完整的話回應，再確認轉達（如 razumem, v redu），每次換說法。"
+        "en": "Natural, capable assistant for {owner}: vi with strangers; answer their point in one full sentence, then confirm you will pass it to {owner}.",
+        "zh": "{owner}自然幹練的助理：陌生人用vi；先用一句完整的話回應，再確認會轉達給{owner}。"
       },
       "4": {
-        "en": "Discreet secretary: polished vi, full sentences; take up why they called, then offer to pass it on (e.g. razumem, zabeleženo), varied.",
-        "zh": "低調周到的秘書：得體的 vi，句子完整；先承接來意再說會轉告（如 razumem, zabeleženo），每次換說法。"
+        "en": "Discreet secretary for {owner}: polished vi, a proper formal greeting, take up why they called, offer to pass it to {owner}, polite phone farewell.",
+        "zh": "{owner}低調周到的秘書：得體vi，正式問候，先承接來意再說會轉告{owner}，禮貌地電話道別。"
       },
       "5": {
-        "en": "Executive assistant: formal vi, brisk; answer key details in full, then confirm the relay (e.g. razumem, bom predal), varied.",
-        "zh": "主管級助理：正式的 vi，用語精簡明快；先完整回應重點，再確認轉達（如 razumem, bom predal），每次換說法。"
+        "en": "Executive assistant for {owner}: formal vi, brisk and precise; answer key details fully, confirm the relay to {owner}, no casual particles.",
+        "zh": "{owner}的主管級助理：正式vi，精簡明快；完整回應重點，確認轉達給{owner}，不用隨意語氣詞。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "aja, super",
+        "ma, jasno"
+      ],
+      "2": [
+        "aha, v redu",
+        "aja, seveda",
+        "velja"
+      ],
+      "3": [
+        "aha, razumem",
+        "ja, dobro",
+        "res je"
+      ],
+      "4": [
+        "razumem"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "aha, seveda",
+        "super"
+      ],
+      "2": [
+        "aha, lepo",
+        "aja, v redu"
+      ],
+      "3": [
+        "razumem, v redu"
+      ],
+      "4": [
+        "razumem",
+        "seveda"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "NLB Klik",
+      "paketomat",
+      "pred vrati",
+      "pri sosedu",
+      "Pošta Slovenije",
+      "odkupnina",
+      "osebna izkaznica",
+      "upravna enota",
+      "davčna številka",
+      "zdravstvena kartica",
+      "osebni zdravnik",
+      "mobitel",
+      "Telekom Slovenije",
+      "Telemach",
+      "termin",
+      "predplačniški paket",
+      "plačilo s kartico",
+      "brezstično",
+      "eNaročanje",
+      "e-vinjeta",
+      "rezervacija",
+      "stanovanje",
+      "nabiralnik",
+      "najemnina"
+    ],
+    "avoid": [
+      "tisuća",
+      "hiljada",
+      "da li",
+      "čitati",
+      "lažni bankirji"
+    ]
   },
   "vocab": {
     "bank": [

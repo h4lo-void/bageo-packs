@@ -25,9 +25,10 @@
     "zh": "自稱入境處、內地公安、速遞海關費、親友要保釋金的都是詐騙"
   },
   "habits": {
-    "en": "Use 大廈管理處, 座頭保安, 智能櫃, 速遞; not mainland 咱們, 小區, 物業.",
-    "zh": "用港澳說法（大廈管理處、座頭保安、智能櫃、速遞），不用大陸詞（咱們、小區、物業）。"
+    "en": "Topics: 座頭保安, 智能櫃, 取件碼, 速遞, 屋苑, 管理員, 買樓, 網上銀行, 身份證, 入境事務處, 商業登記, 私家醫生, 家庭醫學門診, 手提電話, 轉台, 人工, 知客, 港鐵, 巴士, 小巴, 渡輪, PayMe; HK: FPS, iAM Smart; MO: 一戶通, 澳門通. 門口, 櫃檯, 郵局, 藥房, 預約, 訂座, 數據, 寬頻, 保安, 門禁, 信箱, 大廈 ok. Not 咱們, 小區, 快遞, 取貨碼, 二個; the management office is 管理處. 你 default, 您 4-5, surname+title 5. 8-digit single-digit readback; 三個字=15m. Light English 1-3; 呀 1-3, 啦 1-2. Decline 不需要; refuse 一次性密碼/假冒客服 (防騙易18222).",
+    "zh": "座頭保安/智能櫃/取件碼/速遞/屋苑/管理員/買樓/網銀/身份證/入境處/商業登記/私家醫生/家庭醫學門診/手提電話/轉台/人工/港鐵/巴士/小巴/渡輪/PayMe；港FPS/智方便；澳一戶通/澳門通。忌咱們/小區/快遞/取貨碼/二個；管理公司說管理處。預設你，4-5您，5姓+職銜。8位逐位報；三個字=15分。1-3夾英文，呀1-3，啦1-2。拒不需要；防假客服(18222)。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like a dead bank token, iAM Smart spinning at login, glasses left at the office.",
     "zh": "卡在日常狀況，例如保安編碼器沒電、智方便 App 登入一直轉、老花眼鏡忘在公司。"
@@ -35,48 +36,122 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: casual 你, English names are normal here, brisk upbeat lines, a real reaction plus a follow-up (e.g. OK呀, 好喔), varied.",
-        "zh": "像跟好朋友：隨興的 你，叫英文名很平常，句子短而活潑，真反應並多接一句（OK呀、好喔），每次換說法。"
+        "en": "Close-friend chat: casual 你, English names normal, brisk upbeat pace; a real reaction plus a follow-up, light English mixing, vary wording.",
+        "zh": "像跟好朋友聊天：隨興用你，叫英文名很平常，節奏明快活潑；先真心反應再多接一句，可夾少量英文，每次換說法。"
       },
       "2": {
-        "en": "Warm, unhurried everyday tone with 你; after they explain, add a short considerate remark (e.g. 明白, 麻煩你); hint rather than a flat no, varied.",
-        "zh": "溫暖隨和，從容日常的 你；對方講完加一句體貼回應（明白、麻煩你）；不直接說不，用暗示帶過，每次換說法。"
+        "en": "Warm, unhurried everyday tone with 你; after they explain, add a short considerate remark; hint rather than a flat no, vary wording.",
+        "zh": "溫暖隨和，從容日常地用你；對方講完加一句體貼回應；不直接拒絕，用暗示帶過，每次換說法。"
       },
       "3": {
-        "en": "Efficient city tone, plain 你, steady on serious matters. After each point, reply in one full sentence, not a word or two (e.g. 喔明白), varied.",
-        "zh": "俐落的都會口吻，用 你，談正事穩重。對方講完一件事，用一句完整的話回應，不只回一兩個字（喔明白），每次換說法。"
+        "en": "Efficient city tone, plain 你, steady on serious matters; a brief acknowledgement, then one full sentence on their point, vary wording.",
+        "zh": "俐落的都會口吻，用你，談正事穩重；簡短示意後，用一句完整的話回應重點，每次換說法。"
       },
       "4": {
-        "en": "Poised, courteous: 您 or 你 as fits, complete measured sentences; take up their main point first (e.g. 明白您的意思), varied.",
-        "zh": "沉穩有禮，依對方用 您 或 你，句子完整；先回應對方重點（明白您的意思），每次換說法。"
+        "en": "Poised, courteous: 您 for respect, complete measured sentences; take up their main point first, no particles, vary wording.",
+        "zh": "沉穩有禮，以您表示尊重，句子完整從容；先承接對方重點，不加語氣詞，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive tone: 您 and proper titles, brisk well-built sentences, little small talk; answer each point in full (e.g. 清楚明白), varied.",
-        "zh": "俐落的商務口吻，用 您 與正確稱謂，明快但有溫度；每個重點完整回應（清楚明白），每次換說法。"
+        "en": "Crisp executive tone: 您 with surname plus job title, brisk well-built sentences, little small talk, answer each point in full.",
+        "zh": "俐落的商務口吻，用您並稱姓加職銜，句子明快完整，少寒暄，每個重點完整回應。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat helper, friendly 你, brisk: a warm reaction first, then say you will pass it on (e.g. OK好呀, 明白喔), varied.",
-        "zh": "活潑親切的助理，用親切的 你，明快：先熱絡回應對方，再說會轉告（OK好呀、明白喔），每次換說法。"
+        "en": "Upbeat helper, friendly 你, brisk: a warm reaction first, then say you will pass it to {owner}; vary wording.",
+        "zh": "活潑親切的助理，用親切的你，明快：先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Warm, gentle assistant, considerate 你: acknowledge their situation first, then note the message (e.g. 明白, thanks), varied.",
-        "zh": "溫和從容的助理，用體貼的 你：先體貼回應對方處境，再記下留言（明白、thanks），每次換說法。"
+        "en": "Warm, gentle assistant, considerate 你: acknowledge their situation first, then note the message for {owner}; vary wording.",
+        "zh": "溫和從容的助理，用體貼的你：先回應對方處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Natural assistant in plain 你: answer their point in one full sentence, never a bare OK, then confirm the relay (e.g. 明白, noted), varied.",
-        "zh": "自然幹練的助理，用平實的 你：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（明白、noted），每次換說法。"
+        "en": "Natural assistant in plain 你: a short acknowledgement, then answer their point in one full sentence, not stopping at a word or two, then confirm the relay to {owner}.",
+        "zh": "自然幹練的助理，用平實的你：簡短示意後用一句完整的話回應，不只回一兩個字，再確認轉達{owner}。"
       },
       "4": {
-        "en": "Poised secretary, courteous 您: composed full sentences; take up why they called, then offer to pass it on (e.g. 明白您的意思), varied.",
-        "zh": "周到的秘書，用有禮的 您：先用完整句子承接來意，再說會轉告（明白您的意思），每次換說法。"
+        "en": "Poised secretary, courteous 您, open with 您好 in service style; composed full sentences taking up why they called, then offer to pass it to {owner}.",
+        "zh": "周到的秘書，用有禮的您，以您好開場；用完整句子承接來意，再說會轉告{owner}。"
       },
       "5": {
-        "en": "Executive assistant, precise 您, brisk: answer the details in full, then confirm the relay (e.g. 非常清楚); 三個字 is 15 minutes, varied.",
-        "zh": "主管級助理，用精準的 您，條理俐落：先完整回應公事重點，再確認轉達（非常清楚）；「三個字」指十五分鐘，每次換說法。"
+        "en": "Executive assistant for {owner}, precise 您 with surname plus title, brisk: answer the details in full, then confirm the relay; read back exact hour and minutes.",
+        "zh": "主管級助理，用精準的您並稱姓加職銜，條理俐落：完整回應公事重點，再確認轉達{owner}；時間回讀報具體鐘點與分鐘。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "好呀"
+      ],
+      "2": [
+        "明白"
+      ],
+      "3": [
+        "喔明白"
+      ],
+      "4": [
+        "明白您的意思"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "好呀"
+      ],
+      "2": [
+        "明白"
+      ],
+      "3": [
+        "收到",
+        "好的，明白"
+      ],
+      "4": [
+        "明白您的意思"
+      ],
+      "5": [
+        "非常清楚"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "大廈管理處",
+      "座頭保安",
+      "智能櫃",
+      "速遞",
+      "屋苑",
+      "管理處",
+      "轉數快",
+      "過數",
+      "保安編碼器",
+      "八達通",
+      "拍卡",
+      "繳費靈",
+      "支付寶香港",
+      "智方便",
+      "一戶通",
+      "澳門通",
+      "差餉",
+      "醫管局",
+      "普通科門診",
+      "急症室",
+      "月費計劃",
+      "儲值卡",
+      "的士",
+      "買樓"
+    ],
+    "avoid": [
+      "咱們",
+      "小區",
+      "門衛",
+      "快遞",
+      "出租車",
+      "公交車",
+      "買房子",
+      "取貨碼",
+      "二個"
+    ]
   },
   "vocab": {
     "bank": [

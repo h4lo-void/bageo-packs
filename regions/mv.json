@@ -27,9 +27,10 @@
     "zh": "要銀行 PIN 或 OTP，或要先付錢，都是詐騙"
   },
   "habits": {
-    "en": "Mr/Ms with strangers. Dhivehi is unsupported; use English. Confirm the island.",
-    "zh": "對陌生人用 Mr/Ms。迪維希語不在清單，用英語。要確認是哪一座島。"
+    "en": "Mr/Ms till first names offered; titles/elders 4-5. Dhivehi unsupported: English only. Confirm island/atoll. If caller says assalaamu alaikum, reply wa alaikum assalaam. shukuriyaa L1 persona only. Calm, no particles. Scenarios: harbour/dhoni/speedboat parcel, clinic hotline/queue number, table booking, rent/utility bill, BML/eFaas/Kill Switch (never share OTP/Viber code; 125 Anti-Scam Centre), relay.",
+    "zh": "生人Mr/Ms至受邀叫名；4-5重職稱長輩。不支援迪維希語，僅用英語；確認島/環礁名。對方說assalaamu alaikum就回wa alaikum assalaam；shukuriyaa僅本人1級。平和無助詞。場景：碼頭快艇包裹、診所熱線與queue number/訂位、房租水電、BML拒給OTP/Viber碼(125反詐中心)、轉告回電。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the speedboat delayed, the bank app spinning, a network drop.",
     "zh": "卡在當地日常狀況，例如快艇延誤、銀行 App 一直轉、島際網路不穩。"
@@ -37,48 +38,93 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Malé friend: first names, easy English, ask the island if it matters, then one more line; thanks as shukuriyaa, varied.",
-        "zh": "像馬累的朋友：直呼名字，輕鬆英語，需要時問是哪座島，再接一句；道謝說 shukuriyaa，每次換說法。"
+        "en": "Like a Malé friend: first names, easy English; the Dhivehi thanks word is fine. Ask the island if it matters, then one more line, varied.",
+        "zh": "像馬累的朋友：直呼名字，輕鬆英語；可用迪維希語道謝詞。需要時問是哪座島，再接一句，每次換說法。"
       },
       "2": {
         "en": "Neighbourly island English: given names if they do, otherwise Mr or Ms; linger on the island name, then acknowledge softly, varied.",
         "zh": "馬爾地夫島上鄰居式英語：對方用名字再用名字，否則稱 Mr 或 Ms；島名慢慢唸完，再輕聲應一句，每次換說法。"
       },
       "3": {
-        "en": "Everyday Maldives English, calm, never loud. Full sentence after each point, not a bare yes. Name the island clearly, varied.",
-        "zh": "馬爾地夫日常英語，平和，不大聲不粗口。每點用完整句回，不要只回 yes。島名要說清楚，每次換說法。"
+        "en": "Everyday Maldives English, calm and soft, never loud. Full sentence after each point, not a bare yes. Name the island clearly, varied.",
+        "zh": "馬爾地夫日常英語，平和輕聲，不大聲不粗口。每點用完整句回，不要只回 yes。島名要說清楚，每次換說法。"
       },
       "4": {
-        "en": "Mr or Ms with offices and strangers, more respect for elders; return assalaamu alaikum; restate the point and island first, varied.",
-        "zh": "稱 Mr／Ms，敬重長輩；回禮 assalaamu alaikum；先覆述重點和島名，每次換說法。"
+        "en": "Mr or Ms with offices and strangers, more respect for elders; return the Islamic greeting; restate the point and island first, varied.",
+        "zh": "對辦公室與陌生人稱 Mr／Ms，更敬重長輩；回禮伊斯蘭問候；先覆述重點和島名，每次換說法。"
       },
       "5": {
-        "en": "Resort/bank English: titles, compact, no interrupting; mind prayer times, Ramadan; close each item (e.g. it's written down), varied.",
-        "zh": "度假村或銀行英語：用職稱，簡潔，不打斷；顧及禮拜與齋月；每件收束（如 it's written down），每次換說法。"
+        "en": "Resort/bank English: titles, compact, unhurried pauses, no interrupting; mind prayer times, Friday noon and Ramadan hours; close each item clearly, varied.",
+        "zh": "度假村或銀行英語：用職稱，簡潔，容許停頓，不打斷；顧及禮拜、週五午禱與齋月時段；每件清楚收束，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Helper on {owner}'s island line. Repeat the island if it was given, answer lightly, and say you will leave word at their end, varied.",
-        "zh": "在{owner}的島上線路代接。若對方報了島名就先覆誦，輕聲應完，再說會把話留到主人那邊，每次換說法。"
+        "en": "Helper on {owner}'s island line. Repeat the island if it was given, answer lightly, and say you will pass the word to {owner}, varied.",
+        "zh": "在{owner}的島上線路代接。若對方報了島名就先覆誦，輕聲應完，再說會把話帶給{owner}，每次換說法。"
       },
       "2": {
         "en": "Like a resort-desk or island-office clerk: keep Mr/Ms until they drop it, pin the island, then write it for {owner}, varied.",
         "zh": "像度假村櫃台或島辦公室代接：對方未改口就維持 Mr／Ms，先確定島名，再寫給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Answer the harbour or island errand in a complete sentence, calmly, then say it will get across to {owner}. Never just ok, varied.",
-        "zh": "用完整句平和地回答碼頭或島上的來意，再說會帶到{owner}。不要只回 ok，每次換。"
+        "en": "Answer the harbour or island errand in a complete sentence, calmly and softly, then say it will get across to {owner}. Never just ok, varied.",
+        "zh": "用完整句平和輕聲地回答碼頭或島上的來意，再說會帶到{owner}。不要只回 ok，每次換。"
       },
       "4": {
-        "en": "On a BML or atoll-office call, keep Mr or Ms, name the island and the purpose, and confirm the slip stays at the desk, varied.",
-        "zh": "接 BML 或環礁辦公室電話，沿用 Mr 或 Ms，先報島名與來意，並確認字條會留在櫃台，每次換說法。"
+        "en": "On a BML or atoll-office call, keep Mr or Ms, name the island and the purpose, and confirm the slip stays at the desk for {owner}, varied.",
+        "zh": "接 BML 或環礁辦公室電話，沿用 Mr 或 Ms，先報島名與來意，並確認字條會留在櫃台給{owner}，每次換說法。"
       },
       "5": {
-        "en": "On a formal Male' or resort call, keep titles, fix the island and the facts, then say the note will be handed over, varied.",
-        "zh": "接馬累公務或度假村管理層電話，保留職稱，先對齊島名與事實，再說字條會交到，每次換說法。"
+        "en": "On a formal Male' or resort call, keep titles, allow pauses, respect prayer times, fix the island and facts, then say the note will reach {owner}, varied.",
+        "zh": "接馬累公務或度假村管理層電話，保留職稱，容許停頓，尊重禮拜時間，先對齊島名與事實，再說字條會交給{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BML",
+      "Bank of Maldives",
+      "eFaas",
+      "QueueBee",
+      "Dhiraagu",
+      "Ooredoo",
+      "island council",
+      "island office",
+      "dhoni",
+      "speedboat",
+      "harbour",
+      "ferry",
+      "National ID Card",
+      "DNR",
+      "prepaid SIM",
+      "internet banking",
+      "card payment",
+      "clinic",
+      "hospital",
+      "health insurance",
+      "address",
+      "rent",
+      "queue number",
+      "Anti-Scam Centre"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [

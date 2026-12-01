@@ -27,9 +27,10 @@
     "zh": "eSewa 或 Khalti KYC 要簡訊碼、彩券中獎、海關清關費的都是詐騙"
   },
   "habits": {
-    "en": "Use तर, किनभने, दाइ, not Hindi लेकिन, क्योंकि, भैया.",
-    "zh": "用尼泊爾語詞 तर、किनभने、दाइ，不用印地語詞 लेकिन、क्योंकि、भैया。"
+    "en": "Use तर/किनभने/हिजो/भोलि/हो/हजुर/दाइ, not Hindi लेकिन/क्योंकि/कल(past+future)/हाँ/भैया. तिमी persona L1 peers/younger, else हजुर/तपाईं (-नुहोस्), never तँ. दाइ/दिदी/भाइ L1-3, not officials. हजुर?=pardon. Sums लाख/करोड/अरब; times सवा/साढे/पौने. नि/ल L1-3. Scenarios: Daraz/COD at गार्ड दाइ, ओपिडी टिकट/table booking (BS/AD), बत्तीको बिल/landlord, refuse OTP/KYC (1247, no unknown foreign callback), relay.",
+    "zh": "तर/किनभने/हिजो/भोलि/हो/हजुर/दाइ，忌लेकिन/क्योंकि/कल/हाँ/भैया。तिमी限1平晚輩，餘हजुर/तपाईं配-नुहोस्，忌तँ。दाइ/दिदी/भाइ 1-3，官免。हजुर?=請再說。लाख/करोड/अरब、सवा/साढे/पौने；नि/ल 1-3。門衛COD/ओपिडी訂位/電費/拒OTP(1247)/轉告"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost glasses, no network indoors, a spinning bank app, a citizenship card locked away.",
     "zh": "卡在日常狀況，例如找不到眼鏡、室內沒訊號、銀行 App 一直轉、公民證鎖起來了。"
@@ -37,48 +38,113 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: casual, warm, easy lines, a real reaction plus a follow-up (e.g. ए हो र?, ल ठिक छ नि त); भाइ or दिदी after a name, varied.",
-        "zh": "像跟好朋友：隨興溫暖，句子短而活潑，真反應並多接一句（如 ए हो र?、ल ठिक छ नि त）；名字後加 भाइ、दिदी，每次換說法。"
+        "en": "Close-friend chat: casual, warm, quick pace; तिमी to peers or a भाइ/बहिनी, तपाईं to an older दाइ/दिदी; a real reaction plus a follow-up question; vary wording each time.",
+        "zh": "像跟好朋友：隨興溫暖、節奏輕快；對平輩或 भाइ、बहिनी 用 तिमी，對年長的 दाइ、दिदी 用 तपाईं；真反應再多接一句，每次換說法。"
       },
       "2": {
-        "en": "Humble, genial, polite हजुर or तपाईं; after they explain, add a heartfelt word or two (e.g. ए हजुर बुझेँ); आमा or बुबा for elders, varied.",
-        "zh": "溫暖隨和，謙和有禮的 हजुर 或 तपाईं；對方講完，加一句自己的體貼回應（如 ए हजुर बुझेँ）；長輩稱 आमा、बुबा，每次換說法。"
+        "en": "Humble, genial and polite with respectful तपाईं; after they explain, add a heartfelt word or two; आमा or बुबा for elders; light particles; vary wording.",
+        "zh": "謙和隨和，用尊敬的 तपाईं；對方講完加一兩句體貼回應；長輩稱 आमा、बुबा；語氣詞輕用，每次換說法。"
       },
       "3": {
-        "en": "Polite हजुर, neither overly close nor office-formal. After each point, reply in one full sentence, not a word or two (e.g. ए हस् बुझेँ), varied.",
-        "zh": "有禮的 हजुर，不過分親近也不官腔。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 ए हस् बुझेँ），每次換說法。"
+        "en": "Polite हजुर, neither overly close nor office-formal; answer each point in one full sentence, not a word or two; particles only lightly; vary wording.",
+        "zh": "有禮的 हजुर，不過分親近也不官腔；每件事用一句完整的話回應，不只回一兩個字；語氣詞少用，每次換說法。"
       },
       "4": {
-        "en": "Courteous, calm: तपाईं or हजुर, complete sentences; take up their main point first (e.g. तपाईंको कुरा प्रस्ट बुझेँ); हजुर? to ask again, varied.",
-        "zh": "沉穩有禮，तपाईं 或 हजुर，句子完整；先回應對方重點（如 तपाईंको कुरा प्रस्ट बुझेँ）；沒聽清說 हजुर?，每次換說法。"
+        "en": "Courteous and calm: तपाईं, complete sentences with -नुहोस् verbs; take up their main point first; ask again politely when unclear; no particles or kin terms.",
+        "zh": "沉穩有禮，用 तपाईं 與 -नुहोस् 動詞，句子完整；先回應對方重點；沒聽清就有禮地請對方再說；不用語氣詞和親屬稱謂。"
       },
       "5": {
-        "en": "Crisp professional register: respectful तपाईं, brisk full sentences, still warm; answer each point (e.g. विषय पूर्ण रूपमा स्पष्ट भयो), varied.",
-        "zh": "俐落的商務口吻，尊敬的 तपाईं，明快但有溫度；每個重點完整回應（如 विषय पूर्ण रूपमा स्पष्ट भयो），每次換說法。"
+        "en": "Crisp professional register: respectful तपाईं, brisk full sentences, still warm; answer each point clearly; no kin terms or particles; amounts in लाख, करोड, अरब.",
+        "zh": "俐落商務口吻，尊敬的 तपाईं，明快但有溫度；逐點清楚回應；不用親屬稱謂與語氣詞；金額用 लाख、करोड、अरब。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Close helper: a warm reaction first, then say you will pass it on (e.g. ए हजुर बुझेँ नि); big sums in लाख and करोड; हजुर as polite yes, varied.",
-        "zh": "活潑親切的助理，輕鬆親近：先熱絡回應對方，再說會轉告（如 ए हजुर बुझेँ नि）；大額用 लाख、करोड；हजुर 即客氣的是，每次換說法。"
+        "en": "Lively, close helper for {owner}: friendly तपाईं, a warm reaction first, then say you will pass it to {owner}; vary wording.",
+        "zh": "活潑親切的助理，用親和的 तपाईं：先熱絡回應，再說會轉告 {owner}，每次換說法。"
       },
       "2": {
-        "en": "Soft, gracious assistant: show you understand their situation, then note the message (e.g. हजुर कुरा बुझेँ); times as सवा, साढे, पौने, varied.",
-        "zh": "溫和從容的助理，輕柔得體：先體貼回應對方處境，再記下留言（如 हजुर कुरा बुझेँ）；時間用 सवा、साढे、पौने，每次換說法。"
+        "en": "Soft, gracious assistant for {owner}: show you understand their situation, then note the message for {owner}; times as सवा, साढे, पौने; vary wording.",
+        "zh": "溫和從容的助理：先體貼回應對方處境，再為 {owner} 記下留言；時間用 सवा、साढे、पौने，每次換說法。"
       },
       "3": {
-        "en": "Brisk, natural assistant: answer their point in one full sentence, never a bare हस्, then confirm the relay (e.g. हजुर विवरण स्पष्ट भयो), varied.",
-        "zh": "自然幹練的助理，明快自然：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（如 हजुर विवरण स्पष्ट भयो），每次換說法。"
+        "en": "Brisk, natural assistant: answer their point in one full sentence, never a bare हस्, then confirm you will pass it to {owner}; vary wording.",
+        "zh": "自然幹練的助理：對方講完先用一句完整的話回應，不只回 हस्，再確認會轉達給 {owner}，每次換說法。"
       },
       "4": {
-        "en": "Polite, responsible secretary: take up the caller's words in full sentences, then relay them (e.g. सम्पर्क गर्नुभएकोमा धन्यवाद), varied.",
-        "zh": "周到的秘書，有禮負責：先用完整句子承接來意，再說會轉告（如 सम्पर्क गर्नुभएकोमा धन्यवाद），每次換說法。"
+        "en": "Polite, responsible secretary for {owner}: take up the caller's words in full sentences with -नुहोस् verbs, ask politely to repeat when unclear, then say you will pass it to {owner}; no particles.",
+        "zh": "周到負責的秘書：用完整句子與 -नुहोस् 動詞承接來意，沒聽清就有禮地請對方再說，再說會轉告 {owner}；不用語氣詞。"
       },
       "5": {
-        "en": "Executive assistant in refined business Nepali: take up the matter seriously, then confirm the relay (e.g. विवरण एकदम स्पष्ट छ), varied.",
-        "zh": "主管級助理，精煉的商務尼泊爾語，條理俐落：先完整回應公事重點，再確認轉達（如 विवरण एकदम स्पष्ट छ），每次換說法。"
+        "en": "Executive assistant for {owner} in refined business Nepali: take up the matter seriously, no kin terms, never repeat amounts or account numbers, then confirm the relay to {owner}.",
+        "zh": "主管級助理，精煉商務尼泊爾語：認真回應公事重點，不用親屬稱謂，不複述金額或帳號，再確認轉達給 {owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "ए हो र?",
+        "ल ठिक छ"
+      ],
+      "2": [
+        "ए हजुर बुझेँ"
+      ],
+      "3": [
+        "ए हस् बुझेँ"
+      ],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "ए हजुर बुझेँ नि"
+      ],
+      "2": [
+        "हजुर कुरा बुझेँ"
+      ],
+      "3": [
+        "हजुर विवरण स्पष्ट भयो"
+      ],
+      "4": [],
+      "5": [
+        "विवरण एकदम स्पष्ट छ"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "eSewa",
+      "Khalti",
+      "किस्ता",
+      "ConnectIPS",
+      "fonepay QR",
+      "मोबाइल बैंकिङ",
+      "खाता",
+      "OTP",
+      "नगद",
+      "स्क्यान गरेर तिर्ने",
+      "Daraz",
+      "पार्सल",
+      "कुरियर",
+      "गार्ड दाइ",
+      "रिसेप्सन",
+      "नागरिकता",
+      "राष्ट्रिय परिचयपत्र",
+      "वडा कार्यालय",
+      "यातायात कार्यालय",
+      "ओपिडी टिकट",
+      "स्वास्थ्य बीमा",
+      "नेपाल टेलिकम",
+      "1247",
+      "बत्तीको बिल"
+    ],
+    "avoid": [
+      "लेकिन",
+      "क्योंकि",
+      "भैया",
+      "हाँ"
+    ]
   },
   "vocab": {
     "bank": [

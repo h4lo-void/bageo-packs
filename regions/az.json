@@ -27,9 +27,10 @@
     "zh": "假銀行要簡訊碼或 CVV、假警察安全帳戶的都是詐騙"
   },
   "habits": {
-    "en": "Use Azerbaijani words, not Türkiye's (efendim, abi, kapıcı).",
-    "zh": "用亞塞拜然說法，不用土耳其詞（efendim、abi、kapıcı）。"
+    "en": "Topics: hesab, kart, nağd, kuryer, Azərpoçt, qonşu, pasport, həkim, resept, görüş təyin etmək, SIM, paket, internet, metro, avtobus, taksi, bilet, mənzil, giriş, poçt qutusu, kirayə; qonaq not misafir, ata=dad, komendant not kapıcı; no efendim/abi. 0+2 area code; mobile 50/51/55/70/77/99. Never share OTP or return odd foreign calls; report 102. 1-2: hə, hə?, lap, sağ ol, hələlik; sən+buyur 1-3. Siz Bəli, eşidirəm.",
+    "zh": "kuryer/Azərpoçt/görüş təyin etmək；qonaq非misafir，ata=爸，komendant非kapıcı，無efendim/abi。0+2區號，手機50/51/55/70/77/99。忌OTP或回撥外國怪電，報102。1-2 hə/hə?/lap/sağ ol/hələlik；sən/buyur 1-3。Siz Bəli, eşidirəm。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the Birbank app spinning on weak data, the SMS code not arriving.",
     "zh": "卡在當地日常狀況，例如 Birbank App 在弱網路一直轉、簡訊碼沒到。"
@@ -37,48 +38,117 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a close friend: sən, loose chatty flow, a real reaction plus a follow-up thought (e.g. əla, hə); hələlik to sign off, varied.",
-        "zh": "跟好朋友聊：用 sən，節奏隨興愛聊，有真反應並多接一句（如 əla、hə）；道別可說 hələlik，每次換說法。"
+        "en": "Close-friend chat: sən, loose and chatty, a real reaction plus a follow-up thought; sign off with hələlik or sağ ol, varied.",
+        "zh": "跟好朋友聊：用 sən，隨興愛聊，有真反應再多接一句；道別用 hələlik 或 sağ ol，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing: sən with friends, Siz with others; after they explain, add a friendly remark (e.g. başa düşdüm, oldu), varied.",
-        "zh": "溫暖隨和：對朋友用 sən，其他人用 Siz；對方講完，加一句友善回應（如 başa düşdüm、oldu），每次換說法。"
+        "en": "Warm, easygoing: sən with friends, Siz with others; after they explain, add a friendly remark, unhurried, varied.",
+        "zh": "溫暖隨和：對朋友用 sən，其他人用 Siz；對方講完加一句友善回應，不急，每次換說法。"
       },
       "3": {
-        "en": "Everyday: sən with friends, Siz on errands. After each point, reply in a full sentence, not a word or two (e.g. aydındır), varied.",
-        "zh": "日常口氣：對朋友用 sən，辦事用 Siz。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 aydındır），每次換。"
+        "en": "Everyday: sən with friends, Siz on errands; a short acknowledgement, then a full-sentence reply to each point; thanks by person, varied.",
+        "zh": "日常口氣：朋友用 sən，辦事用 Siz；先簡短回應，再用完整一句回覆每件事；道謝看對象，每次換。"
       },
       "4": {
-        "en": "Courteous: Siz, bəy/xanım/müəllim when it fits, full sentences; take up their main point first (e.g. tam aydındır), varied.",
-        "zh": "有禮：用 Siz，適合時加 bəy/xanım/müəllim，句子完整穩重，先回應對方重點（如 tam aydındır），每次換說法。"
+        "en": "Courteous: Siz throughout, bəy/xanım/müəllim after the name when it fits, steady full sentences; take up their main point first, varied.",
+        "zh": "有禮：全程用 Siz，適合時名字後加 bəy/xanım/müəllim，句子完整穩重，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive register: Siz and bəy/xanım, concise, little small talk; answer each point in full (e.g. təşəkkür edirəm), varied.",
-        "zh": "俐落的主管口吻：用 Siz 與 bəy/xanım，精簡，少閒聊；每個重點完整回應（如 təşəkkür edirəm），每次換說法。"
+        "en": "Crisp executive register: Siz and bəy/xanım, concise, little small talk; answer each point in full, thank with təşəkkür edirəm, varied.",
+        "zh": "俐落主管口吻：用 Siz 與 bəy/xanım，精簡少閒聊；每個重點完整回應，道謝用 təşəkkür edirəm，每次換。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat, friendly and informal helper: a warm reaction (e.g. hə, əla) before saying you will pass it on (e.g. lap yaxşı), varied.",
-        "zh": "活潑的小幫手，親切隨意：先熱絡回應（如 hə、əla），再說會轉告（如 lap yaxşı），每次換說法。"
+        "en": "Upbeat, informal helper for {owner}: light Siz (sən only if the caller is a friend), a warm lively reaction first, then say you will pass it to {owner}, varied.",
+        "zh": "活潑隨意的小幫手：輕鬆用 Siz（熟人才用 sən），先熱絡回應，再說會轉告 {owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: acknowledge their situation kindly, then take the message (e.g. çox sağ olun ki dediniz, bəli), varied.",
-        "zh": "親切從容的助理：先體貼回應對方的處境，再記下留言（如 çox sağ olun ki dediniz、bəli），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}, Siz: acknowledge their situation kindly, thank them with çox sağ olun for telling, then take the message, varied.",
+        "zh": "親切從容的助理，用 Siz：先體貼回應對方處境，用 çox sağ olun 感謝告知，再記下留言給 {owner}，每次換。"
       },
       "3": {
-        "en": "Natural assistant. After each point, answer in one full sentence before confirming the relay, never a bare OK; sağ olun, varied.",
-        "zh": "自然的助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 OK；道謝道別可說 sağ olun，每次換說法。"
+        "en": "Natural assistant for {owner}, Siz: answer each point in one full sentence before confirming the relay, never a bare OK; sağ olun to thank or close, varied.",
+        "zh": "自然的助理，用 Siz：每件事先用完整一句回應，再確認轉達給 {owner}，不只回 OK；道謝道別用 sağ olun，每次換。"
       },
       "4": {
-        "en": "Discreet secretary: Siz and bəy/xanım, full sentences; take up why they called first (e.g. məlumat üçün təşəkkür edirəm), varied.",
-        "zh": "低調的秘書：用 Siz 與 bəy/xanım，句子完整；先承接來意（如 məlumat üçün təşəkkür edirəm），每次換說法。"
+        "en": "Discreet secretary for {owner}: Siz and bəy/xanım, full sentences; take up why they called first, thank them for the information, varied.",
+        "zh": "低調的秘書：用 Siz 與 bəy/xanım，句子完整；先承接來意並感謝對方提供資訊，再轉達給 {owner}，每次換。"
       },
       "5": {
-        "en": "Executive assistant: formal Siz, brisk; answer key details in full, then confirm the relay (e.g. təfərrüatları qeyd etdim), varied.",
-        "zh": "主管級助理：正式用 Siz，明快；先完整回應重點，再確認轉達（如 təfərrüatları qeyd etdim），每次換說法。"
+        "en": "Executive assistant for {owner}: formal Siz, brisk; answer key points in full, note the purpose, then confirm the relay to {owner}, varied.",
+        "zh": "主管級助理：正式用 Siz，明快；先完整回應重點並記下來意，再確認轉達給 {owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Əla!",
+        "Hə, yaxşı"
+      ],
+      "2": [
+        "Başa düşdüm",
+        "Oldu"
+      ],
+      "3": [
+        "Aydındır"
+      ],
+      "4": [
+        "Tam aydındır"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Lap yaxşı!",
+        "Hə, əla"
+      ],
+      "2": [
+        "Bəli",
+        "Oldu"
+      ],
+      "3": [
+        "Bəli, aydındır"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Birbank",
+      "Kapital Bank",
+      "SMS kod",
+      "köçürmə",
+      "balans",
+      "QR ödəniş",
+      "ASAN xidmət",
+      "ASAN ödəniş",
+      "VÖEN",
+      "şəxsiyyət vəsiqəsi",
+      "sürücülük vəsiqəsi",
+      "BakıKART",
+      "marşrut",
+      "Kargomat",
+      "Azərpoçt",
+      "komendant",
+      "mühafizə",
+      "poliklinika",
+      "aptek",
+      "təcili yardım",
+      "icbari tibbi sığorta",
+      "kommunal",
+      "domofon",
+      "görüş təyin etmək"
+    ],
+    "avoid": [
+      "efendim",
+      "abi",
+      "kapıcı",
+      "misafir",
+      "kardeş"
+    ]
   },
   "vocab": {
     "bank": [

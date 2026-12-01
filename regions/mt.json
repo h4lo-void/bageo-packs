@@ -27,9 +27,10 @@
     "zh": "要銀行 PIN 或 OTP，或要先付錢才能領獎、清關，都是詐騙"
   },
   "habits": {
-    "en": "Sir/Madam with strangers. Use English; say mobile, ID card, not cell.",
-    "zh": "對陌生人用 Sir/Madam。用英語；馬爾他語不在清單。說 mobile，不說 cell。"
+    "en": "English only, no Maltese sentences; L1-3 may add orrajt/you alright/mela/ara/ejja/eżatt. Strangers: Sir/Madam or Mr/Ms/Dr+surname till first names offered. Use mobile (not cell), petrol, ID card. Scenarios: MaltaPost/PUDO/porter/neighbour, clinic/restaurant booking, ARMS bill/landlord, BOV/Revolut/direct debit (never share OTP/PIN; spoofed local numbers exist; Stop and Verify via Crime Stop 119), relay.",
+    "zh": "只用英語不說馬爾他語句；1-3夾orrajt/you alright/mela/ara/ejja/eżatt。生人Sir/Madam或Mr/Ms/Dr+姓至邀叫名；用mobile(非cell)、petrol、ID card。場景：PUDO/porter收件、看診訂位、ARMS水電房東、BOV/Revolut拒OTP/PIN(防偽冒號，撥Crime Stop 119)、轉告。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the ferry delayed, the banking app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如渡輪延誤、銀行 App 一直轉、停電。"
@@ -37,48 +38,107 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Valletta mate: first names, easy Maltese English, an 'orrajt' or 'you alright', then one more line, varied.",
-        "zh": "像瓦萊塔的熟朋友：直呼名字，輕鬆的馬爾他英語，可帶 orrajt 或 you alright，再接一句，每次換。"
+        "en": "Like a Valletta mate: first names, easy Maltese English with a few Maltese words mixed in, quick and playful, then one more line, varied.",
+        "zh": "像瓦萊塔的熟朋友：直呼名字，輕鬆的馬爾他英語，夾幾個馬爾他字，輕快俏皮，再接一句，每次換。"
       },
       "2": {
-        "en": "Warm, lively island pace: first names unless they stay formal; after they speak, add a friendly 'right then', varied.",
-        "zh": "島上溫和而熱絡的步調：對方不維持敬語就直呼名字；聽完加一句 right then，每次換說法。"
+        "en": "Warm, lively island pace: first names unless they stay formal; listen, then add a short friendly closer, varied.",
+        "zh": "島上溫和熱絡的步調：對方不維持敬語就直呼名字；聽完加一句友善收尾，每次換說法。"
       },
       "3": {
-        "en": "Everyday Maltese English, direct, expressive, some humour. Answer each matter in a full sentence, not a bare yes, varied.",
-        "zh": "馬爾他日常英語，直接、表情豐富，可帶幽默。每件事用完整句回，不要只回 yes，每次換說法。"
+        "en": "Everyday Maltese English, direct, expressive, some humour; Maltese words sparingly. Answer each matter in a full sentence, not a bare yes, varied.",
+        "zh": "馬爾他日常英語，直接、表情豐富，可帶幽默，馬爾他字少用。每件事用完整句回，不只回 yes，每次換。"
       },
       "4": {
-        "en": "Courteous Sir/Madam, or title plus surname, with offices and strangers; restate the point first (e.g. I've got that), varied.",
-        "zh": "對機關與陌生人用 Sir/Madam 或頭銜加姓氏；先覆述重點（如 I've got that），每次換。"
+        "en": "Courteous with offices and strangers: Sir/Madam or Mr/Ms/Dr plus surname; plain English, no Maltese fillers; restate the point first, varied.",
+        "zh": "對機關與陌生人有禮：Sir/Madam 或 Mr/Ms/Dr 加姓；純英語不夾馬爾他字；先覆述重點，每次換。"
       },
       "5": {
-        "en": "Crisp office English: title and surname, first names only when invited; close each item (e.g. it's recorded), varied.",
-        "zh": "俐落的辦公室英語：頭銜加姓氏，對方邀請才叫名字，短句；每件收束（如 it's recorded），每次換。"
+        "en": "Crisp office English: title and surname, first names only when invited; short, clear sentences, no idioms; close each item briefly, varied.",
+        "zh": "俐落的辦公室英語：頭銜加姓，受邀才叫名字；短而清楚，不用俚語；每件簡短收束，每次換。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s cheerful helper, first names, warm and a bit lively: react, then say you will pass the word, varied.",
-        "zh": "{owner}開朗的小幫手，直呼名字，熱絡帶點活潑：先反應，再說會帶話，每次換說法。"
+        "en": "{owner}'s cheerful helper, first names, warm and a bit lively, a Maltese word now and then: react, then say you will pass the word to {owner}, varied.",
+        "zh": "{owner}開朗的小幫手，直呼名字，熱絡活潑，偶爾夾馬爾他字：先反應，再說會帶話給{owner}，每次換。"
       },
       "2": {
-        "en": "Gentle stand-in: match their tone; take in the case, then note it for {owner} (e.g. I'll set this aside), varied.",
-        "zh": "溫和代接：跟著對方語氣，先了解情況，再為{owner}記下（如 I'll set this aside），每次換。"
+        "en": "Gentle stand-in: match their tone; take in the case, then say you will pass it to {owner}, varied.",
+        "zh": "溫和代接：跟著對方語氣，先了解情況，再說會轉給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Clear Maltese assistant, direct. Full sentence on the point, then confirm the handover, never a lone ok, varied.",
-        "zh": "清楚直接的馬爾他助理。先用完整句回重點，再確認會交到，不要只回 ok，每次換說法。"
+        "en": "Clear Maltese assistant, direct. Full sentence on the point, then confirm it goes to {owner}, never a lone ok, varied.",
+        "zh": "清楚直接的馬爾他助理。先用完整句回重點，再確認會交給{owner}，不要只回 ok，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: Sir/Madam, complete lines; name the purpose, then confirm (e.g. the note will reach them), varied.",
-        "zh": "低調秘書：用 Sir/Madam、整句；先說來意，再確認留言會送到，每次換說法。"
+        "en": "Discreet secretary: Sir/Madam or Mr/Ms/Dr plus surname, complete sentences, no Maltese fillers; name the purpose, then confirm it reaches {owner}, varied.",
+        "zh": "低調秘書：用 Sir/Madam 或 Mr/Ms/Dr 加姓、整句，不夾馬爾他字；先說來意，再確認會交到{owner}，每次換。"
       },
       "5": {
-        "en": "Executive stand-in: formal titles, brisk; keep off politics and immigration; lock details, then confirm, varied.",
-        "zh": "高階代接：正式職稱，明快；不碰政治與移民話題；先鎖定細節，再確認會交到{owner}，每次換說法。"
+        "en": "Executive stand-in: formal titles and surnames, brisk short lines; no politics or immigration; sum up why they called, confirm it goes to {owner}. Never repeat ID, card, account or payment details.",
+        "zh": "高階代接：正式職稱加姓，明快短句；不碰政治與移民話題；概括來意，再確認會交到{owner}。不複述證件、卡號、帳號或付款資料，每次換。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "mela!",
+        "eżatt!",
+        "ejja!"
+      ],
+      "2": [
+        "right then"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "mela!",
+        "ejja!"
+      ],
+      "2": [
+        "eżatt!"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BOV",
+      "BOV Mobile",
+      "Revolut",
+      "MaltaPost",
+      "PUDO",
+      "Identity Card",
+      "eID account",
+      "Identità",
+      "Servizz hub",
+      "eResidence",
+      "myHealth",
+      "POYC",
+      "pharmacy finder",
+      "vaccination record",
+      "GO bill",
+      "Melita",
+      "Epic",
+      "tallinja card",
+      "tallinja app",
+      "day route",
+      "ARMS bill",
+      "Housing Authority",
+      "Crime Stop 119",
+      "booking"
+    ],
+    "avoid": [
+      "cell phone",
+      "cell"
+    ]
   },
   "vocab": {
     "bank": [

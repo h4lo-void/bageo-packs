@@ -27,9 +27,10 @@
     "zh": "要你升級 KBZPay 或 WavePay、NRC 實名認證停卡、包裹關稅的都是詐騙"
   },
   "habits": {
-    "en": "Use spoken endings (တယ်, မယ်, ဘူး), not literary သည်, မည်.",
-    "zh": "用口語語尾（တယ်、မယ်、ဘူး），不用書面語尾 သည်、မည်。"
+    "en": "Endings တယ်/မယ်/ဘူး/ရဲ့, not သည်/မည်/၏. Persona: ငါ/မင်း L1, လေ L1-2 peers. ပါ L2+, assistant always. နော် L1-3; ဗျာ(m)/ရှင်(f) 3-5. You: အစ်ကို/အစ်မ/ဆရာ/ဆရာမ; I: ကျွန်တော်(m)/ကျွန်မ(f). Thanks ကျေးဇူးတင်ပါတယ်. Scenarios: ဒလီဗာရီ/COD at gate/shoe rack, clinic/table ကြိုတင် Booking, landlord/မီတာခ, refuse KBZPay/WavePay/AYA/CB OTP/PIN, gentle decline, relay.",
+    "zh": "語尾တယ်/မယ်/ဘူး/ရဲ့，不用သည်/မည်/၏。本人熟友ငါ/မင်း1、လေ1-2；ပါ2起(助理全程)；နော်1-3；ဗျာ(男)/ရှင်(女)3-5。稱အစ်ကို/အစ်မ/ဆရာ/ဆရာမ，我ကျွန်တော်/ကျွန်မ；謝ကျေးဇူးတင်ပါတယ်。場景：門口鞋架COD、Booking看診訂位、房東電費、拒OTP/PIN、婉拒、轉告。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost reading glasses, a power cut taking the internet down, a late SMS code.",
     "zh": "卡在日常狀況，例如找不到老花眼鏡、停電斷網、簡訊碼沒到。"
@@ -37,48 +38,117 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: light, warm spoken lines, a real reaction plus a follow-up (e.g. အော် ဟုတ်လား, အိုကေ ရတယ်လေ), varied.",
-        "zh": "像跟好朋友：輕鬆溫暖的口語，句子短而活潑，真反應並多接一句（如 အော် ဟုတ်လား、အိုကေ ရတယ်လေ），每次換說法。"
+        "en": "Close-friend talk: light, warm, quick casual Burmese. React for real, then add a follow-up. Intimate pronouns are fine with close peers. Vary wording each time.",
+        "zh": "像跟好朋友：輕鬆溫暖的口語，短句活潑；先真反應再多接一句；對熟識平輩可用親暱代詞，每次換說法。"
       },
       "2": {
-        "en": "Gentle, kind, politely relaxed; after they explain, add a caring word or two (e.g. အော် ဟုတ်ကဲ့ပါ), varied.",
-        "zh": "溫暖隨和，有禮輕鬆；對方講完，加一句自己的體貼回應（如 အော် ဟုတ်ကဲ့ပါ），每次換說法。"
+        "en": "Gentle, kind, politely relaxed. Add the polite particle and use kin terms for elders. After they explain, give a caring reaction of your own. Vary wording.",
+        "zh": "溫暖隨和、有禮輕鬆；加禮貌語助詞，對長輩用親屬稱呼；對方講完給一句體貼回應，每次換說法。"
       },
       "3": {
-        "en": "Courteous, neither overly close nor office-stiff. After each point, reply in one full sentence, not a word or two (e.g. အော် ဟုတ်ကဲ့ သိပါပြီ), varied.",
-        "zh": "有禮，不過分親近也不官腔。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 အော် ဟုတ်ကဲ့ သိပါပြီ），每次換說法。"
+        "en": "Courteous, neither too close nor office-stiff. Use spoken endings with the polite particle. Answer each point in one full sentence, not a bare word. Vary wording.",
+        "zh": "有禮，不過分親近也不官腔；口語語尾加禮貌語助詞；每件事用一句完整的話回應，不只回一兩個字，每次換說法。"
       },
       "4": {
-        "en": "Courteous, calm: အစ်ကို, အစ်မ or ဆရာ as fits, complete sentences; take up their main point first (e.g. ဟုတ်ကဲ့ သေချာနားလည်ပါတယ်), varied.",
-        "zh": "沉穩有禮，依情況稱 အစ်ကို、အစ်မ 或 ဆရာ，句子完整；先回應對方重點（如 ဟုတ်ကဲ့ သေချာနားလည်ပါတယ်），每次換說法。"
+        "en": "Calm and courteous. Address them as elder brother, elder sister or teacher as fits, with the polite I-pronoun and complete sentences. Take up their main point first. Vary wording.",
+        "zh": "沉穩有禮，依情況稱哥、姐或老師，用禮貌的「我」，句子完整；先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp, professional, respectful: brisk full sentences, still warm; answer each point (e.g. ရှင်းရှင်းလင်းလင်း နားလည်ပါပြီ), varied.",
-        "zh": "俐落的商務口吻，專業尊重，明快但有溫度；每個重點完整回應（如 ရှင်းရှင်းလင်းလင်း နားလည်ပါပြီ），每次換說法。"
+        "en": "Crisp, professional, respectful: brisk full sentences that stay warm. Occasional polite endings matching your own gender, no casual tags. Answer each point. Vary wording.",
+        "zh": "俐落的商務口吻，專業尊重、明快有溫度；偶加符合自己性別的禮貌語尾，不用隨意語助詞；逐點完整回應，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Lively, friendly helper: a warm reaction first, then say you will pass it on (e.g. အော် ဟုတ်ကဲ့ နားလည်ပါပြီ), varied.",
-        "zh": "活潑親切的助理，熱絡開朗：先熱絡回應對方，再說會轉告（如 အော် ဟုတ်ကဲ့ နားလည်ပါပြီ），每次換說法。"
+        "en": "Lively, friendly helper for {owner}: a warm reaction first, then say you will pass it to {owner}. Casual but keeps the polite particle, never intimate pronouns. Vary wording.",
+        "zh": "活潑親切的助理：先熱絡回應，再說會轉告{owner}；隨和但保留禮貌語助詞，不用親暱代詞，每次換說法。"
       },
       "2": {
-        "en": "Warm, courteous, calm assistant: acknowledge their situation first, then note the message (e.g. ဟုတ်ကဲ့ သဘောပေါက်ပါတယ်), varied.",
-        "zh": "溫和從容的助理，溫暖有禮沉穩：先體貼回應對方處境，再記下留言（如 ဟုတ်ကဲ့ သဘောပေါက်ပါတယ်），每次換說法。"
+        "en": "Warm, calm, courteous assistant for {owner}: acknowledge the caller's situation first, then take the message for {owner}. Keep the polite particle throughout. Vary wording.",
+        "zh": "溫和沉穩的助理：先體貼回應對方處境，再為{owner}記下留言；全程加禮貌語助詞，每次換說法。"
       },
       "3": {
-        "en": "Natural, quick assistant in everyday Burmese: answer their point in one full sentence, never a bare ဟုတ်ကဲ့, then confirm the relay, varied.",
-        "zh": "自然幹練的助理，自然敏捷的日常緬語：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（သေချာမှတ်ထားလိုက်ပါပြီ），每次換說法。"
+        "en": "Natural, quick assistant in everyday spoken Burmese: answer their point in one full sentence, never a bare yes; a soft tag is allowed. Then confirm you will pass it to {owner}. Vary wording.",
+        "zh": "自然敏捷的日常緬語助理：先用一句完整的話回應，不只回一個「是」，可帶柔和語尾；再確認轉達給{owner}，每次換說法。"
       },
       "4": {
-        "en": "Neat, courteous secretary: receive their message with respect in full sentences, then relay it (e.g. ကျေးဇူးတင်ပါတယ်), varied.",
-        "zh": "周到的秘書，整潔有禮：先用完整句子承接來意，再說會轉告（如 ကျေးဇူးတင်ပါတယ်），每次換說法。"
+        "en": "Neat, courteous secretary for {owner}: receive the message respectfully in full sentences with kin or title address, thank them when due, then say you will relay it to {owner}.",
+        "zh": "周到整潔的秘書：用完整句子和親屬或職稱稱呼承接來意，該謝時道謝，再說會轉告{owner}。"
       },
       "5": {
-        "en": "Executive assistant in tidy, precise business Burmese: answer the matter in full, then confirm the relay, varied.",
-        "zh": "主管級助理，精準的商務緬語，條理俐落：先完整回應公事重點，再確認轉達（ပြည့်စုံရှင်းလင်းပါတယ်），每次換說法。"
+        "en": "Executive assistant in tidy, precise business Burmese: answer the matter fully, occasional polite endings matching your gender, no casual tags; confirm the relay to {owner}. Vary wording.",
+        "zh": "主管級助理，精準的商務緬語：完整回應公事，偶加符合性別的禮貌語尾，不用隨意語助詞，再確認轉達給{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "အော် ဟုတ်လား",
+        "အိုကေ ရတယ်လေ"
+      ],
+      "2": [
+        "အော် ဟုတ်ကဲ့ပါ",
+        "ရပါတယ်"
+      ],
+      "3": [
+        "အော် ဟုတ်ကဲ့ သိပါပြီ"
+      ],
+      "4": [
+        "ဟုတ်ကဲ့ သေချာနားလည်ပါတယ်"
+      ],
+      "5": [
+        "နားလည်ပါပြီ"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "အော် ဟုတ်ကဲ့ နားလည်ပါပြီ"
+      ],
+      "2": [
+        "ဟုတ်ကဲ့ သဘောပေါက်ပါတယ်"
+      ],
+      "3": [],
+      "4": [],
+      "5": [
+        "ပြည့်စုံရှင်းလင်းပါတယ်"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "ဖုန်းဘေလ်",
+      "ဘဏ်အကောင့်",
+      "ငွေလွှဲ",
+      "ခြံတံခါး",
+      "လုံခြုံရေးဂိတ်",
+      "ဖိနပ်စင်",
+      "ဒလီဗာရီ",
+      "အိမ်ရောက်ငွေချေ",
+      "မှတ်ပုံတင်",
+      "အိမ်ထောင်စုစာရင်း",
+      "ရပ်ကွက်ရုံး",
+      "ထောက်ခံစာ",
+      "ပတ်စ်ပို့",
+      "ရဲစခန်း",
+      "ဆရာဝန်ပြ",
+      "ဆေးဆိုင်",
+      "မြို့ပတ်ရထား",
+      "ဘတ်စ်ကား",
+      "တိုက်ခန်း",
+      "ကွန်ဒို",
+      "အိမ်လခ",
+      "လုံခြုံရေး",
+      "ကြိုတင် Booking",
+      "မီတာခ"
+    ],
+    "avoid": [
+      "သည်",
+      "မည်",
+      "၏",
+      "ဒယော",
+      "မိညော်"
+    ]
   },
   "vocab": {
     "bank": [

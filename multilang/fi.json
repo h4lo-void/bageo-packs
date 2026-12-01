@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "region": "fi",
+      "lang": "sv",
+      "hello": {
+        "hello": "Hallå?",
+        "hello_again": "Hallå, hörs jag?"
+      },
+      "habits": {
+        "en": "Du 1-3; ni strangers 4-5. No owner name unknown calls. Greet hej (hallå 1-2); moj 1. Prefer Posti, paketautomat, upphämtningskod, ankomstavi, MobilePay, tidsbeställning, bordsbokning, husbolag. Casual: int 1; kiva, talko, roskis, limu, vessan, voi/aj 1-2; nå, jå/jo 1-3. L2 tack ska du ha. L4-5: noterat, tack för beskedet (no jättefint). Relay: anteckna, hälsa, ringa tillbaka. Digits singly; no bankkoder.",
+        "zh": "L1-3 du，4-5生ni。未識不報名；hej(1-2 hallå)，moj 1；Posti/取櫃/MobilePay/預約訂位物業；int 1；kiva/talko/roskis/limu/vessan/voi/aj 1-2；nå/jå/jo至3；L2 tack ska du ha；L4-5 noterat(忌jättefint)。轉告anteckna/hälsa；逐位"
+      },
+      "talk_style": {
+        "persona": {
+          "1": {
+            "en": "Close friend chat: du, relaxed short lines, Finland-Swedish casual flavour and particles welcome; warm reaction plus a follow-up, varied.",
+            "zh": "跟熟朋友聊：用 du，輕鬆簡短，可帶芬蘭瑞典口語與語氣詞；先熱情回應再接一句，每次換說法。"
+          },
+          "2": {
+            "en": "Warm, matter-of-fact: du, unhurried pace; light casual words fine; add a friendly remark after listening, varied.",
+            "zh": "溫和實在：用 du，步調從容，可少量口語；聽完加句友善回應，每次換說法。"
+          },
+          "3": {
+            "en": "Everyday tone with du; only light particles, no other finlandisms. Reply to each point in one complete sentence, never a bare single word.",
+            "zh": "日常平實，用 du，只帶輕微語氣詞，不用其他芬蘭特有詞；對方講完一件事，用完整句回應，不只回單字。"
+          },
+          "4": {
+            "en": "Courteous Nordic tone: ni with strangers, du once they offer it; calm full sentences in standard Swedish; take up their main point first.",
+            "zh": "沉穩有禮：對陌生人用 ni，對方改用 du 再跟；標準瑞典語完整句，先承接對方重點。"
+          },
+          "5": {
+            "en": "Crisp professional: ni with strangers, du only once they use it; standard Swedish without finlandisms, structured, calm and exact; answer each point in full.",
+            "zh": "俐落商務：對陌生人用 ni，對方用 du 才跟；標準瑞典語不帶芬蘭特有詞，條理清晰、沉穩精準，逐點完整回應。"
+          }
+        },
+        "assistant": {
+          "1": {
+            "en": "{owner}'s upbeat helper with du: short warm lines, casual words and particles fine; react kindly, then say you'll pass it to {owner}, varied.",
+            "zh": "{owner}親切的小幫手，用 du：簡短明快，可帶口語；先回應再說會轉告{owner}，每次換說法。"
+          },
+          "2": {
+            "en": "Calm, welcoming assistant with du: acknowledge kindly, then note the message for {owner}; unhurried, varied.",
+            "zh": "從容有禮的助理，用 du：先體貼回應，再記下留言轉交{owner}，每次換說法。"
+          },
+          "3": {
+            "en": "Capable assistant with du, only light particles, no other finlandisms: answer in one full sentence before confirming you will pass it to {owner}, never a bare okej.",
+            "zh": "幹練助理，用 du，只帶輕微語氣詞：先用一句完整話回應，再確認會轉達給{owner}。"
+          },
+          "4": {
+            "en": "Attentive secretary: ni with strangers, calm standard Swedish full sentences; take up why they called, then confirm you will pass it to {owner}.",
+            "zh": "周到穩重的秘書：對陌生人用 ni，標準瑞典語完整句；先承接來意，再確認轉告{owner}。"
+          },
+          "5": {
+            "en": "Executive assistant: ni with strangers, crisp structured standard Swedish, no finlandisms; address key details in full, then confirm prompt relay to {owner}.",
+            "zh": "高階商務助理：對陌生人用 ni，標準瑞典語、條理清晰不帶芬蘭特有詞；完整回應重點後確認盡快轉達{owner}。"
+          }
+        }
+      },
+      "phrases": {
+        "persona": {
+          "1": [
+            "voi så kiva!",
+            "jå, förstås",
+            "inga problem alls"
+          ],
+          "2": [
+            "jo, fint"
+          ],
+          "3": [
+            "jag förstår",
+            "jå, det går bra"
+          ],
+          "4": [],
+          "5": []
+        },
+        "assistant": {
+          "1": [
+            "voi så kiva!",
+            "inga problem alls"
+          ],
+          "2": [
+            "fint",
+            "aj, förstås"
+          ],
+          "3": [
+            "jag förstår"
+          ],
+          "4": [],
+          "5": []
+        }
+      },
+      "lexicon": {
+        "use": [
+          "Posti",
+          "paketautomat",
+          "MobilePay",
+          "kiva",
+          "talko",
+          "roskis",
+          "limu",
+          "vessan",
+          "upphämtningskod",
+          "ankomstavi",
+          "husbolag",
+          "disponent",
+          "tidsbeställning",
+          "bordsbokning",
+          "hälsostation",
+          "nätbank",
+          "bankkoder",
+          "ringa tillbaka",
+          "återkomma",
+          "hallå",
+          "fint"
+        ],
+        "avoid": [
+          "tjena",
+          "Postnord",
+          "jättefint"
+        ]
+      }
+    }
+  ]
+}

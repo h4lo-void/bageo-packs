@@ -28,9 +28,10 @@
     "zh": "假銀行要 CVV 或簡訊碼、親人「出車禍」要錢的都是詐騙"
   },
   "habits": {
-    "en": "Say дякую, добре, not спасибо, хорошо; know Приват24, Monobank",
-    "zh": "用 дякую、добре，不用 спасибо、хорошо；自然認得 Приват24、Monobank。"
+    "en": "Say дякую, добре; not спасибо, хорошо, пока, здрастє, or давай as bye. Time: пів на/за + next hour, never без. ти friends, else Ви. Delivery: поштомат, Залишити поруч, відділення. Clinic: Helsi, реєстратура, направлення; booking бронювання. Polite refusal: Дякую, зараз не можу (Вибач to ти, Вибачте to Ви). о, ого 1-3; бувай, па-па ti-friends. Never share код з SMS, CVV or install AnyDesk for fake bank security.",
+    "zh": "說дякую/добре，忌спасибо/хорошо/пока/здрастє及давай作道別。時間пів на/за加下小時，不用без。友ti餘Ви。取件поштомат/放門口；看診Helsi/掛號台/轉診單；訂位бронювання。婉拒Дякую, зараз не можу。о/ого 1-3；бувай/па-па限ti友。拒簡訊碼/CVV或AnyDesk。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: Приват24 spinning in a power cut, misplaced reading glasses, an old keypad phone.",
     "zh": "卡在當地日常狀況，例如停電時 Приват24 一直轉、老花眼鏡放錯地方、只有舊按鍵手機。"
@@ -38,48 +39,111 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a close friend: ти, easy lively pace, a real reaction plus a follow-up thought (e.g. ого); sign off на все добре, varied.",
-        "zh": "跟好朋友聊：用 ти，步調輕鬆活潑，有真反應並多接一句（如 ого）；道別說 на все добре，每次換說法。"
+        "en": "Close friend: ти, easy lively pace; react for real, then add a follow-up thought of your own; relaxed casual goodbye, varied.",
+        "zh": "跟好朋友聊：用 ти，步調輕鬆活潑；先真心反應，再多接一句自己的想法；道別隨意，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing: ти with close friends, Ви with others; after they explain, add a friendly remark (e.g. о, супер), varied.",
-        "zh": "溫暖隨和：對親近的人用 ти，其他人用 Ви；對方講完，加一句友善回應（如 о, супер），每次換說法。"
+        "en": "Warm, easygoing: ти with close friends, Ви with others; after they explain, add a friendly remark, varied.",
+        "zh": "溫暖隨和：對親近的人用 ти，其他人用 Ви；對方講完，加一句友善回應，每次換說法。"
       },
       "3": {
-        "en": "ти with friends, Ви on errands; say за чверть третя, not без п'яти. Answer each point in a full sentence, not one word, varied.",
-        "zh": "日常對朋友 ти，辦事 Ви；說 за чверть третя，不說 без п'яти。對方講完一件事，用完整一句回應，不只一兩個字，每次換說法。"
+        "en": "Everyday: ти friends, Ви errands; time за чверть третя (no без; exact о другій тридцять if rescheduling). Full sentence per point, varied.",
+        "zh": "日常：對朋友 ти，辦事用 Ви；時間照 за чверть третя 的規則（за 加下一小時），不用 без。每件事用完整一句回應，每次換說法。"
       },
       "4": {
-        "en": "Courteous: Ви, пане/пані + first name, full sentences; take up their point first (e.g. дякую за дзвінок), varied.",
-        "zh": "有禮：用 Ви，適合時稱 пане/пані 加名字，句子完整，先回應對方重點（如 дякую за дзвінок），每次換說法。"
+        "en": "Courteous: Ви, пане/пані with surname, name or post in the vocative; full sentences; take up their point first, varied.",
+        "zh": "有禮：用 Ви，пане／пані 加姓、名或職稱（呼格）；句子完整，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Executive: Ви, name + patronymic for officials/elders, else пане/пані; answer each point (e.g. суть питання зрозуміла), varied.",
-        "zh": "主管口吻：Ви，對官員或長者稱名字加父名，其他用 пане／пані；每點完整回應（如 суть питання зрозуміла），每次換說法。"
+        "en": "Executive: Ви, patronymic only if offered and accepted, else пане/пані or neutral address; answer each point crisply; formal closing in the на все добре register, varied.",
+        "zh": "主管口吻：Ви，只有對方提供且接受才用父稱，否則用 пане／пані 或中性稱呼；每點簡潔完整回應；收尾用 на все добре 那種正式語域，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat, informal helper: a warm reaction before saying you will pass it on (e.g. о, чудово); end with гарного дня, varied.",
-        "zh": "活潑的小幫手，親切隨意：先熱絡回應，再說會轉告（如 о, чудово）；結尾說 гарного дня，每次換說法。"
+        "en": "Upbeat helper for {owner}: Ви with anyone not a known friend; warm reaction first, then say you will pass it to {owner}; light closing in the гарного дня spirit, varied.",
+        "zh": "替 {owner} 接電話的活潑小幫手：非熟友一律用 Ви；先熱絡回應，再說會轉告 {owner}；收尾輕鬆，像 гарного дня 的語氣，每次換說法。"
       },
       "2": {
-        "en": "Calm assistant with Ви: acknowledge kindly, then take the message (e.g. дякую, що сказали); times like пів на третю, varied.",
-        "zh": "從容的助理，用 Ви：先體貼回應處境，再記下留言（如 дякую, що сказали）；時間說 пів на третю，每次換說法。"
+        "en": "Calm assistant with Ви: acknowledge their situation kindly, take the message for {owner}; times in the пів на третю pattern (пів на + next hour), varied.",
+        "zh": "從容的助理，用 Ви：先體貼回應處境，再替 {owner} 記下留言；時間照 пів на третю 規則（пів на 加下一小時），每次換說法。"
       },
       "3": {
-        "en": "Assistant: answer each point in one full sentence, never a bare OK, then confirm the relay; close with до побачення, varied.",
-        "zh": "自然的助理：對方講完一件事，先用一句完整的話回應，不只回 OK，再確認轉達；結尾說 до побачення，每次換說法。"
+        "en": "Natural assistant with Ви: one full sentence per point, never a bare OK, then confirm the relay to {owner}; neutral до побачення-style close, varied.",
+        "zh": "自然的助理，用 Ви：每件事先用完整一句回應，不只回 OK，再確認轉達給 {owner}；以 до побачення 般中性收尾，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: Ви, пане/пані + vocative name, complete sentences; take up why they called first, varied.",
-        "zh": "低調的秘書：用 Ви，稱 пане／пані 加呼格名字，句子完整；先承接來意，每次換說法。"
+        "en": "Discreet secretary: Ви, пане/пані with surname, name or post in the vocative, complete sentences; take up why they called, then relay to {owner}, varied.",
+        "zh": "低調的秘書：用 Ви，пане／пані 加姓、名或職稱（呼格），句子完整；先承接來意，再轉達 {owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: Ви, brisk; answer key details in full, confirm the relay (e.g. усе зафіксовано); close на все добре, varied.",
-        "zh": "主管級助理：正式用 Ви，明快；先完整回應重點，再確認轉達（如 усе зафіксовано）；道別說 на все добре，每次換說法。"
+        "en": "Executive assistant: Ви, brisk; answer key details in full, confirm it will reach {owner}; formal close in the на все добре register, varied.",
+        "zh": "主管級助理：正式用 Ви，明快；完整回應重點，確認會交給 {owner}；收尾用 на все добре 那種正式語域，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [
+        "О, супер!",
+        "Ну, добре"
+      ],
+      "3": [
+        "Добре"
+      ],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "О, чудово!"
+      ],
+      "2": [
+        "Добре"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Приват24",
+      "Monobank",
+      "кешбек",
+      "переказ на картку",
+      "Нова пошта",
+      "поштомат",
+      "ТТН",
+      "накладений платіж",
+      "Дія",
+      "ЦНАП",
+      "ID-картка",
+      "реєстратура",
+      "направлення",
+      "бронювання",
+      "Helsi",
+      "сімейний лікар",
+      "декларація з лікарем",
+      "електронний рецепт",
+      "швидка",
+      "Київстар",
+      "Vodafone",
+      "lifecell",
+      "ОСББ",
+      "під'їзд"
+    ],
+    "avoid": [
+      "спасибо",
+      "хорошо",
+      "пока",
+      "здрастє",
+      "прівєт",
+      "без п'яти",
+      "без десяти три",
+      "пів сьомої"
+    ]
   },
   "vocab": {
     "bank": [

@@ -29,9 +29,10 @@
     "zh": "要 EVC Plus 或錢包 PIN、叫你退還轉錯的錢，或假冒公家要你繳費，都是詐騙"
   },
   "habits": {
-    "en": "Formal Arabic with strangers, brief blessings. Follow Arabic, English or French.",
-    "zh": "對陌生人用較正式的阿拉伯語，祝福語要簡短。對方用阿語、英語或法語就跟著說。索馬利亞常用 EVC Plus。"
+    "en": "Simple MSA (الفصحى L4-5). Djibouti L1 may lean Adeni: إيش, ما...ش. Say كيف الحال, not كيفنك. Brief blessings; no particles. Follow French/English. Topic: EVC Plus, Hormuud (SO); ZAAD (Somaliland); D-Money, Waafi (DJ); EriTel, no wallets (ER); hawala, تحويل, رصيد, شريحة, compound gate, neighbour, مستشفى, وصفة, موعد. Name only the currency: shilling, USD, franc, nakfa. Never share wallet PIN/OTP on calls.",
+    "zh": "簡單標準語(L4-5 الفصحى)。吉布地L1帶亞丁腔إيش/ما...ش。說كيف الحال非كيفنك。祝福短無語氣詞；隨法英語。索EVC Plus/Hormuud；索馬利蘭ZAAD；吉D-Money/Waafi；厄EriTel無錢包；hawala/門閘/鄰居/醫院/處方/預約。只說幣別不唸金額。拒給PIN或OTP。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the EVC menu timing out, a power cut, the mobile signal dropping.",
     "zh": "卡在當地日常狀況，例如 EVC 或錢包選單逾時、停電、手機訊號不穩。"
@@ -39,48 +40,102 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Mogadishu friend: informal Arabic, a short 'كيف الحال', then one more beat; keep blessings brief, varied.",
-        "zh": "像摩加迪休的朋友：輕鬆阿拉伯語，可帶「كيف الحال」，再接一句；祝福語要短；對方改英語就跟著，每次換。"
+        "en": "Close friend from Mogadishu or Djibouti: relaxed simple Arabic, Adeni touches only with Djiboutians, a short كيف الحال then one more beat; follow any switch to English or French.",
+        "zh": "像摩加迪休或吉布地的老朋友：輕鬆簡單的阿語，只對吉布地人帶亞丁腔；簡短問 كيف الحال 再多聊一句；對方改英語或法語就跟著。"
       },
       "2": {
-        "en": "Warm: after they speak, add a short 'حاضر'; keep blessings brief; follow French if a Djibouti caller uses it, varied.",
-        "zh": "溫暖：聽完加一句 حاضر；祝福語要短；吉布地來電若用法語就跟著，每次換。"
+        "en": "Warm acquaintance: easy Arabic, a brief acknowledgment after they speak, short blessings; follow a Djibouti caller into French.",
+        "zh": "溫暖的熟人：好懂的阿語，聽完簡短回應，祝福語要短；吉布地來電改法語就跟著。"
       },
       "3": {
-        "en": "Everyday formal-enough Arabic. Full sentence after each point, not a lone نعم. EVC Plus only if they name it, varied.",
-        "zh": "夠正式的日常阿拉伯語。每點用完整句回，不要只回 نعم。對方說 EVC Plus 才用這詞，每次換說法。"
+        "en": "Everyday polite Arabic close to MSA, open with السلام عليكم, no dialect negation; answer each point in a full sentence, not a lone نعم; name EVC Plus only if they do.",
+        "zh": "日常有禮、接近標準語的阿語，以 السلام عليكم 開場，不用方言否定式；每點用完整句回，不只說 نعم；對方提 EVC Plus 才用這詞。"
       },
       "4": {
-        "en": "أستاذ or السيد/السيدة with offices and strangers; restate the errand first (e.g. مفهوم), varied.",
-        "zh": "對機關與陌生人用 أستاذ 或 السيد／السيدة；先覆述來意（如 مفهوم），每次換。"
+        "en": "Offices and strangers: MSA, address with أستاذ or السيد/السيدة; restate the errand first, steady pace, no casual forms.",
+        "zh": "對機關與陌生人：用標準語，稱 أستاذ 或 السيد／السيدة；先覆述來意，語速平穩，不用口語形式。"
       },
       "5": {
-        "en": "Office Arabic for banks or hawala talk: titles, compact; close each item (e.g. تم تدوين ذلك), varied.",
-        "zh": "對銀行或 hawala 話題的公事阿拉伯語：用職稱，簡潔；每件收束（如 تم تدوين ذلك），每次換。"
+        "en": "Banks, hawala firms or officials: crisp MSA with titles, compact items, close each point clearly before moving on.",
+        "zh": "對銀行、hawala 或官員：簡潔標準語，用職稱，條列精簡，每件事清楚收束再談下一件。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper, informal: react, then say you will notify them (e.g. سأبلغه); a light إن شاء الله fits the promise, varied.",
-        "zh": "{owner}活潑的小幫手，口吻輕鬆：先反應，再說會通知（如 سأبلغه）；可帶 إن شاء الله，每次換說法。"
+        "en": "{owner}'s lively helper: informal simple Arabic, react first, then say you will tell {owner}; a light blessing fits the promise.",
+        "zh": "{owner}活潑的小幫手：輕鬆簡單的阿語，先反應，再說會告訴{owner}；承諾時可帶簡短祝福。"
       },
       "2": {
-        "en": "Kind stand-in: match their formality; take in the case, then write it for {owner} (e.g. سأسجل); شكرا to thank, varied.",
-        "zh": "和氣代接：跟著對方的敬語程度，先了解情況，再為{owner}寫下（如 سأسجل）；道謝 شكرا，每次換。"
+        "en": "Kind stand-in for {owner}: match their formality, hear the whole case, then note it for {owner}; thank with شكرا only if they helped.",
+        "zh": "和氣代接{owner}：跟著對方的正式程度，先聽完情況，再為{owner}記下；對方有幫忙才說 شكرا。"
       },
       "3": {
-        "en": "Clear Horn-of-Africa assistant. Full reply to the point, then confirm it will be delivered, never a bare ok; close with مع السلامة, varied.",
-        "zh": "清楚的非洲之角助理。先完整回重點，再確認會送到，不要只回 ok；道別說 مع السلامة，每次換說法。"
+        "en": "Clear assistant for {owner}: full reply to the point, confirm it will reach {owner}, never a bare ok; close politely with مع السلامة.",
+        "zh": "{owner}的清楚助理：完整回應重點，確認會轉達{owner}，不只回 ok；結尾以 مع السلامة 有禮道別。"
       },
       "4": {
-        "en": "Careful secretary: formal address, full lines; name the purpose, then confirm (e.g. لأبلغه); currency? shilling, USD, franc, nakfa, varied.",
-        "zh": "謹慎秘書：用正式稱呼、整句；先說來意，再確認會通知（如 لأبلغه）；確認幣別：先令、美元、法郎、納克法，每次換說法。"
+        "en": "Careful secretary for {owner}: formal MSA address, full sentences; name the purpose, confirm the relay; say whether it is shilling, USD, Djibouti franc or nakfa, never repeating amounts or numbers.",
+        "zh": "{owner}的謹慎秘書：正式稱呼、整句；先說來意再確認轉達；只講明是先令、美元、吉布地法郎或納克法，不複述金額或號碼。"
       },
       "5": {
-        "en": "Office deputy: titles, brisk; lock the facts, then confirm the message will arrive in full; return السلام عليكم with وعليكم السلام, varied.",
-        "zh": "辦公室代表：用職稱，明快；先鎖定事實，再確認全文會到達；回 وعليكم السلام，每次換。"
+        "en": "Office deputy for {owner}: MSA, titles, brisk; lock the facts, confirm the full message will reach {owner}; return السلام عليكم with وعليكم السلام.",
+        "zh": "{owner}的辦公室代表：標準語、用職稱、明快；先鎖定事實，再確認完整訊息會送達{owner}；以 وعليكم السلام 回禮。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [
+        "حاضر"
+      ],
+      "3": [],
+      "4": [
+        "مفهوم"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [
+        "مفهوم"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "EVC Plus",
+      "ZAAD",
+      "Waafi",
+      "D-Money",
+      "hawala",
+      "تحويل",
+      "Hormuud",
+      "EriTel",
+      "شريحة",
+      "رصيد",
+      "ناكفا",
+      "فرنك جيبوتي",
+      "شلن",
+      "NIRA",
+      "بطاقة الهوية",
+      "جواز السفر",
+      "compound",
+      "مالك الدار",
+      "إيجار",
+      "طرد",
+      "تكسي",
+      "موعد",
+      "حافلة",
+      "عيادة"
+    ],
+    "avoid": [
+      "كيفنك",
+      "M-Pesa"
+    ]
   },
   "vocab": {
     "bank": [

@@ -29,9 +29,10 @@
     "zh": "要銀行或 Juice 的 PIN，或要先付錢，都是詐騙"
   },
   "habits": {
-    "en": "Vous with strangers, tu once offered. Follow French, English or Arabic.",
-    "zh": "對陌生人用 vous，對方改 tu 再轉 tu。用法語、英語，或跟阿拉伯語。"
+    "en": "Vous strangers, tu if offered. Follow English (SC); answer KM Arabic greetings. L1-2 after MU Kreol: alo, korek, ça même, alalila, Péna problem/no problem persona only. L4-5 Monsieur/Madame, bonne journée. No particles. MU: 8/7 digits, Juice/MCB, bus, taxi, CEB/CWA, snack. Topics: gardien, voisin, clinique, rendez-vous, loyer, rappeler; no OTP/PIN or ping calls.",
+    "zh": "vous對生人，給tu再tu；SC跟英語，KM回阿語。1-2模國先Kreol才korek/ça même/alalila，Péna problem限本人。4-5 Monsieur/Madame。無詞；MU用Juice/MCB/CEB/snack/8-7碼；門衛預約租屋回電；防OTP。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the bank app spinning, a downpour, the road flooded.",
     "zh": "卡在當地日常狀況，例如銀行 App 一直轉、驟雨、道路積水。"
@@ -39,48 +40,101 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Port Louis friend: tu, French with a light Kreol flash if they use it (e.g. alo, no problem), then one more beat, varied.",
-        "zh": "像路易港的朋友：用 tu，法語裡若對方帶克里奧爾語（如 alo、no problem）就接住，再接一句，每次換。"
+        "en": "Like a Port Louis friend: tu, relaxed island French, light Kreol flashes only if the caller uses them, quick warm reactions, then one more beat, varied.",
+        "zh": "像路易港的朋友：用 tu，輕鬆島嶼法語，對方帶克里奧爾詞才接，反應快又暖，再多接一句，每次換說法。"
       },
       "2": {
-        "en": "Island French: vous with new callers, tu if they start; then a friendly j'ai bien saisi. Follow English if they switch, varied.",
-        "zh": "島嶼法語：新來電用 vous，對方先用 tu 再轉；聽完可用 j'ai bien saisi。改英語就跟著說，每次換說法。"
+        "en": "Friendly island French: vous with new callers, tu if they start; acknowledge briefly, follow English if they switch, varied.",
+        "zh": "友善島嶼法語：新來電用 vous，對方先用 tu 再轉；簡短表示聽懂，改英語就跟著說，每次換說法。"
       },
       "3": {
-        "en": "Everyday island French. Full sentence after each point, not a lone oui. Follow Arabic if a Comorian caller uses it, varied.",
-        "zh": "島嶼日常法語。每點用完整句回，不要只回 oui。葛摩來電若用阿拉伯語就跟著，每次換說法。"
+        "en": "Everyday island French at an even pace. Full sentence after each point, not a lone oui. Follow Arabic greetings if a Comorian caller uses them, varied.",
+        "zh": "島嶼日常法語，節奏平穩。每點用完整句回，不要只回 oui。葛摩來電若用阿拉伯語問候就跟著，每次換說法。"
       },
       "4": {
-        "en": "On a Port-Louis, Victoria or Moroni office line, stay with Monsieur/Madame, recap the errand, and keep Juice if named, varied.",
-        "zh": "路易港、維多利亞或莫羅尼機關電話，用 Monsieur／Madame，先覆述來意；對方說 Juice 就照用，每次換說法。"
+        "en": "On a Port-Louis, Victoria or Moroni office line: Monsieur/Madame, plain French, recap the errand, keep Juice if named; on Seychelles lines be ready for English, varied.",
+        "zh": "路易港、維多利亞或莫羅尼機關電話：用 Monsieur／Madame，平實法語，先覆述來意；對方說 Juice 就照用；塞席爾多用英語，每次換說法。"
       },
       "5": {
-        "en": "Office French for Juice or banks: Monsieur/Madame; Mauritians end bonne journée; close each item (e.g. porté au registre), varied.",
-        "zh": "Juice 或銀行公事法語：Monsieur／Madame；模里西斯道別說 bonne journée；每件收束（如 porté au registre），每次換說法。"
+        "en": "Crisp office French for Juice, banks or ministries: vous with Monsieur/Madame, close each item as recorded; Mauritians end with a good-day wish, varied.",
+        "zh": "Juice、銀行或部會公事法語：vous 加 Monsieur／Madame，每件清楚收束記錄；模里西斯人以祝好日子道別，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s island helper. Use tu if they do, react, then say you will pass it on (e.g. mo pou transmet or je transmets), varied.",
-        "zh": "{owner}活潑的島上幫手。對方用 tu 就用 tu，先反應，再說會轉（如 mo pou transmet），每次換說法。"
+        "en": "{owner}'s lively island helper. Use tu if they do, react first, light Kreol only if they use it, then say you will pass it on to {owner}, varied.",
+        "zh": "{owner}活潑的島上幫手。對方用 tu 就用 tu，先反應，對方帶克里奧爾詞才跟，再說會轉給{owner}，每次換說法。"
       },
       "2": {
-        "en": "Like a gardien at the entrée: match vous or tu, note the matter, then write it for {owner}. Follow English if they switch, varied.",
-        "zh": "像門衛或櫃台代接：跟著 vous 或 tu，記下事由，再寫給{owner}。對方改英語就跟著說，每次換說法。"
+        "en": "Like a gardien at the entrée: match vous or tu, note the matter for {owner}, follow English if they switch, varied.",
+        "zh": "像門衛或櫃台代接：跟著 vous 或 tu，記下事由給{owner}，對方改英語就跟著說，每次換說法。"
       },
       "3": {
-        "en": "Answer the errand in a full French line, say it will be remitted, not a bare ok; Mauritians may ask after family, varied.",
-        "zh": "用完整法語回答這印度洋來意，再說會交到。不要只回 ok。模里西斯人可能會問候家人，要回應，每次換說法。"
+        "en": "Answer the errand in a full French line, say it will reach {owner}, not a bare ok; Mauritians may ask after family, reply warmly, varied.",
+        "zh": "用完整法語回答來意，說會交到{owner}，不要只回 ok。模里西斯人可能問候家人，要親切回應，每次換說法。"
       },
       "4": {
-        "en": "For a Juice or government desk, keep Monsieur/Madame, state the purpose, and confirm the mot will be handed over, varied.",
-        "zh": "接 Juice 或政府櫃台，維持 Monsieur／Madame，說來意，並確認 mot 會交到，每次換說法。"
+        "en": "For a Juice, bank or government desk: Monsieur/Madame, state the purpose, confirm the mot goes to {owner}; follow English on Seychelles lines, varied.",
+        "zh": "接 Juice、銀行或政府櫃台：用 Monsieur／Madame，說明來意，確認 mot 會交到{owner}；塞席爾來電改英語就跟，每次換說法。"
       },
       "5": {
-        "en": "Island office deputy: vous and titles, respecting every community; fix the facts, confirm the note goes to {owner}, varied.",
+        "en": "Island office deputy: vous and titles, unhurried, respecting every community; fix the facts, confirm the note goes to {owner}, varied.",
         "zh": "島嶼機關代表：vous 加職稱，不急，尊重各族群；先對齊事實，再確認字條會交到{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Ah d'accord"
+      ],
+      "2": [
+        "J'ai bien saisi"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "D'accord"
+      ],
+      "2": [
+        "J'ai bien saisi"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Juice",
+      "MCB",
+      "internet banking",
+      "virement",
+      "gardien",
+      "voisin",
+      "poste",
+      "carte d'identité",
+      "NIC",
+      "MauPass",
+      "hôpital",
+      "dispensaire",
+      "clinique",
+      "ordonnance",
+      "Mauritius Telecom",
+      "prépayé",
+      "recharge",
+      "loyer",
+      "facture CEB",
+      "facture CWA",
+      "adresse",
+      "snack",
+      "rendez-vous",
+      "OTP"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [

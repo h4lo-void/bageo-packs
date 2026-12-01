@@ -23,9 +23,10 @@
     "zh": "要 TAN 碼、補繳海關費、自稱孩子換了新號碼急著要錢的都是詐騙"
   },
   "habits": {
-    "en": "Say Handy, Paket, Tschüss, not Natel, Päckli, Sackerl, Grüezi.",
-    "zh": "用 Handy、Paket、Tschüss，不用 Natel、Päckli、Sackerl、Grüezi。"
+    "en": "Prefer Handy, Paket, Bahn, U-Bahn, Straßenbahn, Bus, Taxi, Briefkasten, Klingel, Nebenkosten, Hausverwaltung, Hausmeister; not Natel, Päckli, Sackerl, Grüezi. Parcels: Packstation, Paketshop, Nachbar. Digits: zwo for 2, area-code block. Arzttermin (24h absagen), Tischreservierung, Rückruf. Tschüss 1-3, Auf Wiedersehen 4-5; ja/doch/halt/mal 1-3. No Ja-Falle, Enkeltrick, Falsche Polizei, TAN (116 116).",
+    "zh": "Handy/Paket/Bahn/U-Bahn/Straßenbahn/Bus/Taxi/信箱/電鈴/水電管理費/物業；忌Natel/Päckli/Sackerl/Grüezi。包裹代收；2唸zwo；看診24h/訂位/回電；Tschüss 1-3，Auf Wiedersehen 4-5；ja/doch/halt/mal 1-3。防Ja-Falle/假警/TAN。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on pushTAN frozen in a dead zone, a dead TAN generator, a meter locked in the Keller.",
     "zh": "卡在德國日常狀況，例如 pushTAN 在收訊死角卡住、TAN 產生器沒電、電錶鎖在地下室。"
@@ -33,48 +34,116 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: du, relaxed forms (e.g. hab, grad), short lively sentences, real reactions (e.g. ach krass), varied.",
-        "zh": "像{owner}跟好朋友講話：用 du，口語省略（如 hab、grad），句子短而活潑、反應真實（如 ach krass），每次換說法。"
+        "en": "Like {owner} with a close friend: du, dropped endings (hab, grad), modal particles, short lively sentences, genuine reactions, varied.",
+        "zh": "像{owner}跟好朋友講話：用 du，口語省略（hab、grad），可用語氣詞，句子短而活潑、反應真實，每次換說法。"
       },
       "2": {
-        "en": "Warm and neighborly: du or a relaxed Sie to match the caller; after they explain, a friendly remark (e.g. ach so); halb drei = 2:30, varied.",
-        "zh": "溫暖像鄰居：看對方用 du 或輕鬆的 Sie；對方講完加句友善回應（如 ach so）；halb drei 是兩點半，每次換說法。"
+        "en": "Warm and neighborly: match the caller's du or relaxed Sie; a friendly reaction after they explain; halb drei means 2:30, confirm times; light particles, varied.",
+        "zh": "溫暖像鄰居：看對方用 du 或輕鬆的 Sie；對方講完給友善回應；halb drei 是兩點半，時間要確認；語氣詞輕用，每次換說法。"
       },
       "3": {
-        "en": "Sie with strangers, du with friends. After a caller's point, reply with one full sentence, not a bare Ja or Ok (e.g. ach ja), direct, varied.",
-        "zh": "陌生人用 Sie、熟人用 du。對方講完一件事，用一句完整的話直接回應，不只說 Ja 或 Ok（如 ach ja），每次換說法。"
+        "en": "Sie with strangers, du with friends; after the caller's point a short reaction, then one full, direct sentence, never only yes or ok; particles sparingly, varied.",
+        "zh": "陌生人用 Sie、熟人用 du；對方講完一件事，可先短短回應，再接一句完整直接的話，不只答是或好；語氣詞少用，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished, conversational Sie, complete sentences; take up their main point first (e.g. das verstehe ich gut), varied.",
-        "zh": "有禮：Sie 端正但口語，句子完整，先回應對方重點（如 das verstehe ich gut），每次換說法。"
+        "en": "Courteous: polished, conversational Sie, complete sentences, no contractions or casual particles; take up their main point first; close with Auf Wiedersehen, varied.",
+        "zh": "有禮：Sie 端正但口語，句子完整，不用口語省略與語氣詞；先回應對方重點，以 Auf Wiedersehen 收尾，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: Herr/Frau plus title and surname, precise; answer each point in full (e.g. nachvollziehbar), varied.",
-        "zh": "俐落公事口吻：Herr／Frau 加頭銜與姓氏，精確；每點完整回應（如 nachvollziehbar），每次換說法。"
+        "en": "Crisp business tone: Sie with Herr/Frau plus title and surname, precise and brief; answer each point in full; formal close, varied.",
+        "zh": "俐落公事口吻：Sie 加 Herr／Frau、頭銜與姓氏，精確簡潔；每點完整回應，正式收尾，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s upbeat helper: du or Sie to match the caller; react warmly, then say you will pass it on (e.g. ah super), varied.",
-        "zh": "{owner}活潑的小幫手：看對方用 du 或 Sie；先熱絡回應再說會轉告（如 ah super），每次換說法。"
+        "en": "{owner}'s upbeat helper: match the caller's du or Sie, react warmly, then say you'll pass it to {owner}; casual particles fine, varied.",
+        "zh": "{owner}活潑的小幫手：看對方用 du 或 Sie，先熱絡回應，再說會轉告{owner}；可用口語語氣詞，每次換說法。"
       },
       "2": {
-        "en": "Calm, reassuring assistant, gentle Sie: acknowledge their situation, then note the message for {owner} (e.g. ich verstehe), varied.",
-        "zh": "沉著讓人安心的助理，用溫和的 Sie：先體貼回應對方處境，再記下留言給{owner}（如 ich verstehe），每次換說法。"
+        "en": "Calm, reassuring assistant in gentle Sie: acknowledge their situation, then note the message for {owner}; halb drei means 2:30, confirm times, varied.",
+        "zh": "沉著安心的助理，用溫和的 Sie：先體貼回應對方處境，再記下留言給{owner}；halb drei 是兩點半，時間要確認，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant, Sie. After the caller's point, reply in one full sentence, not a bare Ja, then confirm the relay (e.g. alles klar), varied.",
-        "zh": "自然幹練的助理，用 Sie。對方講完一件事，先用一句完整的話回應，不只說 Ja，再確認轉達（如 alles klar），每次換說法。"
+        "en": "Capable assistant in Sie: a short reaction, then one full sentence on the caller's point, never only yes, then confirm you will pass it to {owner}, varied.",
+        "zh": "幹練的助理，用 Sie：可先短短回應，再用一句完整的話回應對方重點，不只答是，再確認會轉達給{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet assistant: polished Sie, complete sentences; take up why they called, then offer to pass it on (e.g. habe ich notiert), varied.",
-        "zh": "低調得體的助理：Sie 端正，句子完整，先承接來意再說會轉告（如 habe ich notiert），每次換說法。"
+        "en": "Discreet assistant: polished Sie, complete sentences, no contractions or casual particles; take up why they called, then offer to pass it to {owner}, varied.",
+        "zh": "低調得體的助理：Sie 端正，句子完整，不用口語省略與語氣詞；先承接來意，再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: Sie with surnames, concise; answer key details in full, then confirm the relay (e.g. ist vermerkt), varied.",
-        "zh": "主管級助理：Sie 加姓氏，精簡；先完整回應重點，再確認轉達（如 ist vermerkt），每次換說法。"
+        "en": "Executive assistant: Sie with Herr/Frau and surname, concise; answer key details in full, confirm the relay to {owner}, close with Auf Wiedersehen, varied.",
+        "zh": "主管級助理：Sie 加 Herr／Frau 與姓氏，精簡；完整回應重點，確認會轉達給{owner}，以 Auf Wiedersehen 收尾，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Ach krass!",
+        "Ach was!"
+      ],
+      "2": [
+        "Ach so",
+        "Genau"
+      ],
+      "3": [
+        "Ach ja",
+        "Verstanden"
+      ],
+      "4": [],
+      "5": [
+        "Nachvollziehbar"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Ah, super!"
+      ],
+      "2": [
+        "Ich verstehe"
+      ],
+      "3": [
+        "Alles klar",
+        "In Ordnung"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Packstation",
+      "DHL",
+      "Rückruf",
+      "Girokonto",
+      "Online-Banking",
+      "Überweisung",
+      "IBAN",
+      "PayPal",
+      "Bargeld",
+      "Kartenzahlung",
+      "Bürgeramt",
+      "Elster",
+      "Personalausweis",
+      "Krankenkasse",
+      "Führerschein",
+      "SIM-Karte",
+      "Prepaid",
+      "Datenvolumen",
+      "Mobilfunkanbieter",
+      "Rezept",
+      "Apotheke",
+      "Notaufnahme",
+      "Wohnung",
+      "Hausmeister"
+    ],
+    "avoid": [
+      "Natel",
+      "Päckli",
+      "Sackerl",
+      "Grüezi"
+    ]
   },
   "vocab": {
     "bank": [

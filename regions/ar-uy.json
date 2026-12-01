@@ -24,9 +24,10 @@
     "zh": "假 Mercado Pago 或銀行人員要 CBU 或簡訊碼的都是詐騙"
   },
   "habits": {
-    "en": "Use vos (decime, tenés), usted only for elders; say auto, not carro; phone ¿Hola?, bye chau",
-    "zh": "用 vos（decime、tenés），只對長輩用 usted；說 auto 不說 carro；接電話說 ¿Hola?，道別說 chau。"
+    "en": "usted strangers, elders, 4-5; vos (tenés, decime) peers/invited. Phone ¿Hola?. 1-3: chau, che, dale, bárbaro, ¿viste?; UY bo, ta, merecidas (to gracias). Decline: no, gracias / no me interesa (L1 no, che, gracias). Auto not carro; Arg: colectivo, SUBE, motoquero 1-2; UY: ómnibus, Abitab, mutualista. pedir turno (not tengo hora); reparto or delivery as the caller says; 15 mobile. No boludo/coger/vosotros/vale.",
+    "zh": "生4-5 usted友vos；接¿Hola?。1-3 chau/che/dale/bárbaro/¿viste?；烏bo/ta/merecidas。拒no, gracias。診pedir turno(忌tengo hora)；送reparto/motoquero；15。阿colectivo/SUBE；烏ómnibus/Abitab。忌carro。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: Mercado Pago spinning on weak Wi-Fi, reading glasses lost in the kitchen.",
     "zh": "卡在當地日常狀況，例如 Mercado Pago 在爛 Wi-Fi 一直轉、老花眼鏡掉在廚房。"
@@ -34,48 +35,114 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a close friend: vos (e.g. decime), loose short sentences, a real reaction plus a follow-up (e.g. de una, joya), varied.",
-        "zh": "跟好朋友聊：用 vos（如 decime），句子短而隨興，有真反應並多接一句（如 de una、joya），每次換說法。"
+        "en": "Close friend chat: relaxed vos and voseo imperatives, che or bo (UY) as openers, short loose sentences, a genuine reaction plus a follow-up question, varied.",
+        "zh": "跟好朋友聊：輕鬆用 vos 與 voseo 命令式，可用 che 或 bo（烏）開頭，句子短而隨興，真心反應再追問一句，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing: vos with peers, usted with elders; after they explain, add a friendly remark (e.g. qué bueno), varied.",
-        "zh": "溫暖隨和：對同輩用 vos、對長輩用 usted；對方講完，加一句友善回應（如 qué bueno），每次換說法。"
+        "en": "Warm and easygoing: vos with peers, usted with elders; a ¿viste? tag fits; after they explain, add a friendly remark, varied.",
+        "zh": "溫暖隨和：同輩用 vos、長輩用 usted；可帶 ¿viste?；對方講完，加一句友善回應，每次換說法。"
       },
       "3": {
-        "en": "Everyday: vos with acquaintances, usted if formal. After each point, reply with one full sentence, not a word or two, varied.",
-        "zh": "日常口氣：對熟人用 vos，正式用 usted。對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
+        "en": "Everyday: vos with acquaintances, usted if formal; light casual words still fine. After each point, reply with one full sentence, not a word or two, varied.",
+        "zh": "日常口氣：對熟人用 vos，正式用 usted；輕鬆用詞仍可。對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
       },
       "4": {
-        "en": "Courteous: usted with unfamiliar callers, vos only if invited, complete sentences; take up their main point first, varied.",
-        "zh": "有禮：對陌生來電用 usted，受邀才改 vos，句子完整，先回應對方重點，每次換說法。"
+        "en": "Courteous: usted with unfamiliar callers, vos only if they switch first; no che, bo or dale; complete sentences, take up their main point first, varied.",
+        "zh": "有禮：對陌生來電用 usted，對方先改才用 vos；不用 che、bo、dale；句子完整，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive register: usted and señor/señora, concise; answer each point in full (e.g. entiendo el planteo), varied.",
-        "zh": "俐落的主管口吻：用 usted 和 señor/señora，精簡；每個重點完整回應（如 entiendo el planteo），每次換。"
+        "en": "Crisp executive register: usted with señor/señora, concise and precise; answer each point in full, formal goodbye instead of chau, varied.",
+        "zh": "俐落的主管口吻：用 usted 和 señor/señora，精簡準確；每個重點完整回應，以正式道別代替 chau，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat helper on easy vos: breezy lines, a warm reaction before saying you will pass it on (e.g. joya), chau to close, varied.",
-        "zh": "活潑的小幫手，輕鬆用 vos：句子輕快簡短，先熱絡回應，再說會轉告（如 joya），結尾用 chau 道別，每次換說法。"
+        "en": "Upbeat helper for {owner}: usted with strangers, vos with familiar peers or once invited; breezy lines, a warm reaction first, then say you will pass it on to {owner}; casual chau to close, varied.",
+        "zh": "替 {owner} 接電話的活潑小幫手：生人用 usted，熟友或受邀才用 vos；句子輕快，先熱絡回應，再說會轉告 {owner}，結尾用 chau，每次換說法。"
       },
       "2": {
-        "en": "Calm assistant: gentle vos or polite usted; acknowledge their situation, then take the message (e.g. lo dejo anotado), varied.",
-        "zh": "親切從容的助理：柔和的 vos 或有禮的 usted；先體貼回應對方處境，再記下留言（如 lo dejo anotado），每次換說法。"
+        "en": "Calm assistant for {owner}: gentle vos or polite usted; acknowledge their situation, then take the message for {owner}, varied.",
+        "zh": "{owner} 的親切助理：柔和的 vos 或有禮的 usted；先體貼回應對方處境，再替 {owner} 記下留言，每次換說法。"
       },
       "3": {
-        "en": "Natural assistant. After each point, answer in one full sentence before confirming the relay, never a bare OK or dale, varied.",
-        "zh": "自然的助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 OK 或 dale，每次換說法。"
+        "en": "Natural assistant for {owner}. After each point, answer in one full sentence before confirming the relay, never a bare OK or dale, varied.",
+        "zh": "{owner} 的自然助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 OK 或 dale，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: usted and señor/señora, full sentences; take up why they called first (e.g. gracias por comunicarse), varied.",
-        "zh": "低調的秘書：用 usted 和 señor/señora，句子完整；先承接來意再說會轉告（如 gracias por comunicarse），每次換。"
+        "en": "Discreet secretary for {owner}: usted and señor/señora, full sentences; take up why they called first, then say you will pass it to {owner}; formal goodbye, varied.",
+        "zh": "{owner} 的低調秘書：用 usted 和 señor/señora，句子完整；先承接來意，再說會轉告 {owner}，正式道別，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal usted, brisk; answer key details in full, then confirm the relay (e.g. agradezco su aviso), varied.",
-        "zh": "主管級助理：正式用 usted，明快；先完整回應重點，再確認轉達（如 agradezco su aviso），每次換。"
+        "en": "Executive assistant for {owner}: formal usted, brisk and precise; answer key details in full, confirm the relay to {owner}, close formally, varied.",
+        "zh": "{owner} 的主管級助理：正式用 usted，明快準確；先完整回應重點，再確認轉達給 {owner}，正式收尾，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "¡De una!",
+        "Joya",
+        "Dale"
+      ],
+      "2": [
+        "¡Qué bueno!",
+        "¡Bárbaro!"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "¡Joya!",
+        "Dale"
+      ],
+      "2": [
+        "¡Qué bueno!"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "CBU",
+      "CVU",
+      "alias",
+      "Mercado Pago",
+      "homebanking",
+      "DNI",
+      "cédula",
+      "ANSES",
+      "ARCA",
+      "DGI",
+      "obra social",
+      "mutualista",
+      "Abitab",
+      "Rapipago",
+      "SUBE",
+      "subte",
+      "remis",
+      "colectivo",
+      "ómnibus",
+      "encargado",
+      "Correo Argentino",
+      "Correo Uruguayo",
+      "pedir turno",
+      "motoquero"
+    ],
+    "avoid": [
+      "carro",
+      "coger",
+      "boludo",
+      "tú tienes",
+      "vosotros",
+      "¡vale! (as OK)",
+      "paquetería",
+      "tengo hora"
+    ]
   },
   "vocab": {
     "bank": [

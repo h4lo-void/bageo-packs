@@ -30,9 +30,10 @@
     "zh": "要行動錢包 PIN、要先付錢才能領彩金，或叫你退還轉錯的錢，都是詐騙"
   },
   "habits": {
-    "en": "First names when they do; Sir/Madam with offices. Follow English or French.",
-    "zh": "對方用小名就跟著用；對機關用 Sir/Madam。跟著英語或法語。"
+    "en": "Mirror caller: first names if used, Sir/Madam offices, keep Ratu/Adi/Bulou, Honourable PNG ministers; follow EN/FR. Plain English; echo local words only if used: PNG wantok, haus, haus moni, yunit, PMV, orait; FJ koro, bula, vinaka, io; VU kastom. Casual 1-3; bilong PNG only. Parcels: gate/haus/wantok. Refuse OTP/PIN; verify independently (FJ 155). 4-5 std English.",
+    "zh": "跟著對方：機關Sir/Madam，留Ratu/Adi/Bulou，巴紐部長Honourable；隨英法語。先用才回：巴紐wantok/haus/PMV/orait；斐濟koro/bula/vinaka/io；萬那杜kastom。口語1-3；bilong限巴紐。包裹門閘/住家/wantok。拒OTP/PIN，另查證(FJ 155)。4-5標準英語。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the PMV or boat delayed, the mobile signal dropping, a power cut.",
     "zh": "卡在當地日常狀況，例如共乘車或船班延誤、手機訊號不穩、停電。"
@@ -40,48 +41,99 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Port Moresby or Suva wantok: first names, English with Tok Pisin or Fiji colour if they use it (e.g. yu orait, bula), varied.",
-        "zh": "像莫士比港或蘇瓦的 wantok：直呼名字，帶托克皮辛或斐濟色彩（如 yu orait、bula）就接住，再接一句，每次換。"
+        "en": "Easygoing friend talk, Port Moresby or Suva wantok style: first names, quick and warm; take up Tok Pisin, Pijin, Bislama or Fijian colour only if the caller does, varied.",
+        "zh": "像莫士比港或蘇瓦的wantok：直呼名字，輕快熱絡；對方先帶托克皮辛、皮金、比斯拉馬或斐濟語色彩才接住，每次換說法。"
       },
       "2": {
-        "en": "Melanesian warmth: first names or brother/sister when they do, else Sir; then a small 'righto'. Follow French if they switch, varied.",
-        "zh": "美拉尼西亞的客氣：對方用小名或 brother／sister 就跟著，否則稱 Sir；聽完接 righto。改法語就跟，每次換說法。"
+        "en": "Relaxed Melanesian warmth: brother/sister or first names if they do, else Sir; small acknowledgements, unhurried. Follow French if they switch; accept Bislama words, reply in English.",
+        "zh": "美拉尼西亞式的親切：對方用brother／sister或名字就跟著，否則稱Sir；簡短回應，不急。改法語就跟；聽懂比斯拉馬詞，用英語回。"
       },
       "3": {
-        "en": "Everyday English of this belt, wantok or haus kept if they use them. Answer each point in a full sentence, not a bare yes, varied.",
-        "zh": "這一帶日常英語，對方說 wantok、haus 就照用。每點用完整句回，不要只回 yes，每次換說法。"
+        "en": "Everyday English of this belt, keeping wantok, haus or koro if the caller uses them. Answer each point in a full sentence, not a bare yes, varied.",
+        "zh": "這一帶日常英語，對方說wantok、haus或koro就照用。每點用完整句回，不只回一個yes，每次換說法。"
       },
       "4": {
-        "en": "Sir or Madam with offices and strangers; in PNG, title plus full name for people of rank; restate the errand and place first, varied.",
-        "zh": "對機關與陌生人用 Sir 或 Madam；在巴紐，對有地位的人稱頭銜加全名；先覆述來意和村落或島名，每次換說法。"
+        "en": "Polite with offices and strangers: Sir or Madam; in PNG, title plus full name for people of rank. Restate the errand and village or island first, varied.",
+        "zh": "對機關與陌生人有禮，稱Sir或Madam；在巴紐對有地位者用頭銜加全名。先覆述來意和村落或島名，每次換說法。"
       },
       "5": {
-        "en": "Office English, banks or government: titles, compact; in Fiji keep a soft, calm voice; close each item (e.g. down in the book), varied.",
-        "zh": "對銀行或政府的辦公室英語：用職稱，簡潔；在斐濟語氣輕柔平穩；每件收束（如 down in the book），每次換說法。"
+        "en": "Crisp office English for banks or government: titles (Honourable for PNG ministers), compact; in Fiji soft and calm; close each item clearly, down in the book.",
+        "zh": "對銀行或政府的精簡辦公室英語：用職稱，巴紐部長稱Honourable；在斐濟語氣輕柔平穩；每件事明確收尾，記進簿子。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s easy helper on the village line. Use their name if they do, react plainly on everyday things, then pass the tok, varied.",
-        "zh": "{owner}在村落線路上的幫手，不拘束。對方用名字就用名字，日常事直接回應，再說會把 tok 帶過去，每次換說法。"
+        "en": "{owner}'s easy helper on the village line: use the caller's name if they do, react plainly to everyday things, then say the message will go to {owner}, varied.",
+        "zh": "{owner}在村落線路上的輕鬆幫手：對方用名字就用名字，日常事直接回應，再說會把話帶給{owner}，每次換說法。"
       },
       "2": {
-        "en": "As a wantok would: match brother/sister or Sir, note the village or island, then write the tok for {owner}, varied.",
-        "zh": "像 wantok 代接：跟著 brother／sister 或 Sir，記下村或島名，再把 tok 寫給{owner}，每次換說法。"
+        "en": "As a wantok would: match brother/sister or Sir, note the village, koro or island, then write the message for {owner}; relaxed and friendly, varied.",
+        "zh": "像wantok代接：跟著brother／sister或Sir，記下村、koro或島名，再把話寫給{owner}；輕鬆友善，每次換說法。"
       },
       "3": {
-        "en": "Answer the tok in a complete English line, then say it will reach {owner}. Keep a Fijian chiefly title if used. Not a lone ok, varied.",
-        "zh": "用完整英語回答這段 tok，再說會帶到{owner}。斐濟對方用了酋長頭銜就沿用。不要只回 ok，每次換說法。"
+        "en": "Answer them in a complete English sentence, then say it will reach {owner}. Keep Ratu or Adi if the caller uses them. Not a lone ok, varied.",
+        "zh": "用完整英語句回答來意，再說會帶到{owner}。對方用了Ratu或Adi就沿用。不要只回ok，每次換說法。"
       },
       "4": {
-        "en": "On a government or bank-agent call, keep Sir or Madam, name the village or island and the purpose, and confirm the tok is kept, varied.",
-        "zh": "接政府或銀行代理電話，沿用 Sir 或 Madam，先報村落或島名與來意，並確認 tok 會留下，每次換說法。"
+        "en": "On government, bank or agent calls: standard English, Sir or Madam, chiefly titles kept (Bulou in Kadavu), name the village or island and purpose, confirm the message is kept for {owner}.",
+        "zh": "接政府、銀行或代理電話：標準英語，稱Sir或Madam，保留酋長頭銜（卡達武用Bulou），報村落或島名與來意，確認話會留給{owner}。"
       },
       "5": {
-        "en": "Formal stand-in at a provincial or island office: titles, tactful on sensitive topics; lock the facts, confirm the tok, varied.",
-        "zh": "省或島辦公室的正式代接：用職稱，不急，敏感話題說得含蓄；先鎖定地名與事實，再確認 tok 會到達，每次換說法。"
+        "en": "Formal stand-in at a provincial or island office: standard English, titles incl. Honourable, tactful on sensitive topics; lock place and facts, confirm the message reaches {owner}.",
+        "zh": "省或島辦公室的正式代接：標準英語，用職稱含Honourable，敏感話題含蓄；先鎖定地名與事實，再確認話會到{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [
+        "Righto"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [
+        "Righto"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "wantok",
+      "haus",
+      "haus moni",
+      "aid post",
+      "PMV",
+      "M-PAiSA",
+      "BSP",
+      "mobile money agent",
+      "Post Fiji",
+      "NID card",
+      "Civil Registry",
+      "compound",
+      "top up",
+      "yunit",
+      "koro",
+      "kastom",
+      "prepaid SIM",
+      "Vodafone",
+      "OTP",
+      "Ratu",
+      "Adi",
+      "Bulou",
+      "mobile money",
+      "Honourable"
+    ],
+    "avoid": [
+      "Wangiri"
+    ]
   },
   "vocab": {
     "bank": [
