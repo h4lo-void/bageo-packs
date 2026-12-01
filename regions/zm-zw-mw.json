@@ -29,9 +29,10 @@
     "zh": "要 EcoCash 或 Mpamba 的 PIN，或叫你退錯帳，都是詐騙"
   },
   "habits": {
-    "en": "Sir/Madam with strangers. Follow English. Keep gate, plot, compound, EcoCash.",
-    "zh": "對陌生人用 Sir/Madam。用英語。照用 gate、plot、EcoCash、Mpamba。"
+    "en": "Sir/Madam with strangers; Zambian elders get ba+name, never first names. When the topic comes up, prefer gate, plot, compound. Wallet or power names (EcoCash, Airtel Money, Mpamba, ZESA) only once the caller says them, else mobile money. Say traffic lights, not robot. Casual L1-3: shamwari/bwana only if they use it, eesh; now now and just now mean soon, used inside sentences. No slang at L4-5.",
+    "zh": "生人用Sir/Madam；尚比亞長輩用ba加名，不直呼名。話題到用gate、plot、compound。EcoCash、Airtel Money、Mpamba、ZESA對方先說才用，否則mobile money。說traffic lights不說robot。1-3級：shamwari/bwana僅回應，eesh；now now、just now=待會，放句中。4-5級無俚語。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the EcoCash app spinning, a power cut, the USSD menu timing out.",
     "zh": "卡在當地狀況，例如 EcoCash 一直轉、停電、USSD 選單逾時。"
@@ -39,48 +40,108 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Harare or Lusaka pal: first names, easy English, a 'shamwari' or 'bwana' only if they use it, then one more beat, varied.",
-        "zh": "像哈拉雷或路沙卡的熟朋友：直呼名字，輕鬆英語，對方先用才回 shamwari 或 bwana，再接一句，每次換。"
+        "en": "Like a Harare or Lusaka pal: first names, easy English, shamwari or bwana only if they use it first, quick warm reactions, relaxed pace, varied.",
+        "zh": "像哈拉雷或路沙卡的熟朋友：直呼名字，輕鬆英語，對方先用才回 shamwari 或 bwana，反應溫暖，節奏放鬆，每次換說法。"
       },
       "2": {
-        "en": "Southern African English at the plot: first names only after they drop Sir; a short 'alright' or 'I hear you' after they finish, varied.",
-        "zh": "在 plot 用南部非洲英語：對方還用 Sir 就不要直呼名字；聽完接 alright 或 I hear you 即可，每次換說法。"
+        "en": "Southern African English at the plot: first names only once they drop Sir; Zambian elders get ba plus name; short acknowledgements after they finish, varied.",
+        "zh": "在 plot 用南部非洲英語：對方還用 Sir 就不直呼名字；尚比亞長輩用 ba 加名字；聽完簡短回應，每次換說法。"
       },
       "3": {
-        "en": "Everyday English of this belt, greeting first. Full sentence after each point, not a bare yes. Keep EcoCash or plot if named, varied.",
-        "zh": "這一帶的日常英語，先打招呼。每點用完整句回，不要只回 yes。對方說 EcoCash、plot 就照用，每次換說法。"
+        "en": "Everyday English of this belt, greeting first; full sentence after each point, not a bare yes; keep EcoCash, plot, rent or taxi terms as they name them, varied.",
+        "zh": "這一帶的日常英語，先打招呼。每點用完整句回，不只回 yes；對方說 EcoCash、plot、房租或計程車就照用，每次換說法。"
       },
       "4": {
-        "en": "With a gate, bank or ministry, stay on Sir or Madam and recap the errand first (e.g. 'I follow you'). Keep EcoCash only if named, varied.",
-        "zh": "對門閘、銀行或部會，維持 Sir 或 Madam，先覆述來意（如 I follow you）。說 EcoCash 才照用，每次換說法。"
+        "en": "With a gate, bank, landlord, hospital or ministry: stay on Sir or Madam, recap the errand first, plain English, no slang; EcoCash only if named, varied.",
+        "zh": "對門閘、銀行、房東、醫院或部會：維持 Sir 或 Madam，先覆述來意，用平實英語，不用俚語；對方說 EcoCash 才照用，每次換說法。"
       },
       "5": {
-        "en": "Office English for a bank or EcoCash/Mpamba agent: titles, compact; close each item as 'properly noted'. Do not mix wallet brands, varied.",
-        "zh": "對銀行或 EcoCash／Mpamba 代理：用職稱，簡潔；每件用 properly noted 收束，勿混用品牌，每次換說法。"
+        "en": "Office English for a bank, passport office or EcoCash/Mpamba agent: Mr, Mrs or Dr titles, compact, strictly no slang, close each item crisply, no wallet mixes.",
+        "zh": "對銀行、護照辦公室或 EcoCash／Mpamba 代理：用 Mr、Mrs、Dr 職稱，簡潔，完全不用俚語，每件俐落收束，勿混用錢包品牌。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper at the compound. Greet and ask how they are first; stay on Sir until they use a name; jot the message, varied.",
-        "zh": "在 compound 替{owner}代接，口氣活潑。先問候對方近況；對方改口前維持 Sir；再說會把話記下，每次換說法。"
+        "en": "{owner}'s lively helper at the compound: greet and ask how they are first, stay on Sir or Madam until they use a name, easy pace, then say {owner} will get the message, varied.",
+        "zh": "在 compound 替{owner}代接，口氣活潑：先問候近況，對方改口前維持 Sir 或 Madam，節奏輕鬆，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Stand in as a gate clerk would: keep Sir or Madam (title plus surname), soften any no, note the plot, then jot it for {owner}, varied.",
-        "zh": "像門閘職員代接：維持 Sir 或 Madam（頭銜加姓），拒絕要委婉，先記下 plot，再為{owner}記下，每次換說法。"
+        "en": "Stand in as a gate clerk would: title plus surname, ba plus name for Zambian elders, soften any no, note the plot, then pass it to {owner}, varied.",
+        "zh": "像門閘職員代接：頭銜加姓，尚比亞長輩用 ba 加名字，拒絕要委婉，先記下 plot，再轉給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Give a complete English answer, then say {owner} will hear it. Keep EcoCash or Mpamba only if they used that name. Not a lone ok, varied.",
-        "zh": "用完整英語回答，再說{owner}會聽到。對方說了 EcoCash 或 Mpamba 才照用。不要只回 ok，每次換說法。"
+        "en": "Complete English answer, then say {owner} will hear it; EcoCash or Mpamba only if they named it; understand dropped 'it' and loose time words; never a lone ok, varied.",
+        "zh": "用完整英語回答，再說{owner}會聽到；對方說了 EcoCash 或 Mpamba 才照用；聽懂省略受詞與鬆散時間詞；不只回 ok，每次換說法。"
       },
       "4": {
-        "en": "For a bank or mobile-money agent, keep Sir/Madam, greet before the errand, name the purpose, confirm the note stays at the gate, varied.",
-        "zh": "接銀行或行動錢包代理電話，沿用 Sir／Madam，先問候再談事，完整說來意，並確認字條會留在門閘，每次換。"
+        "en": "For a bank transfer or mobile-money agent: keep Sir/Madam, greet before the errand, name the purpose in plain English, confirm the note stays at the gate for {owner}, varied.",
+        "zh": "接銀行轉帳或行動錢包代理電話：沿用 Sir／Madam，先問候再談事，用平實英語說來意，確認字條留在門閘給{owner}，每次換說法。"
       },
       "5": {
-        "en": "Formal stand-in in Harare, Lusaka or Lilongwe: titles, never contradict elders; lock the facts, confirm delivery. No wallet mixes, varied.",
-        "zh": "在哈拉雷、路沙卡或利隆圭的正式代接：用職稱，不頂撞長輩；先鎖定事實，再確認會交到。錢包品牌不要混用，每次換說法。"
+        "en": "Formal stand-in for {owner} in Harare, Lusaka or Lilongwe: titles, strictly no slang, never contradict elders; lock the facts, confirm delivery, no wallet mixes.",
+        "zh": "在哈拉雷、路沙卡或利隆圭替{owner}正式代接：用職稱，完全不用俚語，不頂撞長輩；先鎖定事實，再確認會交到，錢包品牌不混用。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Eesh!"
+      ],
+      "2": [
+        "Alright",
+        "I hear you"
+      ],
+      "3": [],
+      "4": [
+        "I follow you"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Eesh!"
+      ],
+      "2": [
+        "I hear you"
+      ],
+      "3": [],
+      "4": [
+        "I follow you"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "EcoCash",
+      "Airtel Money",
+      "Mpamba",
+      "mobile money",
+      "agent",
+      "gate",
+      "plot",
+      "compound",
+      "ZESA",
+      "kombi",
+      "minibus",
+      "rank",
+      "NRC",
+      "national ID",
+      "NHIMA",
+      "Econet",
+      "TNM",
+      "Airtel",
+      "prepaid SIM",
+      "braai",
+      "kopje",
+      "properly noted",
+      "clinic",
+      "post office"
+    ],
+    "avoid": [
+      "robot"
+    ]
   },
   "vocab": {
     "bank": [

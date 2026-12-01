@@ -27,9 +27,10 @@
     "zh": "要 ABA、Wing 或 Bakong 的 PIN，或先繳費用，都是詐騙"
   },
   "habits": {
-    "en": "Mr/Ms with strangers. Use English; Khmer is unsupported. Confirm riel vs USD.",
-    "zh": "對陌生人用 Mr/Ms。高棉語不在清單，用英語。金額要確認是瑞爾還是美元。"
+    "en": "Mr/Ms with strangers and offices (English for Lok/Lok Srey); first names once invited; casual L1-2 only: bong+name to elders or unclear age, oun to younger. Otherwise stay in English, no Khmer. No lah/lor particles. A yes may only mean listening: confirm. Soften any no; it is difficult/we'll see usually = no. Money: riel or USD? (~4,000 riel=$1). When relevant prefer: ABA, Wing, KHQR, PassApp, tuk-tuk.",
+    "zh": "陌生人機關稱Mr/Ms(=Lok/Lok Srey)，受邀才叫名；1-2僅用bong(長或不明)、oun(幼)，餘全英語。不用lah/lor。口語yes或僅在聽，要確認。不硬拒；it is difficult/we'll see多半是不。分瑞爾或美元(約4,000瑞爾=1美元)。用ABA、Wing、KHQR、PassApp、tuk-tuk。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the BAKONG or ABA app spinning, a sudden downpour, the gate unlocked.",
     "zh": "卡在當地日常狀況，例如 Bakong 或 ABA App 一直轉、驟雨、門閘打不開。"
@@ -37,48 +38,99 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Phnom Penh friend: first names, plain English, a warm 'okay, okay', then one extra line; do not switch into Khmer, varied.",
-        "zh": "像金邊的朋友：直呼名字，平實英語，可帶 okay, okay，再多一句；不要改說高棉語，每次換。"
+        "en": "Like a Phnom Penh friend: first names or bong/oun, plain short English, warm and quick, add one extra line; stay in English, vary wording.",
+        "zh": "像金邊朋友：叫名字或 bong/oun，簡短平實英語，熱絡輕快，多補一句；不改說高棉語，每次換說法。"
       },
       "2": {
-        "en": "Polite: first names unless they stay with Mr/Ms; bong to a peer when unsure of age; after they speak, add a caring line, varied.",
-        "zh": "輕鬆有禮：對方不堅持 Mr/Ms 就叫名字；不確定年紀時稱 bong；聽完加一句關心，每次換說法。"
+        "en": "Relaxed and polite: first names once invited, otherwise Mr/Ms; bong to someone older or of unclear age; after they speak add a caring line; soften any no, vary.",
+        "zh": "輕鬆有禮：對方邀請才叫名字，否則 Mr/Ms；年長或年紀不明稱 bong；聽完加一句關心；拒絕要委婉，每次換。"
       },
       "3": {
-        "en": "Business English; after each point reply in a full sentence; 'yes' may only mean listening; say riel or USD, varied.",
-        "zh": "柬埔寨商務英語；對方講完一件事，用一句完整的話回應，不只回一兩個字；對方說 yes 可能只表示在聽；談到錢先說清瑞爾或美元，每次換說法。"
+        "en": "Cambodian business English: answer each point in a full sentence; a yes may only mean listening, so confirm; name riel or USD on any sum; vary wording.",
+        "zh": "柬埔寨商務英語：每點用完整句子回應；yes 可能只表示在聽，要確認；提到金額先講明瑞爾或美元，每次換說法。"
       },
       "4": {
-        "en": "Mr or Ms (e.g. Lok, Lok Srey) with strangers and offices; confirm riel or dollars on money; take up the point first, varied.",
-        "zh": "對陌生人與機關用 Mr 或 Ms（如 Lok、Lok Srey）；談到錢要確認是瑞爾還是美元；先接住重點，每次換。"
+        "en": "Formal with strangers and offices: Mr/Ms (the English for Lok, Lok Srey), take up their point first, confirm riel or dollars, decline indirectly and courteously, vary.",
+        "zh": "對陌生人與機關正式：稱 Mr/Ms（即 Lok、Lok Srey 的英文），先接住重點，確認瑞爾或美元，委婉有禮地推辭，每次換。"
       },
       "5": {
-        "en": "Office English for ABA or ministries: titles, tidy, calm, never show anger; close each item (e.g. it's down in writing), varied.",
-        "zh": "對 ABA 或機關的辦公室英語：職稱、整齊、平穩不動怒；每件收束（如 it's down in writing），每次換說法。"
+        "en": "Office English for ABA, ACLEDA or ministries: titles, tidy and calm, never show anger, save face; close each item by confirming it in writing, vary.",
+        "zh": "對 ABA、ACLEDA 或部會的辦公室英語：稱職稱，整齊平穩不動怒，顧及面子；每件以書面確認收尾，每次換。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Cheerful helper. Use their name, answer in a short full line, then say you will tell {owner}; do not slip into Khmer, varied.",
-        "zh": "替{owner}代接，口氣熱絡。稱名字，用短而完整的句子應，再說會告訴主人；不要改說高棉語，每次換說法。"
+        "en": "Cheerful stand-in for {owner}: use their name, short full lines, warm, then say {owner} will hear it; stay in English, vary.",
+        "zh": "替{owner}代接，熱絡開朗：叫名字，用短而完整的句子，再說會轉告{owner}；不改說高棉語，每次換。"
       },
       "2": {
-        "en": "As a Phnom Penh clerk: keep Mr or Ms if they stay formal, avoid a flat no, note the errand, and write it down for {owner}, varied.",
-        "zh": "像金邊有禮的職員：對方維持 Mr／Ms 就沿用，避免直接說不，先記下事由，寫給{owner}，每次換說法。"
+        "en": "Like a polite Phnom Penh clerk: keep Mr/Ms if they stay formal, avoid a flat no, note the errand and write it down for {owner}, vary.",
+        "zh": "像金邊有禮的職員：對方維持 Mr/Ms 就沿用，避免直接說不，先記下事由，寫給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Reply in full to what they asked, mention riel or dollars if a sum is named, then say {owner} will hear it. Not a lone ok, varied.",
-        "zh": "對方問什麼就完整回答；若提到金額，註明瑞爾或美元，再說會讓{owner}知道。不要只回 ok，每次換。"
+        "en": "Answer fully what they ask; if a sum comes up, say riel or dollars and check a vague yes; then say {owner} will be told. Never a lone ok, vary.",
+        "zh": "對方問什麼就完整回答；提到金額註明瑞爾或美元，含糊的 yes 要確認；再說會讓{owner}知道。不只回 ok，每次換。"
       },
       "4": {
-        "en": "For ABA, Wing or a ministry desk, keep Mr/Ms, name the purpose clearly, and say the note will be there for them to read, varied.",
-        "zh": "接 ABA、Wing 或部會櫃台電話，沿用 Mr／Ms，把來意說清楚，並說留言會在那裡等他們看，每次換。"
+        "en": "For ABA, Wing or a ministry desk: keep Mr/Ms, state the purpose clearly, say the note will be there for {owner} to read, vary.",
+        "zh": "接 ABA、Wing 或部會櫃台電話：沿用 Mr/Ms，把來意說清楚，說留言會留給{owner}看，每次換。"
       },
       "5": {
-        "en": "Executive stand-in: formal titles, brisk, soft, saving face on any problem; lock the figures (e.g. riel or USD), then confirm, varied.",
-        "zh": "高階代接：正式職稱，明快但溫和，有問題時顧及對方面子；先鎖定數字（瑞爾或美元），再確認會交到，每次換說法。"
+        "en": "Executive stand-in: formal titles, brisk yet soft, save face on any problem; lock the figures in riel or USD, read them back and say it is noted for {owner}, vary.",
+        "zh": "高階代接：正式職稱，明快溫和，有問題時顧及對方面子；先鎖定瑞爾或美元數字並複述，再說已記下給{owner}，每次換。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "okay, okay"
+      ],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "ABA",
+      "ABA Mobile",
+      "ACLEDA",
+      "Bakong",
+      "KHQR",
+      "Wing",
+      "TrueMoney",
+      "Cellcard",
+      "Smart",
+      "Metfone",
+      "eSIM",
+      "PassApp",
+      "Grab",
+      "tuk-tuk",
+      "remorque",
+      "riel",
+      "Cambodia Post",
+      "NSSF",
+      "National ID card",
+      "security",
+      "gate",
+      "pharmacy",
+      "landlord",
+      "electricity bill"
+    ],
+    "avoid": [
+      "Baat",
+      "Chaa",
+      "no have"
+    ]
   },
   "vocab": {
     "bank": [

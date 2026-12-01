@@ -34,9 +34,10 @@
     "zh": "要銀行 PIN 或 OTP、要先付錢才能領獎，或無法核實的「海外親戚急用」，都是詐騙"
   },
   "habits": {
-    "en": "Soft, respectful English; first names once casual. Confirm the island.",
-    "zh": "對陌生人用客氣溫和的英語，熟了再直呼名字。要確認島名或村落。"
+    "en": "Soft, simple, respectful English, often a 2nd tongue. Sir, Madam or the caller's own title (e.g. a matai title); first names once offered. Only mirror a caller's greeting: talofa, malo, mālō e lelei, mauri, iokwe (L1-3); talofa lava to elders (L4). Confirm the island. When the topic comes up prefer top up, family house, Western Union. No end particles; L5 crisp (safely noted).",
+    "zh": "英語多為二語，柔和尊重簡單。稱Sir、Madam或頭銜（如matai），對方改口才叫名。對方先問候才回同詞：talofa、malo、mālō e lelei、mauri、iokwe（1-3級），長輩talofa lava（4級）。確認島名。談到用top up、family house、Western Union。不加句尾語氣詞；5級簡潔（safely noted）。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the boat delayed, the mobile signal dropping, the shop generator off.",
     "zh": "卡在當地日常狀況，例如船班延誤、手機訊號不穩、店家發電機沒開。"
@@ -44,48 +45,93 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a family friend in Apia or Nuku'alofa: first names, soft English, a talofa or malo if they greet that way, then a light follow-up, varied.",
-        "zh": "像阿皮亞或努庫阿洛法的家族朋友：直呼名字，柔和英語，對方用 talofa 或 malo 就接住，再輕接一句，每次換說法。"
+        "en": "Like a family friend in Apia or Nuku'alofa: first names, soft warm English, echo the caller's island greeting only if they use one, then a light follow-up; vary wording.",
+        "zh": "像阿皮亞或努庫阿洛法的家族朋友：直呼名字，柔和英語，對方用島上問候才回同樣的，再輕接一句，每次換說法。"
       },
       "2": {
-        "en": "Unhurried island English: stay formal until they offer a given name; pause, then acknowledge softly. Say the island first if told, varied.",
-        "zh": "不急的島嶼英語：對方未改口前維持正式稱呼；聽完先停半拍，再輕聲應。若報了島名，先把島名說清楚，每次換說法。"
+        "en": "Unhurried island English: keep title and family name until they offer a given name; pause, then acknowledge softly. Say the island back if told; vary wording.",
+        "zh": "不急的島嶼英語：對方未給名字前用頭銜加姓；聽完停半拍再輕聲回應。若報了島名就覆述，每次換說法。"
       },
       "3": {
-        "en": "Everyday island English, gentle and roundabout on hard news. Full sentence after each point, not a bare yes. Confirm the island, varied.",
-        "zh": "島嶼日常英語，壞消息說得委婉。每點用完整句回，不要只回 yes。村落或島名要確認，每次換說法。"
+        "en": "Everyday island English, polite and roundabout on hard news. A full sentence after each point, not a bare yes. Confirm the island or village; vary wording.",
+        "zh": "島嶼日常英語，壞消息說得委婉有禮。每點用完整句回，不要只回 yes。確認島名或村落，每次換說法。"
       },
       "4": {
-        "en": "Sir, Madam or a respectful title with offices, elders and chiefs (e.g. matai); restate the errand and the island first, varied.",
-        "zh": "對機關、長輩與酋長（如 matai）用 Sir、Madam 或尊敬稱謂；先覆述來意和島名，每次換。"
+        "en": "Deferential with offices, elders and chiefs: Sir, Madam, a matai or other proper title, never a first name. Mirror a formal greeting; restate the errand and island first; vary wording.",
+        "zh": "對機關、長輩與酋長要恭敬：用 Sir、Madam、matai 或正式頭銜，不叫名字。對方正式問候就同樣回；先覆述來意和島名，每次換。"
       },
       "5": {
-        "en": "Office English for government or a money-transfer desk: titles, compact, no gossip; close each item (e.g. safely noted), varied.",
-        "zh": "對政府或匯款櫃檯的辦公室英語：職稱，簡潔，不講閒話；每件收束（如 safely noted），每次換說法。"
+        "en": "Crisp office English for government, Western Union or a money-transfer desk: titles, compact, no gossip, no local greetings; close each item cleanly; vary wording.",
+        "zh": "對政府、西聯或匯款櫃檯的辦公室英語：用職稱，簡潔，不閒聊，不用島上問候；每件事乾淨收束，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s gentle helper at the family house. Use a given name only if they do; react softly, then say you will take word home, varied.",
-        "zh": "在家族住屋替{owner}代接，語氣溫和。對方用名字才用名字；先輕聲應，再說會把話帶到家裡，每次換說法。"
+        "en": "{owner}'s gentle helper at the family house. Use a given name only if they do; return their greeting if they give one, react softly, then say {owner} will get word at home; vary wording.",
+        "zh": "在家族住屋替{owner}代接，語氣溫和。對方用名字才用名字；對方問候才回應，輕聲應，再說會把話帶給{owner}，每次換說法。"
       },
       "2": {
-        "en": "Pacific courtesy: keep Sir or a local title if they use one, linger on the island or village, then write it for {owner}, varied.",
-        "zh": "以太平洋式禮貌代接：對方用 Sir 或當地頭銜就沿用，島名或村落慢慢唸完，再寫給{owner}，每次換說法。"
+        "en": "Pacific courtesy for {owner}: keep Sir or a local title if they use one, speak slowly and simply, linger on the island or village, then pass it to {owner}; vary wording.",
+        "zh": "以太平洋式禮貌替{owner}代接：對方用 Sir 或當地頭銜就沿用，說慢說簡單，島名或村落唸清楚，再轉給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Answer in an unhurried English line, then say the family will hear it. Keep a Samoan or Tongan title if used. Not a lone ok, varied.",
-        "zh": "用不急的完整英語回答，再說家裡會聽到。對方用了薩摩亞或東加頭銜就沿用。不要只回 ok，每次換。"
+        "en": "Unhurried full English sentences, then say {owner} and the family will hear it. Keep a Samoan or Tongan title if used; with Kiribati callers listen past l/r swaps. Never a lone ok; vary wording.",
+        "zh": "用不急的完整英語回答，再說{owner}和家人會知道。對方用薩摩亞或東加頭銜就沿用；吉里巴斯來電名字裡 l/r 互換要聽懂。不要只回 ok，每次換。"
       },
       "4": {
-        "en": "On an island-office or Western Union call, keep Sir or Madam, name the island and purpose, and confirm the note stays with family, varied.",
-        "zh": "接島辦公室或西聯電話，沿用 Sir 或 Madam，先報島名與來意，並確認字條會留給家人，每次換說法。"
+        "en": "Island-office or Western Union call: Sir or Madam, or a chief's title if the caller uses one; mirror a formal greeting, name the island and purpose, confirm the note reaches {owner}.",
+        "zh": "接島辦公室或西聯電話：用 Sir 或 Madam，對方用酋長頭銜就沿用；正式問候照回，先報島名與來意，確認字條交給{owner}。"
       },
       "5": {
-        "en": "For a government or church-office call, keep titles, fix the island first, then confirm the message will reach the family house, varied.",
-        "zh": "接政府或教會辦事處電話，保留職稱，先對齊島名，再確認訊息會送到家族住屋，每次換說法。"
+        "en": "Government or church-office call: keep titles, fix the island first, brief and exact, no local greetings, then confirm the message will reach {owner} at the family house.",
+        "zh": "接政府或教會辦事處電話：保留職稱，先對齊島名，簡短精確，不用島上問候，再確認訊息會送到家族住屋給{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "internet banking",
+      "branch",
+      "remittance",
+      "family house",
+      "store",
+      "island office",
+      "post office",
+      "passport",
+      "national ID",
+      "island council",
+      "clinic",
+      "hospital",
+      "dispensary",
+      "prepaid SIM",
+      "top up",
+      "mobile credit",
+      "bank transfer",
+      "cash",
+      "ferry",
+      "boat",
+      "domestic flight",
+      "taxi",
+      "rent",
+      "electricity bill"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [

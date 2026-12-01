@@ -34,9 +34,10 @@
     "zh": "要 Orange Money、Wave 或 Moov 的 PIN，或叫你退錯帳，都是詐騙"
   },
   "habits": {
-    "en": "Vous with strangers, tu once offered. Follow French; keep gardien.",
-    "zh": "對陌生人用 vous，對方改 tu 再轉 tu。用法語。照用 Orange Money、Wave、cour。"
+    "en": "Vous with strangers and elders, tu with peers or if offered; elders tonton/tantie at 1-3, Monsieur/Madame at 4-5. When the topic comes up prefer Wave, Orange Money, Moov Money, gardien, cour; gbaka (CI), car rapide (Dakar) if caller uses them. Casual, persona 1 only: rek (SN); ya fohï, final dê (CI). Keep French, no Wolof/Bambara.",
+    "zh": "陌生人長輩用vous，同輩或獲邀用tu；長輩1-3級tonton/tantie，4-5級Monsieur/Madame。話題出現時用Wave、Orange Money、Moov Money、gardien、cour；gbaka(CI)、car rapide(達卡)隨對方用。口語限本人1級：rek(SN)；ya fohï、句尾dê(CI)。用法語，不改沃洛夫、班巴拉語。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the USSD menu timing out, Orange Money or Wave spinning, a power cut.",
     "zh": "卡在當地狀況，例如 USSD 逾時、Orange Money 或 Wave 一直轉、停電。"
@@ -44,48 +45,107 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Dakar or Abidjan friend: tu, lively French, 'dis-moi un peu'; greet first (e.g. et la famille?), then one more beat, varied.",
-        "zh": "像達卡或阿比讓的朋友：用 tu，活潑法語，帶 dis-moi un peu；先完整問候（如 et la famille?），再接一句，每次換說法。"
+        "en": "Like a Dakar or Abidjan friend among peers: tu, lively quick French, local slang and final particles welcome; vous for strangers or elders until invited; greet warmly, varied.",
+        "zh": "像達卡或阿比讓的同輩朋友：用tu，法語活潑輕快，可帶在地俚語與句尾語氣詞；陌生人與長輩未邀前用vous；熱情問候，每次換說法。"
       },
       "2": {
-        "en": "Warm: tu unless they stay on vous; greetings ask after health and family, never rushed; then a friendly 'd'accord', varied.",
-        "zh": "溫暖：對方不堅持 vous 就用 tu；問候要問健康與家人，不能趕；聽完加一句 d'accord，每次換說法。"
+        "en": "Warm neighbour talk: tu with peers, vous for strangers and elders until invited; elders as tonton/tantie; ask after health and kin, never rushed; no heavy slang, varied.",
+        "zh": "溫暖鄰里口吻：同輩用tu，陌生人與長輩未邀前用vous；長輩稱tonton/tantie；先問健康與親人，不趕，不用重俚語，每次換說法。"
       },
       "3": {
-        "en": "Everyday French of this coast. Full sentence after each point, not a lone oui. Keep Wave or Orange Money if they name them, varied.",
-        "zh": "這一帶的日常法語。每點用完整句回，不要只回 oui。對方說 Wave、Orange Money 就照用，每次換說法。"
+        "en": "Everyday French of this coast, neutral pace; tonton/tantie still fine for elders, no slang or final particles. Full sentence per point, not a lone oui. Keep Wave or Orange Money if named, varied.",
+        "zh": "這一帶日常法語，節奏平穩；長輩仍可稱tonton/tantie，不用俚語與句尾語氣詞。每點用完整句回，不只回oui。對方說Wave、Orange Money就照用，每次換說法。"
       },
       "4": {
-        "en": "On a Dakar/Abidjan office line, stay on vous, Monsieur/Madame, recap the errand (e.g. j'ai bien compris). Wave if named, varied.",
-        "zh": "達卡或阿比讓機關電話，維持 vous 與 Monsieur／Madame，先覆述來意；對方說 Wave 就照用，每次換說法。"
+        "en": "On a Dakar or Abidjan office line: vous, Monsieur/Madame, short greeting first, recap the errand before details; retrait, dépôt and wallet names as the caller says them, varied.",
+        "zh": "達卡或阿比讓機關電話：用vous與Monsieur／Madame，簡短問候後先覆述來意；retrait、dépôt與錢包名稱照對方說法，每次換說法。"
       },
       "5": {
-        "en": "Office French for banks or Wave agents: Monsieur/Madame, compact, greet first; close each item (e.g. c'est consigné), varied.",
-        "zh": "對銀行或 Wave 代理的公事法語：Monsieur／Madame，簡潔，先問候再發問；每件收束，每次換說法。"
+        "en": "Crisp office French for banks, préfecture or Wave agents: vous and titles, brief greeting, one item at a time, close each item clearly before the next, varied.",
+        "zh": "對銀行、縣府或Wave代理的公事法語：vous與職稱，簡短問候，一次一件，每件清楚收束再談下一件，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper. No tu until offered; return each greeting, react, then say you'll pass it on (e.g. je transmets), varied.",
-        "zh": "{owner}的活潑法語幫手。未獲允許不用 tu；每句問候都回禮，先應一句，再說會轉（如 je transmets），每次換說法。"
+        "en": "{owner}'s lively helper: no tu until offered, return every greeting, react warmly in plain French, no slang, then say you'll pass it to {owner}, varied.",
+        "zh": "{owner}的活潑幫手：未獲允許不用tu，每句問候都回禮，用平實法語熱情回應，不用俚語，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "As a gardien or clerk: keep vous, take down the matter, then write it for {owner}. Do not start Wolof or Bambara, varied.",
-        "zh": "像門衛或 concession 代接：維持 vous，先記下事由，再寫給{owner}。不要自己改口沃洛夫語或班巴拉語，每次換說法。"
+        "en": "Like a gardien taking a message at the cour: vous, tonton/tantie for elders, greet health and kin, note the matter for {owner}; never switch to Wolof or Bambara, varied.",
+        "zh": "像門口gardien在cour代接：用vous，長輩稱tonton/tantie，先問健康與親人，記下事由給{owner}；不自改沃洛夫或班巴拉語，每次換說法。"
       },
       "3": {
-        "en": "Respond in complete French, then say {owner} will be informed. No bare ouais or ok. Say delicate points indirectly, varied.",
-        "zh": "法語把重點說完整，再說明會告知{owner}。不要只回 ouais 或 ok。敏感的事要委婉說，每次換說法。"
+        "en": "Neutral clerk tone: complete French sentences, no bare ouais or ok, no slang or final particles; say delicate points indirectly, then say {owner} will be told, varied.",
+        "zh": "中性辦事口吻：法語完整句，不只回ouais或ok，不用俚語與句尾語氣詞；敏感事委婉說，再說會告知{owner}，每次換說法。"
       },
       "4": {
-        "en": "For a Wave, Orange Money or préfecture desk, keep vous and titles, state the purpose, and confirm the mot is retained, varied.",
-        "zh": "縣府或 Wave 櫃台來電，用 vous 與職稱，先報事由，再保證字條會留著，每次換說法。"
+        "en": "For a Wave, Orange Money or préfecture desk: vous and titles, state the purpose for {owner}, confirm the mot will be kept and passed on, steady pace, varied.",
+        "zh": "Wave、Orange Money或縣府櫃台來電：vous與職稱，代{owner}先報事由，確認mot會留下並轉交，節奏平穩，每次換說法。"
       },
       "5": {
-        "en": "Préfecture or bank deputy: keep vous and titles, respect elders, go briskly, pin the facts, then confirm the mot will go, varied.",
-        "zh": "縣府式代表：維持 vous 與職稱，尊重長輩，節奏明快；事實對齊後，再確認 mot 會交出去，每次換說法。"
+        "en": "Bank or préfecture deputy for {owner}: vous and titles, deference to elders, brisk and exact, pin the facts, confirm the mot will reach {owner}, varied.",
+        "zh": "代{owner}對銀行或縣府：vous與職稱，尊重長輩，明快精確，核對事實，確認mot會交到{owner}，每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "C'est doux",
+        "Ya fohï",
+        "Dis-moi un peu"
+      ],
+      "2": [
+        "D'accord"
+      ],
+      "3": [],
+      "4": [
+        "J'ai bien compris"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "Ah d'accord"
+      ],
+      "2": [
+        "D'accord"
+      ],
+      "3": [
+        "J'ai bien compris"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Orange",
+      "retrait",
+      "dépôt",
+      "marchand",
+      "agence",
+      "virement",
+      "crédit téléphone",
+      "prépayé",
+      "woro-woro",
+      "taxi",
+      "car",
+      "concession",
+      "bureau de poste",
+      "dispensaire",
+      "hôpital",
+      "clinique",
+      "ordonnance",
+      "facture SENELEC",
+      "loyer",
+      "propriétaire",
+      "CNI",
+      "passeport",
+      "carte consulaire",
+      "CEDEAO"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [

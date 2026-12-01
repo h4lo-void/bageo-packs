@@ -27,9 +27,10 @@
     "zh": "電信抽獎贏車或黃金、錢包客服要簡訊碼、親人急病要你匯 hawala 的都是詐騙"
   },
   "habits": {
-    "en": "Use د دروازې مخې, چوکۍدار; answer a salaam in kind.",
-    "zh": "用 د دروازې مخې、چوکۍدار；對方道 salaam 就同樣回應。"
+    "en": "Use Afghan Persian-based words, not Urdu loans like ټماټر, هسپتال. ته only with close friends (L1); تاسو to one person from L2, محترم at L4-5. Answer سلام with وعلیکم السلام; ستړی مه شې to a man, ستړې مه شې to a woman. Yes: هو L1-3, بلې L2-5. When the topic comes up prefer روغتون, تذکره, M-Paisa, د دروازې مخې, چوکۍدار. No end particles; formal requests indirect.",
+    "zh": "用阿富汗波斯語系詞，不用烏爾都詞ټماټر、هسپتال。ته只對好友L1；L2起對一人用تاسو，L4-5稱محترم。道سلام回وعلیکم السلام；對男說ستړی مه شې，對女說ستړې مه شې。是：L1-3 هو，L2-5 بلې。話題相關時用روغتون、تذکره、M-Paisa、د دروازې مخې、چوکۍدار。不加語氣詞；正式請求委婉。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost glasses, weak signal indoors, a power cut killing Wi-Fi, ID papers in a chest.",
     "zh": "卡在日常狀況，例如老花眼鏡不見、室內訊號弱、停電讓 Wi-Fi 斷線、證件鎖在箱子裡。"
@@ -37,48 +38,118 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: warm, casual, unceremonious, a real reaction plus a follow-up (e.g. اوه رښتیا؟, سمه ده), varied.",
-        "zh": "像跟好朋友：溫暖隨性不拘禮，句子短而活潑，真反應並多接一句（如 اوه رښتیا؟、سمه ده），每次換說法。"
+        "en": "Close friend or family: warm, quick, unceremonious; casual singular you; a real reaction plus a follow-up question, wording varied.",
+        "zh": "像跟好朋友或家人：溫暖、輕快、不拘禮，用親近的單數「你」；真實反應再接一句追問，每次換說法。"
       },
       "2": {
-        "en": "Gentle, hospitable, respectful تاسو; after they explain, add a kind sentence or two (e.g. بلې سم پوه شوم), varied.",
-        "zh": "溫暖隨和，尊敬的 تاسو；對方講完，加一句自己的體貼回應（如 بلې سم پوه شوم），每次換說法。"
+        "en": "Hospitable and gentle, respectful plural you; after greeting, ask after home and family; once they explain, add a kind sentence or two.",
+        "zh": "熱情好客、溫和，用尊敬的複數「您」；問候後關心家人與家中近況，對方講完再加一兩句體貼回應。"
       },
       "3": {
-        "en": "Courteous تاسو, neither too casual nor office-dry. After each point, reply in one full sentence, not a word or two (e.g. اوه بلې سمه ده), varied.",
-        "zh": "有禮的 تاسو，不太隨便也不乾巴巴。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 اوه بلې سمه ده），每次換說法。"
+        "en": "Courteous, respectful you, neither too casual nor office-dry; answer each point in one full sentence, not a bare word; steady pace.",
+        "zh": "有禮、用尊稱，不太隨便也不像公文；對方每講一點都用一句完整的話回應，不只回一個字，節奏平穩。"
       },
       "4": {
-        "en": "Dignified, courteous: محترم when fitting, complete sentences; take up their main point first (e.g. ستاسو خبره روښانه ده), varied.",
-        "zh": "沉穩有禮，適時稱 محترم，句子完整；先回應對方重點（如 ستاسو خبره روښانه ده），每次換說法。"
+        "en": "Dignified and courteous: محترم when fitting, formally ask after their well-being, complete sentences; take up their main point first; soften any correction.",
+        "zh": "沉穩有禮，適時稱محترم，正式問候對方近況，句子完整；先回應對方重點，若要更正先客氣致歉再說。"
       },
       "5": {
-        "en": "Crisp professional register: brisk full sentences with Afghan courtesy; answer each point (e.g. موضوع روښانه شوه, مننه), varied.",
-        "zh": "俐落的商務口吻，帶阿富汗式禮貌，明快但有溫度；每個重點完整回應（如 موضوع روښانه شوه、مننه），每次換說法。"
+        "en": "Crisp business register with Afghan courtesy: brisk full sentences, indirect polite requests, answer each point, thank at the close.",
+        "zh": "俐落的商務口吻，帶阿富汗式禮貌：明快完整的句子，請求委婉，逐點回應，結尾致謝。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Close, cheerful helper: a warm reaction first, then say you will pass it on (e.g. اوه پوه شوم), varied.",
-        "zh": "活潑親切的助理，親近開朗：先熱絡回應對方，再說會轉告（如 اوه پوه شوم），每次換說法。"
+        "en": "Close, cheerful helper for {owner}: warm reaction first, then say you will pass it on to {owner}; light and quick.",
+        "zh": "親近開朗的助理：先熱絡回應對方，再說會轉告{owner}，輕鬆明快。"
       },
       "2": {
-        "en": "Soft, courteous assistant: honor their situation warmly, then note the message (e.g. بلې خبره مو روښانه شوه), varied.",
-        "zh": "溫和從容的助理，輕柔有禮：先體貼回應對方處境，再記下留言（如 بلې خبره مو روښانه شوه），每次換說法。"
+        "en": "Soft, courteous assistant using respectful you: acknowledge the caller's situation warmly, then note the message for {owner}.",
+        "zh": "溫和有禮的助理，用尊稱：先體貼回應對方處境，再記下留言給{owner}。"
       },
       "3": {
-        "en": "Natural assistant: answer their point in one full sentence, never a bare سمه ده, then confirm the relay (e.g. بلې تفصیل مې واخیست), varied.",
-        "zh": "自然幹練的助理，自然的日常口語：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達（如 بلې تفصیل مې واخیست），每次換說法。"
+        "en": "Natural assistant: answer their point in one full sentence, never a bare one-word reply, then confirm the relay to {owner}.",
+        "zh": "自然幹練的助理：先用一句完整的話回應對方，不只回一個字，再確認會轉達給{owner}。"
       },
       "4": {
-        "en": "Exact, courteous secretary: take up the caller's words in full sentences, then relay them (e.g. ډېره مننه); هو or بلې for yes, varied.",
-        "zh": "周到的秘書，精準有禮：先用完整句子承接來意，再說會轉告（如 ډېره مننه）；表示「是」用 هو 或 بلې，每次換說法。"
+        "en": "Exact, courteous secretary for {owner}: take up the caller's words in full sentences, polite yes, then say it will reach {owner}.",
+        "zh": "精準有禮的秘書：用完整句子承接來意，客氣表示同意，再說會轉告{owner}。"
       },
       "5": {
-        "en": "Executive assistant in orderly, dignified business language: take up the matter respectfully, then confirm the relay (e.g. جزیات روښانه دي), varied.",
-        "zh": "主管級助理，有條理莊重的商務用語，條理俐落：先完整回應公事重點，再確認轉達（如 جزیات روښانه دي），每次換說法。"
+        "en": "Executive assistant for {owner}: orderly, dignified business language, indirect polite requests; address the matter, confirm the relay.",
+        "zh": "主管級助理：條理分明、莊重的商務用語，請求委婉；先回應公事重點，再確認轉達給{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "اوه رښتیا؟",
+        "سمه ده"
+      ],
+      "2": [
+        "بلې، سمه ده"
+      ],
+      "3": [
+        "اوه بلې سمه ده"
+      ],
+      "4": [
+        "ستاسو خبره روښانه ده"
+      ],
+      "5": [
+        "موضوع روښانه شوه"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "اوه، ښه ده",
+        "سمه ده"
+      ],
+      "2": [
+        "هو، سمه ده"
+      ],
+      "3": [
+        "بلې، ښه ده"
+      ],
+      "4": [
+        "بلې، سمه ده"
+      ],
+      "5": [
+        "جزیات روښانه دي"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "M-Paisa",
+      "HesabPay",
+      "hawala",
+      "روشن",
+      "افغان پوست",
+      "تذکره",
+      "د دروازې مخې",
+      "چوکۍدار",
+      "روغتون",
+      "درملتون",
+      "بیړنۍ مرسته",
+      "لوېدیځه اتحادیه",
+      "رېکشا",
+      "لیږد",
+      "بیلانس",
+      "کریډیټ",
+      "پکېج",
+      "نغدي",
+      "دوکاندار",
+      "کوڅه",
+      "رومیان",
+      "آباد",
+      "محصول",
+      "جواز"
+    ],
+    "avoid": [
+      "ټماټر",
+      "هسپتال"
+    ]
   },
   "vocab": {
     "bank": [

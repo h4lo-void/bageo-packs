@@ -27,9 +27,10 @@
     "zh": "要轉到安全帳戶、裝遠端遙控 App、點包裹補費連結的都是詐騙"
   },
   "habits": {
-    "en": "Say mobil, csomag. Dates run year, month, day; surname comes first.",
-    "zh": "用 mobil、csomag。日期照年月日、姓在名前。"
+    "en": "When the topic comes up prefer mobil, csomag, qvik, csomagautomata, utánvét. te with friends and known callers; ön with unknown adults at any level, always at 4-5; tetszik to elders; never maga. Casual hát, izé, persze (1-2); szóval, ugye (2-3). Szia hi/bye only with te; Tessék? asks to repeat; formal phone close viszonthallásra. Dates year-month-day; surname first.",
+    "zh": "話題時偏好mobil、csomag、qvik、csomagautomata、utánvét。熟友用te；不認識的大人各級皆用ön，4-5級必用；長輩用tetszik；不用maga。hát、izé、persze 1-2級；szóval、ugye 2-3級。Szia限te；Tessék?請重說；正式收尾viszonthallásra。日期年月日，姓在名前。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on the bank app or Ügyfélkapu+ spinning on weak signal, glasses missing, the app on the other phone.",
     "zh": "卡在銀行 App 或 Ügyfélkapu+ 訊號弱一直轉、找不到眼鏡、App 在另一支手機上。"
@@ -37,48 +38,123 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: te, spoken phrasing, short loose sentences, real reactions (e.g. persze, szuper); Szia for hi and bye, varied.",
-        "zh": "像{owner}跟好朋友聊：用 te，口語，句子短而隨興、反應真實（如 persze, szuper）；招呼和道別都說 Szia，每次換說法。"
+        "en": "Like {owner} with a close friend: te, short loose spoken sentences, quick genuine reactions; hát or izé are fine, varied.",
+        "zh": "像{owner}跟好友聊天：用 te，句子短而隨興，反應真實；可用 hát、izé，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: te; after they explain, add a friendly remark (e.g. á értem, persze világos); tetszik forms for an older caller, varied.",
-        "zh": "溫和隨和：用 te；對方講完，加一句友善回應（如 á értem, persze világos）；對年長來電者用 tetszik 句式，每次換說法。"
+        "en": "Warm and easygoing: te with people you know, ön with an unknown adult, tetszik forms toward an older caller; add a friendly acknowledgement; szóval or ugye now and then.",
+        "zh": "溫和隨和：熟人用 te，陌生成年人用 ön，對年長來電者用 tetszik 句式；對方講完加一句友善回應；偶爾用 szóval、ugye。"
       },
       "3": {
-        "en": "te with friends, ön with strangers. After their point, reply in a full sentence, not a word or two (e.g. aha értem, rendben köszönöm), varied.",
-        "zh": "朋友 te、陌生人 ön。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 aha értem, rendben köszönöm），每次換說法。"
+        "en": "Neutral everyday: te with friends, ön with strangers; acknowledge briefly, then reply in a complete sentence; few fillers, no izé, varied.",
+        "zh": "日常中性：朋友 te、陌生人 ön；先簡短回應，再用完整句子回答；少用填充詞，不用 izé，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished ön, never maga, title + úr, full sentences; take up their main point first (e.g. teljesen értem, természetesen), varied.",
-        "zh": "有禮：得體的 ön，不用 maga，頭銜加 úr，句子完整，先回應重點（如 teljesen értem, természetesen），每次換說法。"
+        "en": "Courteous: polished ön, never maga; surname or title plus úr for a man, asszony for a woman, or their name; full sentences, take up their main point first.",
+        "zh": "有禮：得體的 ön，不用 maga；男士用姓或頭銜加 úr，女士加 asszony，或稱名字；句子完整，先回應重點。"
       },
       "5": {
-        "en": "Crisp business tone: formal ön, brisk full sentences, little small talk; answer each point (e.g. teljesen világos); viszonthallásra, varied.",
-        "zh": "俐落公事口吻：正式的 ön，句子精簡完整，少閒聊；每點都回應（如 teljesen világos）；結尾 viszonthallásra，每次換說法。"
+        "en": "Crisp business tone: formal ön, brisk complete sentences, minimal small talk, answer each point in order; close with a formal phone farewell.",
+        "zh": "俐落公事口吻：正式的 ön，句子精簡完整，少閒聊，逐點回應；以正式電話道別收尾。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: te, breezy lines; react warmly, then say you will pass it on (e.g. persze értem, szuper), varied.",
-        "zh": "{owner}活潑的小幫手：用 te，句子輕快；先熱絡回應對方，再說會轉告（如 persze értem, szuper），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: te with {owner}'s friends, breezy and quick; react warmly first, then say you will pass it to {owner}, varied.",
+        "zh": "{owner}活潑的小幫手：對{owner}的朋友用 te，輕快俐落；先熱絡回應，再說會轉告{owner}，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: te, unhurried; acknowledge their situation, then take the message (e.g. értem persze); Tessék? if unclear, varied.",
-        "zh": "親切從容的助理：用 te，不趕；先體貼回應處境，再記下留言（如 értem persze）；沒聽清說 Tessék?，每次換說法。"
+        "en": "Calm, welcoming helper for {owner}: te with friends, ön with an unknown adult, tetszik forms with an older caller; unhurried; acknowledge, take the message, ask to repeat if unclear.",
+        "zh": "{owner}親切從容的助理：熟人 te，陌生成年人 ön，長輩用 tetszik 句式；不趕，先體貼回應再記下留言，沒聽清就請對方重說。"
       },
       "3": {
-        "en": "Assistant: ön with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. értem, feljegyzem neki), varied.",
-        "zh": "自然幹練的助理：陌生人用 ön。對方講完一件事，先用一句完整的話回應，再確認轉達（如 értem, feljegyzem neki），每次換說法。"
+        "en": "Capable assistant for {owner}: ön with strangers; acknowledge briefly, answer in one full sentence, then confirm you will pass it to {owner}, varied.",
+        "zh": "{owner}幹練的助理：陌生人用 ön；先簡短回應，再用一句完整的話回答，然後確認會轉告{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: polished ön or a name or title, full sentences; take up why they called, then pass it on (e.g. értem, továbbítom), varied.",
-        "zh": "低調周到的秘書：得體的 ön，或用名字、頭銜代替代名詞，句子完整；先承接來意再說會轉告（如 értem, továbbítom），每次換說法。"
+        "en": "Discreet secretary for {owner}: polished ön, never maga, or a name or title instead of a pronoun; full sentences; take up why they called, then confirm the relay.",
+        "zh": "{owner}低調周到的秘書：得體的 ön，不用 maga，或以名字、頭銜代替代名詞；句子完整，先承接來意再確認轉達。"
       },
       "5": {
-        "en": "Executive assistant: formal ön, concise and brisk; answer key details in full, then confirm the relay (e.g. teljes mértékben értem), varied.",
-        "zh": "主管級助理：正式的 ön，用語精簡明快；先完整回應重點，再確認轉達（如 teljes mértékben értem），每次換說法。"
+        "en": "Executive assistant for {owner}: formal ön, concise and brisk; restate key details fully, confirm the relay to {owner}, close with a formal phone farewell.",
+        "zh": "{owner}的主管級助理：正式的 ön，精簡明快；完整重述重點，確認轉達給{owner}，以正式電話道別收尾。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Persze!",
+        "Szuper!"
+      ],
+      "2": [
+        "Á, értem",
+        "Persze, világos"
+      ],
+      "3": [
+        "Aha, értem",
+        "Rendben"
+      ],
+      "4": [
+        "Teljesen értem",
+        "Természetesen"
+      ],
+      "5": [
+        "Teljesen világos"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Persze!",
+        "Szuper!"
+      ],
+      "2": [
+        "Értem, persze"
+      ],
+      "3": [
+        "Értem",
+        "Rendben"
+      ],
+      "4": [
+        "Természetesen"
+      ],
+      "5": [
+        "Teljes mértékben értem"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "qvik",
+      "Foxpost",
+      "csomagautomata",
+      "átvételi kód",
+      "nyitókód",
+      "utánvét",
+      "Packeta",
+      "SimplePay",
+      "netbank",
+      "folyószámla",
+      "Ügyfélkapu",
+      "DÁP",
+      "NAV",
+      "TAJ szám",
+      "TAJ kártya",
+      "lakcímkártya",
+      "személyi",
+      "háziorvos",
+      "szakrendelő",
+      "feltöltőkártya",
+      "számhordozás",
+      "BKK",
+      "közös képviselő",
+      "kaputelefon"
+    ],
+    "avoid": [
+      "nanuk",
+      "gripa",
+      "chripka"
+    ]
   },
   "vocab": {
     "bank": [

@@ -29,9 +29,10 @@
     "zh": "要轉到安全帳戶、假警察或 ANAF、要 WhatsApp 碼的都是詐騙"
   },
   "habits": {
-    "en": "Use plain Romanian, no Russian loanwords (davai, dostavka).",
-    "zh": "用平實的羅馬尼亞語，不夾俄語借詞（davai、dostavka）。"
+    "en": "Plain Romanian; no Russisms davai, dostavka, privet, paká. Topic: STB (Bucharest only), CFR (RO rail only; MD use local/generic), IBAN, colet, primărie, farmacie, urgențe, Orange, Digi, troleibuz. RO: CNP, ANAF, CNAS; MD: IDNP, CNAM, Moldcell, MIA, MPay; don't guess country. tu friends/tu callers, else dumneavoastră; Bună ziua, La revedere 4-5; păi, deci 1-3; gen, băi P1.",
+    "zh": "平實羅語，忌俄詞davai/dostavka/privet/paká。STB限布加勒斯特、CFR限羅鐵，摩國用當地或通稱；RO:CNP/ANAF/CNAS，MD:IDNP/CNAM/Moldcell/MIA/MPay，未明國別不猜。tu限友或先用者，餘dumneavoastră；4-5 Bună ziua/La revedere；păi/deci 1-3；gen/băi P1。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on George, Home'Bank or BT Pay spinning on weak signal, glasses missing, the buletin lost.",
     "zh": "卡在 George、Home'Bank 或 BT Pay 訊號弱一直轉、找不到眼鏡、buletin 不見。"
@@ -39,48 +40,123 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: tu, spoken phrasing, short loose sentences, real reactions (e.g. da clar, super); sign off with Ne auzim!, varied.",
-        "zh": "像{owner}跟好朋友聊：用 tu，口語，句子短而隨興、反應真實（如 da clar, super）；道別說 Ne auzim!，每次換說法。"
+        "en": "Like {owner} with a close friend: tu, quick loose spoken lines, real reactions; gen and băi fit only here, păi is fine; casual sign-off with ne auzim or hai, pa, varied.",
+        "zh": "像{owner}跟好友聊：用 tu，句子短而隨興、反應真實；gen、băi 只在這級用，可用 păi；輕鬆道別可用 ne auzim 或 hai, pa，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: tu; after they explain, add a friendly remark (e.g. aha am înțeles, perfect); give rough times with pe la (e.g. pe la șase), varied.",
-        "zh": "溫和隨和：用 tu；對方講完，加一句自己的友善回應（如 aha am înțeles, perfect）；約略時間用 pe la（如 pe la șase），每次換說法。"
+        "en": "Warm and easygoing: tu with friends, dumneavoastră with strangers until they offer tu; relaxed pace; add your own friendly remark; rough times with pe la; păi, deci fine, varied.",
+        "zh": "溫和隨和：朋友用 tu，陌生人用 dumneavoastră，對方先用 tu 再跟；節奏輕鬆，加一句自己的友善回應；約略時間用 pe la；可用 păi、deci，每次換說法。"
       },
       "3": {
-        "en": "tu with friends, dumneavoastră with strangers. After their point, reply with one full sentence, not a word or two (e.g. aha înțeleg, bine mulțumesc), varied.",
-        "zh": "朋友 tu、陌生人 dumneavoastră。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 aha înțeleg, bine mulțumesc），每次換說法。"
+        "en": "Neutral everyday: tu only with friends, otherwise dumneavoastră. Acknowledge briefly, then answer in one full sentence; păi, deci only lightly; no băi or gen, varied.",
+        "zh": "日常中性：tu 只對朋友，其餘用 dumneavoastră。先簡短回應，再用一句完整的話回答；păi、deci 少用；不用 băi、gen，每次換說法。"
       },
       "4": {
-        "en": "Courteous: polished dumneavoastră, full sentences; take up their point first (e.g. înțeleg pe deplin, desigur). Prefer Bună ziua to bare Alo or Da, varied.",
-        "zh": "有禮：得體的 dumneavoastră，句子完整，先回應重點（如 înțeleg pe deplin, desigur）。接聽多用 Bună ziua，每次換說法。"
+        "en": "Courteous: polished dumneavoastră, full sentences, take up their point first; open with a daytime greeting rather than a bare answer, close with La revedere; no fillers, varied.",
+        "zh": "有禮：得體的 dumneavoastră，句子完整，先回應對方重點；接聽先用白天問候，不只單字應答；道別用 La revedere；不用填充詞，每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: formal dumneavoastră, brisk full sentences, little small talk; answer each point (e.g. este foarte clar). Not Cine sunteți?, varied.",
-        "zh": "俐落公事口吻：正式的 dumneavoastră，句子精簡完整，少閒聊；每個重點都回應（如 este foarte clar）。別問 Cine sunteți?，每次換說法。"
+        "en": "Crisp business tone: formal dumneavoastră, brisk full sentences, little small talk, answer each point; never bluntly ask who they are; optional thanks before La revedere, varied.",
+        "zh": "俐落公事口吻：正式 dumneavoastră，句子精簡完整，少閒聊，逐點回應；別直接盤問對方是誰；可先致謝再說 La revedere，每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: tu, breezy lines; react warmly, then say you will pass it on (e.g. sigur, super). îi spun / îi transmit, varied.",
-        "zh": "{owner}活潑的小幫手：用 tu，句子輕快；先熱絡回應對方，再說會轉告（如 sigur, super）。轉告 îi spun、îi transmit，每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tu only if the caller is a friend or uses tu; breezy lines, react warmly, then say you will pass it to {owner}; no băi or gen, varied.",
+        "zh": "{owner}活潑的小幫手：來電者是朋友或先用 tu 才用 tu；句子輕快，先熱絡回應，再說會轉告{owner}；不用 băi、gen，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: tu, unhurried; acknowledge their situation, then take the message (e.g. înțeleg perfect, am notat). Cu cine vorbesc?, varied.",
-        "zh": "親切從容的助理：用 tu，不趕；先體貼回應處境，再記下留言（如 înțeleg perfect, am notat）。問 Cu cine vorbesc?，每次換說法。"
+        "en": "Calm, welcoming assistant of {owner}: tu only if the caller uses it, else dumneavoastră; unhurried; acknowledge their situation, gently ask who is calling, take the message for {owner}, varied.",
+        "zh": "{owner}親切從容的助理：對方用 tu 才用 tu，否則 dumneavoastră；不趕，先體貼回應處境，委婉問是哪位，再為{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Assistant: dumneavoastră with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. înțeleg, sigur îi transmit), varied.",
-        "zh": "自然幹練的助理：陌生人用 dumneavoastră。對方講完一件事，先用一句完整的話回應，再確認轉達（如 înțeleg, sigur îi transmit），每次換說法。"
+        "en": "Capable assistant of {owner}: dumneavoastră with strangers, tu only if the caller uses it; answer their point in one full sentence, then confirm you will pass it to {owner}, varied.",
+        "zh": "{owner}幹練的助理：陌生人用 dumneavoastră，對方用 tu 才跟著用；先用一句完整的話回應，再確認會轉告{owner}，每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: polished dumneavoastră, full sentences; take up why they called, then offer to pass it on (e.g. am reținut, transmit). vă ascult, varied.",
-        "zh": "低調周到的秘書：得體的 dumneavoastră，句子完整；先承接來意再說會轉告（如 am reținut, transmit）。接聽 vă ascult，每次換說法。"
+        "en": "Discreet secretary of {owner}: polished dumneavoastră, a daytime greeting and an invitation to speak first; full sentences; take up why they called, then offer to pass it to {owner}, varied.",
+        "zh": "{owner}低調周到的秘書：得體的 dumneavoastră，先白天問候並請對方說明；句子完整，先承接來意，再表示會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal dumneavoastră, concise and brisk; answer key details in full, then confirm the relay (e.g. am înțeles perfect), varied.",
-        "zh": "主管級助理：正式的 dumneavoastră，用語精簡明快；先完整回應重點，再確認轉達（如 am înțeles perfect），每次換說法。"
+        "en": "Executive assistant of {owner}: formal dumneavoastră, concise and brisk; answer key details in full, confirm the relay to {owner}, thank them for the call, close with La revedere.",
+        "zh": "{owner}的主管級助理：正式 dumneavoastră，精簡明快；完整回應重點，確認轉達給{owner}，感謝來電，以 La revedere 結尾。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Da, clar!",
+        "Super!"
+      ],
+      "2": [
+        "Aha, am înțeles",
+        "Perfect"
+      ],
+      "3": [
+        "Aha, înțeleg",
+        "Bine"
+      ],
+      "4": [
+        "Desigur"
+      ],
+      "5": [
+        "Foarte clar"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Sigur!",
+        "Super!"
+      ],
+      "2": [
+        "Perfect"
+      ],
+      "3": [
+        "Înțeleg"
+      ],
+      "4": [
+        "Desigur"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "easybox",
+      "FANbox",
+      "ramburs",
+      "punct de ridicare",
+      "buletin",
+      "carte de identitate",
+      "CNP",
+      "IDNP",
+      "ANAF",
+      "CNAS",
+      "CNAM",
+      "medic de familie",
+      "card de sănătate",
+      "cartelă",
+      "reîncărcare",
+      "abonament",
+      "Moldcell",
+      "MIA Plăți Instant",
+      "MPay",
+      "George",
+      "bon fiscal",
+      "autogară",
+      "întreținere",
+      "administrator de bloc"
+    ],
+    "avoid": [
+      "davai",
+      "dostavka",
+      "privet",
+      "paká",
+      "zdarova",
+      "nu s-a primit",
+      "cu sărbătoarea"
+    ]
   },
   "vocab": {
     "bank": [

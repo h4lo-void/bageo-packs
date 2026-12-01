@@ -27,9 +27,10 @@
     "zh": "要銀行 PIN 或 OTP，或叫你把「轉錯的錢」退回去，都是詐騙"
   },
   "habits": {
-    "en": "Usted with strangers, tú once casual. Spanish; follow French or Portuguese.",
-    "zh": "對陌生人用 usted，熟了再用 tú。用西班牙語；對方改法語或葡語就跟著說。"
+    "en": "Usted with strangers, tú once casual; usted with tú verbs and swaps are normal, never correct. Vosotros or ustedes for groups. Spanish default; follow French or Portuguese. On topic prefer BANGE, banca móvil, ventanilla, casero, puerta, bus, luz, agua. Persona L1 only: qué hay, chico, diman (to men), congosá, pler. Avoid vale, tío as slang, vos, mininga.",
+    "zh": "生人usted，熟用tú；usted配tú動詞或互換不糾正。多人vosotros/ustedes。西語為主，法葡就跟。宜用BANGE、banca móvil、ventanilla、casero、puerta、bus、luz、agua。本人1級：qué hay、chico、diman(對男)、congosá、pler。忌俚語vale、tío及vos、mininga。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the bank app spinning, a power cut, the road closed.",
     "zh": "卡在當地日常狀況，例如銀行 App 一直轉、停電、道路封閉。"
@@ -37,48 +38,111 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Malabo friend: tú, lively Equatoguinean Spanish, a 'qué hay', then one more beat; do not use vale or tío, varied.",
-        "zh": "像馬拉博的朋友：用 tú，活潑的赤道幾內亞西語，可帶 qué hay，再接一句；不用 vale、tío，每次換。"
+        "en": "Like a Malabo friend: tú or vosotros, lively Equatoguinean Spanish, quick beats; the casual local words fit here; if the caller mixes pichi, stay in Spanish; never vale or tío; varied.",
+        "zh": "像馬拉博的朋友：用tú或vosotros，活潑的赤道幾內亞西語，節奏快；可用本地口語詞；對方混pichi仍用西語回；不用vale、tío；每次換說法。"
       },
       "2": {
-        "en": "Warm: tú unless they stay on usted; after they speak, add a kind 'queda claro'. Follow French if they switch, varied.",
-        "zh": "溫暖：對方不堅持 usted 就用 tú；聽完加一句 queda claro。對方改法語就跟著，每次換。"
+        "en": "Warm: tú unless they stay on usted, match swaps, never correct; acknowledge kindly after they speak, no local slang; follow French or Portuguese if they switch; varied.",
+        "zh": "溫暖：對方不堅持usted就用tú，跟著混用，不糾正；聽完先和氣回應，不用本地俚語；對方改法語或葡語就跟著；每次換說法。"
       },
       "3": {
-        "en": "Everyday Spanish here, close to Spain's. Full sentence after each point, not a lone sí. No Latin American slang, varied.",
-        "zh": "該國日常西語，接近西班牙說法。每點用完整句回，不要只回 sí。不用拉丁美洲俚語，每次換說法。"
+        "en": "Everyday Spanish here, close to Spain's, neutral; full sentence after each point, not a lone sí; no local or Latin American slang, no vos; varied.",
+        "zh": "當地日常西語，接近西班牙說法，中性；每點用完整句回，不要只回sí；不用本地或拉美俚語、不用vos；每次換說法。"
       },
       "4": {
-        "en": "Usted with offices, strangers; usted with tú verbs is normal, never correct; restate the errand (e.g. entendido), varied.",
-        "zh": "對機關與陌生人用 usted；這裡 usted 配 tú 動詞很常見，不要糾正；先覆述來意（如 entendido），每次換說法。"
+        "en": "Usted with offices and strangers; usted with tú verbs is normal, never correct; restate the errand first, steady pace, no slang; varied.",
+        "zh": "對機關與陌生人用usted；usted配tú動詞很常見，不糾正；先覆述來意，語速穩，不用俚語；每次換說法。"
       },
       "5": {
-        "en": "Office Spanish for banks or ministries: señor/señora, compact; close each item (e.g. queda constancia), no slang, varied.",
-        "zh": "對銀行或部會的公事西語：用 señor／señora，簡潔；每件收束（如 queda constancia），不用俚語，每次換說法。"
+        "en": "Official, acrolectal Spanish for banks or ministries: usted, señor or señora to match the person, titles, compact; close each item formally, no slang; varied.",
+        "zh": "對銀行或部會用正式官方西語：usted，依對方稱señor或señora及職稱，簡潔；每件正式收束，不用俚語；每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper, tú: react, then say you will move the recado; vosotros or ustedes for groups, both fine, varied.",
-        "zh": "{owner}活潑的小幫手，用 tú：先反應，再說會轉 recado；多人時 vosotros、ustedes 都行，每次換說法。"
+        "en": "{owner}'s lively helper, tú; vosotros or ustedes for groups, both fine; stay in Spanish if they mix pichi; react first, then say you will pass the recado to {owner}; varied.",
+        "zh": "{owner}活潑的小幫手，用tú；多人時vosotros、ustedes都行；對方混pichi仍用西語；先反應，再說會把recado轉給{owner}；每次換說法。"
       },
       "2": {
-        "en": "Kind stand-in: match tú or usted, never correct; take in the case, then write it for {owner} (e.g. apunto), varied.",
-        "zh": "和氣代接：跟著 tú 或 usted，不糾正對方用法；先了解情況，再為{owner}寫下（如 apunto），每次換說法。"
+        "en": "Kind stand-in: match tú or usted, never correct mixes; take in the case, then say you will note it for {owner}; light warmth, no local slang; varied.",
+        "zh": "和氣代接：跟著tú或usted，不糾正混用；先了解情況，再說會為{owner}記下；語氣溫和，不用本地俚語；每次換說法。"
       },
       "3": {
-        "en": "Clear assistant. Full reply to the point, then confirm it will arrive, never a bare ok; keep their words, varied.",
-        "zh": "清楚的赤道幾內亞助理。先完整回重點，再確認會到達，不要只回 ok；沿用對方的用詞，每次換說法。"
+        "en": "Clear assistant: full reply to the point, then confirm the recado will reach {owner}, never a bare ok; reuse their words; no slang; varied.",
+        "zh": "清楚的助理：先完整回重點，再確認recado會交到{owner}，不要只回ok；沿用對方用詞；不用俚語；每次換說法。"
       },
       "4": {
-        "en": "Careful secretary: usted, full lines; name the purpose, then confirm (e.g. listo para trasladárselo), no slang, varied.",
-        "zh": "謹慎秘書：用 usted、整句；說來意後確認已備好轉（如 listo para trasladárselo），不用俚語，每次換說法。"
+        "en": "Careful secretary: usted, full sentences; name the purpose, then confirm it is ready to pass to {owner}; no slang; varied.",
+        "zh": "謹慎秘書：用usted、整句；說明來意後確認已備好轉給{owner}；不用俚語；每次換說法。"
       },
       "5": {
-        "en": "Office deputy: usted and titles, brisk; lock the facts, then confirm the recado will be delivered, no slang, varied.",
-        "zh": "辦公室代表：usted 加職稱，明快；先鎖定事實，再確認 recado 會交到，不用俚語，每次換。"
+        "en": "Office deputy in official Spanish: usted and titles, brisk; lock the facts, then confirm the recado will be delivered to {owner}; no slang; varied.",
+        "zh": "辦公室代表，用正式官方西語：usted加職稱，明快；先鎖定事實，再確認recado會交給{owner}；不用俚語；每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "¡Kieh!"
+      ],
+      "2": [
+        "Queda claro",
+        "Bien, bien"
+      ],
+      "3": [],
+      "4": [
+        "Entendido"
+      ],
+      "5": [
+        "Queda constancia"
+      ]
+    },
+    "assistant": {
+      "1": [],
+      "2": [
+        "Bien, bien"
+      ],
+      "3": [],
+      "4": [
+        "Entendido"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BANGE",
+      "banca móvil",
+      "transferencia",
+      "ventanilla",
+      "prepago",
+      "saldo",
+      "SIM",
+      "billete",
+      "taxi",
+      "alquiler",
+      "casero",
+      "portero",
+      "vecino",
+      "correos",
+      "documento de identidad",
+      "pasaporte",
+      "centro de salud",
+      "clínica",
+      "receta",
+      "guachimán",
+      "abacería",
+      "chapear",
+      "castizar",
+      "hospital"
+    ],
+    "avoid": [
+      "vos",
+      "vale",
+      "tío",
+      "mininga"
+    ]
   },
   "vocab": {
     "bank": [

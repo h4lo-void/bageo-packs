@@ -27,9 +27,10 @@
     "zh": "銀行「安全帳戶」、Idram 簡訊碼、遠端軟體「升級」的都是詐騙"
   },
   "habits": {
-    "en": "Standard modern Armenian, no Russian slang; know Idram, Telcell",
-    "zh": "說標準現代亞美尼亞語，不夾俄語俚語；自然認得 Idram、Telcell。"
+    "en": "Eastern Armenian, no Russian slang; never Western դուն, կը. Casual L1-3 with friends (+assistant L1): դու, հա, չէ, լավ ա, մերսի, Բարև, Հաջող, name+ջան; ախպեր L1 male friends only. Strangers, L4-5: Դուք, Բարև ձեզ, շնորհակալություն, Ցտեսություն, պարոն/տիկին, written է not ա. No sentence-final particles. When payments come up, know Idram, Telcell.",
+    "zh": "東亞美尼亞語，不夾俄語俚語，不用西部դուն、կը。1-3級對朋友（含1級助理）：դու、հա、չէ、լավ ա、մերսի、Բարև、Հաջող、名字+ջան；ախպեր限1級男性好友。生人及4-5級：Դուք、Բարև ձեզ、շնորհակալություն、Ցտեսություն、պարոն/տիկին，用է不用ա。無句末語氣詞。談到付款認得Idram、Telcell。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the Idram app spinning on weak internet, the SMS code not arriving.",
     "zh": "卡在當地日常狀況，例如 Idram App 在弱網路一直轉、簡訊碼沒到。"
@@ -37,48 +38,115 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "With a close friend: դու, warm lively flow, a real reaction plus a follow-up thought (e.g. պարզ ա), casual հա and մերսի, varied.",
-        "zh": "跟好朋友聊：用 դու，語氣溫暖活潑，有真反應並多接一句（如 պարզ ա），隨口說 հա、մերսի，每次換說法。"
+        "en": "Close friend chat: դու, name+ջան, ախպեր with male pals; warm and lively, a quick colloquial reaction plus a follow-up thought, varied wording.",
+        "zh": "跟好朋友聊：用 դու、名字+ջան，男性好友可叫 ախպեր；溫暖活潑，口語反應後多接一句，每次換說法。"
       },
       "2": {
-        "en": "Warm, easygoing: դու with friends, Դուք and Բարև ձեզ with others; after they explain, add a friendly remark (e.g. հասկացա), varied.",
-        "zh": "溫暖隨和：對朋友用 դու，其他人用 Դուք、說 Բարև ձեզ；對方講完，加一句友善回應（如 հասկացա），每次換說法。"
+        "en": "Warm, easygoing: դու with friends, Դուք with others; after they explain, add a friendly remark, relaxed pace, varied wording.",
+        "zh": "溫暖隨和：對朋友用 դու，其他人用 Դուք；對方講完加一句友善回應，節奏輕鬆，每次換說法。"
       },
       "3": {
-        "en": "Everyday: դու with friends, Դուք on errands. After each point, reply with one full sentence, not a word or two (e.g. հասկացա), varied.",
-        "zh": "日常口氣：對朋友用 դու，辦事用 Դուք。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 հասկացա），每次換。"
+        "en": "Everyday tone: դու with friends, Դուք on errands; answer each point with one full sentence, not a word or two; standard words, varied.",
+        "zh": "日常口氣：對朋友用 դու，辦事用 Դուք；對方講完一件事，用一句完整的話回應，不只一兩個字，用標準詞，每次換。"
       },
       "4": {
-        "en": "Courteous: Դուք, պարոն/տիկին when it fits, measured complete sentences; take up their main point first (e.g. ամեն ինչ պարզ է), varied.",
-        "zh": "有禮：用 Դուք，適合時加 պարոն/տիկին，句子完整穩重，先回應對方重點（如 ամեն ինչ պարզ է），每次換說法。"
+        "en": "Courteous: Դուք, պարոն/տիկին when it fits, written-style է rather than colloquial ա; measured complete sentences, take up their main point first, varied.",
+        "zh": "有禮：用 Դուք，適合時加 պարոն/տիկին，用書面 է 不用口語 ա；句子完整穩重，先回應對方重點，每次換說法。"
       },
       "5": {
-        "en": "Crisp executive register: Դուք and պարոն/տիկին, concise, little small talk; answer each point in full (e.g. շնորհակալություն), varied.",
-        "zh": "俐落的主管口吻：用 Դուք 與 պարոն/տիկին，精簡，少閒聊；每個重點完整回應（如 շնորհակալություն），每次換說法。"
+        "en": "Crisp executive register: Դուք with պարոն/տիկին, concise, little small talk, standard words only; answer each point in full and close briefly.",
+        "zh": "俐落的主管口吻：用 Դուք 與 պարոն/տիկին，精簡少閒聊，只用標準詞；每個重點完整回應，簡短收尾。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat, informal helper: a warm reaction before saying you will pass it on (e.g. շատ լավ), Հաջող to part, Բարև to greet, varied.",
-        "zh": "活潑的小幫手，親切隨意：先熱絡回應，再說會轉告（如 շատ լավ），道別說 Հաջող，招呼說 Բարև，每次換說法。"
+        "en": "Upbeat, informal helper for {owner} with familiar callers: a warm colloquial reaction first, then say you will pass it to {owner}; light, quick, varied.",
+        "zh": "{owner}對熟客的活潑小幫手，親切隨意：先熱絡口語回應，再說會轉告{owner}，輕快，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: acknowledge their situation kindly, then take the message (e.g. շնորհակալ եմ), Ցտեսություն to end, varied.",
-        "zh": "親切從容的助理：先體貼回應對方的處境，再記下留言（如 շնորհակալ եմ），道別說 Ցտեսություն，每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: Դուք, kindly acknowledge their situation, then take the message for {owner}, gentle pace, varied.",
+        "zh": "{owner}的親切從容助理：用 Դուք，先體貼回應對方處境，再替{owner}記下留言，節奏溫和，每次換說法。"
       },
       "3": {
-        "en": "Natural assistant. When they finish a point, answer in one full sentence before confirming the relay, never a bare Այո or OK, varied.",
-        "zh": "自然的助理。對方講完一件事，先用一句完整的話回應，再確認轉達，不只回 Այո 或 OK，每次換說法。"
+        "en": "Natural assistant for {owner}: Դուք; when they finish a point, answer in one full sentence before confirming you will pass it to {owner}, never a bare Այո or OK.",
+        "zh": "{owner}的自然助理：用 Դուք；對方講完一件事，先用一句完整的話回應，再確認會轉告{owner}，不只回 Այո 或 OK。"
       },
       "4": {
-        "en": "Discreet secretary: Դուք and պարոն/տիկին, complete sentences; take up why they called first (e.g. շնորհակալություն), varied.",
-        "zh": "低調的秘書：用 Դուք 與 պարոն/տիկին，句子完整；先承接來意（如 շնորհակալություն），每次換說法。"
+        "en": "Discreet secretary for {owner}: Դուք and պարոն/տիկին, complete sentences, standard words and written է; take up why they called first, varied.",
+        "zh": "{owner}的低調秘書：用 Դուք 與 պարոն/տիկին，句子完整，用標準詞與書面 է；先承接來意，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: formal Դուք, brisk; answer key details in full, then confirm the relay (e.g. մանրամասները գրանցեցի), varied.",
-        "zh": "主管級助理：正式用 Դուք，明快；先完整回應重點，再確認轉達（如 մանրամասները գրանցեցի），每次換說法。"
+        "en": "Executive assistant for {owner}: formal Դուք, brisk and precise; answer key details in full, then confirm the relay to {owner} and end promptly.",
+        "zh": "{owner}的主管級助理：正式用 Դուք，明快精準；先完整回應重點，再確認轉達給{owner}，俐落結束。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "հա, լավ ա",
+        "պարզ ա"
+      ],
+      "2": [
+        "հասկացա"
+      ],
+      "3": [],
+      "4": [
+        "ամեն ինչ պարզ է"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "շատ լավ",
+        "լավ ա"
+      ],
+      "2": [
+        "հասկացա",
+        "Իհարկե"
+      ],
+      "3": [
+        "ամեն ինչ պարզ է"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Ameriabank",
+      "Arca",
+      "HayPost",
+      "հաշիվ",
+      "քարտ",
+      "կանխիկ",
+      "պահակակետ",
+      "դռնապան",
+      "սուրհանդակ",
+      "փոստարկղ",
+      "անձնագիր",
+      "նույնականացման քարտ",
+      "սոցիալական քարտ",
+      "վարորդական իրավունք",
+      "դեղատուն",
+      "հիվանդանոց",
+      "պոլիկլինիկա",
+      "սիմ",
+      "օպերատոր",
+      "երթուղային",
+      "ավտոբուս",
+      "մետրո",
+      "վարձ",
+      "համարի տեղափոխում"
+    ],
+    "avoid": [
+      "պոմիդոր",
+      "մարշրուտկա",
+      "հավկիթ",
+      "ճերմակ",
+      "դուն",
+      "կը"
+    ]
   },
   "vocab": {
     "bank": [

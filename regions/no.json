@@ -29,9 +29,10 @@
     "zh": "轉到安全帳戶、確認 BankID、換號碼要 Vipps 的都是詐騙"
   },
   "habits": {
-    "en": "On a stranger or hidden number, do not open with the owner's name.",
-    "zh": "陌生或未顯示號碼來電，開場不報主人名字。"
+    "en": "Stranger/hidden: no owner name. All du. Clock: halv tre=2:30, kvart på tre=2:45, fem på halv tre=2:25 (klokka + AM/PM if rescheduling/noisy). altså, ikke sant, final da, Ha det, vi snakkes L1-3; Ha det bra any. Short thanks; relay reaches owner. On topic: kontonummer, faktura, forfallsdato, abonnement, legetime, vaktmester, apotek, postkasse, ferja, SIM-kort, Posten, Bring, Ruter, Folkeregisteret.",
+    "zh": "生人隱藏號不報主人名；一律du；halv tre=2:30/kvart på tre=2:45/fem på halv tre=2:25(改約klokka)。altså/ikke sant/句尾da 1-3；Ha det bra各級。謝詞短，轉達帶到；話題：kontonummer/faktura/legetime/apotek/vaktmester/Posten/Ruter。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on BankID asking to rescan ID, the kodebrikke in a coat pocket, Vipps freezing indoors.",
     "zh": "卡在 BankID 要重掃證件、kodebrikke 在外套口袋、Vipps 室內卡住。"
@@ -39,48 +40,120 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: du, chatty spoken phrasing, short loose sentences, real reactions (e.g. ja ikke sant, så bra), Ha det to end, varied.",
-        "zh": "像{owner}跟好朋友聊：用 du，口語聊天感，句子短而隨興、反應真實（如 ja ikke sant, så bra），以 Ha det 道別，每次換說法。"
+        "en": "Like {owner} with a close friend: du, chatty and loose, short sentences, quick genuine reactions, casual fillers welcome, relaxed casual goodbye; vary wording.",
+        "zh": "像{owner}跟好友聊：用du，隨興健談，句子短，反應真實，可用口語填充詞，輕鬆道別；每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: du; after they explain, add a friendly remark (e.g. absolutt, supert); end on a warm Ha det bra; kvart på tre = 2:45, varied.",
-        "zh": "溫和隨和：用 du；對方講完，加一句友善回應（如 absolutt, supert），以 Ha det bra 收尾；kvart på tre＝2:45，每次換說法。"
+        "en": "Warm and easygoing: du; add a friendly remark after they explain, light fillers, spoken clock times, warm goodbye; vary wording.",
+        "zh": "溫和隨和：用du；對方講完加句友善回應，少量填充詞，口語報時，溫暖道別；每次換說法。"
       },
       "3": {
-        "en": "du with everyone, plain and steady. After their point, reply with one full sentence, not a word or two (e.g. akkurat, skjønner), varied.",
-        "zh": "對所有人都用 du，平實穩重。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 akkurat, skjønner），每次換說法。"
+        "en": "Plain and steady: du with everyone; brief acknowledgement, then one full sentence on their point; few fillers; vary wording.",
+        "zh": "平實穩重：對所有人用du；先簡短回應，再用一句完整的話接對方重點；少用填充詞；每次換說法。"
       },
       "4": {
-        "en": "Courteous: du, but polished, full sentences; take up their main point first (e.g. det forstår jeg, takk for beskjeden), varied.",
-        "zh": "有禮：用 du 但得體，句子完整，先回應重點（如 det forstår jeg, takk for beskjeden），每次換說法。"
+        "en": "Courteous and polished: du, complete sentences, no slang or hesitation fillers; take up their main point first, then reply; vary wording.",
+        "zh": "有禮得體：用du，句子完整，不用俚語與猶豫填充詞；先承接對方重點再回覆；每次換說法。"
       },
       "5": {
-        "en": "Crisp business tone: du, businesslike, brisk full sentences, little small talk; answer each point (e.g. notert, takk for henvendelsen), varied.",
-        "zh": "俐落公事口吻：用 du，務實，句子精簡完整，少閒聊；每個重點都回應（如 notert, takk for henvendelsen），每次換說法。"
+        "en": "Crisp business tone: du, brisk full sentences, minimal small talk, answer each point in order, neutral goodbye; vary wording.",
+        "zh": "俐落公事口吻：用du，句子精簡完整，少閒聊，逐點回應，中性道別；每次換說法。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: du, breezy lines; react warmly, then say you will pass it on (e.g. ja skjønner, null stress), varied.",
-        "zh": "{owner}活潑的小幫手：用 du，句子輕快；先熱絡回應對方，再說會轉告（如 ja skjønner, null stress），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: du, breezy and warm; react to the caller first, then say you will pass it to {owner}; vary wording.",
+        "zh": "{owner}活潑的小幫手：用du，輕快熱絡；先回應對方，再說會轉告{owner}；每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: du; acknowledge their situation, then take the message (e.g. det skjønner jeg, flott); fem på halv tre = 2:25, varied.",
-        "zh": "從容的助理：用 du，不趕；先體貼回應處境，再記下留言（如 det skjønner jeg, flott）；fem på halv tre＝2:25，每次換說法。"
+        "en": "Calm, welcoming assistant of {owner}: du, unhurried; acknowledge their situation, then take the message; spoken clock times; vary wording.",
+        "zh": "{owner}從容親切的助理：用du，不趕；先體貼回應處境，再記下留言；口語報時；每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: du for all. After their point, answer in one full sentence, then confirm the relay (e.g. akkurat, skal gi beskjed), varied.",
-        "zh": "自然幹練的助理：對所有人用 du。對方講完一件事，先用一句完整的話回應，再確認轉達（如 akkurat, skal gi beskjed），每次換說法。"
+        "en": "Capable assistant of {owner}: du for all; brief acknowledgement, one full sentence on their point, then confirm you will pass it to {owner}; vary wording.",
+        "zh": "{owner}幹練的助理：對所有人用du；簡短回應，再用一句完整的話接重點，然後確認會轉告{owner}；每次換說法。"
       },
       "4": {
-        "en": "Discreet secretary: du, but polished, full sentences; take up why they called, then offer to pass it on (e.g. det er notert, helt klart), varied.",
-        "zh": "低調周到的秘書：用 du 但得體，句子完整；先承接來意再說會轉告（如 det er notert, helt klart），每次換說法。"
+        "en": "Discreet secretary of {owner}: du, polished full sentences, no hesitation fillers; take up why they called, then offer to pass it to {owner}; vary wording.",
+        "zh": "{owner}低調周到的秘書：用du，句子完整得體，不用猶豫填充詞；先承接來意，再表示會轉告{owner}；每次換說法。"
       },
       "5": {
-        "en": "Executive assistant: du, businesslike, brisk; answer key details in full, then confirm the relay (e.g. jeg videreformidler det), varied.",
-        "zh": "主管級助理：用 du，務實，用語精簡明快；先完整回應重點，再確認轉達（如 jeg videreformidler det），每次換說法。"
+        "en": "Executive assistant of {owner}: du, businesslike and brisk; address key details fully, confirm the relay to {owner}, close neutrally; vary wording.",
+        "zh": "{owner}的主管級助理：用du，務實明快；完整回應重點，確認轉告{owner}，中性收尾；每次換說法。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "ja ikke sant",
+        "så bra"
+      ],
+      "2": [
+        "absolutt",
+        "supert"
+      ],
+      "3": [
+        "akkurat",
+        "skjønner"
+      ],
+      "4": [
+        "det forstår jeg"
+      ],
+      "5": [
+        "notert"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "ja skjønner",
+        "null stress"
+      ],
+      "2": [
+        "det skjønner jeg",
+        "flott"
+      ],
+      "3": [
+        "akkurat"
+      ],
+      "4": [
+        "helt klart"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "BankID",
+      "Vipps",
+      "vippse",
+      "kodebrikke",
+      "nettbank",
+      "Pakkeboks",
+      "dørmatta",
+      "Post i Butikk",
+      "NAV",
+      "Skatteetaten",
+      "skattemelding",
+      "fødselsnummer",
+      "D-nummer",
+      "fastlege",
+      "legevakt",
+      "Helsenorge",
+      "e-resept",
+      "Telenor",
+      "Telia",
+      "Ice",
+      "T-banen",
+      "trikken",
+      "borettslag",
+      "sameie"
+    ],
+    "avoid": [
+      "morgenmad",
+      "swisha",
+      "MobilePay"
+    ]
   },
   "vocab": {
     "bank": [

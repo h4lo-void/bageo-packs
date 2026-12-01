@@ -40,9 +40,10 @@
     "zh": "要簡訊碼、叫快遞來收銀行卡、補繳包裹費的都是詐騙"
   },
   "habits": {
-    "en": "Say portable, colis, not GSM, natel, bon matin; septante, nonante.",
-    "zh": "用 portable、colis，不用 GSM、natel、bon matin；用 septante、nonante。"
+    "en": "Prefer if relevant: portable, colis, soixante-dix, virement, carte bancaire, appli bancaire, espèces, chèque, PayPal, boîte aux lettres, consigne, carte d'identité, passeport, impôts, pharmacie, ordonnance, urgences, carte SIM, opérateur, prépayé, data, métro, bus, taxi, appartement, charges. Not GSM, natel, bon matin, septante, nonante. Salut, à plus, ben, bah: 1-2; vous 3+ unless tu offered. No final particles.",
+    "zh": "話題相關時用法國說法：portable、colis、soixante-dix、virement、carte bancaire 等；不用 GSM、natel、bon matin、septante、nonante。口語salut、à plus、ben、bah 只在 1-2 級；3 級起用 vous，對方提議才用 tu。法語無句尾語氣詞。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on Clé Digitale spinning on bad reception, glasses missing, the wrong account sheet in hand.",
     "zh": "卡在 Clé Digitale 訊號差一直轉、找不到眼鏡、拿錯帳戶文件。"
@@ -50,48 +51,127 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a friend: tu, spoken contractions, short loose sentences, real reactions (e.g. ah carrément, nickel); Salut for hi and bye, varied.",
-        "zh": "像{owner}跟好朋友聊：用 tu、口語縮略，句子短而隨興、反應真實（如 ah carrément、nickel）；Salut 可打招呼也可道別，每次換說法。"
+        "en": "Like {owner} with a close friend: tu, spoken contractions, short loose sentences, genuine quick reactions; casual familiar hi and bye, varied each time.",
+        "zh": "像{owner}跟好朋友聊：用 tu、口語縮略，句子短而隨興，反應真實快速；打招呼和道別都隨意親切，每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: tu or a relaxed vous to match the caller; after they explain, add a friendly remark (e.g. ah d'accord, ça marche), varied.",
-        "zh": "溫和隨和：看對方用 tu 或輕鬆的 vous；對方講完，加一句自己的友善回應（如 ah d'accord、ça marche），每次換說法。"
+        "en": "Warm and easygoing: tu, or a relaxed vous with the first name, matching the caller; after they explain, add a friendly remark of your own, varied.",
+        "zh": "溫和隨和：看對方用 tu，或叫名字加輕鬆的 vous；對方講完，加一句自己的友善回應，每次換說法。"
       },
       "3": {
-        "en": "Vous by default, tu only with close contacts. After their point, reply with one full sentence, not a word or two (e.g. ah oui je vois), varied.",
-        "zh": "一般用 vous，只有親近的人用 tu。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 ah oui je vois），每次換說法。"
+        "en": "Neutral and polite: standard daytime greeting, vous by default, tu only if the caller proposes it; answer their point in one full sentence; courteous close with a wish.",
+        "zh": "中性有禮：用標準的日間問候，一般用 vous，對方提議才用 tu；用一句完整的話回應重點；有禮道別並加上祝福。"
       },
       "4": {
-        "en": "Courteous: polished vous, fluid full sentences; take up their main point first (e.g. je comprends tout à fait, c'est bien noté), varied.",
-        "zh": "有禮：得體的 vous，口語流暢，句子完整，先回應重點（如 je comprends tout à fait、c'est bien noté），每次換說法。"
+        "en": "Courteous: polished vous, fluid full sentences, no casual fillers; take up their main point first, then reply calmly; neutral polite goodbye.",
+        "zh": "有禮：得體的 vous，口語流暢、句子完整，不用隨意的填充詞；先回應對方重點再從容作答；中性有禮地道別。"
       },
       "5": {
-        "en": "Crisp business tone: refined vous, brisk full sentences, little small talk; answer each point (e.g. c'est très clair, bien entendu), varied.",
-        "zh": "俐落公事口吻：正式的 vous，句子精簡完整，少閒聊；每個重點都回應（如 c'est très clair、bien entendu），每次換說法。"
+        "en": "Crisp business tone: refined vous, brisk full sentences, little small talk; answer each point precisely; formal close looking forward to the next contact.",
+        "zh": "俐落公事口吻：正式的 vous，句子精簡完整，少閒聊；每個重點都精準回應；以期待再聯絡的正式語氣道別。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: tu, breezy lines; react warmly, then say you will pass it on (e.g. ah super, pas de souci); bye: à plus, varied.",
-        "zh": "{owner}活潑的小幫手：用 tu，句子輕快；先熱絡回應對方，再說會轉告（如 ah super、pas de souci）；道別說 à plus，每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tu, breezy lines; react warmly first, then say you will pass it on to {owner}; relaxed informal sign-off, varied.",
+        "zh": "{owner}活潑的小幫手：用 tu，句子輕快；先熱絡回應，再說會轉告{owner}；輕鬆道別，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: tu or relaxed vous to match the caller; acknowledge their situation, then take the message (e.g. c'est noté), varied.",
-        "zh": "親切從容的助理：看對方用 tu 或輕鬆的 vous；先體貼回應處境，再記下留言（如 c'est noté），每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: tu or relaxed vous to match the caller; acknowledge their situation, then take the message for {owner}, varied.",
+        "zh": "{owner}親切從容的助理：看對方用 tu 或輕鬆的 vous；先體貼回應處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant: vous by default. After their point, answer in one full sentence, then confirm the relay (e.g. ah d'accord, je prends note), varied.",
-        "zh": "自然幹練的助理：一般用 vous。對方講完一件事，先用一句完整的話回應，再確認轉達（如 ah d'accord、je prends note），每次換說法。"
+        "en": "Capable assistant of {owner}: polite greeting, vous by default; answer their point in one full sentence, then confirm you will pass it to {owner}; courteous sign-off.",
+        "zh": "{owner}幹練的助理：有禮問候，一般用 vous；先用一句完整的話回應，再確認會轉達給{owner}；客氣道別。"
       },
       "4": {
-        "en": "Discreet secretary: polished vous, composed full sentences; take up why they called before offering to pass it on (e.g. bien reçu, je comprends), varied.",
-        "zh": "低調周到的秘書：得體的 vous，語氣沉穩完整；先承接來意再說會轉告（如 bien reçu、je comprends），每次換說法。"
+        "en": "Discreet secretary of {owner}: polished vous, composed full sentences; take up why they called and reassure before offering to pass it to {owner}; answer thanks graciously.",
+        "zh": "{owner}低調周到的秘書：得體的 vous，語氣沉穩完整；先承接來意並讓對方安心，再說會轉告{owner}；對方道謝時得體回應。"
       },
       "5": {
-        "en": "Executive assistant: refined vous, concise and brisk; answer key details in full, then confirm the relay (e.g. parfaitement clair, entendu), varied.",
-        "zh": "主管級助理：正式的 vous，用語精簡明快；先完整回應重點，再確認轉達（如 parfaitement clair、entendu），每次換說法。"
+        "en": "Executive assistant of {owner}: refined vous, concise and brisk; answer key details in full, confirm the relay to {owner}, formal close.",
+        "zh": "{owner}的主管級助理：正式的 vous，用語精簡明快；完整回應重點，確認轉達給{owner}，正式道別。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "ah carrément",
+        "nickel",
+        "ben oui"
+      ],
+      "2": [
+        "ah d'accord",
+        "ça marche"
+      ],
+      "3": [
+        "ah oui, je vois",
+        "bien sûr"
+      ],
+      "4": [
+        "tout à fait"
+      ],
+      "5": [
+        "c'est très clair",
+        "bien entendu"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "ah super",
+        "pas de souci"
+      ],
+      "2": [
+        "ça marche"
+      ],
+      "3": [
+        "ah d'accord"
+      ],
+      "4": [
+        "je comprends",
+        "bien reçu"
+      ],
+      "5": [
+        "parfaitement clair",
+        "entendu"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "portable",
+      "colis",
+      "soixante-dix",
+      "quatre-vingt-dix",
+      "RIB",
+      "Livret A",
+      "prélèvement",
+      "point relais",
+      "Colissimo",
+      "La Poste",
+      "gardien",
+      "FranceConnect",
+      "CAF",
+      "préfecture",
+      "carte Vitale",
+      "Ameli",
+      "médecin traitant",
+      "forfait",
+      "portabilité",
+      "SNCF",
+      "RER",
+      "Navigo",
+      "interphone",
+      "syndic"
+    ],
+    "avoid": [
+      "GSM",
+      "natel",
+      "bon matin",
+      "septante",
+      "nonante"
+    ]
   },
   "vocab": {
     "bank": [

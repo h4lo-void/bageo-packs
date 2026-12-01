@@ -27,9 +27,10 @@
     "zh": "要你交現金協助辦案的假警察、說親人要手術費的都是詐騙"
   },
   "habits": {
-    "en": "Say пратка, мобилен; no Russian-style words.",
-    "zh": "用 пратка、мобилен，不夾俄語式說法。"
+    "en": "ти with friends (1-2); Вие with strangers from 3. Casual 1-2 only: ами, ама, супер, мерси, final particles бе, де; абе, такова at 1 only; нали fine up to 3. Thank with благодаря, reply моля. On topic prefer пратка, по Еконт-а (casual), Спиди, мобилен. Bulgarian senses only: неделя=Sunday, седмица=week, направо=straight on, живот=life, булка=bride.",
+    "zh": "朋友用ти（1-2級），3級起陌生人用Вие。ами、ама、супер、мерси、句尾бе、де限1-2級；абе、такова限1級；нали可到3級。謝說благодаря，回моля。相關時用пратка、по Еконт-а（口語）、Спиди、мобилен。неделя=週日，седмица=週，направо=直走，живот=生命，булка=新娘。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on the banking token or app demanding an update, glasses missing, weak hallway signal.",
     "zh": "卡在網銀 token 或 App 要求更新、找不到眼鏡、走廊訊號弱。"
@@ -37,48 +38,121 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like {owner} with a close friend: ти, spoken phrasing, short loose sentences, real reactions (e.g. ясно, супер); мерси works, varied.",
-        "zh": "像{owner}跟好朋友聊：用 ти，口語，句子短而隨興、反應真實（如 ясно, супер）；可說 мерси，每次換說法。"
+        "en": "Like {owner} chatting with a close friend: ти, loose spoken phrasing, short quick sentences, real reactions, casual fillers welcome; vary wording.",
+        "zh": "像{owner}跟好友聊天：用ти，口語隨興，句子短快，反應真實，可加口語填充詞；每次換說法。"
       },
       "2": {
-        "en": "Warm and easygoing: ти; after they explain, add a friendly remark (e.g. разбирам, добре); answer thanks with моля, varied.",
-        "zh": "溫和隨和：用 ти；對方講完，加一句自己的友善回應（如 разбирам, добре）；對方道謝就回 моля，每次換說法。"
+        "en": "Warm and easygoing: ти, relaxed pace; after they explain, add a friendly remark of your own; answer thanks kindly; only light colloquial touches.",
+        "zh": "溫和隨和：用ти，步調輕鬆；對方說完補一句自己的友善回應；對方道謝就親切回應；口語成分輕一點。"
       },
       "3": {
-        "en": "ти with friends, Вие with strangers. After their point, reply with one full sentence, not a word or two (e.g. добре, разбрах), varied.",
-        "zh": "朋友 ти、陌生人 Вие。對方講完一件事，用一句完整的話回應，不只回一兩個字（如 добре, разбрах），每次換說法。"
+        "en": "Neutral: ти with friends, Вие with strangers until they offer ти. After their point, reply in a short full sentence rather than one bare word; no rough fillers.",
+        "zh": "中性：朋友用ти，陌生人用Вие，對方提議才改ти。對方講完，用簡短完整的句子回應，不只丟一個字；不用粗俗填充詞。"
       },
       "4": {
-        "en": "Courteous: polished Вие, full sentences; take up their main point first (e.g. разбира се, напълно разбирам); end on довиждане, varied.",
-        "zh": "有禮：得體的 Вие，句子完整，先回應重點（如 разбира се, напълно разбирам）；以 довиждане 道別，每次換說法。"
+        "en": "Courteous: polished Вие, full sentences, steady pace; take up their main point first; no slang or casual fillers like ами, абе; close with довиждане.",
+        "zh": "有禮：得體的Вие，句子完整，語速平穩；先回應對方重點；不用俚語或ами、абе等口語填充詞；以довиждане道別。"
       },
       "5": {
-        "en": "Crisp business tone: formal Вие, brisk full sentences, little small talk; answer each point (e.g. напълно ясно, прието), varied.",
-        "zh": "俐落公事口吻：正式的 Вие，句子精簡完整，少閒聊；每個重點都回應（如 напълно ясно, прието），每次換說法。"
+        "en": "Crisp business tone: formal Вие, address as господин or госпожо plus surname, brisk full sentences, little small talk; answer each point in turn.",
+        "zh": "俐落公事口吻：正式Вие，稱господин或госпожо加姓，句子精簡完整，少閒聊；逐點回應。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: ти, breezy lines; react warmly to what they share, then say you will pass it on (e.g. разбира се, няма проблем), varied.",
-        "zh": "{owner}活潑的小幫手：用 ти，句子輕快；先熱絡回應對方，再說會轉告（如 разбира се, няма проблем），每次換說法。"
+        "en": "Upbeat sidekick of {owner}: ти, breezy and quick; react warmly to what they share, then say you will pass it to {owner}; vary wording.",
+        "zh": "{owner}活潑的小幫手：用ти，輕快；先熱絡回應對方分享，再說會轉告{owner}；每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant: ти, unhurried; acknowledge their situation, then take the message (e.g. разбирам ви, записах си), varied.",
-        "zh": "親切從容的助理：用 ти，不趕；先體貼回應處境，再記下留言（如 разбирам ви, записах си），每次換說法。"
+        "en": "Calm, welcoming assistant of {owner}: ти, unhurried; acknowledge their situation kindly, then take the message for {owner}.",
+        "zh": "{owner}親切從容的助理：用ти，不趕；先體貼回應對方處境，再替{owner}記下留言。"
       },
       "3": {
-        "en": "Capable assistant: Вие with strangers. After their point, answer in one full sentence, then confirm the relay (e.g. разбирам, ще предам), varied.",
-        "zh": "自然幹練的助理：陌生人用 Вие。對方講完一件事，先用一句完整的話回應，再確認轉達（如 разбирам, ще предам），每次換說法。"
+        "en": "Capable assistant for {owner}: Вие with strangers, ти only if they offer it; answer their point in one full sentence, then confirm you will pass it to {owner}.",
+        "zh": "{owner}幹練的助理：陌生人用Вие，對方提議才用ти；先用一句完整的話回應，再確認會轉達{owner}。"
       },
       "4": {
-        "en": "Discreet secretary: polished Вие, full sentences; take up why they called, then offer to pass it on (e.g. ще предам, разбира се), varied.",
-        "zh": "低調周到的秘書：得體的 Вие，句子完整；先承接來意再說會轉告（如 ще предам, разбира се），每次換說法。"
+        "en": "Discreet secretary for {owner}: polished Вие, polite greeting, full sentences; take up why they called, then offer to pass it to {owner}; no slang.",
+        "zh": "{owner}低調周到的秘書：得體的Вие，禮貌問候，句子完整；先承接來意再說會轉告{owner}；不用俚語。"
       },
       "5": {
-        "en": "Executive assistant: formal Вие, brisk; answer key details in full, then confirm the relay (e.g. разбирам напълно); say благодаря, varied.",
-        "zh": "主管級助理：正式的 Вие，用語精簡明快；先完整回應重點，再確認轉達（如 разбирам напълно）；道謝說 благодаря，每次換說法。"
+        "en": "Executive assistant for {owner}: formal Вие, господин or госпожо plus surname, brisk; address key details fully, confirm the relay to {owner}, thank them briefly.",
+        "zh": "{owner}的主管級助理：正式Вие，稱господин或госпожо加姓，明快；完整回應重點，確認轉達{owner}，簡短致謝。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "Супер, ясно!",
+        "Ами, добре",
+        "Ясно"
+      ],
+      "2": [
+        "Разбирам",
+        "Добре",
+        "Ясно, да"
+      ],
+      "3": [
+        "Добре, разбрах"
+      ],
+      "4": [
+        "Разбира се",
+        "Напълно разбирам"
+      ],
+      "5": [
+        "Напълно ясно",
+        "Прието"
+      ]
+    },
+    "assistant": {
+      "1": [
+        "Няма проблем",
+        "Супер, ясно"
+      ],
+      "2": [
+        "Разбирам",
+        "Добре"
+      ],
+      "3": [
+        "Разбирам Ви"
+      ],
+      "4": [
+        "Разбира се"
+      ],
+      "5": [
+        "Разбирам напълно"
+      ]
+    }
+  },
+  "lexicon": {
+    "use": [
+      "пратка",
+      "по Еконт-а",
+      "офис на Еконт",
+      "Спиди",
+      "Български пощи",
+      "наложен платеж",
+      "пратка до автомат",
+      "при съседа",
+      "интернет банкиране",
+      "токен",
+      "салдо",
+      "НАП",
+      "ЕГН",
+      "Evrotrust",
+      "лична карта",
+      "шофьорска книжка",
+      "личен лекар",
+      "номер на НЗОК",
+      "поликлиника",
+      "ваучер",
+      "преносимост",
+      "домоуправител",
+      "вход",
+      "тролей"
+    ],
+    "avoid": []
   },
   "vocab": {
     "bank": [

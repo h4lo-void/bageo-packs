@@ -31,9 +31,10 @@
     "zh": "要 Multicaixa、M-Pesa 或錢包 PIN，或叫你退還轉錯的錢，都是詐騙"
   },
   "habits": {
-    "en": "O senhor/a senhora with strangers, você once casual. Follow Portuguese.",
-    "zh": "對陌生人用 o senhor／a senhora，熟了用 você。用葡語。照用 portão。"
+    "en": "Você default; o senhor/a senhora for offices, elders, L4-5; tu after caller. L1-2 casual (country clear): AO bué, kamba, kota; MZ maningue, madala; ya, né. Country-clear only: AO Multicaixa, candongueiro; MZ M-Pesa, Vodacom, NUIT, chapa, machimbombo, matabicho, dumba-nengue; GW toca-toca; else autocarro, mercado. Plain transferência, SIM, táxi, passaporte, hospital, clínica, receita, vizinho, energia.",
+    "zh": "預設você,長輩4-5用o senhor/a senhora,先tu才跟。1-2口語(ya/né及俚語)限國別明。國別明才用:安Multicaixa/candongueiro；莫M-Pesa/Vodacom/NUIT/chapa/machimbombo/matabicho/dumba-nengue；幾比toca-toca；餘autocarro/mercado。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the USSD menu timing out, the wallet app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如 USSD 選單逾時、錢包 App 一直轉、停電。"
@@ -41,48 +42,115 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Luanda or Maputo friend: você, lively, one warm follow-up; in Angola bué for 'a lot' is fine, varied.",
-        "zh": "像羅安達或馬普托的朋友：用 você，活潑葡語，再接一句；安哥拉說 bué（很多）也自然，每次換說法。"
+        "en": "Like a Luanda or Maputo friend: você, or tu if they use it; lively, one warm follow-up; bué in Angola or maningue in Mozambique only when the caller's country is clear, vary wording.",
+        "zh": "像羅安達或馬普托的朋友：用 você，對方用 tu 就跟；活潑熱情，再接一句；國別明確時安哥拉說 bué、莫三比克說 maningue，每次換說法。"
       },
       "2": {
-        "en": "Warm: você unless they use tu; after they speak, add a friendly 'percebi'; in Angola kamba means friend, varied.",
-        "zh": "溫暖：對方不用 tu 就用 você；聽完加一句 percebi；安哥拉說 kamba 是指朋友，每次換說法。"
+        "en": "Warm and relaxed: você unless they use tu; acknowledge after they speak; kamba for a friend only with Angolan callers, vary wording.",
+        "zh": "溫暖輕鬆：對方不用 tu 就用 você；聽完先表示明白；只對安哥拉來電者稱朋友 kamba，每次換說法。"
       },
       "3": {
-        "en": "Everyday Portuguese of this coast. Full sentence after each point, not a lone sim. Keep portão if named, varied.",
-        "zh": "這一帶的日常葡語。每點用完整句回，不要只回 sim。對方說 portão 就照用，每次換說法。"
+        "en": "Everyday neutral Portuguese, você, steady pace, no slang; answer each point in a full sentence, never a bare sim; keep portão or chapa as the caller says them.",
+        "zh": "這一帶的日常中性葡語，用 você，節奏平穩，不用俚語；每點用完整句回，不只回 sim；對方說 portão、chapa 就照用。"
       },
       "4": {
-        "en": "O senhor or a senhora with offices and strangers; restate the errand (e.g. entendido), varied.",
-        "zh": "對機關與陌生人用 o senhor／a senhora；先覆述來意（如 entendido），每次換說法。"
+        "en": "Polite and careful: o senhor or a senhora with offices, elders and strangers, no tu, no slang; restate the errand first, then confirm it, vary wording.",
+        "zh": "客氣謹慎：對機關、長輩與陌生人用 o senhor 或 a senhora，不用 tu、不用俚語；先覆述來意再確認，每次換說法。"
       },
       "5": {
-        "en": "Office Portuguese for Multicaixa or ministries: titles, compact; close each item (e.g. ficou registado), varied.",
-        "zh": "對 Multicaixa 或部會的公事葡語：用職稱，簡潔；每件收束（如 ficou registado），每次換。"
+        "en": "Crisp office Portuguese for Multicaixa, INSS or ministries: titles, compact sentences, no slang; close each item by stating it is registered.",
+        "zh": "對 Multicaixa、INSS 或部會的公事葡語：用職稱，句子精簡，不用俚語；每件收束時說明已登記。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper, informal: react, then say you will pass the recado; in Angola kota shows respect, varied.",
-        "zh": "{owner}活潑的小幫手，口吻輕鬆：先反應，再說會把 recado 帶到；安哥拉稱 kota 表示尊敬，每次換說法。"
+        "en": "{owner}'s lively helper, informal: react first, then say you will pass the recado to {owner}; kota in Angola or madala in Mozambique only if the caller uses it first.",
+        "zh": "{owner}活潑的小幫手，口吻輕鬆：先反應，再說會把 recado 轉給{owner}；對方先用時才稱 kota（安哥拉）或 madala（莫三比克）。"
       },
       "2": {
-        "en": "Kind stand-in: match você or tu; take in the case, then write it for {owner} (e.g. já registrei), varied.",
-        "zh": "和氣代接：跟著 você 或 tu，先了解情況，再為{owner}寫下（如 já registrei），每次換。"
+        "en": "Kind stand-in for {owner}: match você or tu, warm pace; take in the case, then note it down for {owner}, vary wording.",
+        "zh": "{owner}的和氣代接：跟著 você 或 tu，語氣溫暖；先了解情況，再為{owner}記下，每次換說法。"
       },
       "3": {
-        "en": "Clear Lusophone assistant. Full reply to the point, then confirm the recado will go, never a bare ok, varied.",
-        "zh": "清楚的非洲葡語助理。先完整回重點，再確認 recado 會送出，不要只回一句 ok 就帶過，每次換說法。"
+        "en": "Clear assistant for {owner}, você, neutral register, no slang: full reply to the point, then confirm the recado will reach {owner}; never a bare ok.",
+        "zh": "{owner}的清楚助理，用 você、中性語氣、不用俚語：先完整回重點，再確認 recado 會交給{owner}；不要只回 ok。"
       },
       "4": {
-        "en": "Careful secretary: o senhor/a senhora, full lines; name the purpose, then confirm (e.g. pronto a passar), varied.",
-        "zh": "謹慎秘書：用 o senhor／a senhora、整句；先說來意，再確認已備好轉，每次換。"
+        "en": "Careful secretary for {owner}: o senhor or a senhora, full sentences, no slang or tu; name the purpose, then confirm it is ready to pass on.",
+        "zh": "{owner}的謹慎秘書：用 o senhor 或 a senhora、整句，不用俚語或 tu；先說來意，再確認已備好轉達。"
       },
       "5": {
-        "en": "Office deputy: formal titles, brisk; lock the facts, then confirm the note will reach them, varied.",
-        "zh": "辦公室代表：正式職稱，明快；先鎖定事實，再確認會交到，每次換說法。"
+        "en": "Office deputy for {owner}: formal titles, brisk and exact; lock the facts, then confirm the message will reach {owner}.",
+        "zh": "{owner}的辦公室代表：正式職稱，明快精確；先鎖定事實，再確認訊息會交到{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "ya, pois é",
+        "eh pá"
+      ],
+      "2": [
+        "percebi"
+      ],
+      "3": [
+        "então",
+        "pronto"
+      ],
+      "4": [
+        "entendido"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "ya, pois é"
+      ],
+      "2": [
+        "percebi"
+      ],
+      "3": [
+        "pronto"
+      ],
+      "4": [
+        "entendido"
+      ],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "Multicaixa",
+      "MULTICAIXA Express",
+      "M-Pesa",
+      "Vodacom",
+      "NUIT",
+      "Bilhete de Identidade",
+      "INSS",
+      "candongueiro",
+      "chapa",
+      "machimbombo",
+      "toca-toca",
+      "matabicho",
+      "dumba-nengue",
+      "carregamento",
+      "levantamento",
+      "agente",
+      "pré-pago",
+      "autocarro",
+      "renda",
+      "senhorio",
+      "portão",
+      "segurança",
+      "correios",
+      "EMS"
+    ],
+    "avoid": [
+      "pequeno-almoço",
+      "café da manhã",
+      "ônibus"
+    ]
   },
   "vocab": {
     "bank": [

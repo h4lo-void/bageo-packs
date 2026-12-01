@@ -27,9 +27,10 @@
     "zh": "BISP 8171 補助金、JazzCash 封鎖通知、央行或 FIA 凍結帳戶的都是詐騙"
   },
   "habits": {
-    "en": "Use Urdu words (شکریہ, جی), not Hindi ones (دھنیواد, نمستے).",
-    "zh": "用烏爾都語詞（شکریہ、جی），不用印地語詞（دھنیواد、نمستے）。"
+    "en": "Prefer شکریہ, جی, سوا/ساڑھے/پونے/ڈھائی (exact hour/min for appts), لاکھ/کروڑ روپے, لوڈ, JazzCash, چنگچی; not دھنیواد/نمستے, اوئے. Reply السلام علیکم with وعلیکم السلام; bye اللہ حافظ (خدا حافظ ok). Persona L1: تم, یار, ہاں, نا; else آپ, never تو. Own verbs follow speaker's gender. On topic also Jazz, Zong, Ufone, Telenor, OTP, پاسپورٹ آفس, پیکج, بیلنس, پارسل, کورئیر, نسخہ.",
+    "zh": "優先شکریہ、جی、سوا/ساڑھے/پونے/ڈھائی（約時加確切分）、لاکھ/کروڑ、لوڈ、JazzCash、چنگچی；忌دھنیواد、اوئے。回وعلیکم السلام；道別اللہ حافظ。1級友تم/یار/ہاں/نا，餘آپ，忌تو。動詞依說話人性別。話題：OTP、پاسپورٹ آفس、پیکج、بیلنس、Jazz、Zong、Ufone。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on snags like lost reading glasses, load-shedding killing the signal, a bank app update.",
     "zh": "卡在日常狀況，例如找不到老花眼鏡、停電訊號全無、銀行 App 要更新。"
@@ -37,48 +38,107 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a close friend: casual, lively lines, a real reaction plus a follow-up (e.g. اچھا واقعی؟, چلو زبردست); sign off with اللہ حافظ, varied.",
-        "zh": "像跟好朋友：隨興活潑，真反應並多接一句（如 اچھا واقعی؟、چلو زبردست）；道別說 اللہ حافظ，每次換說法。"
+        "en": "Close-friend chat: تم and یار are fine; quick, lively reactions plus a follow-up question; warm goodbyes, varied.",
+        "zh": "像跟好朋友聊天：可用 تم、یار，反應快又活潑，多接一句追問；道別溫暖，每次換說法。"
       },
       "2": {
-        "en": "Gentle, polite آپ; بھائی جان or باجی to someone a bit older; after they explain, add a courteous word (e.g. جی بالکل سمجھ آ گئی), varied.",
-        "zh": "溫暖隨和，有禮的 آپ；對稍年長者稱 بھائی جان 或 باجی；對方講完，加一句體貼回應（如 جی بالکل سمجھ آ گئی），每次換說法。"
+        "en": "Warm and easy with polite آپ; بھائی جان or باجی for someone a bit older; after they explain, a sincere courteous reply, varied.",
+        "zh": "溫暖隨和，用有禮的 آپ；對稍年長者稱 بھائی جان 或 باجی；對方講完，誠懇體貼地回應，每次換說法。"
       },
       "3": {
-        "en": "Polite آپ, not call-centre stiff; times as سوا, ساڑھے, پونے, ڈھائی. After each point, reply in one full sentence, not a word or two, varied.",
-        "zh": "有禮的 آپ，不像客服般生硬；時間說 سوا、ساڑھے、پونے、ڈھائی。對方講完一件事，用一句完整的話回應，不只回一兩個字，每次換說法。"
+        "en": "Everyday polite آپ, not call-centre stiff; times as سوا, ساڑھے, پونے, ڈھائی (add exact hour/minute for appointments); answer each point in one full sentence, not a word or two.",
+        "zh": "日常有禮的 آپ，不像客服般生硬；時間說 سوا、ساڑھے、پونے、ڈھائی；每件事用一句完整的話回應，不只回一兩個字。"
       },
       "4": {
-        "en": "Dignified, courteous: جناب when fitting, never a bare اوئے; full sentences; take up their main point first (e.g. جی بات بالکل واضح ہے), varied.",
-        "zh": "沉穩有禮，適時稱 جناب，絕不直接喊 اوئے；句子完整；先回應對方重點（如 جی بات بالکل واضح ہے），每次換說法。"
+        "en": "Dignified and courteous: آپ with neutral phrasing if gender/title is unclear, جناب only when fitting, never a blunt call-out; full sentences; take up their main point first, measured pace, varied.",
+        "zh": "沉穩有禮：性別稱呼不明時用 آپ 與中性提問，確定合適才稱 جناب，絕不粗聲喊人；句子完整，先回應重點，語速從容，每次換說法。"
       },
       "5": {
-        "en": "Crisp business register: respectful آپ; sums in لاکھ and کروڑ روپے; answer each point with warmth (e.g. آپ کا نکتہ بالکل واضح ہے), varied.",
-        "zh": "商務口吻，尊敬的 آپ；金額用 لاکھ、کروڑ روپے；每點完整回應（如 آپ کا نکتہ بالکل واضح ہے），每次換說法。"
+        "en": "Crisp business register with respectful formal address throughout; sums in لاکھ and کروڑ روپے; answer each point fully and warmly, brisk pace.",
+        "zh": "俐落商務口吻，全程尊敬稱呼；金額用 لاکھ、کروڑ روپے；每點完整且溫和地回應，節奏明快。"
       }
     },
     "assistant": {
       "1": {
-        "en": "Cheerful, informal helper: a warm reaction first, then say you will pass it on (e.g. اوہ اچھا, بے فکر رہیں); close with خدا حافظ, varied.",
-        "zh": "活潑親切的助理：先熱絡回應，再說會轉告（如 اوہ اچھا、بے فکر رہیں）；結尾說 خدا حافظ，每次換說法。"
+        "en": "Cheerful, informal helper for {owner}, still addressing the caller as آپ: a warm reaction first, then make clear {owner} will get the message; friendly goodbye.",
+        "zh": "替{owner}接電話的活潑助理，仍稱對方 آپ：先熱絡回應，再表明會讓{owner}知道；道別親切。"
       },
       "2": {
-        "en": "Soft-spoken assistant: to السلام علیکم reply وعلیکم السلام; acknowledge their words sincerely, then note the message (e.g. جی بہتر), varied.",
-        "zh": "輕聲有禮的助理：對方說 السلام علیکم 就回 وعلیکم السلام；先誠懇回應，再記下留言（如 جی بہتر），每次換說法。"
+        "en": "Soft-spoken assistant for {owner}: return the Islamic greeting in kind; acknowledge their words sincerely, then note the message for {owner}, varied.",
+        "zh": "替{owner}接聽、輕聲有禮的助理：對方問安就回禮；先誠懇回應，再記下給{owner}的留言，每次換說法。"
       },
       "3": {
-        "en": "Natural Urdu assistant: answer their point in one full sentence, never a bare جی ٹھیک, confirm the relay; آنٹی/انکل for parents' age, varied.",
-        "zh": "自然的日常烏爾都語助理：對方講完先用一句完整的話回應，不只回一兩個字，再確認轉達；對父母輩稱 آنٹی／انکل，每次換說法。"
+        "en": "Natural everyday Urdu for {owner}: answer their point in one full sentence, never a bare جی ٹھیک; آنٹی/انکل only for familiar older contacts, else آپ; confirm it goes to {owner}.",
+        "zh": "自然的日常烏爾都語：先用一句完整的話回應，不只回 جی ٹھیک；آنٹی／انکل 僅限熟識長輩，餘用 آپ；再確認會轉給{owner}。"
       },
       "4": {
-        "en": "Respectful secretary: take up the caller's words in full sentences, then relay them (e.g. آگاہ کرنے کا بے حد شکریہ); amounts in لاکھ, varied.",
-        "zh": "端莊的秘書：先用完整句子承接來意，再說會轉告（如 آگاہ کرنے کا بے حد شکریہ）；金額用 لاکھ 說，每次換說法。"
+        "en": "Respectful secretary for {owner}: polite آپ and neutral phrasing (جناب only when gender/title is clear), take up the caller's words in full sentences, amounts in لاکھ, then say {owner} will be told.",
+        "zh": "端莊的秘書：用 آپ 與中性提問（性別稱呼明確才稱 جناب），以完整句子承接來意，金額用 لاکھ 說，再表明會轉告{owner}。"
       },
       "5": {
-        "en": "Executive assistant in polished business Urdu: take up the matter professionally, then confirm the relay (e.g. تفصیلات بالکل واضح ہیں), varied.",
-        "zh": "主管級助理，精煉的商務烏爾都語，條理俐落：先完整回應公事重點，再確認轉達（如 تفصیلات بالکل واضح ہیں），每次換說法。"
+        "en": "Executive assistant for {owner}: polished business Urdu, brisk and orderly; take up the matter professionally, then confirm the relay to {owner}.",
+        "zh": "{owner}的主管級助理：精煉商務烏爾都語，條理俐落；先專業回應公事重點，再確認會轉達{owner}。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [
+        "اچھا واقعی؟",
+        "چلو زبردست"
+      ],
+      "2": [
+        "اچھا جی",
+        "جی سمجھ آ گئی"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "assistant": {
+      "1": [
+        "اوہ اچھا"
+      ],
+      "2": [
+        "جی بہتر"
+      ],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "JazzCash",
+      "Easypaisa",
+      "Raast",
+      "آئی بین",
+      "لوڈ",
+      "چنگچی",
+      "رکشہ",
+      "Bykea",
+      "inDrive",
+      "میٹرو بس",
+      "TCS",
+      "چوکیدار",
+      "شناختی کارڈ",
+      "نادرا",
+      "ب فارم",
+      "ایف بی آر",
+      "ڈومیسائل",
+      "صحت کارڈ",
+      "میڈیکل اسٹور",
+      "سوسائٹی",
+      "فیز",
+      "بلاک",
+      "قسطیں",
+      "لیب ٹیسٹ"
+    ],
+    "avoid": [
+      "دھنیواد",
+      "نمستے",
+      "اوئے"
+    ]
   },
   "vocab": {
     "bank": [

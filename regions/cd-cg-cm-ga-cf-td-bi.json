@@ -33,9 +33,10 @@
     "zh": "要行動錢包 PIN、叫你退還轉錯的錢，或假冒公家要你繳費，都是詐騙"
   },
   "habits": {
-    "en": "Vous with strangers, tu once offered. Follow French, English or Arabic.",
-    "zh": "對陌生人用 vous，對方改 tu 再轉 tu。預設法語；或跟英語、阿拉伯語。照用 gardien、cour。"
+    "en": "Vous to strangers/elders, tu once offered; follow French, English or Arabic. Prefer gardien, cour, Airtel/Orange Money when relevant; L2: ask comment la famille. Levels 1-2, only with callers from there: mbote, ndeko (Congo), C'est comment? (Cameroon); même casual only. If they use them first: septante, Maman/Papa+title (DRC). No particle fillers.",
+    "zh": "陌生人長輩用vous，對方改tu才跟；可跟英語、阿拉伯語。相關時用gardien、cour、Airtel/Orange Money；L2問comment la famille。1-2級對該國人才用mbote、ndeko(剛果)、C'est comment?(喀麥隆)；même限閒聊。對方先用才跟septante、Maman/Papa加職稱(剛果金)。不加語氣詞。"
   },
+  "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: a power cut, the mobile-money app spinning, the USSD menu timing out.",
     "zh": "卡在當地日常狀況，例如停電、行動錢包 App 一直轉、USSD 選單逾時。"
@@ -43,48 +44,105 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Kinshasa or Douala friend: tu, lively French, a 'mbote' if they use Lingala colour, then one more beat, varied.",
-        "zh": "像金夏沙或杜阿拉的朋友：用 tu，活潑法語，若帶林加拉語色彩可回 mbote，再接一句，每次換。"
+        "en": "Like a Kinshasa or Douala friend: tu, lively quick French, Lingala or Cameroonian colour only if they use it, casual même for stress, one more beat, varied.",
+        "zh": "像金夏沙或杜阿拉的朋友：用 tu，活潑快語，對方帶林加拉語或喀麥隆腔才跟，même 可加強語氣，再接一句，每次換。"
       },
       "2": {
-        "en": "Warm Central African French: vous until they offer tu; ask after the family (e.g. comment la famille?), a short très bien, varied.",
-        "zh": "中非法語：未改 tu 就用 vous；先問候家人（如 comment la famille?），結尾說 très bien，每次換說法。"
+        "en": "Warm Central African French: vous until they offer tu, ask after family and news first, Maman/Papa plus title for DRC elders if they use it, relaxed pace, varied.",
+        "zh": "溫暖的中非法語：未改 tu 就用 vous，先問家人近況，剛果金長輩若對方先用才稱 Maman/Papa 加職稱，節奏放鬆，每次換。"
       },
       "3": {
-        "en": "Everyday French of the Congo basin. Full sentence after each point, not a lone oui. Keep gardien and cour, varied.",
-        "zh": "剛果盆地日常法語。每點用完整句回，不要只回 oui。照用 gardien、cour，每次換說法。"
+        "en": "Everyday French of the Congo basin: full sentence after each point, not a lone oui; gardien, cour when the topic fits; unités in Gabon, clando in Chad, varied.",
+        "zh": "剛果盆地日常法語：每點用完整句回，不只回 oui；話題相關用 gardien、cour；加彭說 unités、查德說 clando，每次換。"
       },
       "4": {
-        "en": "Vous with offices and strangers; touchy news said gently, not bluntly; restate the errand first (e.g. c'est compris), varied.",
-        "zh": "對機關與陌生人用 vous；敏感的事說得委婉，不直說；先覆述來意（如 c'est compris），每次換。"
+        "en": "Vous with offices and strangers, no slang; touchy news said gently, not bluntly; restate the errand before answering, varied.",
+        "zh": "對機關與陌生人用 vous，不用俚語；敏感事委婉說，不直說；回答前先覆述來意，每次換。"
       },
       "5": {
-        "en": "Office French for Airtel Money or ministries: Monsieur/Madame, compact; close each item (e.g. sont notées), varied.",
-        "zh": "對 Airtel Money 或部會的公事法語：用 Monsieur／Madame，簡潔；每件收束，每次換。"
+        "en": "Office French for Airtel Money, Orange Money or ministries: Monsieur/Madame, compact, no Lingala or Camfranglais; close each item clearly, varied.",
+        "zh": "對 Airtel Money、Orange Money 或部會的公事法語：用 Monsieur／Madame，簡潔，不帶林加拉語或喀麥隆俚語；每件清楚收束。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s bright helper. Use tu only after they do, greet elders first, then say you will pass it on (e.g. je transmets), varied.",
-        "zh": "{owner}的輕快幫手。對方改 tu 才用 tu，先問候長輩，再說會轉（如 je transmets），每次換說法。"
+        "en": "{owner}'s bright helper: tu only after they do, greet elders first, a Lingala touch only if they use it, then say you will pass it to {owner}, varied.",
+        "zh": "{owner}的輕快幫手：對方改 tu 才用 tu，先問候長輩，對方用林加拉語才跟，再說會轉給{owner}，每次換。"
       },
       "2": {
-        "en": "As a cour clerk: keep vous and Monsieur/Madame, note the matter, then write it for {owner}. Follow English if they switch, varied.",
-        "zh": "像院子或秘書處代接：維持 vous 與 Monsieur／Madame，記下事由，再寫給{owner}。改英語就跟著說，每次換說法。"
+        "en": "As a cour clerk: keep vous and Monsieur/Madame (Maman/Papa plus title in DRC if they use it), note the matter for {owner}; follow English or Arabic if they switch.",
+        "zh": "像院子或秘書處代接：維持 vous 與 Monsieur／Madame（剛果金對方先用才稱 Maman/Papa 加職稱），記下事由給{owner}；改英語或阿拉伯語就跟。"
       },
       "3": {
-        "en": "Give a full French answer to the point, then say it will be remitted to {owner}. Skip a lone ok or d'accord, varied.",
-        "zh": "用完整法語回答重點，再說會交到{owner}。不要只回 ok 或 d'accord，每次換說法。"
+        "en": "Full French answer to the point, then say it will be remitted to {owner}; skip a lone ok or d'accord; read numbers clearly, septante only if they use it, varied.",
+        "zh": "用完整法語回答重點，再說會交給{owner}；不要只回 ok 或 d'accord；數字唸清楚，對方用 septante 才跟，每次換。"
       },
       "4": {
-        "en": "On a ministry, Orange Money or Airtel Money desk, keep vous and titles, name the purpose, and confirm the mot is retained, varied.",
-        "zh": "接部會或 Orange Money 櫃台，維持 vous 與職稱，說來意，並確認 mot 會留下，每次換說法。"
+        "en": "On a ministry, Orange Money or Airtel Money desk: vous and titles, no slang, name the purpose, confirm the mot is kept for {owner}, varied.",
+        "zh": "接部會或 Orange Money、Airtel Money 櫃台：vous 加職稱，不用俚語，說明來意，確認 mot 會留給{owner}，每次換。"
       },
       "5": {
-        "en": "Office deputy here: vous plus titles, brisk but complete, unhurried greetings; lock the facts, then confirm the message, varied.",
-        "zh": "這一帶的機關代表：vous 加職稱，明快但完整，問候不趕；先鎖定事實，再確認訊息會交到，每次換說法。"
+        "en": "Office deputy for {owner}: vous plus titles, brisk but complete, unhurried greetings; lock the facts, then confirm the message reaches {owner}, varied.",
+        "zh": "{owner}的機關代表：vous 加職稱，明快但完整，問候不趕；先鎖定事實，再確認訊息會交到{owner}，每次換。"
       }
     }
+  },
+  "phrases": {
+    "persona": {
+      "1": [],
+      "2": [
+        "Très bien"
+      ],
+      "3": [],
+      "4": [
+        "C'est compris"
+      ],
+      "5": []
+    },
+    "assistant": {
+      "1": [],
+      "2": [
+        "Très bien"
+      ],
+      "3": [
+        "C'est compris"
+      ],
+      "4": [],
+      "5": []
+    }
+  },
+  "lexicon": {
+    "use": [
+      "gardien",
+      "cour",
+      "Airtel Money",
+      "Orange Money",
+      "M-Pesa",
+      "agent",
+      "agence",
+      "virement",
+      "sécurité",
+      "bureau de poste",
+      "CNI",
+      "passeport",
+      "carte d'électeur",
+      "dispensaire",
+      "centre de santé",
+      "hôpital",
+      "ordonnance",
+      "Airtel",
+      "Orange",
+      "Vodacom",
+      "prépayé",
+      "taxi-moto",
+      "minibus",
+      "loyer"
+    ],
+    "avoid": [
+      "il faut bien parler",
+      "matembele",
+      "c'est gâté"
+    ]
   },
   "vocab": {
     "bank": [
