@@ -2652,7 +2652,7 @@
     },
     "console.f_stall_max_h": {
       "status": "ai_checked",
-      "back": "3 to 30. Longer calls use more of your Gemini quota."
+      "back": "3 to 360 (6 hours). Longer calls use more of your Gemini quota."
     },
     "console.f_stall_model": {
       "status": "ai_checked",
@@ -6888,6 +6888,118 @@
     "console.end_why_message_done": {
       "status": "ai_checked",
       "back": "message recorded"
+    },
+    "console.d_follow_now": {
+      "status": "ai_checked",
+      "back": "Back to current line"
+    },
+    "console.d_line_play": {
+      "status": "ai_checked",
+      "back": "Play from this line"
+    },
+    "console.d_line_seek": {
+      "status": "ai_checked",
+      "back": "Go to this line"
+    },
+    "console.amb_mine": {
+      "status": "ai_checked",
+      "back": "Your own sounds"
+    },
+    "console.amb_up_name": {
+      "status": "ai_checked",
+      "back": "Name"
+    },
+    "console.amb_up_name_ph": {
+      "status": "ai_checked",
+      "back": "e.g. Café when it rains"
+    },
+    "console.amb_up": {
+      "status": "ai_checked",
+      "back": "Upload a sound"
+    },
+    "console.amb_uploading": {
+      "status": "ai_checked",
+      "back": "Uploading…"
+    },
+    "console.amb_up_h": {
+      "status": "ai_checked",
+      "back": "MP3, WAV or FLAC, 10 seconds to 10 minutes, up to 20 MB. Not included in backups."
+    },
+    "console.amb_up_done": {
+      "status": "ai_checked",
+      "back": "Added “{name}”. Use the buttons above to listen."
+    },
+    "console.amb_del": {
+      "status": "ai_checked",
+      "back": "Delete"
+    },
+    "console.amb_del_t": {
+      "status": "ai_checked",
+      "back": "Delete “{name}”?"
+    },
+    "console.amb_del_b": {
+      "status": "ai_checked",
+      "back": "The sound file is deleted. If it's in use, the background sound turns off."
+    },
+    "console.amb_deleted": {
+      "status": "ai_checked",
+      "back": "Deleted."
+    },
+    "console.err_amb_too_big": {
+      "status": "ai_checked",
+      "back": "This file is larger than 20 MB. Pick a shorter one or save it as MP3."
+    },
+    "console.err_amb_bad_file": {
+      "status": "ai_checked",
+      "back": "This file can't be read as sound. Save it as MP3 or WAV and try again."
+    },
+    "console.err_amb_too_short": {
+      "status": "ai_checked",
+      "back": "The sound is shorter than 10 seconds. Pick a longer one."
+    },
+    "console.err_amb_too_long": {
+      "status": "ai_checked",
+      "back": "The sound is longer than 10 minutes. Cut it shorter and try again."
+    },
+    "console.err_amb_silent": {
+      "status": "ai_checked",
+      "back": "This file has no sound. Pick another one."
+    },
+    "console.err_amb_full": {
+      "status": "ai_checked",
+      "back": "You have 10 sounds already. Delete one to add another."
+    },
+    "console.err_amb_name": {
+      "status": "ai_checked",
+      "back": "Give it a name of up to 40 characters."
+    },
+    "console.err_amb_name_taken": {
+      "status": "ai_checked",
+      "back": "A sound with this name already exists. Pick another name."
+    },
+    "console.err_amb_busy": {
+      "status": "ai_checked",
+      "back": "Still working on the last one. Try again in a moment."
+    },
+    "console.err_amb_save_failed": {
+      "status": "ai_checked",
+      "back": "The sound couldn't be saved. Check there is free space and try again."
+    },
+    "console.err_amb_too_slow": {
+      "status": "ai_checked",
+      "back": "This file takes too long to read. Save it as MP3 and try again."
+    },
+    "console.err_amb_format": {
+      "status": "ai_checked",
+      "back": "Only MP3, WAV and FLAC files work. Save it as MP3 and upload it again."
+    },
+    "console.f_stay_owner": {
+      "status": "ai_checked",
+      "back": "Say it's you even when asked if it's AI"
+    },
+    "console.f_stay_owner_h": {
+      "status": "ai_checked",
+      "back": "Only for “As me” and “You yourself”. Off: if asked whether this is you or AI, it says it's an AI talking on the phone for you."
     }
   }
 }
