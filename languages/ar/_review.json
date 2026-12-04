@@ -2681,7 +2681,7 @@
     },
     "console.f_stall_max_h": {
       "status": "ai_checked",
-      "back": "From 3 to 30. Longer calls consume more of the Gemini quota."
+      "back": "From 3 to 360 (6 hours). Longer calls consume more of the Gemini quota."
     },
     "console.f_stall_model": {
       "status": "ai_checked",
@@ -6908,6 +6908,118 @@
     "console.end_why_message_done": {
       "status": "ai_checked",
       "back": "message recorded"
+    },
+    "console.d_follow_now": {
+      "status": "ai_checked",
+      "back": "Back to current line"
+    },
+    "console.d_line_play": {
+      "status": "ai_checked",
+      "back": "Play from this line"
+    },
+    "console.d_line_seek": {
+      "status": "ai_checked",
+      "back": "Go to this line"
+    },
+    "console.amb_mine": {
+      "status": "ai_checked",
+      "back": "Your own sounds"
+    },
+    "console.amb_up_name": {
+      "status": "ai_checked",
+      "back": "Name"
+    },
+    "console.amb_up_name_ph": {
+      "status": "ai_checked",
+      "back": "Example: a café on a rainy day"
+    },
+    "console.amb_up": {
+      "status": "ai_checked",
+      "back": "Upload a sound"
+    },
+    "console.amb_uploading": {
+      "status": "ai_checked",
+      "back": "Uploading…"
+    },
+    "console.amb_up_h": {
+      "status": "ai_checked",
+      "back": "An MP3, WAV or FLAC file, from 10 seconds to 10 minutes, at most 20 MB. Not included in backups."
+    },
+    "console.amb_up_done": {
+      "status": "ai_checked",
+      "back": "Added “{name}”. Use the buttons above to listen."
+    },
+    "console.amb_del": {
+      "status": "ai_checked",
+      "back": "Delete"
+    },
+    "console.amb_del_t": {
+      "status": "ai_checked",
+      "back": "Delete “{name}”?"
+    },
+    "console.amb_del_b": {
+      "status": "ai_checked",
+      "back": "The sound file will be deleted. If it is in use, the background sound will stop."
+    },
+    "console.amb_deleted": {
+      "status": "ai_checked",
+      "back": "Deleted."
+    },
+    "console.err_amb_too_big": {
+      "status": "ai_checked",
+      "back": "This file is larger than 20 MB. Choose a shorter file or save it in MP3 format."
+    },
+    "console.err_amb_bad_file": {
+      "status": "ai_checked",
+      "back": "This file can't be read as sound. Save it as MP3 or WAV, then try again."
+    },
+    "console.err_amb_too_short": {
+      "status": "ai_checked",
+      "back": "The sound is under 10 seconds. Choose a longer sound."
+    },
+    "console.err_amb_too_long": {
+      "status": "ai_checked",
+      "back": "The sound is longer than 10 minutes. Shorten it, then try again."
+    },
+    "console.err_amb_silent": {
+      "status": "ai_checked",
+      "back": "This file contains no sound. Choose another file."
+    },
+    "console.err_amb_full": {
+      "status": "ai_checked",
+      "back": "You have 10 sounds already. Delete one to add another."
+    },
+    "console.err_amb_name": {
+      "status": "ai_checked",
+      "back": "Choose a name for it of no more than 40 characters."
+    },
+    "console.err_amb_name_taken": {
+      "status": "ai_checked",
+      "back": "A sound with this name already exists. Pick another name."
+    },
+    "console.err_amb_busy": {
+      "status": "ai_checked",
+      "back": "Still working on the previous file. Try again in a moment."
+    },
+    "console.err_amb_save_failed": {
+      "status": "ai_checked",
+      "back": "The sound couldn't be saved. Make sure there is free space, then try again."
+    },
+    "console.err_amb_too_slow": {
+      "status": "ai_checked",
+      "back": "Reading this file takes too long. Save it as MP3, then try again."
+    },
+    "console.err_amb_format": {
+      "status": "ai_checked",
+      "back": "Only MP3, WAV and FLAC files work. Save it as MP3, then upload it again."
+    },
+    "console.f_stay_owner": {
+      "status": "ai_checked",
+      "back": "It says it's you even if asked whether it's AI"
+    },
+    "console.f_stay_owner_h": {
+      "status": "ai_checked",
+      "back": "Only with “As me” and “You personally”. When off: if asked whether it's you or AI, it says it's an AI talking on the phone on your behalf."
     }
   }
 }
