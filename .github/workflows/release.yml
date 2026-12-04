@@ -45,40 +45,80 @@ jobs:
         working-directory: bageo-call
         run: cargo run -p bageo-packs --release -- check "$GITHUB_WORKSPACE/data"
 
+      # The JSON packs are what Bageo 2.4 downloads: their min_bageo stays the
+      # oldest Bageo that reads them, not the checker's own version.
       - name: Build region pack, call-only locales and extras pack
         working-directory: bageo-call
         env:
           PACK_VERSION: ${{ steps.ver.outputs.version }}
+          JSON_MIN_BAGEO: 2.4.3
         run: |
           mkdir -p "$GITHUB_WORKSPACE/out"
           cargo run -p bageo-packs --release -- build "$GITHUB_WORKSPACE/data" \
             --version "$PACK_VERSION" \
             --commit "$GITHUB_SHA" \
+            --min-bageo "$JSON_MIN_BAGEO" \
             --out "$GITHUB_WORKSPACE/out/bageo-pack.json" \
             --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
           cargo run -p bageo-packs --release -- build-locales "$GITHUB_WORKSPACE/data" \
             --version "$PACK_VERSION" \
             --commit "$GITHUB_SHA" \
+            --min-bageo "$JSON_MIN_BAGEO" \
             --call-only \
             --out "$GITHUB_WORKSPACE/out/bageo-locales.json.gz" \
             --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
           cargo run -p bageo-packs --release -- build-scams "$GITHUB_WORKSPACE/data" \
             --version "$PACK_VERSION" \
             --commit "$GITHUB_SHA" \
+            --min-bageo "$JSON_MIN_BAGEO" \
             --out "$GITHUB_WORKSPACE/out/bageo-scams.json.gz" \
             --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
           cargo run -p bageo-packs --release -- build-extras "$GITHUB_WORKSPACE/data" \
             --version "$PACK_VERSION" \
             --commit "$GITHUB_SHA" \
+            --min-bageo "$JSON_MIN_BAGEO" \
             --out "$GITHUB_WORKSPACE/out"
           cargo run -p bageo-packs --release -- build-prompts "$GITHUB_WORKSPACE/data" \
             --version "$PACK_VERSION" \
             --commit "$GITHUB_SHA" \
+            --min-bageo "$JSON_MIN_BAGEO" \
             --out "$GITHUB_WORKSPACE/out/bageo-prompts.json.gz" \
             --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
           cp "$GITHUB_WORKSPACE/data/scams/country_scams.json" "$GITHUB_WORKSPACE/out/bageo-scams.json"
           cp "$GITHUB_WORKSPACE/data/voices/bageo-voices-index.json" "$GITHUB_WORKSPACE/out/bageo-voices-index.json"
           cp "$GITHUB_WORKSPACE/data/voices"/voices-*.zip "$GITHUB_WORKSPACE/out/"
+
+      # Bageo 2.5 and later download one data pack (bageo-update.vpk) named by the
+      # core_vpk entry of the index, built from the packs above. Built twice in
+      # clean folders: the same input must give the same bytes.
+      - name: Build the data pack download for Bageo 2.5
+        working-directory: bageo-call
+        env:
+          VPK_MIN_BAGEO: 2.5.0
+        run: |
+          for d in a b; do
+            mkdir -p "$RUNNER_TEMP/vpk-$d/data/packs"
+            gzip -n -c "$GITHUB_WORKSPACE/out/bageo-pack.json" > "$RUNNER_TEMP/vpk-$d/data/packs/bageo-pack.json.gz"
+            cp "$GITHUB_WORKSPACE/out/bageo-locales.json.gz" "$RUNNER_TEMP/vpk-$d/data/packs/bageo-locales.json.gz"
+          done
+          cargo run -p bageo-packs --release --features vpk -- build-update-vpk \
+            --data "$RUNNER_TEMP/vpk-b/data" \
+            --scams "$GITHUB_WORKSPACE/out/bageo-scams.json.gz" \
+            --prompts "$GITHUB_WORKSPACE/out/bageo-prompts.json.gz" \
+            --out "$RUNNER_TEMP/vpk-b/bageo-update.vpk"
+          cargo run -p bageo-packs --release --features vpk -- build-update-vpk \
+            --data "$RUNNER_TEMP/vpk-a/data" \
+            --scams "$GITHUB_WORKSPACE/out/bageo-scams.json.gz" \
+            --prompts "$GITHUB_WORKSPACE/out/bageo-prompts.json.gz" \
+            --min-bageo "$VPK_MIN_BAGEO" \
+            --out "$GITHUB_WORKSPACE/out/bageo-update.vpk" \
+            --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
+          a=$(sha256sum "$GITHUB_WORKSPACE/out/bageo-update.vpk" | cut -d' ' -f1)
+          b=$(sha256sum "$RUNNER_TEMP/vpk-b/bageo-update.vpk" | cut -d' ' -f1)
+          echo "bageo-update.vpk a: $a"
+          echo "bageo-update.vpk b: $b"
+          test "$a" = "$b"
+          jq -e --arg sha "$a" '.core_vpk.sha256 == $sha and .core_vpk.min_bageo == env.VPK_MIN_BAGEO' "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
 
       - name: Sign the three indexes
         working-directory: bageo-call
@@ -103,4 +143,4 @@ jobs:
             "$GITHUB_WORKSPACE/out"/* \
             --repo "$GITHUB_REPOSITORY" \
             --title "$TAG_NAME" \
-            --notes "Data packs for Bageo: regional call data (bageo-pack.json), call-only language index (bageo-locales.json.gz), on-demand language/art extras (bageo-extras-index.json, lang-*.json.gz, art-*.json), regional scam pack (bageo-scams.json), changed prompt texts (bageo-prompts.json.gz) and voice pack index (bageo-voices-index.json). All content is draft until marked local_reviewed."
+            --notes "Data packs for Bageo: regional call data (bageo-pack.json), call-only language index (bageo-locales.json.gz), on-demand language/art extras (bageo-extras-index.json, lang-*.json.gz, art-*.json), regional scam pack (bageo-scams.json), changed prompt texts (bageo-prompts.json.gz), the one data pack Bageo 2.5 and later download (bageo-update.vpk) and voice pack index (bageo-voices-index.json). All content is draft until marked local_reviewed."
