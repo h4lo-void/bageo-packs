@@ -34,6 +34,8 @@ Bageo bundles the core built-in baseline and fetches updates or on-demand extras
 
 Maintainers publish a release by pushing a tag named `vYYYYMMDDNN` (for example `v2026112101`), which validates all sources and builds all packs and indexes as release assets.
 
+Each index is signed twice: `<index>.sig` for older Bageo versions, and `<index>.sig2`, which also signs the release number (the tag) and an expiry 90 days later. Newer Bageo versions use an index only before it expires, so publish a release at least every two months. When `keys/` holds `bageo-keys.json` and its `.sig` (signed with the offline backup key), every release carries them.
+
 ## License
 
 Data, artwork and translations: [CC0-1.0](LICENSE) (Public domain).
