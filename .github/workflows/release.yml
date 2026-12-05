@@ -120,19 +120,45 @@ jobs:
           test "$a" = "$b"
           jq -e --arg sha "$a" '.core_vpk.sha256 == $sha and .core_vpk.min_bageo == env.VPK_MIN_BAGEO' "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
 
+      # Each index gets <index>.sig (read by older Bageo) and <index>.sig2, which
+      # also signs the release number (the tag) and an expiry. Newer Bageo uses
+      # an index only before it expires and never one numbered lower than one
+      # it has used. 90 days: a frozen or played-back release stops working
+      # within a quarter, while a quiet stretch of two months between releases
+      # still leaves a month to publish the next one.
       - name: Sign the three indexes
         working-directory: bageo-call
         env:
           BAGEO_PACKS_SIGNING_KEY: ${{ secrets.BAGEO_PACKS_SIGNING_KEY }}
+          PACK_VERSION: ${{ steps.ver.outputs.version }}
+          VALID_DAYS: 90
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$BAGEO_PACKS_SIGNING_KEY" ]; then
             echo "The repository secret BAGEO_PACKS_SIGNING_KEY is not set; nothing is published without signatures." >&2
             exit 1
           fi
+          # The latest published release: this one may not be numbered lower,
+          # or every Bageo that used it would refuse this one.
+          prev=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName // ""')
+          prev="${prev#v}"
           for index in bageo-pack-index.json bageo-extras-index.json bageo-voices-index.json; do
-            cargo run -p bageo-packs --release -- sign-index "$GITHUB_WORKSPACE/out/$index"
+            cargo run -p bageo-packs --release -- sign-index "$GITHUB_WORKSPACE/out/$index" \
+              --seq "$PACK_VERSION" \
+              --valid-days "$VALID_DAYS" \
+              ${prev:+--prev-seq "$prev"}
             test -s "$GITHUB_WORKSPACE/out/$index.sig"
+            test -s "$GITHUB_WORKSPACE/out/$index.sig2"
           done
+
+      # The key list exists only after a key has been revoked. It is signed
+      # offline with both backup keys and committed to keys/; the check above
+      # has read it. Every release carries the latest one.
+      - name: Add the key list
+        run: |
+          if [ -f data/keys/bageo-keys.json ]; then
+            cp data/keys/bageo-keys.json data/keys/bageo-keys.json.sig "$GITHUB_WORKSPACE/out/"
+          fi
 
       - name: Attach release files
         env:

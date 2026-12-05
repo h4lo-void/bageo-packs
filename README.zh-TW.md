@@ -34,6 +34,16 @@ Bageo 主程式內建核心基準；其餘語言文字、地區小動畫、語�
 
 維護者推送 `vYYYYMMDDNN` 格式的 tag（例如 `v2026112101`）即可自動建置全套資料包與索引檔並附在 Release 中。
 
+每份索引檔簽兩次：`<索引>.sig` 給舊版 Bageo 用；`<索引>.sig2` 另外簽進發佈序號（tag）和 90 天後的過期時間。新版 Bageo 只用還沒過期、序號不比用過的小的索引；tag 比最新的 Release 還舊時，流程會拒絕簽章。`keys/` 裡有 `bageo-keys.json` 和它的 `.sig`（兩把離線備援金鑰都簽過）時，每個 Release 都會附上。
+
+發版規定：
+
+1. `bageo-call` 的檢查器有改時，先在那邊合併；再把 `tools/bageo-call.ref` 指到合併 commit，Check 重跑通過後才在這邊合併。
+2. 推 tag 前先問資料庫擁有者。發佈後確認每份索引都有 `.sig` 和 `.sig2`。
+3. 會讀 `.sig2` 的 Bageo 版本，要等這邊的 Release 已經有 `.sig2`、兩把備援公鑰已內建、這邊的 Release 已有它要顯示的新文字，才能打 tag。
+4. 至少每 90 天（最好每兩個月）發一次 Release：索引過期後新版 Bageo 就不用了。
+5. 用金鑰清單作廢一把金鑰後，下一版 Bageo 要把它加進 `REVOKED_KEYS`。
+
 ## 授權
 
 資料、圖檔與翻譯：[CC0-1.0](LICENSE)（公眾領域）。

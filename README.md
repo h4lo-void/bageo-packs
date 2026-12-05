@@ -34,6 +34,16 @@ Bageo bundles the core built-in baseline and fetches updates or on-demand extras
 
 Maintainers publish a release by pushing a tag named `vYYYYMMDDNN` (for example `v2026112101`), which validates all sources and builds all packs and indexes as release assets.
 
+Each index is signed twice: `<index>.sig` for older Bageo versions, and `<index>.sig2`, which also signs the release number (the tag) and an expiry 90 days later. Newer Bageo versions use an index only before it expires and never one numbered lower than one they have used; the workflow refuses to sign a tag lower than the latest release. When `keys/` holds `bageo-keys.json` and its `.sig` (signed with both offline backup keys), every release carries them.
+
+Release rules:
+
+1. When the checker changes in `bageo-call`, merge it there first; then point `tools/bageo-call.ref` at the merge commit and merge here only after the Check passes again.
+2. Ask the owner before pushing a tag. After the release, check that each index has both `.sig` and `.sig2`.
+3. A Bageo version that reads `.sig2` is tagged only after a release here has `.sig2`, its two backup public keys are built in, and this repository's release has every new text it shows.
+4. Publish a release at least every 90 days (better every two months): newer Bageo versions stop using an expired index.
+5. After a key list revokes a key, the next Bageo version adds that key to `REVOKED_KEYS`.
+
 ## License
 
 Data, artwork and translations: [CC0-1.0](LICENSE) (Public domain).
