@@ -50,7 +50,7 @@
     "f_callback_no_number": "Geen nummer om terug te bellen: de taak heeft geen contact en het nummer van de beller is leeg.",
     "f_callback_send_failed": "Het terugbellen kon niet worden verstuurd",
     "f_callback_waiting": "Het terugbellen staat gepland, maar de bedieningsverbinding van de telefoon is offline. Zorg dat de telefoon met Bageo is verbonden en bevestig daarna opnieuw.",
-    "f_callback_whitelist": "Het nummer om terug te bellen staat niet op de witte lijst. Voeg het toe (of een voorvoegsel dat eindigt op *) in de Instellingen en bevestig daarna opnieuw.",
+    "f_callback_whitelist": "Dit nummer staat niet op de lijst met toegestane nummers of kan niet gebeld worden: voeg het toe onder «Instellingen» (buitenland: + en de landcode; het begin van een nummer eindigt op * en wordt geschreven met + of zoals je het thuis belt, bijvoorbeeld 09*) en bevestig daarna opnieuw.",
     "f_email_no_address": "Deze taak verstuurt een e-mail maar heeft geen antwoordadres. Voeg het contact uit de transcriptie toe of negeer de taak.",
     "f_gmail_missing": "Gmail is niet ingesteld. Vul het Gmail-adres en het app-wachtwoord in bij de Instellingen en bevestig daarna opnieuw.",
     "f_openclaw_failed": "De taak kon niet aan OpenClaw worden doorgegeven: {} (controleer het OpenClaw-adres en het token in de Instellingen)",
@@ -150,8 +150,7 @@
     "vm_no_choice": "Geen manier van antwoorden gekozen (het gesprek eindigde eerder)",
     "vm_no_reply": "Geen antwoord nodig (alleen een bericht)",
     "vm_no_transcript": "Een bericht van ongeveer {}; het kon niet worden getranscribeerd. Luister naar de opname",
-    "vm_task_failed": "Voicemail (kon niet worden getranscribeerd; moet bekeken worden)"
-,
+    "vm_task_failed": "Voicemail (kon niet worden getranscribeerd; moet bekeken worden)",
     "h_ai_fail_announced": "de AI kon geen verbinding maken; de beller hoorde de melding dat je niet bereikbaar was en toen werd de oproep beëindigd",
     "h_urgent_scam_words": "de beller zei dat het dringend was, maar zei ook dingen die alleen oplichters zeggen (zoals om een code of geldovermaking vragen), dus de telefoon heeft de eigenaar niet gebeld; het nummer kan nep zijn, dus het punt onder “Te doen” is: terugbellen op het nummer dat de eigenaar heeft opgeslagen om te controleren, en nooit een code geven of geld sturen",
     "s_ai_fail_matter_played": "De AI kon niet starten; na ongeveer {} hoorde de beller de melding dat je niet bereikbaar was en eindigde de oproep",
