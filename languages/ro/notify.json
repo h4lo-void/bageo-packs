@@ -50,7 +50,7 @@
     "f_callback_no_number": "Nu există un număr de apelat înapoi: sarcina nu are contact, iar numărul apelantului este gol.",
     "f_callback_send_failed": "Nu s-a putut porni apelul înapoi",
     "f_callback_waiting": "Apelul înapoi este programat, dar legătura de control a telefonului este offline. Asigură-te că telefonul este conectat la Bageo, apoi confirmă din nou.",
-    "f_callback_whitelist": "Numărul pentru apelul înapoi nu este în lista albă. Adaugă-l (sau un prefix care se termină cu *) în Setări, apoi confirmă din nou.",
+    "f_callback_whitelist": "Acest număr nu este în lista permisă sau nu poate fi format: adaugă-l în «Setări» (în străinătate: + și prefixul țării; începutul unui număr se termină cu * și se scrie cu + sau cum se formează în țară, de exemplu 09*), apoi confirmă din nou.",
     "f_email_no_address": "Această sarcină trimite un e-mail, dar nu are adresă de răspuns. Adaugă contactul din transcriere sau ignoră sarcina.",
     "f_gmail_missing": "Gmail nu este configurat. Introdu adresa Gmail și parola aplicației în Setări, apoi confirmă din nou.",
     "f_openclaw_failed": "Nu s-a putut preda sarcina către OpenClaw: {} (verifică adresa și Token-ul OpenClaw în Setări)",
@@ -150,8 +150,7 @@
     "vm_no_choice": "Nu s-a ales nicio metodă de răspuns (apelul s-a încheiat devreme)",
     "vm_no_reply": "Nu este nevoie de răspuns (doar mesaj)",
     "vm_no_transcript": "Un mesaj de aproximativ {}; nu a putut fi transcris. Ascultă înregistrarea",
-    "vm_task_failed": "Mesaj vocal (nu a putut fi transcris; trebuie verificat)"
-,
+    "vm_task_failed": "Mesaj vocal (nu a putut fi transcris; trebuie verificat)",
     "h_ai_fail_announced": "AI nu s-a putut conecta; apelantul a auzit mesajul de indisponibilitate, iar apoi apelul s-a încheiat",
     "h_urgent_scam_words": "apelantul a spus că e urgent, dar a spus și lucruri pe care le spun doar escrocii (precum cererea unui cod sau a unui transfer de bani), deci telefonul nu l-a sunat pe proprietar; numărul poate fi fals, așa că la „De făcut” este: sună înapoi pe numărul salvat de proprietar pentru verificare și nu da niciodată un cod și nu trimite bani",
     "s_ai_fail_matter_played": "AI nu a putut porni; după aproximativ {} apelantul a auzit mesajul de indisponibilitate și apelul s-a încheiat",

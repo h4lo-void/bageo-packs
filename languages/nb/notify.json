@@ -50,7 +50,7 @@
     "f_callback_no_number": "Ingen nummer å ringe tilbake: oppgaven mangler kontakt og innringerens nummer er tomt.",
     "f_callback_send_failed": "Kunne ikke sende tilbakeringing",
     "f_callback_waiting": "Tilbakeringing er planlagt, men telefonens kontrollkobling er frakoblet. Koble telefonen til Bageo og bekreft på nytt.",
-    "f_callback_whitelist": "Nummeret er ikke på hvitelisten. Legg det til (eller et prefiks med *) i Innstillinger, og bekreft på nytt.",
+    "f_callback_whitelist": "Dette nummeret står ikke på listen over tillatte, eller det kan ikke ringes: legg det til under «Innstillinger» (utenlands: + og landskoden; starten på et nummer ender med * og skrives med + eller slik det ringes hjemme, for eksempel 09*), og bekreft deretter på nytt.",
     "f_email_no_address": "Denne oppgaven sender e-post, men mangler svaradresse. Legg til kontakten fra transkripsjonen eller ignorer oppgaven.",
     "f_gmail_missing": "Gmail er ikke satt opp. Skriv inn Gmail-adressen og app-passordet i Innstillinger, og bekreft på nytt.",
     "f_openclaw_failed": "Kunne ikke gi oppgaven til OpenClaw: {} (sjekk OpenClaw-URL og Token i Innstillinger)",
@@ -150,8 +150,7 @@
     "vm_no_choice": "Ingen svarmåte valgt (samtalen ble avsluttet tidlig)",
     "vm_no_reply": "Ingen svar nødvendig (kun melding)",
     "vm_no_transcript": "En melding på ca. {}; kunne ikke transkriberes. Lytt til opptaket",
-    "vm_task_failed": "Talepostkasse (kunne ikke transkriberes; bør sjekkes)"
-,
+    "vm_task_failed": "Talepostkasse (kunne ikke transkriberes; bør sjekkes)",
     "h_ai_fail_announced": "AI-en kunne ikke koble til; oppringeren hørte «ikke tilgjengelig»-meldingen, deretter ble samtalen avsluttet",
     "h_urgent_scam_words": "oppringeren sa det hastet, men sa også ting bare svindlere sier (som å be om en kode eller pengeoverføring), så telefonen ringte ikke eieren; nummeret kan være forfalsket, så gjøremålet er å ringe tilbake på nummeret eieren har lagret for å sjekke, og aldri gi en kode eller sende penger",
     "s_ai_fail_matter_played": "AI-en kunne ikke starte; etter omtrent {} hørte oppringeren «ikke tilgjengelig»-meldingen, og samtalen ble avsluttet",
