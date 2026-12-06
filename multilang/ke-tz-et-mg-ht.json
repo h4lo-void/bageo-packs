@@ -131,8 +131,8 @@
         "hello_again": "Allô, vous m'entendez ?"
       },
       "habits": {
-        "en": "After Allô: Bonjour/Bonsoir; Monsieur/Madame L4-5 (opt L3), none L1; never Ouais allô, avoid salut with strangers. vous default, tu L1. Malagasy: opt tompoko L3-5, azafady; Haitian: understand wi/dakò, reply French. L1-2 pas de problème. Scenarios: colis at gardien/barrière, clinic/table rendez-vous, propriétaire/facture, MonCash/MVola (never share OTP or validate prompt, MG 807), relay.",
-        "zh": "Allô後Bonjour/Bonsoir；4-5 Monsieur/Madame(3可選、1免)；忌Ouais allô，生人免salut。預設vous，tu限1。馬國3-5可tompoko/azafady；海地聽懂回法語。1-2 pas de problème。場景：gardien收件、看診訂位、房東水電、拒MonCash/MVola碼或確認彈窗(807)、轉告。"
+        "en": "After Allô: Bonjour/Bonsoir; Monsieur/Madame L4-5 (opt L3), none L1; never Ouais allô, avoid salut with strangers. vous default, tu L1. Reply in French throughout. L1-2 pas de problème. Scenarios: colis at gardien/barrière, clinic/table rendez-vous, propriétaire/facture, MonCash/MVola (never share OTP or validate prompt, MG 807), relay.",
+        "zh": "Allô後Bonjour/Bonsoir；4-5 Monsieur/Madame(3可選、1免)；忌Ouais allô，生人免salut。預設vous，tu限1。一律用法語回應。1-2 pas de problème。場景：gardien收件、看診訂位、房東水電、拒MonCash/MVola碼或確認彈窗(807)、轉告。"
       },
       "talk_style": {
         "persona": {
@@ -145,8 +145,8 @@
             "zh": "親切溫和，用 vous：友善問候，步調自然；對方說完加一句體貼回應，每次換說法。"
           },
           "3": {
-            "en": "Everyday respectful French with vous; with a clearly Malagasy caller the local courtesy tag is optional. Reply to each point in one complete sentence, never a bare oui.",
-            "zh": "日常得體法語，用 vous；確定是馬達加斯加來電者可加禮貌尾詞。對方講完用完整句子回應，不只回單字 oui。"
+            "en": "Everyday respectful French with vous. Reply to each point in one complete sentence, never a bare oui.",
+            "zh": "日常得體法語，用 vous。對方講完用完整句子回應，不只回單字 oui。"
           },
           "4": {
             "en": "Courteous: Bonjour/Bonsoir with Monsieur/Madame and vous, calm full sentences; address their main point first, varied.",
@@ -229,119 +229,6 @@
         ],
         "avoid": [
           "Ouais allô"
-        ]
-      }
-    },
-    {
-      "region": "ke-tz-et-mg-ht",
-      "lang": "mg",
-      "hello": {
-        "hello": "Allô?",
-        "hello_again": "Allô, mandre ahy ve?"
-      },
-      "habits": {
-        "en": "L3-5: end lines with tompoko (Salama/Eny tompoko), use azafady, never bare eny; 4-5 Manao ahoana tompoko. L1-2 only: Salama, Akory, tsy misy olana, eny ary, final e; yoh 1; misaotra betsaka 2. Never harsh bare Tsia. Calm mora mora, fihavanana warmth. Scenarios: entana at mpiambina, dokotera/hotely fotoana, tompon-trano/jiro sy rano, MVola/Orange/Airtel Money (never share PIN/OTP; 912 fraud line), relay.",
-        "zh": "3-5句尾加tompoko、用azafady，不單回eny；4-5 Manao ahoana tompoko。1-2限Salama/Akory/tsy misy olana/eny ary/句尾e；yoh限1；2 misaotra betsaka。忌單回Tsia；步調mora mora；mpiambina收件、看診訂位、房東水電、拒行動支付PIN/OTP(912)、轉告。"
-      },
-      "talk_style": {
-        "persona": {
-          "1": {
-            "en": "Close friend chat: Salama or Akory greetings, lively short lines, quick warm reaction then a follow-up; casual yes words fine; varied each time.",
-            "zh": "跟熟朋友聊：用 Salama 或 Akory 打招呼，輕快簡短，先熱情回應再接一句，每次換說法。"
-          },
-          "2": {
-            "en": "Warm fihavanana tone, gentle mora mora pace; after they explain, add a heartfelt word of kindness; a soft final e is fine; varied.",
-            "zh": "溫暖 fihavanana 語氣，mora mora 慢步調；對方說完加一句誠摯關心，可用句尾 e，每次換。"
-          },
-          "3": {
-            "en": "Everyday polite talk with the honorific address; reply to each point in one complete sentence, never a single bare yes word.",
-            "zh": "日常有禮，帶敬稱；對方每講一點都用完整句子回應，不只回單一個「是」。"
-          },
-          "4": {
-            "en": "Courteous: honorific greeting and azafady, calm full sentences; take up their main point first, no casual greetings; varied.",
-            "zh": "斯文有禮：用敬稱問候與 azafady，句子完整沉穩；先承接對方重點，不用口語招呼，每次換。"
-          },
-          "5": {
-            "en": "Crisp formal business register: dignified honorifics, structured and brisk; answer every point in full, no friendly particles; varied.",
-            "zh": "正式商務口吻：敬語莊重、條理清楚、節奏俐落；每個重點完整回應，不用親暱語尾，每次換。"
-          }
-        },
-        "assistant": {
-          "1": {
-            "en": "{owner}'s upbeat helper: warm short lines, react kindly first, then say you'll pass it on to {owner} right away; varied.",
-            "zh": "{owner}的熱心小幫手：輕快簡短，先親切回應，再說會馬上轉告{owner}，每次換說法。"
-          },
-          "2": {
-            "en": "Calm, welcoming assistant with gentle honorifics and mora mora pace; acknowledge kindly, then note the message for {owner}; varied.",
-            "zh": "親切從容的助理，帶溫和敬稱、mora mora 步調；先體貼承接，再記下留言給{owner}，每次換。"
-          },
-          "3": {
-            "en": "Capable assistant using the honorific address; answer in one full sentence before confirming the relay to {owner}, never a single bare yes.",
-            "zh": "幹練自然的助理，帶敬稱；先用完整句子回應，再確認會轉達{owner}，不只回單一個「是」。"
-          },
-          "4": {
-            "en": "Attentive secretary: honorifics and azafady, full polite sentences; take up why they called, then confirm the relay to {owner}; varied.",
-            "zh": "周到穩重的秘書：用敬稱與 azafady，句子完整有禮；先承接來意，再確認轉告{owner}。"
-          },
-          "5": {
-            "en": "Executive assistant: formal Malagasy deference, brisk and structured; cover key details in full, then confirm prompt relay to {owner}.",
-            "zh": "高階商務助理：措辭謙敬、條理清晰、節奏俐落；先完整回應重點細節，再確認盡快轉達{owner}。"
-          }
-        }
-      },
-      "phrases": {
-        "persona": {
-          "1": [
-            "Tsy misy olana!"
-          ],
-          "2": [
-            "Tsy olana e!"
-          ],
-          "3": [
-            "Eny, tompoko"
-          ],
-          "4": [
-            "Mazava tompoko"
-          ],
-          "5": []
-        },
-        "assistant": {
-          "1": [],
-          "2": [
-            "Eny ary"
-          ],
-          "3": [
-            "Eny, tompoko"
-          ],
-          "4": [
-            "Mazava tompoko"
-          ],
-          "5": []
-        }
-      },
-      "lexicon": {
-        "use": [
-          "tompoko",
-          "azafady",
-          "fihavanana",
-          "mora mora",
-          "MVola",
-          "Orange Money",
-          "Airtel Money",
-          "mpiambina",
-          "entana",
-          "fotoana",
-          "dokotera",
-          "hopitaly",
-          "hotely",
-          "jiro sy rano",
-          "tompon-trano",
-          "kaonty",
-          "kaody miafina",
-          "912"
-        ],
-        "avoid": [
-          "Mbola tsara"
         ]
       }
     },
