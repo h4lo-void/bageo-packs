@@ -5993,7 +5993,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "All 70 languages work right away for calls. Download a language pack directly from GitHub so menus or notifications are also in that language."
+      "back": "All 62 languages work for calls right away. Download a language pack to also show menus or notifications in it. Downloaded straight from GitHub."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6981,7 +6981,7 @@
     },
     "console.ippair_old_app": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "The Bageo app on this phone is too old. Update the app first, then pair."
     },
     "console.bk_warn_trust": {
       "status": "ai_checked",
@@ -7098,6 +7098,66 @@
     "desktop.legacy_send": {
       "status": "ai_checked",
       "note": "Translated from the English and read once against it; no separate back-translation."
+    },
+    "console.sys_sms_hook": {
+      "status": "ai_checked",
+      "back": "SMS forwarding"
+    },
+    "console.ph_sms_live": {
+      "status": "ai_checked",
+      "back": "Right away (even when locked)"
+    },
+    "console.ph_sms_unlocked": {
+      "status": "ai_checked",
+      "back": "Only after unlocking"
+    },
+    "console.ph_sms_off": {
+      "status": "ai_checked",
+      "back": "Off"
+    },
+    "console.ph_sms_r_ok": {
+      "status": "ai_checked",
+      "back": "Texts go out as they arrive, even before the first unlock after a restart."
+    },
+    "console.ph_sms_r_no_locked_hook": {
+      "status": "ai_checked",
+      "back": "This phone's system doesn't pass texts to Bageo while locked, so they go out after you unlock it."
+    },
+    "console.ph_sms_r_block_unknown": {
+      "status": "ai_checked",
+      "back": "While locked, the phone's blocked numbers can't be checked, so texts wait for the unlock."
+    },
+    "console.ph_sms_r_no_hook": {
+      "status": "ai_checked",
+      "back": "Bageo's SMS part didn't load on this phone, so texts go out from the inbox after unlocking. Update the phone module and turn Bageo on in LSPosed."
+    },
+    "console.ph_sms_r_no_hook_point": {
+      "status": "ai_checked",
+      "back": "Bageo couldn't find where this phone's system receives texts, so they go out from the inbox after unlocking."
+    },
+    "console.ph_sms_r_hook_failed": {
+      "status": "ai_checked",
+      "back": "Bageo's SMS part hit an error on this phone, so texts go out from the inbox after unlocking."
+    },
+    "console.ph_sms_r_queue": {
+      "status": "ai_checked",
+      "back": "The phone couldn't save texts for Bageo. Restart the phone to fix it."
+    },
+    "console.ph_sms_r_no_root": {
+      "status": "ai_checked",
+      "back": "The computer has no root access on this phone, so texts go out from the inbox after unlocking."
+    },
+    "console.ph_sms_r_inbox": {
+      "status": "ai_checked",
+      "back": "The phone's inbox can't be read, so no texts are forwarded."
+    },
+    "console.ph_sms_r_receive_off": {
+      "status": "ai_checked",
+      "back": "\"Receive texts from the phone\" is off."
+    },
+    "console.ph_sms_r_stale": {
+      "status": "ai_checked",
+      "back": "The SMS forwarder on the computer isn't running."
     }
   }
 }

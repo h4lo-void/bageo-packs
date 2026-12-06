@@ -1287,7 +1287,7 @@
     "f_extras_auto_h": "Henter dine browser- eller SIM-sprog samt lokale illustrationer direkte fra GitHub, når du logger ind.",
     "ex_more": "Flere sprog…",
     "ex_title": "Andre sprog",
-    "ex_desc": "Alle 70 sprog virker til opkald med det samme. Hent en sprogpakke for også at vise menuer eller notifikationer på sproget. Hentes direkte fra GitHub.",
+    "ex_desc": "Alle 62 sprog virker med det samme til opkald. Download en sprogpakke for også at vise menuer eller notifikationer på det sprog. Hentes direkte fra GitHub.",
     "ex_search_ph": "Søg efter sprog",
     "ex_download": "Hent",
     "ex_downloading": "Henter…",
@@ -1520,6 +1520,21 @@
     "cur_pw_ok": "Fortsæt",
     "err_current_password": "Det kræver din nuværende adgangskode til kontrolpanelet.",
     "pk_r_stale": "Opdateringslisten er udløbet, så den blev ikke brugt. Prøv igen senere, eller opdater Bageo.",
-    "vp_r_stale": "Downloadlisten er udløbet, så der blev ikke hentet noget. Prøv igen senere, eller opdater Bageo."
+    "vp_r_stale": "Downloadlisten er udløbet, så der blev ikke hentet noget. Prøv igen senere, eller opdater Bageo.",
+    "sys_sms_hook": "Videresendelse af sms",
+    "ph_sms_live": "Med det samme (også når låst)",
+    "ph_sms_unlocked": "Kun efter oplåsning",
+    "ph_sms_off": "Fra",
+    "ph_sms_r_ok": "Sms'er sendes, så snart de ankommer, selv før den første oplåsning efter en genstart.",
+    "ph_sms_r_no_locked_hook": "Denne telefons system sender ikke sms'er videre til Bageo, mens den er låst, så de sendes, når du låser op.",
+    "ph_sms_r_block_unknown": "Mens telefonen er låst, kan blokerede numre ikke tjekkes, så sms'er venter på oplåsning.",
+    "ph_sms_r_no_hook": "Bageos sms-del blev ikke indlæst på denne telefon, så sms'er sendes fra indbakken efter oplåsning. Opdater telefonmodulet, og slå Bageo til i LSPosed.",
+    "ph_sms_r_no_hook_point": "Bageo kunne ikke finde, hvor denne telefons system modtager sms'er, så de sendes fra indbakken efter oplåsning.",
+    "ph_sms_r_hook_failed": "Bageos sms-del fik en fejl på denne telefon, så sms'er sendes fra indbakken efter oplåsning.",
+    "ph_sms_r_queue": "Telefonen kunne ikke gemme sms'er til Bageo. Genstart telefonen for at rette det.",
+    "ph_sms_r_no_root": "Computeren har ikke root-adgang på denne telefon, så sms'er sendes fra indbakken efter oplåsning.",
+    "ph_sms_r_inbox": "Telefonens indbakke kan ikke læses, så ingen sms'er videresendes.",
+    "ph_sms_r_receive_off": "“Modtag sms'er fra telefonen” er slået fra.",
+    "ph_sms_r_stale": "Sms-videresenderen på computeren kører ikke."
   }
 }
