@@ -36,6 +36,10 @@
       "status": "ai_checked",
       "back": "Appointment awaiting confirmation"
     },
+    "notify.ap_others_pending": {
+      "status": "ai_checked",
+      "back": "From this call, still waiting for your decision: {}"
+    },
     "notify.ap_replaced": {
       "status": "ai_checked",
       "back": "The time changed during the call. The original appointment “{}” is still in your calendar. Please delete it."
@@ -453,6 +457,14 @@
     "notify.s_no_summary": {
       "status": "ai_checked",
       "back": "(No summary — see the transcript on the control page)"
+    },
+    "notify.s_quota_wait": {
+      "status": "ai_checked",
+      "back": "(Summary quota used up; the summary will be added automatically after {time}.)"
+    },
+    "notify.s_late_summary": {
+      "status": "ai_checked",
+      "back": "Summary added later: the call on {time}"
     },
     "notify.s_no_transcript": {
       "status": "ai_checked",
@@ -1302,6 +1314,10 @@
     "console.d_src_nokey": {
       "status": "ai_checked",
       "back": "Summary service not set up yet"
+    },
+    "console.d_src_quota": {
+      "status": "ai_checked",
+      "back": "The summary service's quota ran out. The summary will be added automatically when the quota is back ({time})."
     },
     "console.d_cal": {
       "status": "ai_checked",
