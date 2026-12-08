@@ -53,6 +53,13 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ap_others_pending": {
+    "where": "reply line after the owner accepts an appointment: the other appointments from the same call that still wait for a decision",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
   "ap_pending": {
     "where": "summary line of an appointment waiting for the owner",
     "who": "the owner",
@@ -651,6 +658,13 @@
     "who": "the owner",
     "placeholders": []
   },
+  "s_late_summary": {
+    "where": "first line of the notification that brings a summary written later, after the summary service's quota came back",
+    "who": "the owner",
+    "placeholders": [
+      "{time}"
+    ]
+  },
   "s_listen_recording": {
     "where": "fallback summary: points to the recording in the web console",
     "who": "the owner",
@@ -682,6 +696,13 @@
     "where": "summary line when there is nothing to do",
     "who": "the owner",
     "placeholders": []
+  },
+  "s_quota_wait": {
+    "where": "post-call summary when the summary service's quota ran out: the summary will be written and sent again once the quota is back; in brackets like s_no_summary",
+    "who": "the owner",
+    "placeholders": [
+      "{time}"
+    ]
   },
   "s_reply": {
     "where": "line label in the post-call summary (also named in the summary model prompt)",
