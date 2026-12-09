@@ -2390,6 +2390,22 @@
       "status": "ai_checked",
       "back": "Preview failed: {msg}"
     },
+    "console.pv_make": {
+      "status": "ai_checked",
+      "back": "Make a preview"
+    },
+    "console.pv_make_h": {
+      "status": "ai_checked",
+      "back": "No preview yet. “Make a preview” uses your Gemini key once; after that it plays right away."
+    },
+    "console.pv_make_nokey": {
+      "status": "ai_checked",
+      "back": "Add your Gemini key and press “Save changes” first to make a preview."
+    },
+    "console.pv_making": {
+      "status": "ai_checked",
+      "back": "Making it, this takes a few seconds…"
+    },
     "console.f_enabled": {
       "status": "ai_checked",
       "back": "AI answers calls"
@@ -2773,6 +2789,34 @@
     "console.f_reject_voice_h": {
       "status": "ai_checked",
       "back": "The announcement is spoken in the language selected above. After choosing a voice, press \"Save changes\"."
+    },
+    "console.f_reject_text": {
+      "status": "ai_checked",
+      "back": "What the announcement says"
+    },
+    "console.reject_words_ready": {
+      "status": "ai_checked",
+      "back": "Your saved announcement is ready."
+    },
+    "console.reject_words_making": {
+      "status": "ai_checked",
+      "back": "Making your saved announcement…"
+    },
+    "console.reject_words_failed": {
+      "status": "ai_checked",
+      "back": "Couldn't make your announcement. Bageo uses the built-in sentence for now."
+    },
+    "console.reject_words_no_key": {
+      "status": "ai_checked",
+      "back": "Add a Gemini key to make your announcement. Bageo uses the built-in sentence for now."
+    },
+    "console.f_reject_text_h": {
+      "status": "ai_checked",
+      "back": "Leave empty for the built-in sentence. All SIMs share it; a change is recorded again with your Gemini key."
+    },
+    "console.f_reject_text_ph": {
+      "status": "ai_checked",
+      "back": "For example: No sales calls, please. Thank you."
     },
     "console.rv_same": {
       "status": "ai_checked",
@@ -4447,6 +4491,10 @@
       "status": "ai_checked",
       "back": "The AI is asking you"
     },
+    "console.er_q_raw": {
+      "status": "ai_checked",
+      "back": "Not translated (their words)"
+    },
     "console.er_q_left": {
       "status": "ai_checked",
       "back": "{n} s left"
@@ -6045,6 +6093,26 @@
       "status": "ai_checked",
       "back": "Search for a language"
     },
+    "console.lp_ask": {
+      "status": "ai_checked",
+      "back": "Download the {name} language pack? ({size})"
+    },
+    "console.lp_not_now": {
+      "status": "ai_checked",
+      "back": "Not now"
+    },
+    "console.lp_installed": {
+      "status": "ai_checked",
+      "back": "Language pack downloaded."
+    },
+    "console.lp_removed": {
+      "status": "ai_checked",
+      "back": "Language pack deleted."
+    },
+    "console.lp_failed": {
+      "status": "ai_checked",
+      "back": "Couldn't download or delete the language pack. Try again."
+    },
     "console.ex_switched": {
       "status": "ai_checked",
       "back": "Switched the console to {lang}."
@@ -6065,49 +6133,9 @@
       "status": "ai_checked",
       "back": "Directly downloads your browser or SIM languages and local artwork from GitHub when signed in."
     },
-    "console.vp_ask": {
-      "status": "ai_checked",
-      "back": "Download the voices of {name}? ({size})"
-    },
-    "console.vp_ask_h": {
-      "status": "ai_checked",
-      "back": "Downloaded directly from GitHub to this computer, and never passes through us."
-    },
     "console.vp_delete": {
       "status": "ai_checked",
       "back": "Delete"
-    },
-    "console.vp_get": {
-      "status": "ai_checked",
-      "back": "Download"
-    },
-    "console.vp_get_voice": {
-      "status": "ai_checked",
-      "back": "Download the voices of {name} ({size})"
-    },
-    "console.vp_h": {
-      "status": "ai_checked",
-      "back": "No internet? Import a voice file that you downloaded from GitHub."
-    },
-    "console.vp_import": {
-      "status": "ai_checked",
-      "back": "Import a file"
-    },
-    "console.vp_importing": {
-      "status": "ai_checked",
-      "back": "Importing…"
-    },
-    "console.vp_name": {
-      "status": "ai_checked",
-      "back": "{lang} ({region})"
-    },
-    "console.vp_none": {
-      "status": "ai_checked",
-      "back": "No voices downloaded yet"
-    },
-    "console.vp_not_now": {
-      "status": "ai_checked",
-      "back": "Not right now"
     },
     "console.vp_r_bad_pack": {
       "status": "ai_checked",
@@ -6140,14 +6168,6 @@
     "console.vp_r_update_bageo": {
       "status": "ai_checked",
       "back": "Update Bageo first."
-    },
-    "console.vp_title": {
-      "status": "ai_checked",
-      "back": "Voice downloads"
-    },
-    "console.vp_working": {
-      "status": "ai_checked",
-      "back": "Downloading…"
     },
     "console.ph_fit_untested": {
       "status": "ai_checked",
@@ -7173,13 +7193,29 @@
       "status": "ai_checked",
       "back": "The summary service's quota is used up. The summary will be added automatically when the quota is back ({time})."
     },
-    "console.voice_show_all": {
-      "status": "ai_checked",
-      "back": "Show all voices…"
-    },
     "console.voice_group_general": {
       "status": "ai_checked",
       "back": "General voices"
+    },
+    "console.voice_search": {
+      "status": "ai_checked",
+      "back": "Search other voices…"
+    },
+    "console.vs_title": {
+      "status": "ai_checked",
+      "back": "Find another voice"
+    },
+    "console.vs_hint": {
+      "status": "ai_checked",
+      "back": "The menu shows only the voices suggested for your region. Type here to find any other."
+    },
+    "console.vs_ph": {
+      "status": "ai_checked",
+      "back": "Voice name, language or place"
+    },
+    "console.vs_none": {
+      "status": "ai_checked",
+      "back": "No voice matches."
     },
     "console.voice_tag_yue": {
       "status": "ai_checked",
