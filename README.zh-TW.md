@@ -1,6 +1,6 @@
 # bageo-packs
 
-[Bageo](https://github.com/h4lo-void/bageo-call) 的公開資料與資源資料庫：各地講電話的方式、多語翻譯、各國詐騙資料庫、語音包台詞與小動畫圖案。Bageo 主程式只保留 9 種核心語言與基本引擎，其餘地區與擴充資源都隔離在這裡，讓安裝檔保持精簡並讓各地使用者都能貢獻。
+[Bageo](https://github.com/h4lo-void/bageo-call) 的公開資料與資源資料庫：各地講電話的方式、多語翻譯、各國詐騙資料庫與小動畫圖案。Bageo 主程式只保留 9 種核心語言與基本引擎，其餘地區與擴充資源都隔離在這裡，讓安裝檔保持精簡並讓各地使用者都能貢獻。
 
 目前多數檔案仍是 AI 草稿（`draft`／`ai_checked`），經當地人讀過確認後才改標為 `local_reviewed`。如果你住在當地或熟悉某種語言，幫忙審閱就是最大的貢獻。
 
@@ -14,7 +14,6 @@ English: [README.md](README.md).
 - `languages/<代號>/`：額外語言與共通層（63 種譯語）。包含 `call.json`、`names.json`、`notify.json`、`desktop.json`、`console.json` 與 `_review.json`（手機 APK 的多國語言已直接內建於 `bageo-call` 的 APK 中）。
 - `art/<地區>.json`：64 區非內建八哥小動畫 SVG 資料，控制台在該區通過審閱後按需下載。
 - `scams/`：隔離出來的各國電信詐騙資料（`country_scams.json` 與 `countries/<國碼>.json`，共 205 國）與核心九語以外的詐騙／正常來電關鍵字（`keywords.json`）。
-- `voices/`：各地區語音包試聽／拒接台詞（`lines.json`）與語音包索引（`bageo-voices-index.json`）。
 - `prompts/<語言>.json`：改寫過的提示詞，也就是通話中 Bageo 交代 AI 的話。只放要跟 Bageo 內建不一樣的那幾段，見 [prompts/README.zh-TW.md](prompts/README.zh-TW.md)。
 - `research/<日期>/`：Bageo 還沒讀取的研究資料，說明見該資料夾的 README。
 - `source/`：英文原文、說明與固定用詞表（`glossary.json`）。請勿直接改這裡（原文由 `bageo-call` 同步）。
@@ -30,7 +29,7 @@ English: [README.md](README.md).
 
 ## Bageo 怎麼使用
 
-Bageo 主程式內建核心基準；其餘語言文字、地區小動畫、語音包與更新資料都在你於控制台啟用或按下更新時，才從這個資料庫的 GitHub Release 下載，並用同一套檢查規則在本機驗證後才生效。
+Bageo 主程式內建核心基準；其餘語言文字、地區小動畫與更新資料都在你於控制台啟用或按下更新時，才從這個資料庫的 GitHub Release 下載，並用同一套檢查規則在本機驗證後才生效。
 
 維護者推送 `vYYYYMMDDNN` 格式的 tag（例如 `v2026112101`）即可自動建置全套資料包與索引檔並附在 Release 中。
 
