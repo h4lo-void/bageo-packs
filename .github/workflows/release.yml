@@ -85,8 +85,6 @@ jobs:
             --out "$GITHUB_WORKSPACE/out/bageo-prompts.json.gz" \
             --index "$GITHUB_WORKSPACE/out/bageo-pack-index.json"
           cp "$GITHUB_WORKSPACE/data/scams/country_scams.json" "$GITHUB_WORKSPACE/out/bageo-scams.json"
-          cp "$GITHUB_WORKSPACE/data/voices/bageo-voices-index.json" "$GITHUB_WORKSPACE/out/bageo-voices-index.json"
-          cp "$GITHUB_WORKSPACE/data/voices"/voices-*.zip "$GITHUB_WORKSPACE/out/"
 
       # Bageo 2.5 and later download one data pack (bageo-update.vpk) named by the
       # core_vpk entry of the index, built from the packs above. Built twice in
@@ -126,7 +124,7 @@ jobs:
       # it has used. 90 days: a frozen or played-back release stops working
       # within a quarter, while a quiet stretch of two months between releases
       # still leaves a month to publish the next one.
-      - name: Sign the three indexes
+      - name: Sign the two indexes
         working-directory: bageo-call
         env:
           BAGEO_PACKS_SIGNING_KEY: ${{ secrets.BAGEO_PACKS_SIGNING_KEY }}
@@ -142,7 +140,7 @@ jobs:
           # or every Bageo that used it would refuse this one.
           prev=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName // ""')
           prev="${prev#v}"
-          for index in bageo-pack-index.json bageo-extras-index.json bageo-voices-index.json; do
+          for index in bageo-pack-index.json bageo-extras-index.json; do
             cargo run -p bageo-packs --release -- sign-index "$GITHUB_WORKSPACE/out/$index" \
               --seq "$PACK_VERSION" \
               --valid-days "$VALID_DAYS" \
@@ -169,4 +167,4 @@ jobs:
             "$GITHUB_WORKSPACE/out"/* \
             --repo "$GITHUB_REPOSITORY" \
             --title "$TAG_NAME" \
-            --notes "Data packs for Bageo: regional call data (bageo-pack.json), call-only language index (bageo-locales.json.gz), on-demand language/art extras (bageo-extras-index.json, lang-*.json.gz, art-*.json), regional scam pack (bageo-scams.json), changed prompt texts (bageo-prompts.json.gz), the one data pack Bageo 2.5 and later download (bageo-update.vpk) and voice pack index (bageo-voices-index.json). All content is draft until marked local_reviewed."
+            --notes "Data packs for Bageo: regional call data (bageo-pack.json), call-only language index (bageo-locales.json.gz), on-demand language/art extras (bageo-extras-index.json, lang-*.json.gz, art-*.json), regional scam pack (bageo-scams.json), changed prompt texts (bageo-prompts.json.gz) and the one data pack Bageo 2.5 and later download (bageo-update.vpk). All content is draft until marked local_reviewed."
