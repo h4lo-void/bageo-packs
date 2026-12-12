@@ -87,7 +87,7 @@
     },
     "notify.ap_already": {
       "status": "ai_checked",
-      "back": "This appointment has already been handled"
+      "back": "Already handled"
     },
     "notify.ap_cal_link": {
       "status": "ai_checked",
@@ -123,11 +123,11 @@
     },
     "notify.ap_replaced": {
       "status": "ai_checked",
-      "back": "The time changed during the call; the earlier \"{}\" is still in your calendar. Please delete it."
+      "back": "The earlier \"{}\" is still in the calendar. Delete it."
     },
     "notify.ap_sales_voided": {
       "status": "ai_checked",
-      "back": "Judged a sales call, so the appointment booked during the call was canceled: {}"
+      "back": "Sales call. Appointment canceled: {}"
     },
     "notify.ap_sms": {
       "status": "ai_checked",
@@ -139,7 +139,7 @@
     },
     "notify.ap_sms_cannot": {
       "status": "ai_checked",
-      "back": "can't text this number, so call them back yourself"
+      "back": "This number can't be sent an SMS. Call back."
     },
     "notify.ap_sms_code": {
       "status": "ai_checked",
@@ -163,7 +163,7 @@
     },
     "notify.ap_sms_off": {
       "status": "ai_checked",
-      "back": "won't be sent (\"Text the caller\" is off in Settings)"
+      "back": "Not sent (SMS messages are off)"
     },
     "notify.ap_sms_offline": {
       "status": "ai_checked",
@@ -175,7 +175,7 @@
     },
     "notify.ap_sms_old_app": {
       "status": "ai_checked",
-      "back": "the phone app is too old to send texts"
+      "back": "To send SMS messages, update the app on the phone"
     },
     "notify.ap_sms_sent": {
       "status": "ai_checked",
@@ -183,19 +183,19 @@
     },
     "notify.ap_sms_timeout": {
       "status": "ai_checked",
-      "back": "the phone didn't respond (timed out)"
+      "back": "The phone didn't respond (timeout)"
     },
     "notify.ap_sms_will": {
       "status": "ai_checked",
-      "back": "sent when you tap Accept or Decline"
+      "back": "An SMS will be sent when you tap Accept or Decline"
     },
     "notify.ap_time_unconfirmed": {
       "status": "ai_checked",
-      "back": "The caller never confirmed this time read back; check it with them before you answer"
+      "back": "They haven't confirmed this time yet. Check with them before you reply."
     },
     "notify.ap_void_failed": {
       "status": "ai_checked",
-      "back": "\"{}\" from the call was canceled but couldn't be removed from your calendar. Please delete it yourself."
+      "back": "\"{}\" is canceled. Delete it from the calendar."
     },
     "notify.ap_web_confirm": {
       "status": "ai_checked",
@@ -215,23 +215,23 @@
     },
     "notify.bl_announced_hint": {
       "status": "ai_checked",
-      "back": "blocked number: the announcement was played, then hung up (no AI)"
+      "back": "Blocked number: announcement played, then hung up"
     },
     "notify.bl_declined_hint": {
       "status": "ai_checked",
-      "back": "blocked number: declined while it rang (no AI)"
+      "back": "Blocked number declined"
     },
     "notify.bl_declined_reply": {
       "status": "ai_checked",
-      "back": "declined while it rang: not picked up (no AI)"
+      "back": "Declined"
     },
     "notify.cw_end_hint": {
       "status": "ai_checked",
-      "back": "call waiting: the phone was on another call and turned it away (no AI)"
+      "back": "Missed during another call; declined"
     },
     "notify.cw_matter": {
       "status": "ai_checked",
-      "back": "came in during another call; the phone turned it away as busy{sim}"
+      "back": "Missed during another call; declined{sim}"
     },
     "notify.d_ai": {
       "status": "ai_checked",
@@ -259,11 +259,11 @@
     },
     "notify.f_bad_time": {
       "status": "ai_checked",
-      "back": "Could not read the time \"{}\""
+      "back": "The time \"{}\" can't be understood; try saying it differently."
     },
     "notify.f_callback_no_number": {
       "status": "ai_checked",
-      "back": "No number to call back: the task has no contact and the caller's number is empty."
+      "back": "No number for a call back."
     },
     "notify.f_callback_send_failed": {
       "status": "ai_checked",
@@ -271,39 +271,39 @@
     },
     "notify.f_callback_waiting": {
       "status": "ai_checked",
-      "back": "The call back is scheduled, but the phone's control link is offline. Make sure the phone is connected to the agent, then confirm again."
+      "back": "The call back is scheduled, but the phone isn't connected; connect it to Bageo and confirm again."
     },
     "notify.f_callback_whitelist": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "This number isn't on the Whitelist; add it in Settings and try again."
     },
     "notify.f_email_no_address": {
       "status": "ai_checked",
-      "back": "This task sends an email but has no reply address. Add the contact from the transcript, or ignore the task."
+      "back": "No address for the reply. Add it from the transcript."
     },
     "notify.f_gmail_missing": {
       "status": "ai_checked",
-      "back": "Gmail is not set up. Enter the Gmail address and app password in Settings, then confirm again."
+      "back": "In Settings, enter the Gmail address and the app password."
     },
     "notify.f_openclaw_failed": {
       "status": "ai_checked",
-      "back": "Could not hand the task to OpenClaw: {} (check the OpenClaw URL and token in Settings)"
+      "back": "Sending to OpenClaw failed: {}; check the OpenClaw address and token in Settings."
     },
     "notify.g_bad_address": {
       "status": "ai_checked",
-      "back": "The Gmail address does not look right. Check it in Settings."
+      "back": "The Gmail address looks wrong. Check Settings."
     },
     "notify.g_bad_recipient": {
       "status": "ai_checked",
-      "back": "Not sent: the recipient address does not look right"
+      "back": "The recipient's address looks wrong."
     },
     "notify.g_no_recipient": {
       "status": "ai_checked",
-      "back": "Not sent: no recipient address"
+      "back": "No recipient address."
     },
     "notify.g_short_password": {
       "status": "ai_checked",
-      "back": "The Gmail app password is too short. Enter it again in Settings (it is never shown)."
+      "back": "The Gmail app password is too short; enter it again in Settings."
     },
     "notify.h_ai_ended": {
       "status": "ai_checked",
@@ -367,11 +367,11 @@
     },
     "notify.n_blocked_declined": {
       "status": "ai_checked",
-      "back": "Declined while it rang: not picked up, no AI"
+      "back": "Declined"
     },
     "notify.n_blocked_done": {
       "status": "ai_checked",
-      "back": "Played \"{}\" and hung up. The AI was not used."
+      "back": "Played \"{}\", then hung up"
     },
     "notify.n_calendar": {
       "status": "ai_checked",
@@ -407,7 +407,7 @@
     },
     "notify.n_fit_adjusted": {
       "status": "ai_checked",
-      "back": "Bageo set the sound of calls itself. Now it works."
+      "back": "Call audio adjusted automatically."
     },
     "notify.n_fit_failed_title": {
       "status": "ai_checked",
@@ -419,7 +419,7 @@
     },
     "notify.n_fit_problem": {
       "status": "ai_checked",
-      "back": "The AI's voice kept cutting out during a call, and this phone has no other settings left to try. See “First use on a new phone” in the manual."
+      "back": "Call audio isn't right. See \"First use on a new phone\" in the guide."
     },
     "notify.n_fit_result_title": {
       "status": "ai_checked",
@@ -427,15 +427,15 @@
     },
     "notify.n_fit_test_body": {
       "status": "ai_checked",
-      "back": "This phone has not been tested yet. Call it from another phone and talk to the AI for about 20 seconds. Then Bageo will set the sound of calls itself."
+      "back": "Call it from another phone, talk to the AI for 20 seconds, and it will adjust itself."
     },
     "notify.n_fit_test_title": {
       "status": "ai_checked",
-      "back": "New phone: test the sound of calls"
+      "back": "Test the call audio on the new phone"
     },
     "notify.n_fit_unsupported": {
       "status": "ai_checked",
-      "back": "This phone cannot send the AI's voice into calls."
+      "back": "This phone can't send the AI's voice into calls."
     },
     "notify.n_hidden": {
       "status": "ai_checked",
@@ -475,7 +475,7 @@
     },
     "notify.n_repeat_body": {
       "status": "ai_checked",
-      "back": "More calls from {number} in the last minute: {count}. They were not sent one by one."
+      "back": "{number} called {count} more times in 1 minute, so the notifications are combined."
     },
     "notify.n_repeat_title": {
       "status": "ai_checked",
@@ -491,7 +491,7 @@
     },
     "notify.n_test_body": {
       "status": "ai_checked",
-      "back": "This is a test notification from Bageo. If you can read it, the channel works."
+      "back": "Notifications are set up."
     },
     "notify.n_test_title": {
       "status": "ai_checked",
@@ -511,11 +511,11 @@
     },
     "notify.s_ai_fail_matter": {
       "status": "ai_checked",
-      "back": "The AI did not connect; the system hung up after about {} and the caller heard nothing"
+      "back": "AI didn't connect; hung up after {}"
     },
     "notify.s_ai_fail_prefix": {
       "status": "ai_checked",
-      "back": "[The AI did not connect; the system hung up]"
+      "back": "AI didn't connect"
     },
     "notify.s_ai_failed": {
       "status": "ai_checked",
@@ -527,7 +527,7 @@
     },
     "notify.s_call_back_if_needed": {
       "status": "ai_checked",
-      "back": "call back if needed"
+      "back": "Call back if needed"
     },
     "notify.s_caller": {
       "status": "ai_checked",
@@ -535,7 +535,7 @@
     },
     "notify.s_listen_recording": {
       "status": "ai_checked",
-      "back": "Listen to the recording in the web console"
+      "back": "Listen to the recording in the console"
     },
     "notify.s_matter": {
       "status": "ai_checked",
@@ -543,15 +543,15 @@
     },
     "notify.s_no_service": {
       "status": "ai_checked",
-      "back": "No summary service is set up"
+      "back": "Summary service isn't set"
     },
     "notify.s_no_summary": {
       "status": "ai_checked",
-      "back": "(No summary — see the transcript in the web console.)"
+      "back": "No summary. See the transcript."
     },
     "notify.s_no_transcript": {
       "status": "ai_checked",
-      "back": "The call lasted about {}; there is no usable transcript"
+      "back": "About {}, without a transcript"
     },
     "notify.s_nothing": {
       "status": "ai_checked",
@@ -563,11 +563,11 @@
     },
     "notify.s_see_transcript": {
       "status": "ai_checked",
-      "back": "See the transcript in the web console"
+      "back": "See the transcript"
     },
     "notify.s_stall_reply": {
       "status": "ai_checked",
-      "back": "Kept them talking for about {}; gave no data and agreed to nothing"
+      "back": "Stalled about {}"
     },
     "notify.s_stall_topic": {
       "status": "ai_checked",
@@ -623,7 +623,7 @@
     },
     "notify.tc_ignored_task": {
       "status": "ai_checked",
-      "back": "Task ignored"
+      "back": "To do ignored"
     },
     "notify.tc_in_progress": {
       "status": "ai_checked",
@@ -639,7 +639,7 @@
     },
     "notify.tc_task": {
       "status": "ai_checked",
-      "back": "Task"
+      "back": "To do"
     },
     "notify.tc_transcript": {
       "status": "ai_checked",
@@ -655,7 +655,7 @@
     },
     "notify.vm_call_back_to": {
       "status": "ai_checked",
-      "back": "Wants a call back: {} (confirmed with 1)"
+      "back": "Wants a call back: {}"
     },
     "notify.vm_call_back_unchecked": {
       "status": "ai_checked",
@@ -663,7 +663,7 @@
     },
     "notify.vm_call_back_unknown": {
       "status": "ai_checked",
-      "back": "Wants a call back on this number (confirmed with 1, but the number is unknown)"
+      "back": "Wants a call back (number unknown)"
     },
     "notify.vm_decide_callback": {
       "status": "ai_checked",
@@ -671,11 +671,11 @@
     },
     "notify.vm_email_to": {
       "status": "ai_checked",
-      "back": "Wants a reply by email: {} (confirmed with 1)"
+      "back": "Wants a reply by email: {}"
     },
     "notify.vm_email_unknown": {
       "status": "ai_checked",
-      "back": "Wants a reply by email (confirmed with 1, but the address is unknown)"
+      "back": "Wants a reply by email (address unknown)"
     },
     "notify.vm_length": {
       "status": "ai_checked",
@@ -683,19 +683,19 @@
     },
     "notify.vm_no_choice": {
       "status": "ai_checked",
-      "back": "No reply method chosen (the call ended early)"
+      "back": "Reply method not chosen"
     },
     "notify.vm_no_reply": {
       "status": "ai_checked",
-      "back": "No reply needed (message only)"
+      "back": "Reply not needed"
     },
     "notify.vm_no_transcript": {
       "status": "ai_checked",
-      "back": "A message of about {}; it could not be transcribed. Listen to the recording"
+      "back": "Message about {}. Listen to the recording."
     },
     "notify.vm_task_failed": {
       "status": "ai_checked",
-      "back": "Voicemail (could not be transcribed; needs a look)"
+      "back": "Voicemail (transcript failed)"
     },
     "notify.ap_weekdays": {
       "status": "ai_checked",
@@ -723,7 +723,7 @@
     },
     "desktop.adb_failed": {
       "status": "ai_checked",
-      "back": "The download failed. Check your connection and try again."
+      "back": "Download failed. Check the connection and try again."
     },
     "desktop.adb_get": {
       "status": "ai_checked",
@@ -735,7 +735,7 @@
     },
     "desktop.adb_need": {
       "status": "ai_checked",
-      "back": "Phones on USB need Android tools (about 7 MB, from Google)."
+      "back": "USB connection requires tools for Android (~7 MB)."
     },
     "desktop.addr_label": {
       "status": "ai_checked",
@@ -763,7 +763,7 @@
     },
     "desktop.err_save": {
       "status": "ai_checked",
-      "back": "Some settings could not be saved. Please try again."
+      "back": "Saving failed. Try again."
     },
     "desktop.h_bad": {
       "status": "ai_checked",
@@ -783,7 +783,7 @@
     },
     "desktop.locked": {
       "status": "ai_checked",
-      "back": "Enter the password to see your phones."
+      "back": "To view phones, enter the password."
     },
     "desktop.menu_show": {
       "status": "ai_checked",
@@ -815,7 +815,7 @@
     },
     "desktop.no_phone_hint": {
       "status": "ai_checked",
-      "back": "Plug in a phone and open the app. It will show up here."
+      "back": "Plug in a phone and open the Bageo app."
     },
     "desktop.open": {
       "status": "ai_checked",
@@ -851,7 +851,7 @@
     },
     "desktop.pw_wrong": {
       "status": "ai_checked",
-      "back": "Wrong password. Please enter it again."
+      "back": "Wrong password. Try again."
     },
     "desktop.quit": {
       "status": "ai_checked",
@@ -939,7 +939,7 @@
     },
     "desktop.set_notify_sms_old": {
       "status": "ai_checked",
-      "back": "Update Bageo and the SMS forwarder to get these."
+      "back": "Update Bageo and the SMS forwarder."
     },
     "desktop.set_notify_summary": {
       "status": "ai_checked",
@@ -949,13 +949,221 @@
       "status": "ai_checked",
       "back": "Password"
     },
-    "desktop.set_pw_hint": {
-      "status": "ai_checked",
-      "back": "Only needed if your console has a password."
-    },
     "desktop.settings": {
       "status": "ai_checked",
       "back": "Settings"
+    },
+    "console.ap_call_missed": {
+      "status": "ai_checked",
+      "back": "No call-back: Bageo was closed at the time. Please call them back yourself"
+    },
+    "console.bk_tg_commands_off": {
+      "status": "ai_checked",
+      "back": "“Take commands from this chat” was turned off for Telegram: the device the backup came from may still use the same bot. To give commands on this phone, turn it back on in “Channels”."
+    },
+    "console.ct_imp_formats_phone": {
+      "status": "ai_checked",
+      "back": "vCard, CSV, Excel, Word and text files all work. PDFs and pictures are read by the AI, which needs your AI key. Up to 10 MB."
+    },
+    "console.d_more": {
+      "status": "ai_checked",
+      "back": "Edit"
+    },
+    "console.d_more_t": {
+      "status": "ai_checked",
+      "back": "This call"
+    },
+    "console.d_pause": {
+      "status": "ai_checked",
+      "back": "Pause"
+    },
+    "console.d_play": {
+      "status": "ai_checked",
+      "back": "Play"
+    },
+    "console.end_by_owner": {
+      "status": "ai_checked",
+      "back": "You"
+    },
+    "console.err_ai_failed_phone": {
+      "status": "ai_checked",
+      "back": "The AI could not read the file."
+    },
+    "console.err_need_gemini_key_phone": {
+      "status": "ai_checked",
+      "back": "This kind of file is read by the AI: add your AI key in Settings first."
+    },
+    "console.err_preview_failed_phone": {
+      "status": "ai_checked",
+      "back": "The sample could not be made. Check your AI key and try again."
+    },
+    "console.ev_ai_fail_key_phone": {
+      "status": "ai_checked",
+      "back": "AI key not valid"
+    },
+    "console.ev_ai_fail_quota_phone": {
+      "status": "ai_checked",
+      "back": "AI quota used up or spending cap reached"
+    },
+    "console.f_key_phone": {
+      "status": "ai_checked",
+      "back": "AI key"
+    },
+    "console.f_model_ph_phone": {
+      "status": "ai_checked",
+      "back": "Built-in (recommended)"
+    },
+    "console.f_model_phone": {
+      "status": "ai_checked",
+      "back": "AI model"
+    },
+    "console.f_reject_text_h_phone": {
+      "status": "ai_checked",
+      "back": "Leave empty for the built-in sentence. All SIMs share it; a change is recorded again with your AI key."
+    },
+    "console.f_simlang_h_phone": {
+      "status": "ai_checked",
+      "back": "Calls to this SIM start in the main language; a call from abroad uses the second language set for its region, else its country's language."
+    },
+    "console.f_stall_max_h_phone": {
+      "status": "ai_checked",
+      "back": "3 to 360 (6 hours). Longer calls use more of your AI quota."
+    },
+    "console.f_sum_provider_h_phone": {
+      "status": "ai_checked",
+      "back": "Uses your AI key by default. To use another service, choose “Another service”."
+    },
+    "console.f_vad_phone": {
+      "status": "ai_checked",
+      "back": "Let the AI tell when the caller is done"
+    },
+    "console.fold_how": {
+      "status": "ai_checked",
+      "back": "How to set it up"
+    },
+    "console.fold_info": {
+      "status": "ai_checked",
+      "back": "Details"
+    },
+    "console.ic_black": {
+      "status": "ai_checked",
+      "back": "Simple black"
+    },
+    "console.ic_blue": {
+      "status": "ai_checked",
+      "back": "Blue"
+    },
+    "console.ic_default": {
+      "status": "ai_checked",
+      "back": "Original"
+    },
+    "console.ic_done": {
+      "status": "ai_checked",
+      "back": "Changed. The home screen may take a few seconds to show it."
+    },
+    "console.ic_in_call": {
+      "status": "ai_checked",
+      "back": "Can't change it during a call. Try again after hanging up."
+    },
+    "console.ic_line": {
+      "status": "ai_checked",
+      "back": "Outline"
+    },
+    "console.ic_theme": {
+      "status": "ai_checked",
+      "back": "Phone's colours"
+    },
+    "console.ic_title": {
+      "status": "ai_checked",
+      "back": "App icon"
+    },
+    "console.ic_white": {
+      "status": "ai_checked",
+      "back": "Simple white"
+    },
+    "console.imp_all_ai": {
+      "status": "ai_checked",
+      "back": "All to the AI"
+    },
+    "console.imp_fwd_bad": {
+      "status": "ai_checked",
+      "back": "That isn't a phone number: digits only, with + in front if needed."
+    },
+    "console.imp_fwd_need": {
+      "status": "ai_checked",
+      "back": "Enter the number to pass calls to."
+    },
+    "console.imp_fwd_num": {
+      "status": "ai_checked",
+      "back": "Phone to pass calls to"
+    },
+    "console.imp_fwd_ring": {
+      "status": "ai_checked",
+      "back": "As soon as they call"
+    },
+    "console.imp_fwd_urgent": {
+      "status": "ai_checked",
+      "back": "Only if urgent (AI answers first)"
+    },
+    "console.imp_fwd_when": {
+      "status": "ai_checked",
+      "back": "When to pass it on"
+    },
+    "console.imp_how": {
+      "status": "ai_checked",
+      "back": "When they call"
+    },
+    "console.imp_who": {
+      "status": "ai_checked",
+      "back": "Who is important"
+    },
+    "console.lang_notify_too_b": {
+      "status": "ai_checked",
+      "back": "They are in {lang} now. The language the AI speaks on calls doesn't change."
+    },
+    "console.lang_notify_too_ok": {
+      "status": "ai_checked",
+      "back": "Switch too"
+    },
+    "console.lang_notify_too_t": {
+      "status": "ai_checked",
+      "back": "Switch notifications and summaries to {lang} too?"
+    },
+    "console.m_sg_g_call": {
+      "status": "ai_checked",
+      "back": "Answering"
+    },
+    "console.m_sg_g_more": {
+      "status": "ai_checked",
+      "back": "More"
+    },
+    "console.m_sg_g_you": {
+      "status": "ai_checked",
+      "back": "You"
+    },
+    "console.m_sg_imp": {
+      "status": "ai_checked",
+      "back": "Important callers"
+    },
+    "console.n_ctl_users_h_telegram": {
+      "status": "ai_checked",
+      "back": "Your user ID: ask @userinfobot."
+    },
+    "console.pv_make_h_phone": {
+      "status": "ai_checked",
+      "back": "No preview yet. “Make a preview” uses your AI key once; after that it plays right away."
+    },
+    "console.pv_make_nokey_phone": {
+      "status": "ai_checked",
+      "back": "Add your AI key first to make a preview."
+    },
+    "console.reject_words_no_key_phone": {
+      "status": "ai_checked",
+      "back": "Add an AI key to make your announcement. Bageo uses the built-in sentence for now."
+    },
+    "console.set_not_kept": {
+      "status": "ai_checked",
+      "back": "Bageo did not keep this choice. Update Bageo and try again."
     },
     "console.skip": {
       "status": "ai_checked",
@@ -964,6 +1172,30 @@
     "console.nav_main": {
       "status": "ai_checked",
       "back": "Main navigation"
+    },
+    "console.sp_gemini_phone": {
+      "status": "ai_checked",
+      "back": "Built-in AI"
+    },
+    "console.sum_notready_phone": {
+      "status": "ai_checked",
+      "back": "Needs an AI key"
+    },
+    "console.sv_dnd_ai": {
+      "status": "ai_checked",
+      "back": "AI on Do Not Disturb"
+    },
+    "console.sv_fix": {
+      "status": "ai_checked",
+      "back": "Needs a look"
+    },
+    "console.sv_no_note": {
+      "status": "ai_checked",
+      "back": "No note"
+    },
+    "console.sv_stall_on": {
+      "status": "ai_checked",
+      "back": "Keep them talking"
     },
     "console.tab_calls": {
       "status": "ai_checked",
@@ -1051,7 +1283,7 @@
     },
     "console.err_load": {
       "status": "ai_checked",
-      "back": "This could not be loaded. Reload the page and try again."
+      "back": "Couldn't load. Reload the page."
     },
     "console.err_network": {
       "status": "ai_checked",
@@ -1081,10 +1313,6 @@
       "status": "ai_checked",
       "back": "Enter the password"
     },
-    "console.token_body": {
-      "status": "ai_checked",
-      "back": "This console is protected by a password."
-    },
     "console.token_label": {
       "status": "ai_checked",
       "back": "Password"
@@ -1099,7 +1327,7 @@
     },
     "console.setup_title": {
       "status": "ai_checked",
-      "back": "Welcome! Three steps and your phone answers itself"
+      "back": "Three steps to start"
     },
     "console.setup_1_t": {
       "status": "ai_checked",
@@ -1107,7 +1335,7 @@
     },
     "console.setup_1_d": {
       "status": "ai_checked",
-      "back": "Add your Gemini API key and your name."
+      "back": "Add your Gemini key and name."
     },
     "console.setup_2_t": {
       "status": "ai_checked",
@@ -1115,7 +1343,7 @@
     },
     "console.setup_2_d": {
       "status": "ai_checked",
-      "back": "Plug in the phone with the app installed by USB and wait until it shows “Ready for calls”. After that you can unplug it: it switches to Wi-Fi by itself."
+      "back": "Plug in by USB, open the app, and wait until it says “Ready for calls”."
     },
     "console.setup_3_t": {
       "status": "ai_checked",
@@ -1123,7 +1351,7 @@
     },
     "console.setup_3_d": {
       "status": "ai_checked",
-      "back": "Choose where call summaries go, such as Telegram or Discord."
+      "back": "Choose a notification channel for summaries."
     },
     "console.live_active": {
       "status": "ai_checked",
@@ -1211,7 +1439,7 @@
     },
     "console.empty_body": {
       "status": "ai_checked",
-      "back": "Plug in your phone and call its number. The call shows up here with a summary and the recording."
+      "back": "Connect your phone and call its number. The call shows up here."
     },
     "console.empty_filtered": {
       "status": "ai_checked",
@@ -1295,11 +1523,11 @@
     },
     "console.d_pending": {
       "status": "ai_checked",
-      "back": "Writing the summary… this takes about half a minute after the call."
+      "back": "Writing the summary…"
     },
     "console.d_live": {
       "status": "ai_checked",
-      "back": "The call is still going. The summary and the conversation appear after it ends."
+      "back": "The summary appears after the call."
     },
     "console.d_nosummary": {
       "status": "ai_checked",
@@ -1307,7 +1535,7 @@
     },
     "console.d_src_fallback": {
       "status": "ai_checked",
-      "back": "The summary service did not answer, so this is only a rough note."
+      "back": "No summary, only a rough note."
     },
     "console.d_src_nokey": {
       "status": "ai_checked",
@@ -1327,7 +1555,7 @@
     },
     "console.ap_time_unconfirmed": {
       "status": "ai_checked",
-      "back": "The caller never confirmed this time read back; check it with them before you answer"
+      "back": "The caller didn't confirm this time; check it with them before you reply"
     },
     "console.d_appt_booked": {
       "status": "ai_checked",
@@ -1363,19 +1591,7 @@
     },
     "console.ap_working": {
       "status": "ai_checked",
-      "back": "Working… (up to about 90 seconds when a text is sent)"
-    },
-    "console.ap_already": {
-      "status": "ai_checked",
-      "back": "Already handled"
-    },
-    "console.d_appt_sms_failed": {
-      "status": "ai_checked",
-      "back": "text not sent ({code})"
-    },
-    "console.d_appt_sms_none": {
-      "status": "ai_checked",
-      "back": "number can't take texts"
+      "back": "Working…"
     },
     "console.ap_retry_sms": {
       "status": "ai_checked",
@@ -1407,7 +1623,7 @@
     },
     "console.sms_c_no_permission": {
       "status": "ai_checked",
-      "back": "the phone app may not send texts"
+      "back": "the app can't send texts"
     },
     "console.sms_c_no_service": {
       "status": "ai_checked",
@@ -1415,11 +1631,11 @@
     },
     "console.sms_c_radio_off": {
       "status": "ai_checked",
-      "back": "the phone's radio is off (airplane mode)"
+      "back": "mobile network is off"
     },
     "console.sms_c_generic_failure": {
       "status": "ai_checked",
-      "back": "the carrier did not take the text"
+      "back": "the carrier didn't take it"
     },
     "console.sms_c_exception": {
       "status": "ai_checked",
@@ -1453,10 +1669,6 @@
       "status": "ai_checked",
       "back": "Which calendar should it go in?"
     },
-    "console.cal_pick_body": {
-      "status": "ai_checked",
-      "back": "Your choice is remembered. Press “Change” to pick another."
-    },
     "console.cal_do_google": {
       "status": "ai_checked",
       "back": "Add to Google Calendar"
@@ -1483,11 +1695,11 @@
     },
     "console.cal_hint_outlook": {
       "status": "ai_checked",
-      "back": "Personal Microsoft account (Outlook.com, Hotmail)"
+      "back": "Personal account"
     },
     "console.cal_hint_office365": {
       "status": "ai_checked",
-      "back": "Outlook with a work or school account"
+      "back": "Work or school account"
     },
     "console.cal_hint_apple": {
       "status": "ai_checked",
@@ -1539,11 +1751,11 @@
     },
     "console.ap_res_yes_sent": {
       "status": "ai_checked",
-      "back": "Accepted, and the caller got a text"
+      "back": "Accepted, text sent"
     },
     "console.ap_res_no_sent": {
       "status": "ai_checked",
-      "back": "Declined, and the caller got a text"
+      "back": "Declined, text sent"
     },
     "console.ap_res_sms_sent_short": {
       "status": "ai_checked",
@@ -1555,7 +1767,7 @@
     },
     "console.ap_res_sms_none": {
       "status": "ai_checked",
-      "back": "This number can't take texts, so call them back yourself"
+      "back": "Can't text them. Call them yourself."
     },
     "console.ap_res_none": {
       "status": "ai_checked",
@@ -1563,7 +1775,7 @@
     },
     "console.ap_res_hidden": {
       "status": "ai_checked",
-      "back": "Hidden number: the caller can't be told"
+      "back": "Hidden number, can't notify them"
     },
     "console.ap_call_dialing": {
       "status": "ai_checked",
@@ -1575,11 +1787,11 @@
     },
     "console.ap_call_done": {
       "status": "ai_checked",
-      "back": "The AI's call-back has ended"
+      "back": "Call-back ended"
     },
     "console.ap_call_no_answer": {
       "status": "ai_checked",
-      "back": "The AI called back; nobody answered"
+      "back": "Call-back, no answer"
     },
     "console.ap_call_cut": {
       "status": "ai_checked",
@@ -1591,27 +1803,27 @@
     },
     "console.ap_call_no_phone": {
       "status": "ai_checked",
-      "back": "No call-back: no phone is connected to place it"
+      "back": "No call-back: no phone connected"
     },
     "console.ap_call_send_failed": {
       "status": "ai_checked",
-      "back": "No call-back: the phone didn't get the request"
+      "back": "No call-back: the phone didn't get it"
     },
     "console.ap_call_no_number": {
       "status": "ai_checked",
-      "back": "Hidden number: no call-back possible"
+      "back": "Hidden number, can't call back"
     },
     "console.ap_call_queued": {
       "status": "ai_checked",
-      "back": "The AI calls once its earlier call-back to the same number has ended"
+      "back": "Queued until the earlier call-back ends"
     },
     "console.ap_call_answered": {
       "status": "ai_checked",
-      "back": "The AI's call-back got through and the caller was told"
+      "back": "Called back and told them"
     },
     "console.ap_call_not_callable": {
       "status": "ai_checked",
-      "back": "No call-back: this number can't be called back (abroad, toll-free, premium or a short code)"
+      "back": "This number can't be called back"
     },
     "console.d_rec": {
       "status": "ai_checked",
@@ -1636,22 +1848,6 @@
     "console.tr_vm": {
       "status": "ai_checked",
       "back": "Voicemail"
-    },
-    "console.tr_listen_h": {
-      "status": "ai_checked",
-      "back": "The whole call: the caller and the AI together."
-    },
-    "console.tr_remote_h": {
-      "status": "ai_checked",
-      "back": "Only the caller's side."
-    },
-    "console.tr_tts_h": {
-      "status": "ai_checked",
-      "back": "Only what the AI said."
-    },
-    "console.tr_vm_h": {
-      "status": "ai_checked",
-      "back": "Only the message the caller left."
     },
     "console.d_dialogue": {
       "status": "ai_checked",
@@ -1683,7 +1879,7 @@
     },
     "console.end_ai_fail": {
       "status": "ai_checked",
-      "back": "The AI could not connect, so the call was hung up."
+      "back": "The AI couldn't connect. Call ended."
     },
     "console.end_voicemail": {
       "status": "ai_checked",
@@ -1691,23 +1887,23 @@
     },
     "console.end_hidden": {
       "status": "ai_checked",
-      "back": "Hidden number: a refusal announcement was played and the call ended. The AI did not answer."
+      "back": "Hidden number. Refusal played, then hung up."
     },
     "console.end_blocked": {
       "status": "ai_checked",
-      "back": "Blocked number: the “not available” announcement was played and the call ended. The AI did not answer."
+      "back": "Blacklist. Refusal played, then hung up."
     },
     "console.end_spam": {
       "status": "ai_checked",
-      "back": "Judged a sales or scam call, so the AI kept the caller talking to waste their time."
+      "back": "Sales or scam. The AI stalled them."
     },
     "console.end_normal": {
       "status": "ai_checked",
-      "back": "The AI answered and talked, and the call ended normally."
+      "back": "The AI answered. Call ended normally."
     },
     "console.end_call_waiting": {
       "status": "ai_checked",
-      "back": "It came in during another call, and the phone turned it away as busy (no AI)."
+      "back": "Came in during a call. Turned away as busy."
     },
     "console.d_block": {
       "status": "ai_checked",
@@ -1716,10 +1912,6 @@
     "console.d_block_title": {
       "status": "ai_checked",
       "back": "Block {num}?"
-    },
-    "console.d_block_body": {
-      "status": "ai_checked",
-      "back": "Calls from this number will be turned away. The AI will not answer them."
     },
     "console.d_block_ok": {
       "status": "ai_checked",
@@ -1763,7 +1955,7 @@
     },
     "console.d_notfound": {
       "status": "ai_checked",
-      "back": "This call was not found. It may be older than the time recordings are kept."
+      "back": "Call not found. It may already have been deleted."
     },
     "console.ev_ringing": {
       "status": "ai_checked",
@@ -1827,15 +2019,15 @@
     },
     "console.d_scam_none": {
       "status": "ai_checked",
-      "back": "Not judged a sales or scam call"
+      "back": "Not judged sales or scam"
     },
     "console.d_scam_released": {
       "status": "ai_checked",
-      "back": "Judged a sales or scam call at first, then let go as an ordinary call"
+      "back": "First judged sales or scam, then corrected."
     },
     "console.d_fb_q": {
       "status": "ai_checked",
-      "back": "Was this right? Your answer is used for this number's next calls."
+      "back": "Was this right?"
     },
     "console.d_fb_scam": {
       "status": "ai_checked",
@@ -1851,11 +2043,11 @@
     },
     "console.d_fb_done": {
       "status": "ai_checked",
-      "back": "Marked. This number's next calls are judged with it."
+      "back": "Marked."
     },
     "console.d_fb_done_hidden": {
       "status": "ai_checked",
-      "back": "Marked. A hidden number is not remembered."
+      "back": "Marked, but hidden numbers aren't remembered."
     },
     "console.ev_persona_stall_released": {
       "status": "ai_checked",
@@ -1871,7 +2063,7 @@
     },
     "console.f_scam_blind_h": {
       "status": "ai_checked",
-      "back": "On: new tricks are caught too, for a little more usage. Off: only calls with common sales or scam words are checked."
+      "back": "Also catches new tricks. Uses a bit more quota."
     },
     "console.ev_ai_callback": {
       "status": "ai_checked",
@@ -1911,7 +2103,7 @@
     },
     "console.ct_empty_body": {
       "status": "ai_checked",
-      "back": "Add people yourself, or import contacts from your phone, Google or Outlook. When they call you see their name, and the AI knows who it is."
+      "back": "Add or import contacts to see names on calls."
     },
     "console.ct_empty_filtered": {
       "status": "ai_checked",
@@ -1943,7 +2135,7 @@
     },
     "console.ct_note_help": {
       "status": "ai_checked",
-      "back": "The AI sees this when they call, e.g. “my sister”, “landlord”, “colleague”."
+      "back": "The AI sees this, e.g. “landlord”."
     },
     "console.ct_save": {
       "status": "ai_checked",
@@ -1959,7 +2151,7 @@
     },
     "console.ct_delete_body": {
       "status": "ai_checked",
-      "back": "Calls from these numbers will show only the number again."
+      "back": "Later calls show only the number."
     },
     "console.ct_deleted": {
       "status": "ai_checked",
@@ -2011,11 +2203,11 @@
     },
     "console.ct_imp_drop": {
       "status": "ai_checked",
-      "back": "Drop a file here, or click to choose one"
+      "back": "Drop a file here, or click to choose"
     },
     "console.ct_imp_formats": {
       "status": "ai_checked",
-      "back": "vCard, CSV, Excel, Word and text files all work. PDFs and pictures are read by Gemini, which needs your Gemini API key. Up to 10 MB."
+      "back": "vCard, CSV, Excel, Word, text, PDF or pictures, up to 10 MB."
     },
     "console.ct_imp_reading": {
       "status": "ai_checked",
@@ -2031,11 +2223,11 @@
     },
     "console.ct_imp_none": {
       "status": "ai_checked",
-      "back": "No contacts with a phone number were found in this file."
+      "back": "No contacts with a phone number."
     },
     "console.ct_imp_by_ai": {
       "status": "ai_checked",
-      "back": "Gemini read this file: check the names and numbers before you import."
+      "back": "Read by AI. Check the names and numbers before you import."
     },
     "console.ct_imp_all": {
       "status": "ai_checked",
@@ -2047,7 +2239,7 @@
     },
     "console.ct_imp_merge": {
       "status": "ai_checked",
-      "back": "Merge (add new numbers and notes)"
+      "back": "Merge (add what's new)"
     },
     "console.ct_imp_skip": {
       "status": "ai_checked",
@@ -2079,7 +2271,7 @@
     },
     "console.err_contact_exists": {
       "status": "ai_checked",
-      "back": "This number is already saved for another contact."
+      "back": "This number is already another contact."
     },
     "console.err_invalid_contact": {
       "status": "ai_checked",
@@ -2087,23 +2279,19 @@
     },
     "console.err_contact_not_found": {
       "status": "ai_checked",
-      "back": "This contact no longer exists."
+      "back": "This contact wasn't found."
     },
     "console.err_too_many_contacts": {
       "status": "ai_checked",
       "back": "At most 10,000 contacts can be kept."
     },
-    "console.err_contacts_save_failed": {
-      "status": "ai_checked",
-      "back": "The contacts could not be saved. Try again."
-    },
     "console.err_need_gemini_key": {
       "status": "ai_checked",
-      "back": "This kind of file is read by Gemini: add the Gemini API key in Settings first."
+      "back": "Add a Gemini key in Settings first."
     },
     "console.err_unsupported_file": {
       "status": "ai_checked",
-      "back": "This kind of file cannot be read. Save it as .xlsx, .csv, .vcf or PDF and try again."
+      "back": "Use Excel, CSV, vCard, or PDF."
     },
     "console.err_file_too_large": {
       "status": "ai_checked",
@@ -2119,7 +2307,7 @@
     },
     "console.err_too_many_rows": {
       "status": "ai_checked",
-      "back": "This file is too big (at most 100,000 rows). Split it, or keep only the contact columns."
+      "back": "Over 100,000 rows. Split the file and import again."
     },
     "console.err_import_failed": {
       "status": "ai_checked",
@@ -2128,10 +2316,6 @@
     "console.s_nav": {
       "status": "ai_checked",
       "back": "Settings sections"
-    },
-    "console.s_meta": {
-      "status": "ai_checked",
-      "back": "Changes apply from the next call."
     },
     "console.save_region": {
       "status": "ai_checked",
@@ -2147,19 +2331,19 @@
     },
     "console.saved": {
       "status": "ai_checked",
-      "back": "Saved. Applies from the next call."
+      "back": "Saved. Applies on the next call."
     },
     "console.notify_follows_ui": {
       "status": "ai_checked",
-      "back": "Notifications are now in {lang} too (settings: Notification language)."
+      "back": "Notification language is now {lang}."
     },
     "console.save_failed": {
       "status": "ai_checked",
-      "back": "Saving did not succeed. Try again."
+      "back": "Couldn't save. Try again."
     },
     "console.range_err": {
       "status": "ai_checked",
-      "back": "{label}: enter a value from {lo} to {hi}"
+      "back": "{label}: enter {lo} to {hi}"
     },
     "console.sec_saved": {
       "status": "ai_checked",
@@ -2213,17 +2397,13 @@
       "status": "ai_checked",
       "back": "Advanced"
     },
-    "console.g_basics_d": {
-      "status": "ai_checked",
-      "back": "The few things the AI needs before it can answer your phone."
-    },
     "console.f_language": {
       "status": "ai_checked",
       "back": "Language"
     },
     "console.f_language_h": {
       "status": "ai_checked",
-      "back": "The language the AI speaks with callers."
+      "back": "Language the AI speaks."
     },
     "console.f_notify_lang": {
       "status": "ai_checked",
@@ -2231,7 +2411,7 @@
     },
     "console.f_notify_lang_h": {
       "status": "ai_checked",
-      "back": "The language of the notifications and summaries you read. It does not change the language the AI speaks to callers."
+      "back": "Does not change the call language."
     },
     "console.nl_same": {
       "status": "ai_checked",
@@ -2243,7 +2423,7 @@
     },
     "console.f_simlang_h": {
       "status": "ai_checked",
-      "back": "Calls to this SIM start in the main language; a call from abroad is made in the second language set for its region, otherwise in the language of that country. Needs the app 1.0 or newer."
+      "back": "Local and hidden numbers get the main language. A number from abroad gets the second language when its country code is in that language's region, else its country's language."
     },
     "console.sl_country": {
       "status": "ai_checked",
@@ -2267,7 +2447,7 @@
     },
     "console.sl_empty": {
       "status": "ai_checked",
-      "back": "Nothing set: every call starts in the language above."
+      "back": "Not set. Every call uses the default."
     },
     "console.sl_lang_sim": {
       "status": "ai_checked",
@@ -2307,7 +2487,7 @@
     },
     "console.f_owner_h": {
       "status": "ai_checked",
-      "back": "The name callers use for you. The AI uses it when it talks about you."
+      "back": "What the AI calls you."
     },
     "console.f_owner_aliases": {
       "status": "ai_checked",
@@ -2319,7 +2499,7 @@
     },
     "console.f_owner_aliases_h": {
       "status": "ai_checked",
-      "back": "An English name, a nickname and so on. One per line, up to 10. The AI knows they mean you."
+      "back": "One per line, up to 10."
     },
     "console.f_style": {
       "status": "ai_checked",
@@ -2339,15 +2519,11 @@
     },
     "console.style_persona_d": {
       "status": "ai_checked",
-      "back": "Answers as if it were you, without agreeing to anything on your behalf."
+      "back": "Speaks as you, and agrees to nothing."
     },
     "console.f_key": {
       "status": "ai_checked",
       "back": "Gemini API key"
-    },
-    "console.f_key_h": {
-      "status": "ai_checked",
-      "back": "Needed for the AI voice."
     },
     "console.f_key_link": {
       "status": "ai_checked",
@@ -2357,17 +2533,9 @@
       "status": "ai_checked",
       "back": "Live model"
     },
-    "console.f_model_h": {
-      "status": "ai_checked",
-      "back": "The model the AI talks with. You rarely need to change it."
-    },
     "console.f_voice": {
       "status": "ai_checked",
       "back": "Voice"
-    },
-    "console.f_voice_h": {
-      "status": "ai_checked",
-      "back": "The preview plays three sample lines in the language chosen above."
     },
     "console.v_male": {
       "status": "ai_checked",
@@ -2403,15 +2571,15 @@
     },
     "console.pv_make_h": {
       "status": "ai_checked",
-      "back": "No preview yet. “Make a preview” uses your Gemini key once; after that it plays right away."
+      "back": "Uses your Gemini key once."
     },
     "console.pv_make_nokey": {
       "status": "ai_checked",
-      "back": "Add your Gemini key and press “Save changes” first to make a preview."
+      "back": "Add your Gemini key and press “Save changes” first."
     },
     "console.pv_making": {
       "status": "ai_checked",
-      "back": "Making it, this takes a few seconds…"
+      "back": "Making it…"
     },
     "console.f_enabled": {
       "status": "ai_checked",
@@ -2419,7 +2587,7 @@
     },
     "console.f_enabled_h": {
       "status": "ai_checked",
-      "back": "Off: calls are picked up and ended at once. To let the phone ring as usual, use “Switch to normal phone” on the System page or in the phone app."
+      "back": "Off: calls are picked up and ended. To let it ring, use “Switch to normal phone” on the System page or in the app."
     },
     "console.v_age": {
       "status": "ai_checked",
@@ -2739,7 +2907,7 @@
     },
     "console.f_ring_h": {
       "status": "ai_checked",
-      "back": "Rings a little before answering, like a person would. 0 = at once."
+      "back": "0 means answer at once."
     },
     "console.unit_seconds": {
       "status": "ai_checked",
@@ -2755,15 +2923,11 @@
     },
     "console.f_normal_max_h": {
       "status": "ai_checked",
-      "back": "3 to 30. Shortly before the limit the AI wraps up politely and hangs up."
+      "back": "Wraps up near the limit."
     },
     "console.f_prewarm": {
       "status": "ai_checked",
       "back": "Get the AI ready while the phone rings"
-    },
-    "console.f_prewarm_h": {
-      "status": "ai_checked",
-      "back": "Recommended: the AI speaks the moment it picks up. Off: callers wait 1 to 3 seconds."
     },
     "console.f_unknown": {
       "status": "ai_checked",
@@ -2771,7 +2935,7 @@
     },
     "console.f_unknown_h": {
       "status": "ai_checked",
-      "back": "On: callers without a caller ID get the AI like everyone else. Off: they hear a short “not available” announcement and the call ends."
+      "back": "Off plays the reject announcement, then hangs up."
     },
     "console.f_barge": {
       "status": "ai_checked",
@@ -2779,15 +2943,15 @@
     },
     "console.f_barge_h": {
       "status": "ai_checked",
-      "back": "The AI stops and listens when the caller talks over it. Not every phone can do this; Bageo checks by itself."
+      "back": "The AI stops and listens when the caller talks over it. If the phone can't do this, Bageo turns interrupt detection off by itself."
     },
     "console.f_vad": {
       "status": "ai_checked",
-      "back": "Let Gemini decide when the caller has finished"
+      "back": "Let Gemini tell when they finish"
     },
     "console.f_vad_h": {
       "status": "ai_checked",
-      "back": "Recommended. Off: loudness alone decides instead."
+      "back": "Off: volume decides instead."
     },
     "console.f_reply_lang": {
       "status": "ai_checked",
@@ -2795,7 +2959,7 @@
     },
     "console.f_reply_lang_h": {
       "status": "ai_checked",
-      "back": "The AI switches only when the caller clearly speaks another language in full sentences. A quick hello or unclear words are not counted."
+      "back": "Switches only after a full sentence."
     },
     "console.f_status": {
       "status": "ai_checked",
@@ -2803,7 +2967,7 @@
     },
     "console.f_status_h": {
       "status": "ai_checked",
-      "back": "A note about right now, such as where a courier should leave a parcel. The AI mentions it only when it fits the call."
+      "back": "Mentioned only when it fits."
     },
     "console.f_status_ph": {
       "status": "ai_checked",
@@ -2812,10 +2976,6 @@
     "console.f_amb": {
       "status": "ai_checked",
       "back": "Background sound"
-    },
-    "console.f_amb_h": {
-      "status": "ai_checked",
-      "back": "Adds a quiet room sound behind the AI's voice, so it sounds like a real person answering."
     },
     "console.f_amb_level": {
       "status": "ai_checked",
@@ -2893,25 +3053,17 @@
       "status": "ai_checked",
       "back": "Choose a background sound first."
     },
-    "console.g_spam_d": {
-      "status": "ai_checked",
-      "back": "What the AI does when the caller is clearly selling something or running a scam."
-    },
     "console.f_stall": {
       "status": "ai_checked",
       "back": "Keep them talking"
     },
     "console.f_stall_h": {
       "status": "ai_checked",
-      "back": "The AI acts interested and keeps asking for details to waste their time. It gives out nothing and agrees to nothing. Off: it declines and hangs up."
+      "back": "Gives nothing and agrees to nothing. Off: declines and hangs up."
     },
     "console.f_stall_max": {
       "status": "ai_checked",
       "back": "Longest such call"
-    },
-    "console.f_stall_max_h": {
-      "status": "ai_checked",
-      "back": "3 to 360 (6 hours). Longer calls use more of your Gemini quota."
     },
     "console.f_stall_model": {
       "status": "ai_checked",
@@ -2919,11 +3071,11 @@
     },
     "console.f_stall_model_h": {
       "status": "ai_checked",
-      "back": "Empty = the same model as normal calls."
+      "back": "Empty uses the normal model."
     },
     "console.g_prompt_d": {
       "status": "ai_checked",
-      "back": "A few short answers help the AI sound like you. All optional."
+      "back": "All optional."
     },
     "console.f_prompt": {
       "status": "ai_checked",
@@ -2935,7 +3087,7 @@
     },
     "console.f_prompt_h": {
       "status": "ai_checked",
-      "back": "Filled in, it replaces the talk style and local habits. Each answer style keeps its own; write {owner} for your name."
+      "back": "Replaces the default. Write {owner} for your name."
     },
     "console.p_builtin": {
       "status": "ai_checked",
@@ -2943,7 +3095,7 @@
     },
     "console.p_builtin_h": {
       "status": "ai_checked",
-      "back": "For the saved language, answer style and name. Save first if you just changed them."
+      "back": "Save first if you just changed it."
     },
     "console.p_copy_in": {
       "status": "ai_checked",
@@ -2955,11 +3107,7 @@
     },
     "console.p_replace_title": {
       "status": "ai_checked",
-      "back": "Replace your prompt?"
-    },
-    "console.p_replace_body": {
-      "status": "ai_checked",
-      "back": "The editor already has text. It will be replaced by the built-in prompt."
+      "back": "Replace what you wrote with the built-in prompt?"
     },
     "console.p_replace_ok": {
       "status": "ai_checked",
@@ -2975,7 +3123,7 @@
     },
     "console.f_knowledge_h": {
       "status": "ai_checked",
-      "back": "Facts callers may ask about, one per line. The AI must not make up anything that is not written here."
+      "back": "One fact per line. Nothing else is invented."
     },
     "console.g_blocked_d": {
       "status": "ai_checked",
@@ -2995,7 +3143,7 @@
     },
     "console.b_help": {
       "status": "ai_checked",
-      "back": "End a number with * to block every number that starts the same way, e.g. 0800* (at least 3 digits, not counting leading zeros)."
+      "back": "End with * to block every number that starts the same way, e.g. 0800* (at least 3 digits before *, leading zeros don't count)."
     },
     "console.reject_decline": {
       "status": "ai_checked",
@@ -3009,33 +3157,29 @@
       "status": "ai_checked",
       "back": "Announcement voice"
     },
-    "console.f_reject_voice_h": {
-      "status": "ai_checked",
-      "back": "The announcement is spoken in the language chosen above. After choosing a voice, press \"Save changes\"."
-    },
     "console.f_reject_text": {
       "status": "ai_checked",
       "back": "What the announcement says"
     },
     "console.reject_words_ready": {
       "status": "ai_checked",
-      "back": "Your saved announcement is ready."
+      "back": "Announcement ready."
     },
     "console.reject_words_making": {
       "status": "ai_checked",
-      "back": "Making your saved announcement…"
+      "back": "Making the announcement…"
     },
     "console.reject_words_failed": {
       "status": "ai_checked",
-      "back": "Couldn't make your announcement. Bageo uses the built-in sentence for now."
+      "back": "Could not make it. Using the built-in line."
     },
     "console.reject_words_no_key": {
       "status": "ai_checked",
-      "back": "Add a Gemini key to make your announcement. Bageo uses the built-in sentence for now."
+      "back": "Needs a key. Using the built-in line."
     },
     "console.f_reject_text_h": {
       "status": "ai_checked",
-      "back": "Leave empty for the built-in sentence. All SIMs share it; a change is recorded again with your Gemini key."
+      "back": "Empty uses the built-in line. A change is recorded again with your Gemini key."
     },
     "console.f_reject_text_ph": {
       "status": "ai_checked",
@@ -3045,17 +3189,9 @@
       "status": "ai_checked",
       "back": "Same as the AI's voice"
     },
-    "console.g_notify_d": {
-      "status": "ai_checked",
-      "back": "Get a message when a call comes in, and the summary when it ends."
-    },
     "console.f_notify_on": {
       "status": "ai_checked",
       "back": "Send notifications"
-    },
-    "console.f_notify_on_h": {
-      "status": "ai_checked",
-      "back": "Off: nothing is sent to any channel."
     },
     "console.n_channels": {
       "status": "ai_checked",
@@ -3071,7 +3207,7 @@
     },
     "console.n_empty": {
       "status": "ai_checked",
-      "back": "No channels yet. Add one to get call summaries on your phone."
+      "back": "No channels yet."
     },
     "console.n_new": {
       "status": "ai_checked",
@@ -3095,7 +3231,7 @@
     },
     "console.n_ctl_h": {
       "status": "ai_checked",
-      "back": "Check calls, have the AI call someone and handle to-dos right from this chat. Send /help for the commands."
+      "back": "Send /help for commands."
     },
     "console.n_ctl_users": {
       "status": "ai_checked",
@@ -3107,7 +3243,7 @@
     },
     "console.n_ctl_users_h": {
       "status": "ai_checked",
-      "back": "In a group, list who may give commands, or nobody can. In a private chat you can leave this empty. Your user ID: ask @userinfobot."
+      "back": "In a group, list who may give commands. A private chat can stay empty."
     },
     "console.rc_title": {
       "status": "ai_checked",
@@ -3119,11 +3255,11 @@
     },
     "console.rc_env": {
       "status": "ai_checked",
-      "back": "Take commands in the Telegram chat set by environment variables"
+      "back": "Allow commands in the env chat"
     },
     "console.rc_env_h": {
       "status": "ai_checked",
-      "back": "This bot was set up when Bageo was started. If you want to change it, change it there."
+      "back": "Cannot change it here. Change the startup setting."
     },
     "console.rc_errands": {
       "status": "ai_checked",
@@ -3131,23 +3267,15 @@
     },
     "console.rc_errands_h": {
       "status": "ai_checked",
-      "back": "0 = no AI calls from chats. At most 30."
+      "back": "0 means no AI calls."
     },
     "console.rc_msgs": {
       "status": "ai_checked",
       "back": "Messages per chat per minute"
     },
-    "console.rc_msgs_h": {
-      "status": "ai_checked",
-      "back": "Past this, that chat gets no more answers for the rest of the minute."
-    },
     "console.mcp_title": {
       "status": "ai_checked",
       "back": "Let other AI tools connect (MCP)"
-    },
-    "console.mcp_desc": {
-      "status": "ai_checked",
-      "back": "Lets AI tools such as Claude or ChatGPT look up your calls and to-dos. Leave it off if you don't need it."
     },
     "console.mcp_on": {
       "status": "ai_checked",
@@ -3155,7 +3283,7 @@
     },
     "console.mcp_on_h": {
       "status": "ai_checked",
-      "back": "Works only when this is on and the token below is set. The address is the console address plus /mcp."
+      "back": "Set the token below. The address is the console address plus /mcp."
     },
     "console.mcp_tok": {
       "status": "ai_checked",
@@ -3183,7 +3311,7 @@
     },
     "console.mcp_calls_h": {
       "status": "ai_checked",
-      "back": "“Ask me first” needs a chat that takes commands."
+      "back": "Turn on chat commands first."
     },
     "console.mcp_errands": {
       "status": "ai_checked",
@@ -3191,7 +3319,7 @@
     },
     "console.mcp_errands_h": {
       "status": "ai_checked",
-      "back": "All AI tools together, 0 to 30."
+      "back": "All tools share this limit."
     },
     "console.mcp_origins": {
       "status": "ai_checked",
@@ -3199,7 +3327,7 @@
     },
     "console.mcp_origins_h": {
       "status": "ai_checked",
-      "back": "Only for AI tools that run in a web page: one address per line, e.g. https://app.example. Otherwise leave empty."
+      "back": "Web tools only. One address per line."
     },
     "console.n_delete": {
       "status": "ai_checked",
@@ -3235,7 +3363,7 @@
     },
     "console.hint_line": {
       "status": "ai_checked",
-      "back": "LINE Developers console → your Messaging API channel: issue a channel access token and copy your user ID (starts with U). Add the bot as a friend first. LINE Notify was shut down in 2025; this replaces it."
+      "back": "LINE Developers console → your Messaging API channel: issue a channel access token and copy your user ID (starts with U). Add the bot as a friend first."
     },
     "console.hint_ntfy": {
       "status": "ai_checked",
@@ -3287,7 +3415,7 @@
     },
     "console.hint_teams": {
       "status": "ai_checked",
-      "back": "In Teams: the channel's … menu → Workflows → “Post to a channel when a webhook request is received”, finish the steps and copy the URL it gives you. The old Office 365 connectors are retired."
+      "back": "In Teams: the channel's … menu → Workflows → “Post to a channel when a webhook request is received”, finish the steps and copy the URL it gives you."
     },
     "console.hint_googlechat": {
       "status": "ai_checked",
@@ -3355,15 +3483,11 @@
     },
     "console.f_public_url_h": {
       "status": "ai_checked",
-      "back": "Links in notifications use this address. When you open Bageo outside the home, enter an address that works from there."
+      "back": "Use an address that works away from home."
     },
     "console.use_this_url": {
       "status": "ai_checked",
       "back": "Fill in the address of this page: {url}"
-    },
-    "console.g_summary_d": {
-      "status": "ai_checked",
-      "back": "After each call the AI writes a short summary. There is normally nothing to set up here."
     },
     "console.sum_ready": {
       "status": "ai_checked",
@@ -3379,15 +3503,11 @@
     },
     "console.f_sum_base_h": {
       "status": "ai_checked",
-      "back": "Any OpenAI-compatible service works, e.g. https://api.openai.com/v1."
+      "back": "Any OpenAI-compatible service."
     },
     "console.f_sum_model": {
       "status": "ai_checked",
       "back": "Model"
-    },
-    "console.f_sum_model_h": {
-      "status": "ai_checked",
-      "back": "e.g. gpt-4o-mini."
     },
     "console.f_sum_key": {
       "status": "ai_checked",
@@ -3396,10 +3516,6 @@
     "console.f_sum_provider": {
       "status": "ai_checked",
       "back": "Summary service"
-    },
-    "console.f_sum_provider_h": {
-      "status": "ai_checked",
-      "back": "Uses your Gemini key by default. To use another service, choose “Another service”."
     },
     "console.sp_gemini": {
       "status": "ai_checked",
@@ -3415,7 +3531,7 @@
     },
     "console.f_cal_suggest_h": {
       "status": "ai_checked",
-      "back": "When a call settles a date (a delivery, an appointment), the summary comes with an “add to calendar” link."
+      "back": "When a call settles a date, the summary gets a calendar link."
     },
     "console.f_appt_mode": {
       "status": "ai_checked",
@@ -3423,7 +3539,7 @@
     },
     "console.f_appt_mode_h": {
       "status": "ai_checked",
-      "back": "When a caller wants to set a time, the AI does not agree on the spot; it says it will check and get back to them. You then press Accept or Decline under “To do” on the Calls page, or in the notification."
+      "back": "With “Ask me first”, decide under “To do” on the Calls page or in the notification."
     },
     "console.appt_off": {
       "status": "ai_checked",
@@ -3439,7 +3555,7 @@
     },
     "console.f_appt_sms_h": {
       "status": "ai_checked",
-      "back": "After you decide, the phone that took the call texts the caller (mobile numbers only). Off: the AI calls them back instead."
+      "back": "Mobile numbers only. Off: the AI calls back."
     },
     "console.f_appt_reply": {
       "status": "ai_checked",
@@ -3447,7 +3563,7 @@
     },
     "console.f_appt_reply_h": {
       "status": "ai_checked",
-      "back": "Automatic: a text to a mobile, an AI call-back to a landline. Hidden numbers and numbers that can't be called back (abroad, toll-free and the like) get no reply."
+      "back": "Texts a mobile; the AI calls back a landline."
     },
     "console.ar_auto": {
       "status": "ai_checked",
@@ -3467,7 +3583,7 @@
     },
     "console.f_think_h": {
       "status": "ai_checked",
-      "back": "Only for models with “thinking” in their name. Low answers fastest."
+      "back": "Thinking models only. Low is fastest."
     },
     "console.th_low": {
       "status": "ai_checked",
@@ -3511,7 +3627,7 @@
     },
     "console.ph_seen": {
       "status": "ai_checked",
-      "back": "Seen earlier, not connected now"
+      "back": "Offline now"
     },
     "console.ph_none": {
       "status": "ai_checked",
@@ -3519,11 +3635,11 @@
     },
     "console.ph_unauth": {
       "status": "ai_checked",
-      "back": "Waiting for permission: unlock the phone and accept the “Allow USB debugging?” prompt."
+      "back": "Unlock the phone and allow USB debugging."
     },
     "console.ph_offline": {
       "status": "ai_checked",
-      "back": "Offline: unplug the cable and plug it in again."
+      "back": "Offline. Unplug the USB cable and plug it in again."
     },
     "console.ph_state": {
       "status": "ai_checked",
@@ -3533,25 +3649,13 @@
       "status": "ai_checked",
       "back": "The Bageo app is not installed on this phone."
     },
-    "console.ph_link_ok": {
-      "status": "ai_checked",
-      "back": "USB link is up and the app is installed"
-    },
     "console.ph_link_bad": {
       "status": "ai_checked",
-      "back": "The USB link is not set up yet. Wait a few seconds."
-    },
-    "console.usb_off": {
-      "status": "ai_checked",
-      "back": "The USB helper is turned off"
-    },
-    "console.usb_off_d": {
-      "status": "ai_checked",
-      "back": "Phones connect to Bageo over the network instead."
+      "back": "USB link still starting. Wait a moment."
     },
     "console.usb_noadb": {
       "status": "ai_checked",
-      "back": "This computer cannot yet set up phones connected via USB"
+      "back": "USB tool not installed"
     },
     "console.usb_noadb_d": {
       "status": "ai_checked",
@@ -3575,7 +3679,7 @@
     },
     "console.chk_key_bad": {
       "status": "ai_checked",
-      "back": "Add your key so the AI can talk."
+      "back": "Not filled in."
     },
     "console.chk_owner": {
       "status": "ai_checked",
@@ -3583,7 +3687,7 @@
     },
     "console.chk_owner_bad": {
       "status": "ai_checked",
-      "back": "Tell the AI what callers call you."
+      "back": "Not filled in."
     },
     "console.chk_prompt": {
       "status": "ai_checked",
@@ -3591,7 +3695,7 @@
     },
     "console.chk_prompt_bad": {
       "status": "ai_checked",
-      "back": "Answer a few questions in “About you” so the AI sounds more like you."
+      "back": "Optional. Helps the AI sound like you."
     },
     "console.chk_phone": {
       "status": "ai_checked",
@@ -3607,7 +3711,7 @@
     },
     "console.chk_notify_bad": {
       "status": "ai_checked",
-      "back": "Add a channel to get call summaries on your phone."
+      "back": "No channel yet."
     },
     "console.chk_summary": {
       "status": "ai_checked",
@@ -3615,7 +3719,7 @@
     },
     "console.chk_summary_bad": {
       "status": "ai_checked",
-      "back": "Needs a Gemini key or another summary service."
+      "back": "Needs a Gemini key or another service."
     },
     "console.chk_ai_off": {
       "status": "ai_checked",
@@ -3631,7 +3735,7 @@
     },
     "console.chk_all": {
       "status": "ai_checked",
-      "back": "Everything is ready. Call your phone's number to try it."
+      "back": "Ready. Call the phone to try it."
     },
     "console.about": {
       "status": "ai_checked",
@@ -3927,7 +4031,7 @@
     },
     "console.nf_apprise_url": {
       "status": "ai_checked",
-      "back": "Notify URL (…/notify/KEY)"
+      "back": "Notify URL"
     },
     "console.nf_apprise_target": {
       "status": "ai_checked",
@@ -4007,7 +4111,7 @@
     },
     "console.nf_teams_url": {
       "status": "ai_checked",
-      "back": "Workflow webhook URL"
+      "back": "Workflow URL"
     },
     "console.nf_googlechat_url": {
       "status": "ai_checked",
@@ -4091,7 +4195,7 @@
     },
     "console.nf_wxpusher_token": {
       "status": "ai_checked",
-      "back": "appToken (AT_…) or SPT"
+      "back": "appToken or SPT"
     },
     "console.nf_wxpusher_target": {
       "status": "ai_checked",
@@ -4107,7 +4211,7 @@
     },
     "console.nf_smtp_url": {
       "status": "ai_checked",
-      "back": "SMTP URL (smtp://login@host:port)"
+      "back": "smtp://user@host"
     },
     "console.nf_smtp_token": {
       "status": "ai_checked",
@@ -4147,11 +4251,11 @@
     },
     "console.err_invalid_id": {
       "status": "ai_checked",
-      "back": "This item could not be found. Reload the page and try again."
+      "back": "Item not found. Refresh the page."
     },
     "console.err_sms_not_retryable": {
       "status": "ai_checked",
-      "back": "This text can't be sent again: the appointment isn't decided yet, or the text already went out."
+      "back": "Can't resend: the booking is undecided, or the text already went out."
     },
     "console.err_invalid_serial": {
       "status": "ai_checked",
@@ -4183,7 +4287,7 @@
     },
     "console.err_preview_failed": {
       "status": "ai_checked",
-      "back": "The sample could not be made. Check the Gemini API key and try again."
+      "back": "Couldn't preview. Check \"Gemini API key\"."
     },
     "console.err_bad_request": {
       "status": "ai_checked",
@@ -4191,7 +4295,7 @@
     },
     "console.err_save_failed": {
       "status": "ai_checked",
-      "back": "The settings could not be saved. Try again."
+      "back": "Couldn't save. Try again."
     },
     "console.err_empty_body": {
       "status": "ai_checked",
@@ -4199,15 +4303,15 @@
     },
     "console.err_task_not_found": {
       "status": "ai_checked",
-      "back": "This task no longer exists."
+      "back": "That to-do is gone."
     },
     "console.err_fulfill_failed": {
       "status": "ai_checked",
-      "back": "The task could not be carried out."
+      "back": "Couldn't do it. Try again."
     },
     "console.err_unknown_channel": {
       "status": "ai_checked",
-      "back": "Bageo does not know this notification service."
+      "back": "This notification service isn't supported."
     },
     "console.err_missing_field": {
       "status": "ai_checked",
@@ -4243,11 +4347,11 @@
     },
     "console.err_room_encrypted": {
       "status": "ai_checked",
-      "back": "This room is encrypted, and Bageo cannot read encrypted rooms. Use a room without encryption."
+      "back": "Encrypted rooms aren't supported. Use one that isn't."
     },
     "console.err_blocked_address": {
       "status": "ai_checked",
-      "back": "Bageo won't send to this address. Enter your notification service's own address."
+      "back": "That address won't work. Use the service's own URL."
     },
     "console.err_network_error": {
       "status": "ai_checked",
@@ -4263,7 +4367,7 @@
     },
     "console.f_mdns_name_h": {
       "status": "ai_checked",
-      "back": "Devices on the same network can open the console at http://name.local. Letters, digits and hyphens only. Empty = off."
+      "back": "Open the console at http://name.local on your network. Letters, digits and hyphens only; empty = off."
     },
     "console.cu_title": {
       "status": "ai_checked",
@@ -4272,10 +4376,6 @@
     "console.cu_copy": {
       "status": "ai_checked",
       "back": "Copy"
-    },
-    "console.cu_qr_h": {
-      "status": "ai_checked",
-      "back": "Scan the code with your phone's camera to open the console there."
     },
     "console.cu_local": {
       "status": "ai_checked",
@@ -4287,7 +4387,7 @@
     },
     "console.a2hs_title": {
       "status": "ai_checked",
-      "back": "Add this page to your home screen. Next time, just tap the icon."
+      "back": "Add to Home Screen"
     },
     "console.a2hs_install": {
       "status": "ai_checked",
@@ -4295,23 +4395,23 @@
     },
     "console.a2hs_ios": {
       "status": "ai_checked",
-      "back": "iPhone and iPad: Share → Add to Home Screen (Safari)."
+      "back": "iOS: Safari Share → Add to Home Screen"
     },
     "console.a2hs_android": {
       "status": "ai_checked",
-      "back": "Android: Chrome menu ⋮ → Add to Home screen."
+      "back": "Android: Chrome ⋮ → Add to Home screen"
     },
     "console.a2hs_desktop": {
       "status": "ai_checked",
-      "back": "Computer: the install icon at the right of the address bar (Chrome, Edge)."
+      "back": "Desktop: the install icon in the address bar"
     },
     "console.cu_ip": {
       "status": "ai_checked",
-      "back": "Phones that cannot open .local addresses (some older Android phones) use:"
+      "back": "Backup IP address:"
     },
     "console.ph_mode_normal": {
       "status": "ai_checked",
-      "back": "Normal phone: calls ring, the AI does not answer"
+      "back": "Normal phone (AI doesn't answer)"
     },
     "console.ph_app": {
       "status": "ai_checked",
@@ -4319,7 +4419,7 @@
     },
     "console.ph_need_update": {
       "status": "ai_checked",
-      "back": "Update the Bageo app on this phone to switch it from here"
+      "back": "Update the phone app to switch modes."
     },
     "console.ph_to_normal": {
       "status": "ai_checked",
@@ -4339,7 +4439,7 @@
     },
     "console.ph_to_normal_b": {
       "status": "ai_checked",
-      "back": "Calls to this phone will no longer be answered by the AI. It rings like a normal phone and someone has to pick up. You can switch back at any time."
+      "back": "Calls will ring. You answer them."
     },
     "console.ph_now_normal": {
       "status": "ai_checked",
@@ -4371,7 +4471,7 @@
     },
     "console.pm_err_no_root": {
       "status": "ai_checked",
-      "back": "the Bageo module is not running on the phone. In Magisk or KernelSU, check that Bageo Uplink is enabled, then restart the phone"
+      "back": "The module is off. Turn it on, then restart."
     },
     "console.pm_err_save_failed": {
       "status": "ai_checked",
@@ -4411,19 +4511,15 @@
     },
     "console.pm_err_network": {
       "status": "ai_checked",
-      "back": "Bageo could not be reached"
+      "back": "Can't reach Bageo. Check that it's still running."
     },
     "console.pm_err_failed": {
       "status": "ai_checked",
-      "back": "something went wrong on the phone"
-    },
-    "console.pm_err_bad_request": {
-      "status": "ai_checked",
-      "back": "the request was not understood"
+      "back": "The phone hit an error. Try again."
     },
     "console.pill_all_normal": {
       "status": "ai_checked",
-      "back": "All phones are normal phones"
+      "back": "All normal phones"
     },
     "console.tab_errands": {
       "status": "ai_checked",
@@ -4433,21 +4529,17 @@
       "status": "ai_checked",
       "back": "Ask the AI to make a call"
     },
-    "console.er_new_d": {
-      "status": "ai_checked",
-      "back": "The AI calls, takes care of it and tells you how it went. During the call you can read along and tell the AI what to do at any time."
-    },
     "console.er_to": {
       "status": "ai_checked",
       "back": "Who to call"
     },
     "console.er_to_ph": {
       "status": "ai_checked",
-      "back": "Type a name to find a contact, or a phone number"
+      "back": "Contact name or phone number"
     },
     "console.er_no_match": {
       "status": "ai_checked",
-      "back": "No contact by that name. You can also type the number."
+      "back": "No contact by that name. You can type a number."
     },
     "console.er_will_call": {
       "status": "ai_checked",
@@ -4459,7 +4551,7 @@
     },
     "console.er_need_pick": {
       "status": "ai_checked",
-      "back": "Pick a contact from the list, or type a phone number."
+      "back": "Pick a contact or type a number."
     },
     "console.er_task": {
       "status": "ai_checked",
@@ -4467,11 +4559,11 @@
     },
     "console.er_task_ph": {
       "status": "ai_checked",
-      "back": "e.g. Book a table for 4 tomorrow at 7 pm under Lee, non-smoking; if 7 is full, 7:30 to 8 is fine too\nor: Ask which day this weekend, Saturday or Sunday, suits him for dinner"
+      "back": "Example: tomorrow 7 pm, party of 4, name Lee"
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "Say what you want done and what you can accept. If the AI is unsure during the call, it asks you here."
+      "back": "The AI asks you here if it isn't sure."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -4493,37 +4585,25 @@
       "status": "ai_checked",
       "back": "You in person"
     },
-    "console.er_id_assistant_d": {
-      "status": "ai_checked",
-      "back": "The AI says it is calling for you, as your assistant."
-    },
-    "console.er_id_owner_d": {
-      "status": "ai_checked",
-      "back": "The AI speaks as you."
-    },
     "console.er_phone": {
       "status": "ai_checked",
       "back": "Number to call from"
     },
     "console.er_phone_auto": {
       "status": "ai_checked",
-      "back": "Automatic (a free line that can call this number)"
+      "back": "Auto (free line that can dial)"
     },
     "console.er_phone_normal": {
       "status": "ai_checked",
-      "back": "{name} (normal phone mode, the AI can't use it)"
+      "back": "{name} (normal phone, unavailable)"
     },
     "console.er_phone_h": {
       "status": "ai_checked",
-      "back": "A phone in normal phone mode can't make AI calls. Switch it back to AI answering on the System page."
+      "back": "In System, let the AI answer again."
     },
     "console.er_pre_t": {
       "status": "ai_checked",
       "back": "A few details are missing"
-    },
-    "console.er_pre_d": {
-      "status": "ai_checked",
-      "back": "Add them so the AI doesn't have to stop and ask during the call."
     },
     "console.er_pre_ok": {
       "status": "ai_checked",
@@ -4531,7 +4611,7 @@
     },
     "console.er_pre_go": {
       "status": "ai_checked",
-      "back": "Skip, ask during the call"
+      "back": "Skip and call"
     },
     "console.er_pre_sim": {
       "status": "ai_checked",
@@ -4576,10 +4656,6 @@
     "console.er_empty_title": {
       "status": "ai_checked",
       "back": "No errands yet"
-    },
-    "console.er_empty_body": {
-      "status": "ai_checked",
-      "back": "Write above what needs doing. The AI calls, handles it and tells you the result."
     },
     "console.er_st_queued": {
       "status": "ai_checked",
@@ -4647,11 +4723,11 @@
     },
     "console.er_redial_h": {
       "status": "ai_checked",
-      "back": "If the call does not go through (no answer, busy, voicemail), it calls again after {gap} s until someone answers, for at most {min} minutes."
+      "back": "If unanswered, redial every {gap} s, up to {min} min."
     },
     "console.er_redial_wait": {
       "status": "ai_checked",
-      "back": "Call until answered: attempt {n} did not succeed, it will call again at {time}"
+      "back": "Try {n} missed. Redial at {time}"
     },
     "console.er_via": {
       "status": "ai_checked",
@@ -4685,10 +4761,6 @@
       "status": "ai_checked",
       "back": "Nobody has spoken yet."
     },
-    "console.er_watching": {
-      "status": "ai_checked",
-      "back": "You're watching: when unsure, the AI asks you first."
-    },
     "console.er_who_ai": {
       "status": "ai_checked",
       "back": "AI"
@@ -4715,7 +4787,7 @@
     },
     "console.er_q_over": {
       "status": "ai_checked",
-      "back": "Time's up, the AI will decide"
+      "back": "Timed out. The AI will decide."
     },
     "console.er_q_ph": {
       "status": "ai_checked",
@@ -4747,7 +4819,7 @@
     },
     "console.er_hangup_b": {
       "status": "ai_checked",
-      "back": "The AI ends the call right away. The errand may not be done yet."
+      "back": "The task may not be finished."
     },
     "console.er_hung_up": {
       "status": "ai_checked",
@@ -4795,7 +4867,7 @@
     },
     "console.er_options": {
       "status": "ai_checked",
-      "back": "Their options. Pick one and the AI calls back with it:"
+      "back": "Pick one for the AI to call back about:"
     },
     "console.er_reply_own": {
       "status": "ai_checked",
@@ -4804,10 +4876,6 @@
     "console.er_fu_title": {
       "status": "ai_checked",
       "back": "Reply, and have the AI call again"
-    },
-    "console.er_fu_h": {
-      "status": "ai_checked",
-      "back": "The AI calls {who} again and replies with this."
     },
     "console.er_fu_go": {
       "status": "ai_checked",
@@ -4835,7 +4903,7 @@
     },
     "console.er_delete_b": {
       "status": "ai_checked",
-      "back": "It leaves this list. The call records stay."
+      "back": "The call record stays."
     },
     "console.er_deleted": {
       "status": "ai_checked",
@@ -4859,7 +4927,7 @@
     },
     "console.er_err_not_allowed": {
       "status": "ai_checked",
-      "back": "The AI can't call this number (emergency, special or premium-rate number)."
+      "back": "Can't dial emergency, short, or premium numbers."
     },
     "console.er_err_no_sim_for_country": {
       "status": "ai_checked",
@@ -4867,7 +4935,7 @@
     },
     "console.er_err_sim_unknown": {
       "status": "ai_checked",
-      "back": "This phone hasn't taken a call yet, so the system doesn't know which SIMs it has. Call it once, then try again."
+      "back": "No line yet. Call this phone once, then try again."
     },
     "console.er_err_no_task": {
       "status": "ai_checked",
@@ -4875,23 +4943,23 @@
     },
     "console.er_err_task_too_long": {
       "status": "ai_checked",
-      "back": "That's too long: at most 1,000 characters."
+      "back": "1,000 characters at most."
     },
     "console.er_err_no_phone": {
       "status": "ai_checked",
-      "back": "No AI phone is available right now (none connected, or all in normal phone mode)."
+      "back": "No AI phone is free. Check the connection and mode."
     },
     "console.er_err_not_found": {
       "status": "ai_checked",
-      "back": "That errand or contact no longer exists."
+      "back": "That errand or contact is gone."
     },
     "console.er_err_busy": {
       "status": "ai_checked",
-      "back": "This call is still queued or on the line. Try again after it ends."
+      "back": "The call isn't over. Try again later."
     },
     "console.er_err_not_on_call": {
       "status": "ai_checked",
-      "back": "The call has ended, so the AI can't pass this on."
+      "back": "The call has ended. The AI can't hear this."
     },
     "console.er_ct_call": {
       "status": "ai_checked",
@@ -4903,7 +4971,7 @@
     },
     "console.f_er_identity_h": {
       "status": "ai_checked",
-      "back": "Who the AI says it is when it calls for you. Each errand can still pick its own."
+      "back": "You can still change it for each errand."
     },
     "console.er_id_opt_assistant": {
       "status": "ai_checked",
@@ -4943,7 +5011,7 @@
     },
     "console.ct_kind_whitelist": {
       "status": "ai_checked",
-      "back": "Whitelist (family and friends; can be put through to you)"
+      "back": "Whitelist (can transfer)"
     },
     "console.ct_kind_blacklist": {
       "status": "ai_checked",
@@ -4951,19 +5019,15 @@
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
-      "back": "Stall list (the AI wastes their time from the start)"
+      "back": "Stall list"
     },
-    "console.ct_kind_help": {
+    "console.wl_call_terms_full": {
       "status": "ai_checked",
-      "back": "How calls from this number are handled."
+      "back": "Full terms"
     },
     "console.wl_title": {
       "status": "ai_checked",
       "back": "Forward to your phone"
-    },
-    "console.wl_desc": {
-      "status": "ai_checked",
-      "back": "Choose who can reach you and when. This does not replace emergency services."
     },
     "console.f_wl_mode": {
       "status": "ai_checked",
@@ -4985,17 +5049,13 @@
       "status": "ai_checked",
       "back": "e.g. 0912345678"
     },
-    "console.f_wl_num_h": {
-      "status": "ai_checked",
-      "back": "The number the phone calls when something is urgent."
-    },
     "console.f_ui_pw": {
       "status": "ai_checked",
       "back": "Console password"
     },
     "console.f_ui_pw_h": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Remembered 30 days in this browser, and it can't be removed."
     },
     "console.pw_setup_title": {
       "status": "ai_checked",
@@ -5003,15 +5063,11 @@
     },
     "console.pw_setup_body": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Set a password before you can use it."
     },
     "console.pw_setup_ph": {
       "status": "ai_checked",
       "back": "At least 8 characters"
-    },
-    "console.pw_setup_help": {
-      "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
     },
     "console.pw_setup_save": {
       "status": "ai_checked",
@@ -5037,10 +5093,6 @@
       "status": "ai_checked",
       "back": "More options"
     },
-    "console.g_region_d": {
-      "status": "ai_checked",
-      "back": "Most people never need these."
-    },
     "console.nf_discord_token": {
       "status": "ai_checked",
       "back": "Bot token"
@@ -5059,39 +5111,35 @@
     },
     "console.nf_slack_app_token": {
       "status": "ai_checked",
-      "back": "App-level token (for chat commands)"
+      "back": "App token (commands)"
     },
     "console.n_ctl_users_ph_discord": {
       "status": "ai_checked",
-      "back": "Discord user IDs, e.g. 123456789012345678"
+      "back": "Example: 123456789012345678"
     },
     "console.n_ctl_users_ph_slack": {
       "status": "ai_checked",
-      "back": "Slack member IDs, e.g. U0123ABCD"
+      "back": "Example: U0123ABCD"
     },
     "console.n_ctl_users_ph_matrix": {
       "status": "ai_checked",
-      "back": "Matrix IDs, e.g. @lee:example.org"
+      "back": "Example: @lee:example.org"
     },
     "console.n_ctl_users_h_discord": {
       "status": "ai_checked",
-      "back": "In a server channel, list who may give commands, or nobody can. In a private message you can leave this empty. Your ID: turn on Developer Mode, then right-click your name → Copy User ID."
+      "back": "Your ID: turn on Developer Mode, then right-click your name → Copy User ID."
     },
     "console.n_ctl_users_h_slack": {
       "status": "ai_checked",
-      "back": "In a channel, list who may give commands, or nobody can. In a direct message you can leave this empty. Your member ID: open your profile → ⋮ → Copy member ID."
+      "back": "Your member ID: open your profile → ⋮ → Copy member ID."
     },
     "console.n_ctl_users_h_matrix": {
       "status": "ai_checked",
-      "back": "In a room with other people, list who may give commands, or nobody can. A room with only you and the bot can stay empty. A Matrix ID looks like @name:matrix.org."
+      "back": "A Matrix ID looks like @name:matrix.org."
     },
     "console.n_ctl_h_slack": {
       "status": "ai_checked",
-      "back": "Check calls, have the AI call someone and handle to-dos right from this chat. Send \"@your bot /help\" for the commands."
-    },
-    "console.n_ctl_h_matrix": {
-      "status": "ai_checked",
-      "back": "Check calls, have the AI call someone and handle to-dos right from this chat. Send \"@your bot /help\" for the commands."
+      "back": "Send \"@your bot /help\" for the commands."
     },
     "console.k_ai_errand": {
       "status": "ai_checked",
@@ -5111,7 +5159,7 @@
     },
     "console.ev_whitelist_urgent_call_ai_ended": {
       "status": "ai_checked",
-      "back": "Urgent: the AI dropped off while calling you"
+      "back": "Urgent transfer stopped (AI left first)"
     },
     "console.urg_why_no_answer": {
       "status": "ai_checked",
@@ -5167,11 +5215,11 @@
     },
     "console.d_del_call_t": {
       "status": "ai_checked",
-      "back": "Delete this call?"
+      "back": "Delete this call record?"
     },
     "console.d_del_call_b": {
       "status": "ai_checked",
-      "back": "Its summary, transcript, and recording will be permanently deleted."
+      "back": "Summary, transcript and recording go too. Can't undo."
     },
     "console.d_del_call_done": {
       "status": "ai_checked",
@@ -5183,11 +5231,11 @@
     },
     "console.calls_clear_t": {
       "status": "ai_checked",
-      "back": "Delete all call history?"
+      "back": "Delete all call records?"
     },
     "console.calls_clear_b": {
       "status": "ai_checked",
-      "back": "All finished calls and their recordings will be permanently deleted. Calls in progress will stay."
+      "back": "Can't undo. Calls in progress stay."
     },
     "console.calls_cleared": {
       "status": "ai_checked",
@@ -5195,7 +5243,7 @@
     },
     "console.err_call_in_progress": {
       "status": "ai_checked",
-      "back": "Wait until the call ends before deleting it."
+      "back": "Wait until the call ends."
     },
     "console.ph_forget": {
       "status": "ai_checked",
@@ -5203,11 +5251,11 @@
     },
     "console.ph_forget_t": {
       "status": "ai_checked",
-      "back": "Delete “{name}”?"
+      "back": "Delete \"{name}\"?"
     },
     "console.ph_forget_b": {
       "status": "ai_checked",
-      "back": "Removes this offline phone from the list. Past call records stay."
+      "back": "Removed from the list only. Call records stay."
     },
     "console.ph_forgot": {
       "status": "ai_checked",
@@ -5215,11 +5263,11 @@
     },
     "console.err_device_online": {
       "status": "ai_checked",
-      "back": "Disconnect this phone first before deleting it."
+      "back": "Disconnect it first, then delete."
     },
     "console.err_device_in_call": {
       "status": "ai_checked",
-      "back": "Wait until the call on this phone ends."
+      "back": "Wait until the call ends."
     },
     "console.ph_sim_num_ph": {
       "status": "ai_checked",
@@ -5259,7 +5307,7 @@
     },
     "console.ct_bad_prefix": {
       "status": "ai_checked",
-      "back": "Only Blacklist numbers can end with *, with at least 3 digits before it, not counting leading zeros."
+      "back": "Only Blacklist numbers can end with *, with at least 3 digits before * (leading zeros don't count)."
     },
     "console.tab_sms": {
       "status": "ai_checked",
@@ -5303,7 +5351,7 @@
     },
     "console.sms_empty_d": {
       "status": "ai_checked",
-      "back": "Texts your phones receive show up here once the SMS forwarder is running."
+      "back": "Texts the phone receives show up here."
     },
     "console.sms_none_found": {
       "status": "ai_checked",
@@ -5320,10 +5368,6 @@
     "console.sms_new": {
       "status": "ai_checked",
       "back": "New message"
-    },
-    "console.sms_pick": {
-      "status": "ai_checked",
-      "back": "Pick a conversation, or press “New message”."
     },
     "console.sms_to": {
       "status": "ai_checked",
@@ -5359,7 +5403,7 @@
     },
     "console.sms_unsure": {
       "status": "ai_checked",
-      "back": "Not confirmed yet"
+      "back": "Send status unknown"
     },
     "console.sms_retry": {
       "status": "ai_checked",
@@ -5403,11 +5447,11 @@
     },
     "console.sms_err_old_app": {
       "status": "ai_checked",
-      "back": "This phone's app is too old to send texts."
+      "back": "Update the phone app to send texts."
     },
     "console.sms_err_permission": {
       "status": "ai_checked",
-      "back": "The phone's app may not send texts. Allow it on the phone."
+      "back": "Allow texts for the app on the phone."
     },
     "console.sms_err_no_service": {
       "status": "ai_checked",
@@ -5431,7 +5475,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Calls and recordings, texts, errands and to-dos older than this are deleted automatically."
+      "back": "Older calls, texts, errands and to-dos are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -5439,7 +5483,7 @@
     },
     "console.f_phone_wifi_h": {
       "status": "ai_checked",
-      "back": "On: a phone plugged in by USB once keeps working over Wi-Fi after you unplug it. Off: phones connect by USB only."
+      "back": "After one USB connection, Wi-Fi works."
     },
     "console.repair_btn": {
       "status": "ai_checked",
@@ -5447,7 +5491,7 @@
     },
     "console.f_repair_h": {
       "status": "ai_checked",
-      "back": "Use this if a phone was lost or someone else used it."
+      "back": "Use if a phone was lost or given away."
     },
     "console.repair_t": {
       "status": "ai_checked",
@@ -5455,11 +5499,11 @@
     },
     "console.repair_b": {
       "status": "ai_checked",
-      "back": "Phones on Wi-Fi are disconnected. Plug each one in by USB once more to connect it again."
+      "back": "Wi-Fi phones disconnect. Plug in USB again."
     },
     "console.repair_done": {
       "status": "ai_checked",
-      "back": "Phones paired again. Plug each Wi-Fi phone in by USB once."
+      "back": "Pairing reset. Plug in USB to connect."
     },
     "console.ph_link_usb": {
       "status": "ai_checked",
@@ -5475,7 +5519,7 @@
     },
     "console.g_backup_d": {
       "status": "ai_checked",
-      "back": "Backup files hold your keys and passwords. Keep them where only you can get them."
+      "back": "Backups hold keys and passwords. Keep them private."
     },
     "console.bk_schedule": {
       "status": "ai_checked",
@@ -5511,7 +5555,7 @@
     },
     "console.bk_dir_h": {
       "status": "ai_checked",
-      "back": "Leave empty to use the default location. Otherwise type the full path of a folder."
+      "back": "Blank uses the default. A custom folder needs a full path."
     },
     "console.bk_open": {
       "status": "ai_checked",
@@ -5539,7 +5583,7 @@
     },
     "console.bk_calls_h": {
       "status": "ai_checked",
-      "back": "Backup files get much bigger."
+      "back": "Texts and the To do list come along too. The file gets much bigger."
     },
     "console.bk_files": {
       "status": "ai_checked",
@@ -5591,11 +5635,11 @@
     },
     "console.bk_st_ok": {
       "status": "ai_checked",
-      "back": "Last backup: {time}, done."
+      "back": "Last backup: {time}"
     },
     "console.bk_st_fail": {
       "status": "ai_checked",
-      "back": "Last backup failed ({time}). {why}"
+      "back": "Last backup failed ({time}): {why}"
     },
     "console.bk_st_next": {
       "status": "ai_checked",
@@ -5639,7 +5683,7 @@
     },
     "console.bk_dlg_title": {
       "status": "ai_checked",
-      "back": "Restore from this backup?"
+      "back": "Restore this backup?"
     },
     "console.bk_dlg_when": {
       "status": "ai_checked",
@@ -5659,11 +5703,11 @@
     },
     "console.bk_warn_newer_version": {
       "status": "ai_checked",
-      "back": "This backup comes from a newer Bageo. Some settings may not work here."
+      "back": "From a newer Bageo. Some settings may not apply."
     },
     "console.bk_warn_plain_settings_file": {
       "status": "ai_checked",
-      "back": "This is a plain settings file, so only settings are restored."
+      "back": "Old format. Only settings are restored."
     },
     "console.bk_warn_password": {
       "status": "ai_checked",
@@ -5671,7 +5715,7 @@
     },
     "console.bk_dlg_note": {
       "status": "ai_checked",
-      "back": "Before restoring, Bageo saves your current settings to a separate file."
+      "back": "Current settings are saved first."
     },
     "console.bk_dlg_ok": {
       "status": "ai_checked",
@@ -5687,55 +5731,51 @@
     },
     "console.bk_done_restart": {
       "status": "ai_checked",
-      "back": "Reopen Bageo for everything to take effect."
+      "back": "Reopen Bageo to apply all settings."
     },
     "console.err_backup_dir_unwritable": {
       "status": "ai_checked",
-      "back": "Can't save to that folder. Pick another folder and type its full path."
+      "back": "Can't write there. Enter another full path."
     },
     "console.bk_err_busy": {
       "status": "ai_checked",
-      "back": "A backup or restore is already under way. Try again when it finishes."
-    },
-    "console.bk_err_dir_unwritable": {
-      "status": "ai_checked",
-      "back": "Can't save to the backup folder. Pick another folder."
+      "back": "A backup or restore is running. Try later."
     },
     "console.bk_err_disk_full": {
       "status": "ai_checked",
-      "back": "The disk is full. Free up some space or pick another folder."
+      "back": "Disk is full. Free some space."
     },
     "console.bk_err_io": {
       "status": "ai_checked",
-      "back": "The backup didn't work. Try again in a moment."
+      "back": "Backup failed. Try again later."
     },
     "console.bk_err_not_backup": {
       "status": "ai_checked",
-      "back": "This isn't a Bageo backup file. Pick another file."
+      "back": "Not a Bageo backup. Pick another file."
     },
     "console.bk_err_damaged": {
       "status": "ai_checked",
-      "back": "This backup file is damaged. Try another one."
+      "back": "Backup file is damaged. Use another."
     },
     "console.bk_err_too_new": {
       "status": "ai_checked",
-      "back": "This backup comes from a newer Bageo than this one. Install the newer version first."
+      "back": "Update Bageo before restoring."
     },
     "console.bk_err_too_large": {
       "status": "ai_checked",
-      "back": "The file is over 200 MB. Use a settings-only backup instead."
+      "back": "Over 200 MB. Use a settings-only backup."
     },
     "console.bk_err_expired": {
       "status": "ai_checked",
-      "back": "This took too long. Choose the file again."
+      "back": "Timed out. Choose the file again."
     },
     "console.bk_err_call_active": {
       "status": "ai_checked",
-      "back": "A call is in progress. Try again when it ends."
+      "back": "Wait until the call ends."
     },
     "console.bk_err_not_local": {
       "status": "ai_checked",
-      "back": "The folder can only be opened on the computer that runs Bageo."
+      "back": "Open it on the computer running Bageo."
     },
     "console.bk_item_keys": {
       "status": "ai_checked",
@@ -5763,11 +5803,11 @@
     },
     "console.bk_warn_keys_kept": {
       "status": "ai_checked",
-      "back": "The keys, passwords and connections on this computer stay as they are."
+      "back": "Current keys, password, and connections stay."
     },
     "console.bk_warn_connections": {
       "status": "ai_checked",
-      "back": "Where notifications go and who can control Bageo remotely will change to what this file says."
+      "back": "Notification channels and remote access will change."
     },
     "console.bk_dlg_size": {
       "status": "ai_checked",
@@ -5779,15 +5819,15 @@
     },
     "console.bk_err_need_password": {
       "status": "ai_checked",
-      "back": "To download this, open the console on the computer that runs Bageo, or set a console password first."
+      "back": "Set a console password, or download on this computer."
     },
     "console.bk_err_bad_request": {
       "status": "ai_checked",
-      "back": "Something is wrong with the file or the request. Choose the file again and retry."
+      "back": "Couldn't read it. Choose the file again."
     },
     "console.bk_err_not_found": {
       "status": "ai_checked",
-      "back": "That backup file is no longer there. Reload the page and pick another one."
+      "back": "Backup not found. Reload the page."
     },
     "console.bk_encrypt": {
       "status": "ai_checked",
@@ -5795,7 +5835,7 @@
     },
     "console.bk_encrypt_h": {
       "status": "ai_checked",
-      "back": "Protects the copies you keep on an external drive, in a cloud folder or on a network folder."
+      "back": "Turn on for cloud or external drives."
     },
     "console.bk_pw": {
       "status": "ai_checked",
@@ -5803,7 +5843,7 @@
     },
     "console.bk_pw_h": {
       "status": "ai_checked",
-      "back": "If you forget the password, these backups can't be opened, and Bageo can't recover them either."
+      "back": "A lost password can't be recovered."
     },
     "console.bk_exp_enc": {
       "status": "ai_checked",
@@ -5823,7 +5863,7 @@
     },
     "console.bk_unlock_t": {
       "status": "ai_checked",
-      "back": "This backup is encrypted. Enter its password."
+      "back": "Enter the backup password."
     },
     "console.bk_unlock_btn": {
       "status": "ai_checked",
@@ -5832,18 +5872,6 @@
     "console.bk_encrypted": {
       "status": "ai_checked",
       "back": "Encrypted"
-    },
-    "console.bk_err_wrong_password": {
-      "status": "ai_checked",
-      "back": "Wrong password. Try again."
-    },
-    "console.bk_err_backup_password_short": {
-      "status": "ai_checked",
-      "back": "The password needs at least 8 characters."
-    },
-    "console.err_backup_password_short": {
-      "status": "ai_checked",
-      "back": "The backup password needs at least 8 characters."
     },
     "console.err_backup_password_missing": {
       "status": "ai_checked",
@@ -5855,11 +5883,11 @@
     },
     "console.cu_lan": {
       "status": "ai_checked",
-      "back": "Phones and computers on the same Wi-Fi can open the console at this address."
+      "back": "Any device on this Wi-Fi can open it."
     },
     "console.cu_lan_nopw": {
       "status": "ai_checked",
-      "back": "Phones and computers on the same Wi-Fi can use this address. Set a console password before opening it on another device."
+      "back": "Set a console password before other devices can open it."
     },
     "console.cu_set_pw": {
       "status": "ai_checked",
@@ -5891,39 +5919,23 @@
     },
     "console.bk_del_need_password": {
       "status": "ai_checked",
-      "back": "To delete it, open the console on the computer that runs Bageo, or set a console password first."
+      "back": "Set a console password, or delete on this computer."
     },
     "console.f_wl_mode_h_direct": {
       "status": "ai_checked",
-      "back": "This phone doesn't answer; your carrier forwards the call to your number and the AI stays silent. First switch the phone to normal phone and dial **67*your number# to turn on forward-when-busy, or callers reach voicemail."
+      "back": "Switch to “Normal phone” and dial **67*your number#."
     },
     "console.f_wl_mode_h_emergency": {
       "status": "ai_checked",
-      "back": "The AI answers first; if it's urgent, it asks the caller to hold and calls you, and once you pick up you talk to them directly. If you don't answer, the AI says you'll call back. Without your number, you only get an alert."
+      "back": "Without your number, you only get a notification."
     },
     "console.wl_call_terms_title": {
       "status": "ai_checked",
-      "back": "Before you turn this on"
-    },
-    "console.wl_call_terms_1": {
-      "status": "ai_checked",
-      "back": "The AI can get it wrong: it may not call you about something truly urgent, or may call you when it isn't."
+      "back": "Turn on transfer?"
     },
     "console.wl_call_terms_2": {
       "status": "ai_checked",
-      "back": "This does not replace emergency services. If a life is at risk, the caller should call the local emergency number directly."
-    },
-    "console.wl_call_terms_3": {
-      "status": "ai_checked",
-      "back": "The call to you is made from this phone's SIM. Your carrier charges as usual; international or roaming calls may cost more."
-    },
-    "console.wl_call_terms_4": {
-      "status": "ai_checked",
-      "back": "After you are put through, the call is recorded according to your settings. You are responsible for following local laws about telling people they are recorded."
-    },
-    "console.wl_call_terms_5": {
-      "status": "ai_checked",
-      "back": "The call to you may not get through. You use this at your own risk; Bageo and its developers are not liable for any loss."
+      "back": "Not a substitute for emergency services."
     },
     "console.wl_call_terms_ok": {
       "status": "ai_checked",
@@ -5951,11 +5963,7 @@
     },
     "console.f_wl_who_others_h": {
       "status": "ai_checked",
-      "back": "Includes hidden numbers. A stranger saying it's urgent may be a scam; turn this on only if you need it."
-    },
-    "console.f_wl_who_h": {
-      "status": "ai_checked",
-      "back": "People on the Blacklist or the Stall list are never forwarded."
+      "back": "Includes hidden numbers. Watch for scams."
     },
     "console.wl_enable": {
       "status": "ai_checked",
@@ -5965,17 +5973,13 @@
       "status": "ai_checked",
       "back": "Pair a phone by IP address"
     },
-    "console.ippair_h": {
-      "status": "ai_checked",
-      "back": "Use this when Bageo runs in Docker or on another computer and the phone can't be plugged in."
-    },
     "console.ippair_btn": {
       "status": "ai_checked",
       "back": "Get a pairing code"
     },
     "console.ippair_step": {
       "status": "ai_checked",
-      "back": "In the Bageo app on the phone, tap \"Connect by IP address\" and enter:"
+      "back": "In the phone app, tap “Connect by IP address” and enter:"
     },
     "console.ippair_addr": {
       "status": "ai_checked",
@@ -5991,11 +5995,11 @@
     },
     "console.ippair_docker": {
       "status": "ai_checked",
-      "back": "Enter the IP of the Docker host"
+      "back": "Enter the host IP"
     },
     "console.ippair_need_password": {
       "status": "ai_checked",
-      "back": "To get a pairing code from another device, set a console password first, or open the console on the computer that runs Bageo."
+      "back": "Set a console password, or generate the code here."
     },
     "console.err_phone_wifi_off": {
       "status": "ai_checked",
@@ -6007,7 +6011,7 @@
     },
     "console.f_home_country_h": {
       "status": "ai_checked",
-      "back": "The AI follows this region's way of speaking and everyday habits. Automatic: from the phone number."
+      "back": "Answers in the local style. Automatic by default."
     },
     "console.hc_auto": {
       "status": "ai_checked",
@@ -6032,10 +6036,6 @@
     "console.pk_restore": {
       "status": "ai_checked",
       "back": "Restore the built-in version"
-    },
-    "console.pk_h": {
-      "status": "ai_checked",
-      "back": "Downloaded straight from GitHub, never through us."
     },
     "console.pk_checking": {
       "status": "ai_checked",
@@ -6067,11 +6067,11 @@
     },
     "console.pk_r_restart": {
       "status": "ai_checked",
-      "back": "Restart Bageo, then check again."
+      "back": "Restart Bageo, then try again."
     },
     "console.pk_r_io": {
       "status": "ai_checked",
-      "back": "Can't save it. Check there is free disk space."
+      "back": "Can't save. Check free disk space."
     },
     "console.pk_r_busy": {
       "status": "ai_checked",
@@ -6111,7 +6111,7 @@
     },
     "console.ts_1_d": {
       "status": "ai_checked",
-      "back": "Like a close friend: warm, relaxed and chatty."
+      "back": "Warm and relaxed, like a friend."
     },
     "console.ts_2_d": {
       "status": "ai_checked",
@@ -6119,11 +6119,11 @@
     },
     "console.ts_3_d": {
       "status": "ai_checked",
-      "back": "Like most people on the phone: not too casual, not stiff."
+      "back": "Natural. Not too casual or stiff."
     },
     "console.ts_4_d": {
       "status": "ai_checked",
-      "back": "Polite and careful, as with someone you don't know well."
+      "back": "Polite and careful."
     },
     "console.ts_5_d": {
       "status": "ai_checked",
@@ -6163,7 +6163,7 @@
     },
     "console.ab_suggested": {
       "status": "ai_checked",
-      "back": "Talk style set to “{level}” to match. You can change it."
+      "back": "Talk style set to “{level}”."
     },
     "console.ab_work": {
       "status": "ai_checked",
@@ -6191,7 +6191,7 @@
     },
     "console.ab_say_h": {
       "status": "ai_checked",
-      "back": "Press Enter or add a comma after each phrase. The AI uses your phrases now and then and avoids the others."
+      "back": "Press Enter or a comma to add."
     },
     "console.ab_asks": {
       "status": "ai_checked",
@@ -6239,23 +6239,11 @@
     },
     "console.lang_partial": {
       "status": "ai_checked",
-      "back": "Some features don't support this language yet: stalling sales and scam calls, call scenario hints, short replies, and voice samples."
-    },
-    "console.lang_fallback": {
-      "status": "ai_checked",
-      "back": "This language isn't available right now, so calls will be in English for now."
+      "back": "Not yet: stall, scenario hints, and samples."
     },
     "console.lang_load_failed": {
       "status": "ai_checked",
-      "back": "Couldn't load that language. Staying in the current one."
-    },
-    "console.lang_unreviewed_note": {
-      "status": "ai_checked",
-      "back": "This language has not been checked by a native speaker yet."
-    },
-    "console.lang_help_fix": {
-      "status": "ai_checked",
-      "back": "Help fix it"
+      "back": "Couldn't load it. Staying on the current language."
     },
     "console.ex_deleting": {
       "status": "ai_checked",
@@ -6263,7 +6251,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "All 63 languages work for calls right away. Download a language pack to also show menus or notifications in it. Downloaded straight from GitHub."
+      "back": "A pack changes the console, not calls."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6299,7 +6287,7 @@
     },
     "console.ex_r_in_use": {
       "status": "ai_checked",
-      "back": "Deletion is not possible while the language is selected in settings."
+      "back": "In use. Switch language before deleting."
     },
     "console.ex_search_ph": {
       "status": "ai_checked",
@@ -6307,7 +6295,7 @@
     },
     "console.lp_ask": {
       "status": "ai_checked",
-      "back": "Download the {name} language pack? ({size})"
+      "back": "Download the {name} pack ({size})?"
     },
     "console.lp_not_now": {
       "status": "ai_checked",
@@ -6325,10 +6313,6 @@
       "status": "ai_checked",
       "back": "Couldn't download or delete the language pack. Try again."
     },
-    "console.ex_switched": {
-      "status": "ai_checked",
-      "back": "The console has been switched to the language: {lang}."
-    },
     "console.ex_title": {
       "status": "ai_checked",
       "back": "Other languages"
@@ -6341,49 +6325,17 @@
       "status": "ai_checked",
       "back": "Automatically download matching languages"
     },
-    "console.f_extras_auto_h": {
-      "status": "ai_checked",
-      "back": "When signed in, downloads your browser or SIM card languages and local illustrations directly from GitHub."
-    },
     "console.vp_delete": {
       "status": "ai_checked",
       "back": "Delete"
-    },
-    "console.vp_r_bad_pack": {
-      "status": "ai_checked",
-      "back": "Something is wrong with this file, so it was not used."
-    },
-    "console.vp_r_busy": {
-      "status": "ai_checked",
-      "back": "Still processing. Try again in a moment."
-    },
-    "console.vp_r_installed": {
-      "status": "ai_checked",
-      "back": "Downloaded. Voice samples now use this."
-    },
-    "console.vp_r_io": {
-      "status": "ai_checked",
-      "back": "Saving failed. Check whether there is enough space on the disk."
-    },
-    "console.vp_r_not_listed": {
-      "status": "ai_checked",
-      "back": "This is not a voice file that Bageo knows."
-    },
-    "console.vp_r_offline": {
-      "status": "ai_checked",
-      "back": "Connection is not possible. Try again later."
     },
     "console.vp_r_removed": {
       "status": "ai_checked",
       "back": "Deleted."
     },
-    "console.vp_r_update_bageo": {
-      "status": "ai_checked",
-      "back": "First update Bageo."
-    },
     "console.ph_fit_untested": {
       "status": "ai_checked",
-      "back": "The sound of calls has not been tested yet: call this phone from another phone and talk to the AI for about 20 seconds. Then Bageo will set it up itself."
+      "back": "Call this phone for about 20 seconds to tune audio."
     },
     "console.ph_fit_adjusted": {
       "status": "ai_checked",
@@ -6391,15 +6343,15 @@
     },
     "console.ph_fit_problem": {
       "status": "ai_checked",
-      "back": "The AI's voice kept cutting out during a call, and this phone has no other settings left to try. See “First use on a new phone” in the manual."
+      "back": "Audio problem. See “First use on a new phone”."
     },
     "console.ph_fit_unsupported": {
       "status": "ai_checked",
-      "back": "This phone cannot send the AI's voice into calls"
+      "back": "This phone can't play AI audio on calls."
     },
     "console.ph_fit_ask": {
       "status": "ai_checked",
-      "back": "Did you hear the AI's voice in the last call?"
+      "back": "Did you hear the AI on that call?"
     },
     "console.ph_fit_yes": {
       "status": "ai_checked",
@@ -6411,15 +6363,15 @@
     },
     "console.ph_fit_retest": {
       "status": "ai_checked",
-      "back": "Other settings for the sound of calls are ready. Call this phone again to test them."
+      "back": "Audio settings changed. Call again to test."
     },
     "console.ph_fit_noted": {
       "status": "ai_checked",
-      "back": "Recorded: the sound of calls on this phone has a problem"
+      "back": "Call audio problem noted."
     },
     "console.bk_app_note": {
       "status": "ai_checked",
-      "back": "Backups are kept inside Bageo and are deleted with the app. To keep one, tap “Download” to save it on your phone."
+      "back": "Removing the app deletes backups. Tap “Download” to keep one."
     },
     "console.bk_calls_phone": {
       "status": "ai_checked",
@@ -6427,7 +6379,7 @@
     },
     "console.bk_encrypt_h_phone": {
       "status": "ai_checked",
-      "back": "Protects the copies you save to the cloud or send elsewhere."
+      "back": "Turn on for cloud or shared copies."
     },
     "console.bk_err_read_failed": {
       "status": "ai_checked",
@@ -6441,13 +6393,9 @@
       "status": "ai_checked",
       "back": "Live conversation"
     },
-    "console.d_live_phone": {
-      "status": "ai_checked",
-      "back": "The call is still going. The summary appears after it ends."
-    },
     "console.d_live_wait": {
       "status": "ai_checked",
-      "back": "Once the AI picks up, what both sides say shows up here."
+      "back": "After the AI picks up, the conversation shows up here."
     },
     "console.d_tr_btn": {
       "status": "ai_checked",
@@ -6459,7 +6407,7 @@
     },
     "console.d_tr_fail": {
       "status": "ai_checked",
-      "back": "Couldn't translate: the phone has no offline translation for this language and the summary service didn't answer."
+      "back": "Couldn't translate: download offline translation or try again."
     },
     "console.d_tr_get": {
       "status": "ai_checked",
@@ -6471,11 +6419,11 @@
     },
     "console.d_tr_need": {
       "status": "ai_checked",
-      "back": "This phone has no offline translation for {langs} yet. Download it to translate on the phone without using quota."
+      "back": "Download offline translation for {langs}."
     },
     "console.er_need_phone": {
       "status": "ai_checked",
-      "back": "Your phone isn't ready yet. Wait a few seconds; if this stays, reopen the app."
+      "back": "Phone isn't ready. Wait, or reopen the app."
     },
     "console.err_try_again": {
       "status": "ai_checked",
@@ -6495,23 +6443,11 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Calls and recordings, errands and to-dos older than this are deleted automatically."
+      "back": "Older calls, recordings, errands and to-dos are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
-      "back": "Original phone mode restored; calls ring normally."
-    },
-    "console.m_ai_off_tag": {
-      "status": "ai_checked",
-      "back": "Normal phone"
-    },
-    "console.m_ai_on_desc": {
-      "status": "ai_checked",
-      "back": "Incoming calls are answered and screened by AI."
-    },
-    "console.m_ai_on_tag": {
-      "status": "ai_checked",
-      "back": "Active"
+      "back": "Calls ring as usual."
     },
     "console.m_ai_title": {
       "status": "ai_checked",
@@ -6547,7 +6483,7 @@
     },
     "console.m_chk_dialer_d": {
       "status": "ai_checked",
-      "back": "Set to Bageo while AI answers; restored automatically when off."
+      "back": "Switches when AI answering is on."
     },
     "console.m_chk_dnd": {
       "status": "ai_checked",
@@ -6555,7 +6491,7 @@
     },
     "console.m_chk_dnd_d": {
       "status": "ai_checked",
-      "back": "Lets Bageo restore your ringer cleanly when switching modes."
+      "back": "Controls the ringer when switching."
     },
     "console.m_chk_module": {
       "status": "ai_checked",
@@ -6563,7 +6499,7 @@
     },
     "console.m_chk_module_d": {
       "status": "ai_checked",
-      "back": "Enable the Bageo module in Magisk or KernelSU and reboot."
+      "back": "Enable the Bageo module and reboot."
     },
     "console.m_chk_perms": {
       "status": "ai_checked",
@@ -6571,7 +6507,7 @@
     },
     "console.m_chk_perms_d": {
       "status": "ai_checked",
-      "back": "Needed to answer calls, read caller ID, and show notifications."
+      "back": "Needed to answer and show calls."
     },
     "console.m_chk_screening": {
       "status": "ai_checked",
@@ -6579,7 +6515,7 @@
     },
     "console.m_chk_screening_d": {
       "status": "ai_checked",
-      "back": "Keeps incoming calls silent while AI answers."
+      "back": "Silent while AI answers."
     },
     "console.m_chk_sms": {
       "status": "ai_checked",
@@ -6587,7 +6523,7 @@
     },
     "console.m_chk_sms_d": {
       "status": "ai_checked",
-      "back": "Lets Bageo text callers whether their booking went through."
+      "back": "Used to text appointment results."
     },
     "console.m_daily_sound": {
       "status": "ai_checked",
@@ -6595,7 +6531,7 @@
     },
     "console.m_daily_sound_h": {
       "status": "ai_checked",
-      "back": "Keep message, media, and alarm sounds audible; mute calls only."
+      "back": "Mute calls only. Keep other sounds."
     },
     "console.m_dial": {
       "status": "ai_checked",
@@ -6607,11 +6543,11 @@
     },
     "console.m_dnd_auto": {
       "status": "ai_checked",
-      "back": "Auto-switch AI with Do Not Disturb"
+      "back": "Switch AI with Do Not Disturb"
     },
     "console.m_dnd_auto_h": {
       "status": "ai_checked",
-      "back": "Turn AI answering on with Do Not Disturb and off when DND ends."
+      "back": "Do Not Disturb on: AI. Off: normal phone."
     },
     "console.m_dnd_settings": {
       "status": "ai_checked",
@@ -6619,11 +6555,7 @@
     },
     "console.m_empty_calls": {
       "status": "ai_checked",
-      "back": "When calls come in, summaries, transcripts, and recordings appear here."
-    },
-    "console.m_er_need_ai": {
-      "status": "ai_checked",
-      "back": "Turn on AI answering first so Bageo can place this call."
+      "back": "Calls will show up here."
     },
     "console.m_er_sim": {
       "status": "ai_checked",
@@ -6657,69 +6589,33 @@
       "status": "ai_checked",
       "back": "About you & status note"
     },
-    "console.m_sg_about_d": {
-      "status": "ai_checked",
-      "back": "Status note, frequent callers, phrases, and info AI can share"
-    },
     "console.m_sg_adv": {
       "status": "ai_checked",
       "back": "Permissions & advanced"
     },
-    "console.m_sg_adv_d": {
-      "status": "ai_checked",
-      "back": "Permissions check, SIM cards, Wi-Fi console, and version"
-    },
-    "console.m_sg_adv_d_phone": {
-      "status": "ai_checked",
-      "back": "Permissions check, SIM cards and version"
-    },
     "console.m_sg_basics": {
       "status": "ai_checked",
-      "back": "Basics & voice"
-    },
-    "console.m_sg_basics_d": {
-      "status": "ai_checked",
-      "back": "Your name, language, identity, AI voice, and API key"
+      "back": "Voice & language"
     },
     "console.m_sg_data": {
       "status": "ai_checked",
-      "back": "Appearance, backup & packs"
-    },
-    "console.m_sg_data_d": {
-      "status": "ai_checked",
-      "back": "Theme, app language, backups, and updates"
+      "back": "Look, backup & language"
     },
     "console.m_sg_notify": {
       "status": "ai_checked",
-      "back": "External alerts & calendar"
-    },
-    "console.m_sg_notify_d": {
-      "status": "ai_checked",
-      "back": "Notification channels, appointment confirmation, and calendar"
+      "back": "Notifications & calendar"
     },
     "console.m_sg_phone": {
       "status": "ai_checked",
-      "back": "Priority calls & phone alerts"
-    },
-    "console.m_sg_phone_d": {
-      "status": "ai_checked",
-      "back": "Whitelist handling, daily sound, DND sync, and local notifications"
+      "back": "Phone alerts & Do Not Disturb"
     },
     "console.m_sg_scam": {
       "status": "ai_checked",
-      "back": "Scam protection & blocked calls"
-    },
-    "console.m_sg_scam_d": {
-      "status": "ai_checked",
-      "back": "Scam checks, time-wasting mode, and rejection voice"
+      "back": "Sales & scam calls"
     },
     "console.m_sg_style": {
       "status": "ai_checked",
-      "back": "Speaking style & answering"
-    },
-    "console.m_sg_style_d": {
-      "status": "ai_checked",
-      "back": "Tone slider, ring delay, background sound, and unknown callers"
+      "back": "How it talks"
     },
     "console.m_sims_title": {
       "status": "ai_checked",
@@ -6729,17 +6625,13 @@
       "status": "ai_checked",
       "back": "Local call summary notifications"
     },
-    "console.m_summary_notif_h": {
-      "status": "ai_checked",
-      "back": "Show a notification on this phone with the summary and call-back button."
-    },
     "console.m_sync_btn": {
       "status": "ai_checked",
       "back": "Sync contacts"
     },
     "console.m_sync_desc": {
       "status": "ai_checked",
-      "back": "Import contacts from this phone so caller names show up automatically."
+      "back": "Import contacts to show caller names."
     },
     "console.m_sync_done": {
       "status": "ai_checked",
@@ -6751,11 +6643,7 @@
     },
     "console.m_sync_starred": {
       "status": "ai_checked",
-      "back": "Add starred contacts to Whitelist"
-    },
-    "console.m_sync_title": {
-      "status": "ai_checked",
-      "back": "Phone contacts"
+      "back": "Starred contacts join the Whitelist"
     },
     "console.m_takeover": {
       "status": "ai_checked",
@@ -6769,25 +6657,17 @@
       "status": "ai_checked",
       "back": "Appearance"
     },
-    "console.m_wl_ai": {
-      "status": "ai_checked",
-      "back": "Let AI handle all calls normally"
-    },
     "console.m_wl_forward": {
       "status": "ai_checked",
-      "back": "Forward or merge to another number"
+      "back": "Pass to another phone"
     },
     "console.m_wl_ring": {
       "status": "ai_checked",
-      "back": "Ring this phone directly for Whitelist"
-    },
-    "console.m_wl_title": {
-      "status": "ai_checked",
-      "back": "Priority & urgent calls"
+      "back": "Ring me"
     },
     "console.m_wl_urgent": {
       "status": "ai_checked",
-      "back": "AI screens first, pop up takeover when urgent"
+      "back": "AI answers, calls me if urgent"
     },
     "console.note_use": {
       "status": "ai_checked",
@@ -6795,7 +6675,7 @@
     },
     "console.ph_app_ver_diff": {
       "status": "ai_checked",
-      "back": "Differs from Bageo {v}"
+      "back": "Version differs from host ({v})"
     },
     "console.set_not_loaded": {
       "status": "ai_checked",
@@ -6803,7 +6683,7 @@
     },
     "console.urg_why_scam_words": {
       "status": "ai_checked",
-      "back": "the caller sounded like a scam, so you were not called"
+      "back": "Looked like a scam, so you weren't called"
     },
     "notify.h_ai_fail_announced": {
       "status": "ai_checked",
@@ -6815,7 +6695,7 @@
     },
     "notify.s_ai_fail_matter_played": {
       "status": "ai_checked",
-      "back": "The AI could not start; after about {} the caller heard the not-available message and the call ended"
+      "back": "AI didn't connect; after {} a message was played, then hung up"
     },
     "notify.s_ai_fail_todo_key": {
       "status": "ai_checked",
@@ -6839,11 +6719,7 @@
     },
     "desktop.found_hint": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
-    },
-    "desktop.lang_unreviewed": {
-      "status": "ai_checked",
-      "back": "Translation waiting for a native speaker to confirm."
+      "back": "The password is sent only to saved addresses."
     },
     "desktop.r_found": {
       "status": "ai_checked",
@@ -6851,11 +6727,11 @@
     },
     "console.er_abroad_title": {
       "status": "ai_checked",
-      "back": "This is an international call"
+      "back": "Place an international call?"
     },
     "console.er_abroad_body": {
       "status": "ai_checked",
-      "back": "The country of the chosen SIM card is {sim}, and the country of the number is {dest}. Your carrier may charge for an international call."
+      "back": "From {sim} to {dest}. International charges may apply."
     },
     "console.er_abroad_ok": {
       "status": "ai_checked",
@@ -6871,7 +6747,7 @@
     },
     "console.er_at_h": {
       "status": "ai_checked",
-      "back": "In the time zone of the computer with Bageo: {zone}. Up to {days} days ahead."
+      "back": "Time zone: {zone} (within {days} days)"
     },
     "console.er_err_bad_grab_min": {
       "status": "ai_checked",
@@ -6883,15 +6759,15 @@
     },
     "console.er_err_line_reserved": {
       "status": "ai_checked",
-      "back": "This phone is soon reserved for \"{who}\" ({when}). Choose another phone."
+      "back": "Soon used for “{who}” ({when}). Pick another phone."
     },
     "console.er_err_line_taken": {
       "status": "ai_checked",
-      "back": "This phone is already reserved at that time for \"{who}\" ({when}). Choose another phone or time."
+      "back": "“{who}” ({when}) has this slot. Pick another phone or time."
     },
     "console.er_err_need_line": {
       "status": "ai_checked",
-      "back": "A scheduled call needs a line from which it will call."
+      "back": "A scheduled call needs a line."
     },
     "console.er_err_need_time": {
       "status": "ai_checked",
@@ -6899,19 +6775,19 @@
     },
     "console.er_err_not_scheduled": {
       "status": "ai_checked",
-      "back": "This call has already started or ended, so the time cannot be changed."
+      "back": "Already started or ended. Time can't change."
     },
     "console.er_err_number_taken": {
       "status": "ai_checked",
-      "back": "\"{who}\" ({when}) is already calling this number again at that time. Choose another time."
+      "back": "“{who}” ({when}) is already calling that number. Pick another time."
     },
     "console.er_err_past_time": {
       "status": "ai_checked",
-      "back": "This time has already passed. Choose a later one."
+      "back": "Pick a later time."
     },
     "console.er_err_time_skipped": {
       "status": "ai_checked",
-      "back": "This time does not exist: the clock skips it because of summer time. Choose another time."
+      "back": "That time is skipped for daylight saving. Pick another."
     },
     "console.er_err_too_far": {
       "status": "ai_checked",
@@ -6919,7 +6795,7 @@
     },
     "console.er_err_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls are not finished yet. Cancel some or wait for them to finish."
+      "back": "Limit reached ({max}). Try again later."
     },
     "console.er_grab_min": {
       "status": "ai_checked",
@@ -6927,7 +6803,7 @@
     },
     "console.er_line_held": {
       "status": "ai_checked",
-      "back": "{name} (phone reserved by \"{who}\", {when})"
+      "back": "{name} (booked {when})"
     },
     "console.er_move": {
       "status": "ai_checked",
@@ -6955,7 +6831,7 @@
     },
     "console.er_scheduled_ok": {
       "status": "ai_checked",
-      "back": "Scheduled. At that time it will call by itself."
+      "back": "Scheduled. It will dial then."
     },
     "console.er_st_scheduled": {
       "status": "ai_checked",
@@ -6969,10 +6845,6 @@
       "status": "ai_checked",
       "back": "On a set date and time"
     },
-    "console.er_when_later_d": {
-      "status": "ai_checked",
-      "back": "It calls at that time. Choose the line from which it will call."
-    },
     "console.er_when_now": {
       "status": "ai_checked",
       "back": "Now"
@@ -6981,17 +6853,9 @@
       "status": "ai_checked",
       "back": "The Token must have at least 24 characters."
     },
-    "console.ippair_new_app": {
-      "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
-    },
-    "console.mcp_tok_short": {
-      "status": "ai_checked",
-      "back": "This Token is short and easy to guess. Replace it with a Token with at least 24 characters."
-    },
     "console.ph_link_unchecked": {
       "status": "ai_checked",
-      "back": "The connection has not been verified: update the Bageo app on this phone"
+      "back": "Connection not verified. Update the phone app."
     },
     "console.bk_auto_has": {
       "status": "ai_checked",
@@ -7021,10 +6885,6 @@
       "status": "ai_checked",
       "back": "What do you want to back up this time?"
     },
-    "console.bl_mode_h": {
-      "status": "ai_checked",
-      "back": "Applies immediately; you do not need to press \"Save changes\"."
-    },
     "console.er_pre_dial": {
       "status": "ai_checked",
       "back": "Call anyway"
@@ -7039,7 +6899,7 @@
     },
     "console.sms_receive_h": {
       "status": "ai_checked",
-      "back": "Off: SMS that the phone receives are not saved and there are no notifications about them. SMS that Bageo sends on your behalf, such as replies to reservations, are still sent."
+      "back": "Off: incoming texts aren't saved. Booking replies still go out."
     },
     "console.upd_check_bageo": {
       "status": "ai_checked",
@@ -7143,7 +7003,7 @@
     },
     "console.amb_up_done": {
       "status": "ai_checked",
-      "back": "Added “{name}”. Use the buttons above to listen."
+      "back": "Added “{name}”."
     },
     "console.amb_del": {
       "status": "ai_checked",
@@ -7155,7 +7015,7 @@
     },
     "console.amb_del_b": {
       "status": "ai_checked",
-      "back": "The sound file is deleted. If it's in use, the background sound turns off."
+      "back": "If in use, background sound turns off."
     },
     "console.amb_deleted": {
       "status": "ai_checked",
@@ -7163,11 +7023,11 @@
     },
     "console.err_amb_too_big": {
       "status": "ai_checked",
-      "back": "This file is larger than 20 MB. Pick a shorter one or save it as MP3."
+      "back": "Over 20 MB. Shorten it or use MP3."
     },
     "console.err_amb_bad_file": {
       "status": "ai_checked",
-      "back": "This file can't be read as sound. Save it as MP3 or WAV and try again."
+      "back": "Can't read this. Use MP3 or WAV."
     },
     "console.err_amb_too_short": {
       "status": "ai_checked",
@@ -7179,19 +7039,19 @@
     },
     "console.err_amb_silent": {
       "status": "ai_checked",
-      "back": "This file has no sound. Pick another one."
+      "back": "This file has no sound. Pick another."
     },
     "console.err_amb_full": {
       "status": "ai_checked",
-      "back": "You have 10 sounds already. Delete one to add another."
+      "back": "10 sounds already. Delete one first."
     },
     "console.err_amb_name": {
       "status": "ai_checked",
-      "back": "Give it a name of up to 40 characters."
+      "back": "Use a name of 40 characters or fewer."
     },
     "console.err_amb_name_taken": {
       "status": "ai_checked",
-      "back": "A sound with this name already exists. Pick another name."
+      "back": "That name is taken. Pick another."
     },
     "console.err_amb_busy": {
       "status": "ai_checked",
@@ -7199,51 +7059,51 @@
     },
     "console.err_amb_save_failed": {
       "status": "ai_checked",
-      "back": "The sound couldn't be saved. Check whether space is available and try again."
+      "back": "Couldn't save. Check disk space."
     },
     "console.err_amb_too_slow": {
       "status": "ai_checked",
-      "back": "This file takes too long to read. Save it as MP3 and try again."
+      "back": "Took too long to read. Use MP3."
     },
     "console.err_amb_format": {
       "status": "ai_checked",
-      "back": "Only MP3, WAV and FLAC files work. Save it as MP3 and upload it again."
+      "back": "Use MP3, WAV, or FLAC."
     },
     "console.f_stay_owner": {
       "status": "ai_checked",
-      "back": "Say it's you even when asked if it's AI"
+      "back": "If asked, don't say it's an AI"
     },
     "console.f_stay_owner_h": {
       "status": "ai_checked",
-      "back": "Only for “Like me” and “You personally”. Off: asked whether it's you or AI, it says it's an AI that talks on the phone instead of you."
+      "back": "Only for \"You in person\"."
     },
     "console.err_tls_unavailable": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Pairing failed. Restart Bageo and try again."
     },
     "console.ippair_old_app": {
       "status": "ai_checked",
-      "back": "The Bageo app on this phone is too old. Update the app first, then pair."
+      "back": "Update the phone app, then pair."
     },
     "console.bk_warn_trust": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Who gets transferred, and contact access, will change."
     },
     "console.bk_warn_new_whitelist": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Adds {n} to the Whitelist. Confirm you know them."
     },
     "console.bk_warn_new_blacklist": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Adds {n} to the Blacklist. Those calls are rejected."
     },
     "console.bk_warn_new_contacts": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Adds {n} contacts. Confirm you know them."
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Removes {n} from the Blacklist or the Stall list."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -7255,7 +7115,7 @@
     },
     "console.signout_h": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "A new password signs out every device."
     },
     "console.signout_all_t": {
       "status": "ai_checked",
@@ -7263,7 +7123,7 @@
     },
     "console.signout_all_b": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Every device, including this one, must sign in again."
     },
     "console.pw_setup_code": {
       "status": "ai_checked",
@@ -7271,7 +7131,7 @@
     },
     "console.pw_setup_code_h": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Filled in from the Bageo icon. Otherwise see console-setup-code.txt."
     },
     "console.pw_setup_code_need": {
       "status": "ai_checked",
@@ -7279,35 +7139,27 @@
     },
     "console.err_wrong_setup_code": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Wrong setup code. A new one after 5 tries."
     },
     "console.err_password_required": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "The console password can't be removed, only changed."
     },
     "console.cur_pw_title": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
-    },
-    "console.cur_pw_body": {
-      "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Confirm it's you"
     },
     "console.cur_pw_ok": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Confirm"
     },
     "console.err_current_password": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Enter your current password."
     },
     "console.pk_r_stale": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
-    },
-    "console.vp_r_stale": {
-      "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Update list expired. Try later or update Bageo."
     },
     "desktop.r_set_password": {
       "status": "ai_checked",
@@ -7319,7 +7171,7 @@
     },
     "desktop.setup_hint": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "For the console. At least 8 characters."
     },
     "desktop.setup_save": {
       "status": "ai_checked",
@@ -7331,11 +7183,11 @@
     },
     "desktop.setup_failed": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Setup failed. Try again."
     },
     "desktop.legacy_ask": {
       "status": "ai_checked",
-      "note": "Translated from the English and read once against it; no separate back-translation."
+      "back": "Bageo at {address} is older and needs the password sent. Shall I continue?"
     },
     "desktop.legacy_send": {
       "status": "ai_checked",
@@ -7357,41 +7209,33 @@
       "status": "ai_checked",
       "back": "Off"
     },
-    "console.ph_sms_r_ok": {
-      "status": "ai_checked",
-      "back": "Texts go out as they arrive, even before the first unlock after a restart."
-    },
     "console.ph_sms_r_no_locked_hook": {
       "status": "ai_checked",
-      "back": "This phone's system doesn't pass texts to Bageo while locked, so they go out after unlocking."
+      "back": "Can't read texts while locked. Forwards after unlock."
     },
     "console.ph_sms_r_block_unknown": {
       "status": "ai_checked",
-      "back": "While the phone is locked, blocked numbers can't be checked, so texts wait for the unlock."
+      "back": "Can't check the block list while locked. Forwards after unlock."
     },
     "console.ph_sms_r_no_hook": {
       "status": "ai_checked",
-      "back": "Bageo's SMS part didn't load on this phone, so texts go out from the inbox after unlocking. Update the phone module and turn Bageo on in LSPosed."
-    },
-    "console.ph_sms_r_no_hook_point": {
-      "status": "ai_checked",
-      "back": "Bageo couldn't find where this phone's system receives texts, so they go out from the inbox after unlocking."
+      "back": "Update the module and turn Bageo on in LSPosed."
     },
     "console.ph_sms_r_hook_failed": {
       "status": "ai_checked",
-      "back": "Bageo's SMS part hit an error on this phone, so texts go out from the inbox after unlocking."
+      "back": "Live forwarding failed. Forwards after unlock."
     },
     "console.ph_sms_r_queue": {
       "status": "ai_checked",
-      "back": "The phone couldn't save texts for Bageo. Restart the phone to fix it."
+      "back": "Couldn't store texts. Restart the phone."
     },
     "console.ph_sms_r_no_root": {
       "status": "ai_checked",
-      "back": "The computer has no root access on this phone, so texts go out from the inbox after unlocking."
+      "back": "No root. Forwards after unlock."
     },
     "console.ph_sms_r_inbox": {
       "status": "ai_checked",
-      "back": "The phone's inbox can't be read, so no texts are forwarded."
+      "back": "Can't read the inbox. Forwarding is off."
     },
     "console.ph_sms_r_receive_off": {
       "status": "ai_checked",
@@ -7399,11 +7243,11 @@
     },
     "console.ph_sms_r_stale": {
       "status": "ai_checked",
-      "back": "The SMS forwarder on the computer isn't running."
+      "back": "The forwarder isn't running. Restart Bageo."
     },
     "console.d_src_quota": {
       "status": "ai_checked",
-      "back": "The summary service's quota is used up. The summary will be added automatically when the quota is back ({time})."
+      "back": "Out of quota. Added automatically after {time}."
     },
     "console.voice_group_general": {
       "status": "ai_checked",
@@ -7417,13 +7261,9 @@
       "status": "ai_checked",
       "back": "Find another voice"
     },
-    "console.vs_hint": {
-      "status": "ai_checked",
-      "back": "The menu shows only the voices suggested for your region. Type here to find any other."
-    },
     "console.vs_ph": {
       "status": "ai_checked",
-      "back": "Voice name, language or place"
+      "back": "Search other voices by name, language or place"
     },
     "console.vs_none": {
       "status": "ai_checked",
@@ -7455,11 +7295,11 @@
     },
     "notify.s_late_summary": {
       "status": "ai_checked",
-      "back": "Summary added afterwards: call {time}"
+      "back": "Summary added ({time})"
     },
     "notify.ap_others_pending": {
       "status": "ai_checked",
-      "back": "From this call, also still waiting for your decision: {}"
+      "back": "Still to confirm: {}"
     }
   }
 }
