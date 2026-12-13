@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "region": "io",
+  "look": {
+    "bow": false,
+    "print": "io-crab",
+    "pal": {
+      "o1": "#0f6b62",
+      "o1d": "#084840",
+      "o2": "#f4e6c8",
+      "o3": "#143d66",
+      "o3l": "#0c2844",
+      "o4": "#6b8f4a",
+      "o5": "#1a2a28",
+      "o5l": "#2e443c",
+      "tie": "#e8dcc0"
+    },
+    "scenes": [
+      ["day", ["sun", "io-lagoon"]],
+      ["dusk", ["io-crab"]],
+      ["night", ["io-moonpath"]]
+    ]
+  },
+  "draw": {
+    "print": [
+      ["ellipse", {"cx": 190, "cy": 150, "rx": 10, "ry": 7, "fill": "#c46a2f", "stroke": "#8a451c", "stroke-width": 1}],
+      ["circle", {"cx": 184, "cy": 146, "r": 3.2, "fill": "#d4894a", "stroke": "#8a451c", "stroke-width": 0.7}],
+      ["circle", {"cx": 196, "cy": 146, "r": 3.2, "fill": "#d4894a", "stroke": "#8a451c", "stroke-width": 0.7}],
+      ["path", {"d": "M178 142L170 132M176 140L168 136", "fill": "none", "stroke": "#8a451c", "stroke-width": 1.6, "stroke-linecap": "round"}],
+      ["path", {"d": "M202 142L210 132M204 140L212 136", "fill": "none", "stroke": "#8a451c", "stroke-width": 1.6, "stroke-linecap": "round"}],
+      ["path", {"d": "M182 154L174 162M186 156L180 164M194 156L200 164M198 154L206 162", "fill": "none", "stroke": "#8a451c", "stroke-width": 1.4, "stroke-linecap": "round"}],
+      ["circle", {"cx": 183, "cy": 145, "r": 0.8, "fill": "#1c1a18"}],
+      ["circle", {"cx": 195, "cy": 145, "r": 0.8, "fill": "#1c1a18"}]
+    ],
+    "item": [
+      ["circle", {"cx": 96, "cy": 150, "r": 13, "fill": "#d7eef8", "stroke": "#5e8498", "stroke-width": 1.4, "opacity": 0.95}],
+      ["circle", {"cx": 92, "cy": 146, "r": 3, "fill": "#ffffff", "opacity": 0.7}],
+      ["path", {"d": "M84 148C88 142 104 142 108 150", "fill": "none", "stroke": "#8eb4c9", "stroke-width": 1.2}],
+      ["ellipse", {"cx": 96, "cy": 166, "rx": 16, "ry": 3, "fill": "#cbb89a"}]
+    ],
+    "props": {
+      "io-lagoon": [
+        ["rect", {"x": 24, "y": 22, "width": 92, "height": 28, "fill": "#8ec8e8"}],
+        ["path", {"d": "M24 48H116V72H24Z", "fill": "#1a9aaa"}],
+        ["path", {"d": "M24 66H116V94H24Z", "fill": "#f4e6c8"}],
+        ["path", {"d": "M38 88V58", "fill": "none", "stroke": "#6b4a28", "stroke-width": 3.2, "stroke-linecap": "round"}],
+        ["ellipse", {"cx": 32, "cy": 54, "rx": 8, "ry": 4, "fill": "#2f6b45"}],
+        ["ellipse", {"cx": 44, "cy": 52, "rx": 8, "ry": 4, "fill": "#3f8a52"}],
+        ["ellipse", {"cx": 38, "cy": 48, "rx": 6, "ry": 3.4, "fill": "#1e4a30"}],
+        ["path", {"d": "M70 90V50", "fill": "none", "stroke": "#6b4a28", "stroke-width": 3.4, "stroke-linecap": "round"}],
+        ["ellipse", {"cx": 62, "cy": 46, "rx": 9, "ry": 4.2, "fill": "#2f6b45"}],
+        ["ellipse", {"cx": 78, "cy": 44, "rx": 9, "ry": 4.2, "fill": "#3f8a52"}],
+        ["ellipse", {"cx": 70, "cy": 40, "rx": 7, "ry": 3.6, "fill": "#1e4a30"}],
+        ["path", {"d": "M98 92V60", "fill": "none", "stroke": "#8a6230", "stroke-width": 2.6, "stroke-linecap": "round"}],
+        ["ellipse", {"cx": 92, "cy": 56, "rx": 6, "ry": 3, "fill": "#3f8a52"}],
+        ["ellipse", {"cx": 104, "cy": 54, "rx": 6, "ry": 3, "fill": "#2f6b45"}]
+      ],
+      "io-crab": [
+        ["rect", {"x": 24, "y": 22, "width": 92, "height": 30, "fill": "#f0b07a"}],
+        ["path", {"d": "M24 50H116V66H24Z", "fill": "#1490a0"}],
+        ["path", {"d": "M24 62H116V94H24Z", "fill": "#f4e6c8"}],
+        ["path", {"d": "M30 90V56", "fill": "none", "stroke": "#6b4a28", "stroke-width": 3.4, "stroke-linecap": "round"}],
+        ["path", {"d": "M30 58C20 50 22 40 30 38", "fill": "none", "stroke": "#2f6b45", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["path", {"d": "M30 56C38 46 46 44 44 36", "fill": "none", "stroke": "#3f8a52", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["ellipse", {"cx": 72, "cy": 74, "rx": 14, "ry": 9, "fill": "#c46a2f", "stroke": "#8a451c", "stroke-width": 1}],
+        ["circle", {"cx": 62, "cy": 68, "r": 4, "fill": "#d4894a", "stroke": "#8a451c", "stroke-width": 0.8}],
+        ["circle", {"cx": 82, "cy": 68, "r": 4, "fill": "#d4894a", "stroke": "#8a451c", "stroke-width": 0.8}],
+        ["path", {"d": "M56 64L46 54M54 62L44 58", "fill": "none", "stroke": "#8a451c", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["path", {"d": "M88 64L98 54M90 62L100 58", "fill": "none", "stroke": "#8a451c", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["path", {"d": "M62 80L54 88M68 82L64 90M76 82L80 90M82 80L90 88", "fill": "none", "stroke": "#8a451c", "stroke-width": 1.6, "stroke-linecap": "round"}],
+        ["circle", {"cx": 60, "cy": 67, "r": 0.9, "fill": "#1c1a18"}],
+        ["circle", {"cx": 80, "cy": 67, "r": 0.9, "fill": "#1c1a18"}]
+      ],
+      "io-moonpath": [
+        ["rect", {"x": 24, "y": 22, "width": 92, "height": 32, "fill": "#0c2844"}],
+        ["path", {"d": "M24 52H116V94H24Z", "fill": "#143d66"}],
+        ["path", {"d": "M62 36V88", "fill": "none", "stroke": "#d7eef8", "stroke-width": 3, "stroke-linecap": "round", "opacity": 0.7}],
+        ["path", {"d": "M24 64Q50 58 80 66T116 60", "fill": "none", "stroke": "#2a6a88", "stroke-width": 1.6}],
+        ["path", {"d": "M24 74Q60 68 116 76", "fill": "none", "stroke": "#1a4a68", "stroke-width": 1.4}],
+        ["path", {"d": "M36 40C44 34 52 36 56 42C48 38 40 40 36 40Z", "fill": "#f7f4ee"}],
+        ["ellipse", {"cx": 46, "cy": 40, "rx": 2.2, "ry": 1.4, "fill": "#f7f4ee"}],
+        ["path", {"d": "M78 34C84 30 90 32 92 36C86 34 80 34 78 34Z", "fill": "#e8e4dc"}],
+        ["circle", {"cx": 40, "cy": 30, "r": 0.9, "fill": "#fff6d0"}],
+        ["circle", {"cx": 96, "cy": 28, "r": 0.9, "fill": "#fff6d0"}]
+      ]
+    },
+    "acc": [
+      {
+        "l": [1, 3, 4, 5],
+        "slot": "neck",
+        "nodes": [
+          ["ellipse", {"cx": 190, "cy": 114, "rx": 6, "ry": 4, "fill": "#c46a2f", "stroke": "#8a451c", "stroke-width": 0.8}],
+          ["path", {"d": "M184 110L180 106M196 110L200 106", "fill": "none", "stroke": "#8a451c", "stroke-width": 1.2, "stroke-linecap": "round"}]
+        ]
+      }
+    ]
+  }
+}
