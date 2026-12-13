@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "region": "hm",
+  "look": {
+    "bow": false,
+    "print": "hm-kelp",
+    "pal": {
+      "o1": "#3d4f46",
+      "o1d": "#28362f",
+      "o2": "#d5e4ea",
+      "o3": "#1c3a4a",
+      "o3l": "#102630",
+      "o4": "#4a4038",
+      "o5": "#1a2228",
+      "o5l": "#2c3842",
+      "tie": "#6f8f62"
+    },
+    "scenes": [
+      ["day", ["sun", "hm-bigben"]],
+      ["dusk", ["hm-seals"]],
+      ["night", ["hm-penguins"]]
+    ]
+  },
+  "draw": {
+    "print": [
+      ["path", {"d": "M190 128C186 140 184 152 188 166", "fill": "none", "stroke": "#3a5a32", "stroke-width": 2.4, "stroke-linecap": "round"}],
+      ["path", {"d": "M188 136C176 134 170 146 178 154C184 148 188 140 188 136Z", "fill": "#6f8f62", "stroke": "#3a5a32", "stroke-width": 0.9}],
+      ["path", {"d": "M186 146C174 148 170 160 180 166C186 160 188 150 186 146Z", "fill": "#5a7a48", "stroke": "#3a5a32", "stroke-width": 0.9}],
+      ["path", {"d": "M188 140C200 136 208 146 202 156C194 150 188 144 188 140Z", "fill": "#7aaa6a", "stroke": "#3a5a32", "stroke-width": 0.9}],
+      ["path", {"d": "M188 152C202 150 210 162 200 168C192 162 188 156 188 152Z", "fill": "#6f8f62", "stroke": "#3a5a32", "stroke-width": 0.9}],
+      ["path", {"d": "M180 148C174 152 176 158 182 156", "fill": "none", "stroke": "#c5d6a8", "stroke-width": 1, "stroke-linecap": "round"}]
+    ],
+    "item": [
+      ["polygon", {"points": "78,168 86,132 94,168", "fill": "#3a342e", "stroke": "#1c1a18", "stroke-width": 1}],
+      ["polygon", {"points": "92,168 100,126 108,168", "fill": "#4a4038", "stroke": "#1c1a18", "stroke-width": 1}],
+      ["polygon", {"points": "106,168 112,138 120,168", "fill": "#2c2824", "stroke": "#1c1a18", "stroke-width": 1}],
+      ["path", {"d": "M86 148H94M100 144H108M112 152H120", "fill": "none", "stroke": "#6a625c", "stroke-width": 1}]
+    ],
+    "props": {
+      "hm-bigben": [
+        ["path", {"d": "M24 78H116V94H24Z", "fill": "#4a90b0"}],
+        ["path", {"d": "M24 86H70V94H24Z", "fill": "#d5e4ea"}],
+        ["path", {"d": "M36 86L62 28L88 86Z", "fill": "#2a241c"}],
+        ["path", {"d": "M52 58L62 28L70 52L64 62L56 70Z", "fill": "#f4f7fb"}],
+        ["path", {"d": "M58 70L64 86H52Z", "fill": "#e8f1f7"}],
+        ["path", {"d": "M48 78L62 48L76 80", "fill": "none", "stroke": "#b5cfda", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["path", {"d": "M24 86H48", "fill": "none", "stroke": "#9ec4d4", "stroke-width": 2}]
+      ],
+      "hm-seals": [
+        ["rect", {"x": 24, "y": 22, "width": 92, "height": 36, "fill": "#e8a070"}],
+        ["path", {"d": "M24 56H116V72H24Z", "fill": "#5a7a88"}],
+        ["path", {"d": "M24 68H116V94H24Z", "fill": "#2c2824"}],
+        ["ellipse", {"cx": 52, "cy": 76, "rx": 18, "ry": 8, "fill": "#6a5a50"}],
+        ["ellipse", {"cx": 36, "cy": 74, "rx": 6, "ry": 4, "fill": "#5a4a42"}],
+        ["path", {"d": "M30 74C26 72 26 68 30 70", "fill": "none", "stroke": "#5a4a42", "stroke-width": 2, "stroke-linecap": "round"}],
+        ["ellipse", {"cx": 82, "cy": 80, "rx": 11, "ry": 5, "fill": "#5a4a42"}],
+        ["circle", {"cx": 34, "cy": 73, "r": 1.1, "fill": "#1c1a18"}],
+        ["path", {"d": "M28 88C32 80 36 84 34 90", "fill": "none", "stroke": "#6f8f62", "stroke-width": 2.2, "stroke-linecap": "round"}],
+        ["path", {"d": "M100 86C104 76 110 82 106 92", "fill": "none", "stroke": "#5a7a48", "stroke-width": 2.4, "stroke-linecap": "round"}],
+        ["path", {"d": "M96 90C102 82 108 88 104 94", "fill": "none", "stroke": "#7aaa6a", "stroke-width": 1.8, "stroke-linecap": "round"}]
+      ],
+      "hm-penguins": [
+        ["path", {"d": "M24 70H116V94H24Z", "fill": "#d5e4ea"}],
+        ["path", {"d": "M24 78Q60 72 116 80V94H24Z", "fill": "#b5cfda"}],
+        ["ellipse", {"cx": 46, "cy": 72, "rx": 6, "ry": 12, "fill": "#1c1a18"}],
+        ["ellipse", {"cx": 46, "cy": 74, "rx": 3.2, "ry": 8, "fill": "#f7f4ee"}],
+        ["ellipse", {"cx": 46, "cy": 66, "rx": 3, "ry": 2.2, "fill": "#f2c14e"}],
+        ["ellipse", {"cx": 68, "cy": 74, "rx": 6.5, "ry": 13, "fill": "#1c1a18"}],
+        ["ellipse", {"cx": 68, "cy": 76, "rx": 3.4, "ry": 8.5, "fill": "#f7f4ee"}],
+        ["ellipse", {"cx": 68, "cy": 66, "rx": 3.2, "ry": 2.4, "fill": "#e8b23a"}],
+        ["ellipse", {"cx": 88, "cy": 76, "rx": 5.5, "ry": 11, "fill": "#1c1a18"}],
+        ["ellipse", {"cx": 88, "cy": 78, "rx": 2.8, "ry": 7, "fill": "#f7f4ee"}],
+        ["ellipse", {"cx": 88, "cy": 70, "rx": 2.6, "ry": 2, "fill": "#f2c14e"}]
+      ]
+    },
+    "acc": [
+      {
+        "l": [1, 3, 4, 5],
+        "slot": "neck",
+        "nodes": [
+          ["path", {"d": "M190 108C184 116 186 124 192 122C198 118 196 110 190 108Z", "fill": "#6f8f62", "stroke": "#3a5a32", "stroke-width": 0.8}]
+        ]
+      }
+    ]
+  }
+}
