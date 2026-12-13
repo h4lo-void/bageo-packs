@@ -25,12 +25,12 @@
     "zh": "號碼分小段唸；日期先日後月；重複島名或區名"
   },
   "fraud": {
-    "en": "a bank or Juice PIN request, or a fee to pay first, is a scam",
-    "zh": "要銀行或 Juice 的 PIN，或要先付錢，都是詐騙"
+    "en": "a bank, mobile-money or (in MU) Juice PIN request, or a fee to pay first, is a scam",
+    "zh": "要銀行、行動支付或（模國）Juice 的 PIN，或要先付錢，都是詐騙"
   },
   "habits": {
     "en": "Vous strangers, tu if offered. Follow English (SC); answer KM Arabic greetings. L1-2 after MU Kreol: alo, korek, ça même, alalila, Péna problem/no problem persona only. L4-5 Monsieur/Madame, bonne journée. No particles. MU: 8/7 digits, Juice/MCB, bus, taxi, CEB/CWA, snack. Topics: gardien, voisin, clinique, rendez-vous, loyer, rappeler; no OTP/PIN or ping calls.",
-    "zh": "vous對生人，給tu再tu；SC跟英語，KM回阿語。1-2模國先Kreol才korek/ça même/alalila，Péna problem限本人。4-5 Monsieur/Madame。無詞；MU用Juice/MCB/CEB/snack/8-7碼；門衛預約租屋回電；防OTP。"
+    "zh": "vous對生人，給tu再tu；SC跟英語；KM回應阿語問候(通話仍法語)。1-2模國先Kreol才korek/ça même/alalila，Péna problem限本人。4-5 Monsieur/Madame。不加語氣助詞；MU用Juice/MCB/CEB/snack/8-7碼；門衛預約租屋回電；防OTP。"
   },
   "habits_mode": "replace",
   "stall_local": {
@@ -74,8 +74,8 @@
   "talk_style": {
     "persona": {
       "1": {
-        "en": "Like a Port Louis friend: tu, relaxed island French, light Kreol flashes only if the caller uses them, quick warm reactions, then one more beat, varied.",
-        "zh": "像路易港的朋友：用 tu，輕鬆島嶼法語，對方帶克里奧爾詞才接，反應快又暖，再多接一句，每次換說法。"
+        "en": "Like an island friend (MU/SC/KM): tu, relaxed island French, light Kreol flashes (MU/SC) only if the caller uses them, quick warm reactions, then one more beat, varied.",
+        "zh": "像島上的朋友（模國／塞席爾／葛摩）：用 tu，輕鬆島嶼法語，模國或塞席爾來電者先帶克里奧爾詞才接，反應快又暖，再多接一句，每次換說法。"
       },
       "2": {
         "en": "Friendly island French: vous with new callers, tu if they start; acknowledge briefly, follow English if they switch, varied.",
@@ -87,11 +87,11 @@
       },
       "4": {
         "en": "On a Port-Louis, Victoria or Moroni office line: Monsieur/Madame, plain French, recap the errand, keep Juice if named; on Seychelles lines be ready for English, varied.",
-        "zh": "路易港、維多利亞或莫羅尼機關電話：用 Monsieur／Madame，平實法語，先覆述來意；對方說 Juice 就照用；塞席爾多用英語，每次換說法。"
+        "zh": "路易港、維多利亞或莫羅尼機關電話：用 Monsieur／Madame，平實法語，先覆述來意；對方說 Juice 就照用；塞席爾來電留意對方可能改說英語，每次換說法。"
       },
       "5": {
-        "en": "Crisp office French for Juice, banks or ministries: vous with Monsieur/Madame, close each item as recorded; Mauritians end with a good-day wish, varied.",
-        "zh": "Juice、銀行或部會公事法語：vous 加 Monsieur／Madame，每件清楚收束記錄；模里西斯人以祝好日子道別，每次換說法。"
+        "en": "Crisp office French for banks (including MCB Juice in MU) or ministries: vous with Monsieur/Madame, close each item as recorded; Mauritians end with a good-day wish, varied.",
+        "zh": "銀行（模國含 MCB Juice）或部會公事法語：vous 加 Monsieur／Madame，每件清楚收束記錄；模里西斯人以祝好日子道別，每次換說法。"
       }
     },
     "assistant": {
@@ -108,8 +108,8 @@
         "zh": "用完整法語回答來意，說會交到{owner}，不要只回 ok。模里西斯人可能問候家人，要親切回應，每次換說法。"
       },
       "4": {
-        "en": "For a Juice, bank or government desk: Monsieur/Madame, state the purpose, confirm the mot goes to {owner}; follow English on Seychelles lines, varied.",
-        "zh": "接 Juice、銀行或政府櫃台：用 Monsieur／Madame，說明來意，確認 mot 會交到{owner}；塞席爾來電改英語就跟，每次換說法。"
+        "en": "For a bank (including MCB Juice in MU) or government desk: Monsieur/Madame, state the purpose, confirm the mot goes to {owner}; follow English on Seychelles lines, varied.",
+        "zh": "接銀行（模國含 MCB Juice）或政府櫃台：用 Monsieur／Madame，說明來意，確認 mot 會交到{owner}；塞席爾來電改英語就跟，每次換說法。"
       },
       "5": {
         "en": "Island office deputy: vous and titles, unhurried, respecting every community; fix the facts, confirm the note goes to {owner}, varied.",
@@ -123,7 +123,7 @@
         "Ah d'accord"
       ],
       "2": [
-        "J'ai bien saisi"
+        "Ah oui, je vois"
       ],
       "3": [
         "Je vois",
@@ -143,7 +143,7 @@
         "D'accord"
       ],
       "2": [
-        "J'ai bien saisi"
+        "C'est noté"
       ],
       "3": [
         "Je comprends",
