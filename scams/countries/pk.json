@@ -5,7 +5,8 @@
   "calling_code": "+92",
   "languages": [
     "ur",
-    "en"
+    "en",
+    "sd"
   ],
   "prevalence_note": "Pakistan 2025-2026 warnings: fake Welfare Subsidy Verification Call; fake Telecom Regulator SIM and Mobile Wallet OTP Scam; spoofed Bank Helpline Card Block and Mistaken Transfer Scam; fake Courier or Network USSD Call Forwarding Hijack.",
   "cross_border_note": "Calls in Urdu or English, often from spoofed bank or government numbers.",
@@ -216,6 +217,87 @@
       "sources": [
         "https://www.sbp.org.pk/assets/documents/circulars/PSPOD-2025-C4-Annex.pdf",
         "https://ntcert.pta.gov.pk/2025/Advisories/advisories.html"
+      ]
+    },
+    {
+      "id": "pk_welfare_subsidy_fraud_sd",
+      "typology": "fake_government_subsidy",
+      "name": "سرڪاري امدادي پروگرام جي جعلي ڪال",
+      "name_en": "Fake Welfare Subsidy Verification Call",
+      "prevalence": "very_high",
+      "lang": "sd",
+      "context_keywords": [
+        "سرڪاري امداد",
+        "امداد جي رقم",
+        "نئين قسط",
+        "سروي جي تصديق"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "رجسٽريشن فيس جمع",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ڪوڊ ٻڌايو",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "قسط بند ٿي ويندي",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "The caller claims to speak from a national welfare support office using an ordinary ten-digit mobile number rather than an official government shortcode.",
+      "legit_en": "Pakistan's welfare support agency sends official eligibility notifications exclusively from its verified government shortcode and operates an official toll-free helpline.",
+      "bait_tactics": [
+        "ٿورو بيهو، گهر ۾ سگنل تمام گهٽ اچي پيو آهي، آواز ڪٽجي رهي آهي.",
+        "منهنجا عينڪ ٻئي ڪمري ۾ پيل آهن، ڪارڊ جا انگ اڃان صاف نظر نه ٿا اچن.",
+        "فون تي اڃان ڪو پيغام نه آيو آهي، نيٽ ورڪ سست هلي پيو آهي، هڪ منٽ بيهو."
+      ],
+      "sources": [
+        "https://www.geo.tv/latest/545927-bisp-cautions-beneficiaries-against-fake-messages"
+      ]
+    },
+    {
+      "id": "pk_pta_sim_wallet_otp_sd",
+      "typology": "otp_theft",
+      "name": "سم ڪارڊ ۽ موبائل والٽ بندش جو جعلي او ٽي پي فراڊ",
+      "name_en": "Fake Telecom Regulator SIM and Mobile Wallet OTP Scam",
+      "prevalence": "very_high",
+      "lang": "sd",
+      "context_keywords": [
+        "ٽيلي ڪام اٿارٽي",
+        "سم بند",
+        "بايوميٽرڪ تصديق"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "او ٽي پي جو ڪوڊ ٻڌايو",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "پنج منٽن اندر سم بند",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "تصديقي ڪوڊ ٻڌايو",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Impersonating telecom regulator staff or mobile wallet support, the caller warns that the user's SIM card, device registration, or digital wallet will be blocked within five minutes due to incomplete verification.",
+      "legit_en": "Neither the Pakistan Telecommunication Authority nor licensed mobile wallet providers ever phone users to request OTPs, five-digit PINs, or passwords.",
+      "bait_tactics": [
+        "هائو ٻڌي رهيو آهيان پر ٻئي فون تي پيغام اچي ٿو ۽ ان جي بيٽري مڪمل ختم ٿي وئي آهي.",
+        "چارجر ڳولي رهيو آهيان، بجلي هينئر وئي پئي آهي ته ٿورو وقت لڳي رهيو آهي.",
+        "هڪ سيڪنڊ بيهو، سکرين لاڪ نه ٿو کلي، ٻيهر چيڪ ڪري ڏسان ٿو."
+      ],
+      "sources": [
+        "https://www.geo.tv/latest/606599-watch-out-fraudsters-using-fake-pta-calls-messages-to-steal-personal-data"
       ]
     }
   ]

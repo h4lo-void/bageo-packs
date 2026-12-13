@@ -5,7 +5,14 @@
   "calling_code": "+91",
   "languages": [
     "hi",
-    "en"
+    "en",
+    "mr",
+    "te",
+    "gu",
+    "kn",
+    "ml",
+    "or",
+    "pa"
   ],
   "prevalence_note": "MHA I4C (1930 / cybercrime.gov.in), CERT-In, RBI & TRAI 2025-2026: English and Hindi 'Digital Arrest' video-call extortion posing as CBI/Customs/FedEx, fake TRAI mobile disconnection robocalls, mistaken UPI transfer / 'UPI collect' PIN traps, and bank KYC APK scams dominate.",
   "cross_border_note": "Cross-border cyber-fraud syndicates (especially in Southeast Asia) and SIM-box gateways spoof +91 Indian numbers or call from foreign prefixes (+92, +855, +856) in Indian English and Hindi; DoT and I4C operate automated international spoofed-call blocking and National Cybercrime Helpline 1930.",
@@ -245,6 +252,650 @@
         "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58595",
         "https://www.rbi.org.in/commonman/english/scripts/rbikehtahai.aspx",
         "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2024-0050"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_mr",
+      "typology": "fake_official",
+      "name": "नकली सीबीआय कस्टम पार्सल डिजिटल अरेस्ट व्हिडिओ कॉल फसवणूक",
+      "name_en": "Marathi-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "mr",
+      "context_keywords": [
+        "डिजिटल अरेस्ट",
+        "मुंबई सीमाशुल्क",
+        "सीबीआय अधिकारी",
+        "अमली पदार्थ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "डिजिटल अरेस्ट वॉरंट",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "व्हिडिओ कॉलवर थांबा",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "पडताळणी खात्यात पाठवा",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "मंजुरीसाठी पैसे पाठवा",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Marathi poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://bankofmaharashtra.bank.in/blogs/digital-arrest-scam-meaning-warning-signs-safety-tips",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_mr",
+      "typology": "fake_telecom",
+      "name": "नकली ट्राई मोबाइल नंबर दोन तासांत बंद करण्याची धमकी",
+      "name_en": "Marathi fake TRAI or DoT call threatening mobile number disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "mr",
+      "context_keywords": [
+        "सिम कार्ड बंद",
+        "बेकायदेशीर संदेश",
+        "दोन तासांत बंद",
+        "ट्राई नोटीस"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ट्राई डिस्कनेक्ट नोटीस",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "सर्व मोबाइल नंबर बंद",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "मदतीसाठी नऊ दाबा",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "सायबर पोलीसांना जोडा",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Marathi claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_te",
+      "typology": "fake_official",
+      "name": "నకిలీ సీబీఐ కస్టమ్స్ పార్సెల్ డిజిటల్ అరెస్ట్ వీడియో కాల్ మోసం",
+      "name_en": "Telugu-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "te",
+      "context_keywords": [
+        "డిజిటల్ అరెస్ట్",
+        "ముంబై కస్టమ్స్",
+        "సీబీఐ అధికారి",
+        "మాదక ద్రవ్యాలు"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "డిజిటల్ అరెస్ట్ వారెంట్",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "వీడియో కాల్ లో ఉండండి",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "పరిశీలన ఖాతాకు పంపండి",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "అనుమతి కోసం డబ్బు పంపండి",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Telugu poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://telanganatoday.com/hyderabad-cybercrime-police-warn-against-digital-arrest-frauds",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_te",
+      "typology": "fake_telecom",
+      "name": "నకిలీ ట్రాయ్ మొబైల్ నంబర్ రెండు గంటల్లో డిస్కనెక్ట్ బెదిరింపు",
+      "name_en": "Telugu fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "te",
+      "context_keywords": [
+        "సిమ్ కార్డు బ్లాక్",
+        "చట్టవిరుద్ధ సందేశాలు",
+        "రెండు గంటల్లో ఆపేస్తాం",
+        "ట్రాయ్ నోటీసు"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ట్రాయ్ డిస్కనెక్ట్ నోటీసు",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "అన్ని మొబైల్ నంబర్లు బ్లాక్",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "సహాయానికి తొమ్మిది నొక్కండి",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "సైబర్ పోలీసులకు కలపండి",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Telugu claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_gu",
+      "typology": "fake_official",
+      "name": "નકલી સીબીઆઈ કસ્ટમ્સ પાર્સલ ડિજિટલ અરેસ્ટ વિડિયો કોલ છેતરપિંડી",
+      "name_en": "Gujarati-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "gu",
+      "context_keywords": [
+        "ડિજિટલ અરેસ્ટ",
+        "મુંબઈ કસ્ટમ્સ",
+        "સીબીઆઈ અધિકારી",
+        "દાણચોરીનું પાર્સલ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ડિજિટલ અરેસ્ટ વોરંટ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "વિડિયો કોલ પર રહો",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ચકાસણી ખાતામાં મોકલો",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "મંજૂરી માટે પૈસા મોકલો",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Gujarati poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://english.gujaratsamachar.com/news/gujarat/gandhinagar-woman-doctor-kept-under-digital-arrest-for-three-months-duped-of-19-24-cr-71647230500.html",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_gu",
+      "typology": "fake_telecom",
+      "name": "નકલી ટ્રાઈ મોબાઈલ નંબર બે કલાકમાં બંધ કરવાની ધમકી",
+      "name_en": "Gujarati fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "gu",
+      "context_keywords": [
+        "સિમ કાર્ડ બંધ",
+        "ગેરકાયદેસર સંદેશા",
+        "બે કલાકમાં બંધ",
+        "ટ્રાઈ નોટિસ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ટ્રાઈ ડિસ્કનેક્ટ નોટિસ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "બધા મોબાઈલ નંબર બંધ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "મદદ માટે નવ દબાવો",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "સાયબર પોલીસ સાથે જોડો",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Gujarati claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_kn",
+      "typology": "fake_official",
+      "name": "ನಕಲಿ ಸಿಬಿಐ ಕಸ್ಟಮ್ಸ್ ಪಾರ್ಸೆಲ್ ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಿಡಿಯೋ ಕಾಲ್ ವಂಚನೆ",
+      "name_en": "Kannada-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "kn",
+      "context_keywords": [
+        "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+        "ಮುಂಬೈ ಕಸ್ಟಮ್ಸ್",
+        "ಸಿಬಿಐ ಅಧಿಕಾರಿ",
+        "ಮಾದಕ ವಸ್ತುಗಳು"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಾರಂಟ್",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ವಿಡಿಯೋ ಕಾಲ್ ನಲ್ಲಿ ಇರಿ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ಪರಿಶೀಲನೆ ಖಾತೆಗೆ ಕಳುಹಿಸಿ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ಅನುಮತಿಗಾಗಿ ಹಣ ಕಳುಹಿಸಿ",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Kannada poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://www.thehindu.com/news/national/karnataka/two-people-lose-nearly-1-crore-in-digital-arrest-cyber-frauds/article71244501.ece",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_kn",
+      "typology": "fake_telecom",
+      "name": "ನಕಲಿ ಟ್ರಾಯ್ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಎರಡು ಗಂಟೆಯಲ್ಲಿ ಕಡಿತದ ಬೆದರಿಕೆ",
+      "name_en": "Kannada fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "kn",
+      "context_keywords": [
+        "ಸಿಮ್ ಕಾರ್ಡ್ ಬ್ಲಾಕ್",
+        "ಕಾನೂನುಬಾಹಿರ ಸಂದೇಶ",
+        "ಎರಡು ಗಂಟೆಯಲ್ಲಿ ಕಡಿತ",
+        "ಟ್ರಾಯ್ ನೋಟಿಸ್"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ಟ್ರಾಯ್ ಡಿಸ್ಕನೆಕ್ಟ್ ನೋಟಿಸ್",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ಎಲ್ಲಾ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಬ್ಲಾಕ್",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ಸಹಾಯಕ್ಕೆ ಒಂಬತ್ತು ಒತ್ತಿ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ಸೈಬರ್ ಪೊಲೀಸರಿಗೆ ಸೇರಿಸಿ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Kannada claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.thehindu.com/news/national/karnataka/two-people-lose-nearly-1-crore-in-digital-arrest-cyber-frauds/article71244501.ece"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_ml",
+      "typology": "fake_official",
+      "name": "വ്യാജ സിബിഐ കസ്റ്റംസ് പാർസൽ ഡിജിറ്റൽ അറസ്റ്റ് വീഡിയോ കോൾ തട്ടിപ്പ്",
+      "name_en": "Malayalam-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "ml",
+      "context_keywords": [
+        "ഡിജിറ്റൽ അറസ്റ്റ്",
+        "മുംബൈ കസ്റ്റംസ്",
+        "സിബിഐ ഉദ്യോഗസ്ഥൻ",
+        "മയക്കുമരുന്ന്"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ഡിജിറ്റൽ അറസ്റ്റ് വാറന്റ്",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "വീഡിയോ കോളിൽ നിൽക്കൂ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "പരിശോധന അക്കൗണ്ടിലേക്ക് അയക്കൂ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "അനുമതിക്ക് പണം അയക്കൂ",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Malayalam poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://ps.keralapolice.gov.in/malappuramcyberps-ps/notifications/Stay-alert---Stay-safe---Stop-Digital-Arrest-Fraud-3540",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_ml",
+      "typology": "fake_telecom",
+      "name": "വ്യാജ ട്രായ് മൊബൈൽ നമ്പർ രണ്ട് മണിക്കൂറിൽ വിച്ഛേദിക്കുമെന്ന ഭീഷണി",
+      "name_en": "Malayalam fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "ml",
+      "context_keywords": [
+        "സിം കാർഡ് ബ്ലോക്ക്",
+        "നിയമവിരുദ്ധ സന്ദേശം",
+        "രണ്ട് മണിക്കൂറിൽ വിച്ഛേദം",
+        "ട്രായ് നോട്ടീസ്"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ട്രായ് ഡിസ്കണക്ട് നോട്ടീസ്",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "എല്ലാ മൊബൈൽ നമ്പറും ബ്ലോക്ക്",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "സഹായത്തിന് ഒൻപത് അമർത്തൂ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "സൈബർ പോലീസിലേക്ക് ബന്ധിപ്പിക്കൂ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Malayalam claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_or",
+      "typology": "fake_official",
+      "name": "ନକଲି ସିବିଆଇ କଷ୍ଟମ୍ସ ପାର୍ସଲ ଡିଜିଟାଲ ଆରେଷ୍ଟ ଭିଡିଓ କଲ ଠକେଇ",
+      "name_en": "Odia-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "or",
+      "context_keywords": [
+        "ଡିଜିଟାଲ ଆରେଷ୍ଟ",
+        "ଡିଜିଟାଲ ଗିରଫ",
+        "ସିବିଆଇ ଅଧିକାରୀ",
+        "କଷ୍ଟମ୍ସ ପାର୍ସଲ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ଡିଜିଟାଲ ଆରେଷ୍ଟ ୱାରେଣ୍ଟ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ଭିଡିଓ କଲରେ ରୁହନ୍ତୁ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ଯାଞ୍ଚ ଖାତାକୁ ପଠାନ୍ତୁ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ଅନୁମତି ପାଇଁ ଟଙ୍କା ପଠାନ୍ତୁ",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Odia poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://odishatv.in/news/odisha/odisha-police-sounds-alarm-on-rising-digital-arrest-scam-targeting-residents-264781",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_or",
+      "typology": "fake_telecom",
+      "name": "ନକଲି ଟ୍ରାଇ ମୋବାଇଲ ନମ୍ବର ଦୁଇ ଘଣ୍ଟାରେ ବନ୍ଦ ଧମକ",
+      "name_en": "Odia fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "or",
+      "context_keywords": [
+        "ସିମ କାର୍ଡ ବନ୍ଦ",
+        "ବେଆଇନ ମେସେଜ",
+        "ଦୁଇ ଘଣ୍ଟାରେ ବନ୍ଦ",
+        "ଟ୍ରାଇ ନୋଟିସ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ଟ୍ରାଇ ଡିସକନେକ୍ଟ ନୋଟିସ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ସବୁ ମୋବାଇଲ ନମ୍ବର ବନ୍ଦ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ସାହାଯ୍ୟ ପାଇଁ ନଅ ଦବାନ୍ତୁ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ସାଇବର ପୋଲିସ ସହ ଯୋଡନ୍ତୁ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Odia claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
+      ]
+    },
+    {
+      "id": "in_en_digital_arrest_fedex_pa",
+      "typology": "fake_official",
+      "name": "ਨਕਲੀ ਸੀਬੀਆਈ ਕਸਟਮਸ ਪਾਰਸਲ ਡਿਜੀਟਲ ਅਰੈਸਟ ਵੀਡੀਓ ਕਾਲ ਧੋਖਾ",
+      "name_en": "Punjabi-language fake CBI/Customs/FedEx parcel digital-arrest video extortion",
+      "prevalence": "very_high",
+      "lang": "pa",
+      "context_keywords": [
+        "ਡਿਜੀਟਲ ਅਰੈਸਟ",
+        "ਮੁੰਬਈ ਕਸਟਮਸ",
+        "ਸੀਬੀਆਈ ਅਫਸਰ",
+        "ਨਸ਼ੀਲੇ ਪਦਾਰਥ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ਡਿਜੀਟਲ ਅਰੈਸਟ ਵਾਰੰਟ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ਵੀਡੀਓ ਕਾਲ ਤੇ ਰਹੋ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ਜਾਂਚ ਖਾਤੇ ਵਿੱਚ ਭੇਜੋ",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "ਮਨਜੂਰੀ ਲਈ ਪੈਸੇ ਭੇਜੋ",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller in Punjabi poses as FedEx/DHL courier staff or Customs claiming a parcel booked with the victim's Aadhaar contains illegal drugs/passports, then switches to uniformed imposters on Skype/WhatsApp video staging a 'digital arrest' and demanding...",
+      "legit_en": "MHA and I4C confirm there is NO concept of 'digital arrest' in Indian law—CBI, ED, NCB, Customs, and police never interrogate citizens on video calls or ask for fund-verification transfers.",
+      "bait_tactics": [
+        "Sorry sir, mobile data inside my ground-floor flat is very weak so video calls never connect—please mail the official summons to my address.",
+        "Hold on, I have never shipped an international courier in my life; let me walk over to the local cyber police station in person to verify."
+      ],
+      "sources": [
+        "https://www.hindustantimes.com/cities/chandigarh-news/70yearold-mohali-woman-duped-of-1-crore-in-digital-arrest-fraud-101749757520653.html",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      ]
+    },
+    {
+      "id": "in_en_trai_disconnect_scam_pa",
+      "typology": "fake_telecom",
+      "name": "ਨਕਲੀ ਟਰਾਈ ਮੋਬਾਈਲ ਨੰਬਰ ਦੋ ਘੰਟਿਆਂ ਵਿੱਚ ਬੰਦ ਕਰਨ ਦੀ ਧਮਕੀ",
+      "name_en": "Punjabi fake TRAI or DoT call threatening mobile disconnection within two hours",
+      "prevalence": "very_high",
+      "lang": "pa",
+      "context_keywords": [
+        "ਸਿਮ ਕਾਰਡ ਬੰਦ",
+        "ਗੈਰਕਾਨੂੰਨੀ ਸੁਨੇਹੇ",
+        "ਦੋ ਘੰਟਿਆਂ ਵਿੱਚ ਬੰਦ",
+        "ਟਰਾਈ ਨੋਟਿਸ"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ਟਰਾਈ ਡਿਸਕਨੈਕਟ ਨੋਟਿਸ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ਸਾਰੇ ਮੋਬਾਈਲ ਨੰਬਰ ਬੰਦ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ਮਦਦ ਲਈ ਨੌਂ ਦਬਾਓ",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ਸਾਈਬਰ ਪੁਲਿਸ ਨਾਲ ਜੋੜੋ",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "IVR robocall or live caller in Punjabi claiming to be from TRAI or DoT warns that all mobile numbers linked to the recipient's Aadhaar will be disconnected within two hours for sending illegal texts, prompting key-press connection to fake Mumbai/Delhi cyber police.",
+      "legit_en": "TRAI officially states it never calls or messages consumers regarding mobile number disconnection—billing/KYC disconnections are handled solely by licensed telecom service providers.",
+      "bait_tactics": [
+        "Wait please, I cannot hear the automated recording clearly because of street traffic—which telecom operator issued this alleged SIM?",
+        "Let me check my registered connections myself on the official Sanchar Saathi portal rather than pressing any keypad buttons."
+      ],
+      "sources": [
+        "https://trai.gov.in/sites/default/files/2025-08/PR_No.71of2025.pdf",
+        "https://www.cybercrime.gov.in/Webform/Accept.aspx"
       ]
     }
   ]

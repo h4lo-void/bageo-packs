@@ -5,7 +5,9 @@
   "calling_code": "+63",
   "languages": [
     "en",
-    "tl"
+    "tl",
+    "ceb",
+    "fil"
   ],
   "prevalence_note": "BSP, CICC (1326), NTC & NBI 2025-2026: GCash/Maya wallet 'account upgrade' MPIN & OTP vishing in Tagalog and English, fake NBI arrest-warrant & unordered COD parcel extortion, fake NTC SIM deactivation calls, and online task commission deposit scams dominate.",
   "cross_border_note": "Scammers call in Tagalog, Taglish, and English using unregistered +63 SIMs, illegal SMS blaster/spoofing gear, and foreign VoIP numbers; victims can report scams to the CICC 1326 hotline.",
@@ -253,6 +255,175 @@
       "sources": [
         "https://dict.gov.ph/news-and-updates/22749",
         "https://pia.gov.ph/news/bsp-rallies-caraga-govt-agencies-in-fight-vs-financial-fraud-scams/"
+      ]
+    },
+    {
+      "id": "ph_bank_otp_vishing_ceb",
+      "typology": "otp_theft",
+      "name": "Peke nga Upgrade sa GCash o Maya ug Pangawat sa OTP o MPIN",
+      "name_en": "Bank, GCash, or Maya credit-limit upgrade and OTP/MPIN vishing scam",
+      "prevalence": "very_high",
+      "lang": "ceb",
+      "context_keywords": [
+        "pagtaas sa credit limit",
+        "puntos sa ganti",
+        "gisuspenso ang account"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ihatag ang imong otp",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "basaha ang pin nga gipadala",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "numero sa cvv",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "isulti ang cvv",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers address the recipient by name while posing as Philippine bank fraud officers or GCash/Maya agents offering a limit upgrade, points conversion, or urgent account verification to capture OTPs, MPINs, or CVVs.",
+      "legit_en": "Bangko Sentral ng Pilipinas (BSP), banks, GCash, and Maya remind consumers under AFASA that official staff never send clickable text links or ask for passwords, MPINs, CVVs, or OTPs.",
+      "bait_tactics": [
+        "Hulat sa usa ka gutlo, saba kaayo ang electric fan sa akong kilid mao nga wala nako madungog, palihug usba kung asa nga opisina ka nagtawag.",
+        "Hulat lang, nabilin ang akong antipara sa kwarto mao nga dili ko kabasa sa gagmay nga mensahe.",
+        "Hinay kaayo ang internet sa balay sugod karong buntag, palihug isulat pag usab ang reference code samtang mangita ko og papel."
+      ],
+      "sources": [
+        "https://www.yugatech.com/news/gcash-warns-vs-fake-national-id-egov-apps-used-in-phishing-and-screen-sharing-scams/"
+      ]
+    },
+    {
+      "id": "ph_task_investment_call_ceb",
+      "typology": "job_account_mule",
+      "name": "Peke nga Online nga Task ug Deposit sa Komisyon",
+      "name_en": "Part-time online task and advance e-wallet deposit recruitment scam",
+      "prevalence": "very_high",
+      "lang": "ceb",
+      "context_keywords": [
+        "part time nga trabaho",
+        "komisyon kada adlaw",
+        "order sa negosyante",
+        "bayad sa gcash"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "magdeposito una",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ablihi ang mas taas nga trabaho",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "ipadala una ang kwarta",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers follow up on unsolicited Viber/Telegram/SMS job offers promising daily GCash/Maya payouts for liking videos or rating merchant items, then demand advance 'top-up deposits' to unlock frozen commissions.",
+      "legit_en": "Legitimate Philippine employers and e-commerce platforms never require applicants to deposit personal money to unlock wages or merchant orders.",
+      "bait_tactics": [
+        "Hulat, dili ko kaayo kabalo unsaon pagtrabaho online, palihug isulti una ang detalye sa inyong rehistrasyon.",
+        "Hulat lang, hapit na mahurot ang baterya sa akong telepono ug dili nako makita ang charger, palihug usba ang lagda sa bayad."
+      ],
+      "sources": [
+        "https://www.yugatech.com/news/gcash-cracks-down-on-task-scams-and-suspicious-wallets/"
+      ]
+    },
+    {
+      "id": "ph_bank_otp_vishing_fil",
+      "typology": "otp_theft",
+      "name": "Pekeng Upgrade ng Credit Card at Pagnanakaw ng OTP",
+      "name_en": "Bank, GCash, or Maya credit-limit upgrade and OTP/MPIN vishing scam",
+      "prevalence": "very_high",
+      "lang": "fil",
+      "context_keywords": [
+        "pag upgrade ng card",
+        "puntos ng gantimpala",
+        "suspensyon ng account"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "ibahagi ang otp",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "basahin ang pin na ipinadala",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "numero ng cvv",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "isang beses na pin",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers address the recipient by name while posing as Philippine bank fraud officers or GCash/Maya agents offering a limit upgrade, points conversion, or urgent account verification to capture OTPs, MPINs, or CVVs.",
+      "legit_en": "Bangko Sentral ng Pilipinas (BSP), banks, GCash, and Maya remind consumers under AFASA that official staff never send clickable text links or ask for passwords, MPINs, CVVs, or OTPs.",
+      "bait_tactics": [
+        "Sandali lang, maingay ang electric fan sa tabi ko kaya hindi ko narinig, puwede bang ulitin kung saang opisina kayo tumatawag?",
+        "Sandali, naiwan ko ang salamin sa kuwarto kaya hindi ko mabasa ang maliliit na mensahe.",
+        "Mabagal ang internet sa bahay mula kaninang umaga, puwede bang baybayin ulit ang reference code habang naghahanap ako ng papel?"
+      ],
+      "sources": [
+        "https://www.yugatech.com/news/gcash-warns-vs-fake-national-id-egov-apps-used-in-phishing-and-screen-sharing-scams/"
+      ]
+    },
+    {
+      "id": "ph_task_investment_call_fil",
+      "typology": "job_account_mule",
+      "name": "Pekeng Online na Gawain at Deposito ng Komisyon",
+      "name_en": "Part-time online task and advance e-wallet deposit recruitment scam",
+      "prevalence": "very_high",
+      "lang": "fil",
+      "context_keywords": [
+        "part time na gawain",
+        "komisyon araw araw",
+        "order ng negosyante"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "magdeposito muna",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "buksan ang mas mataas na gawain",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "magpadala muna ng pera",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Callers follow up on unsolicited Viber/Telegram/SMS job offers promising daily GCash/Maya payouts for liking videos or rating merchant items, then demand advance 'top-up deposits' to unlock frozen commissions.",
+      "legit_en": "Legitimate Philippine employers and e-commerce platforms never require applicants to deposit personal money to unlock wages or merchant orders.",
+      "bait_tactics": [
+        "Sandali, hindi ako pamilyar sa online na gawain, puwede bang sabihin muna ang detalye ng inyong rehistrasyon?",
+        "Sandali lang, malapit nang maubos ang baterya ng telepono ko at hindi ko mahanap ang charger, puwede bang ulitin ang patakaran sa bayad?"
+      ],
+      "sources": [
+        "https://www.yugatech.com/news/gcash-cracks-down-on-task-scams-and-suspicious-wallets/"
       ]
     }
   ]
