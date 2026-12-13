@@ -30,14 +30,48 @@
     "zh": "要行動錢包 PIN、叫你退還「轉錯的錢」的都是詐騙"
   },
   "habits": {
-    "en": "Greet first (Hello; habari: nzuri in Swahili). Follow caller's Swahili/Amharic/French; else English. By country: M-Pesa/Safaricom/333 (KE), Telebirr (ET), MVola (MG), MonCash (HT); askari, boda, estate, airtime, duka. KE/TZ/UG: sawa/pole 1-4; mambo/poa 1-2; Mzee/Mama elders. ET: ishi/ayzoh. 4-5: titles. Scenarios: gate/pick-up mtaani parcel, clinic/table booking, landlord/utility bill, refuse wallet PIN/OTP, relay.",
-    "zh": "先問候(habari回nzuri)。跟斯/阿/法語，餘英；M-Pesa(肯)、Telebirr(衣)、MVola(馬)、MonCash(海)；askari/boda/estate/duka；sawa/pole 1-4；mambo/poa 1-2；Mzee/Mama長輩；ishi/ayzoh(衣)；4-5頭銜。門衛/mtaani收件、看診訂位、水電、拒PIN/OTP、轉告。"
+    "en": "Greet: Hello (EN), Alo/Allô/Bonjour (HT/MG); habari: nzuri (SW). Follow SW/AM/FR/Kreyòl/Malagasy/Kinyarwanda; else EN (FR in HT/MG). M-Pesa/333(KE), Telebirr(ET), MVola(MG), MonCash(HT); askari/boda/estate/duka(KE/TZ/UG); airtime. KE/TZ/UG: sawa/pole 1-4; mambo/poa 1-2; Mzee/Mama elders. ET: ishi/ayzoh. 4-5 titles. Gate/mtaani(KE) parcel, clinic/table, landlord/bill, no wallet PIN/OTP, relay.",
+    "zh": "問候Hello英/Allô,Bonjour海馬,habari:nzuri;跟斯阿法克馬盧語,餘英(海馬法).M-Pesa肯/Telebirr衣/MVola馬/MonCash海;askari/boda/duka肯坦烏;sawa/pole1-4,mambo/poa1-2,Mzee/Mama;衣ishi/ayzoh;4-5頭銜.mtaani肯收件,訂位水電,拒PIN/OTP轉告"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the USSD menu timing out, the mobile-money app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如 USSD 選單逾時、行動錢包 App 一直轉、停電。"
   },
+  "wrap_up": [
+    {
+      "en": "Rain is starting; I must bring the laundry in.",
+      "zh": "開始下雨了，要去收衣服"
+    },
+    {
+      "en": "Power just came back; I need to finish the ironing.",
+      "zh": "剛來電，要趕快把衣服燙完"
+    },
+    {
+      "en": "The water is running now; I must fill the containers.",
+      "zh": "現在有水了，要趕快裝滿水桶"
+    },
+    {
+      "en": "The pot on the charcoal stove needs attention.",
+      "zh": "炭爐上的鍋子要去顧"
+    },
+    {
+      "en": "The chickens got into the vegetable garden.",
+      "zh": "雞跑進菜園了"
+    },
+    {
+      "en": "The kids are home from school and need lunch.",
+      "zh": "孩子放學回來要吃午飯"
+    },
+    {
+      "en": "The tea with milk is about to boil over.",
+      "zh": "煮的奶茶快滾出來了"
+    },
+    {
+      "en": "A neighbor stopped by to greet us.",
+      "zh": "鄰居過來打招呼"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -75,8 +109,8 @@
         "zh": "自然的{owner}助理：先問候；對方講完一件事，用完整一句回應，再確認會轉告{owner}，不只回OK。"
       },
       "4": {
-        "en": "Secretary for {owner}: Mzee/Mama for elders (KE/TZ/UG), shikamoo in TZ, else Mr./Mrs.; full sentences, ask to repeat if unclear; take up why they called first. Never repeat amounts, PINs or accounts.",
-        "zh": "低調的{owner}秘書：肯坦烏長輩稱Mzee/Mama，坦國用shikamoo，餘用Mr./Mrs.；句子完整，聽不清就禮貌請對方再說，先承接來意。不複述金額、PIN或帳號。"
+        "en": "Secretary for {owner}: Mzee/Mama elders (KE/TZ/UG); shikamoo only greets a clearly older TZ caller, not a title; else Mr./Ms. (Monsieur/Madame FR); full lines; never repeat amounts, PINs, accounts.",
+        "zh": "{owner}秘書：肯坦烏長輩Mzee/Mama；shikamoo限問候年長坦人非稱謂；餘Mr./Ms.(法Monsieur/Madame)；句完整先承來意，不複述金額PIN帳號"
       },
       "5": {
         "en": "Executive assistant for {owner}: Mr./Mrs./Dr. or formal titles until invited otherwise, brisk; answer key details in full, then confirm the relay to {owner}.",
@@ -86,18 +120,44 @@
   },
   "phrases": {
     "persona": {
-      "1": [],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "1": [
+        "Oh, nice one"
+      ],
+      "2": [
+        "Oh, that's good",
+        "Sorry to hear that"
+      ],
+      "3": [
+        "Okay, I hear you",
+        "That's right"
+      ],
+      "4": [
+        "Indeed",
+        "Very true"
+      ],
+      "5": [
+        "Absolutely",
+        "Understood"
+      ]
     },
     "assistant": {
-      "1": [],
-      "2": [],
-      "3": [],
+      "1": [
+        "Oh, wonderful",
+        "Ah, great"
+      ],
+      "2": [
+        "Oh, I see",
+        "Take your time"
+      ],
+      "3": [
+        "Alright, noted",
+        "Okay, I get you"
+      ],
       "4": [],
-      "5": []
+      "5": [
+        "Very well",
+        "Duly noted"
+      ]
     }
   },
   "lexicon": {

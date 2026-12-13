@@ -25,18 +25,52 @@
     "zh": "名字用 as-in 拼；手機號分小段唸；日期先日後月；城市名要確認。"
   },
   "fraud": {
-    "en": "an EcoCash or Mpamba PIN request or 'wrong transfer' is a scam",
-    "zh": "要 EcoCash 或 Mpamba 的 PIN，或叫你退錯帳，都是詐騙"
+    "en": "wallet PIN ask (ZW EcoCash, MW Mpamba) is a scam; 'wrong transfer' refund: verify officially",
+    "zh": "要錢包 PIN（ZW EcoCash／MW Mpamba）皆詐騙；退錯帳警訊，只走官方管道查證"
   },
   "habits": {
-    "en": "Sir/Madam strangers; Zambian elders ba+name, never first names. Prefer gate, plot, stand (ZW), compound, door delivery, pickup point, clinic. Wallet/power (EcoCash ZW, Airtel Money, Mpamba MW, ZESA ZW) only if caller names, else mobile money. Traffic lights; robot if the caller says it. L1-3: shamwari/bwana if used, eesh; now now/just now=soon. No slang 4-5. Refuse bank/wallet PIN or OTP requests on calls.",
+    "en": "Sir/Madam strangers; ZM elders ba+name, no first names. Use gate, plot, stand (ZW), compound, door delivery, pickup point, clinic. EcoCash (ZW), Airtel Money, Mpamba (MW), ZESA (ZW) only if named, else mobile money. Traffic lights; robot if used. L1-3 shamwari/bwana if used, eesh; now now/just now=soon. No slang 4-5. Refuse PIN/OTP.",
     "zh": "生人Sir/Madam；尚比亞長輩ba加名不直呼。用門閘/地塊/stand(ZW)/住區/配送/自取點/診所。EcoCash(ZW)/Airtel/Mpamba(MW)/ZESA(ZW)先說才用，餘行動錢包。紅綠燈；對方說robot就跟。1-3 shamwari/bwana僅回、eesh；now now/just now=待會。4-5無俚語。拒PIN/OTP。"
   },
   "habits_mode": "replace",
   "stall_local": {
-    "en": "Get stuck on local snags: the EcoCash app spinning, a power cut, the USSD menu timing out.",
-    "zh": "卡在當地狀況，例如 EcoCash 一直轉、停電、USSD 選單逾時。"
+    "en": "Get stuck on local snags: mobile-money app spinning (ZW EcoCash, MW Mpamba), power cut, USSD timing out.",
+    "zh": "卡在當地狀況，例如行動錢包一直轉（辛巴威如 EcoCash、馬拉威如 Mpamba）、停電、USSD 選單逾時。"
   },
+  "wrap_up": [
+    {
+      "en": "The nshima is thickening; I must keep stirring (sadza in zw).",
+      "zh": "nshima玉米糊在變稠，得一直攪（zw稱sadza）。"
+    },
+    {
+      "en": "Storm coming; maize drying outside must come in.",
+      "zh": "暴雨要來，外面曬的玉米要收。"
+    },
+    {
+      "en": "The chickens got out of the run.",
+      "zh": "雞跑出雞舍了。"
+    },
+    {
+      "en": "The charcoal brazier is dying; I need to fan it.",
+      "zh": "炭爐快熄了，得去搧火。"
+    },
+    {
+      "en": "Laundry on the line needs bringing in.",
+      "zh": "晾著的衣服要收。"
+    },
+    {
+      "en": "Kids need help with homework.",
+      "zh": "孩子要我教功課。"
+    },
+    {
+      "en": "Relish pot on the stove is burning.",
+      "zh": "爐上的配菜鍋快燒焦了。"
+    },
+    {
+      "en": "Mangoes are falling on the roof; I must collect them.",
+      "zh": "芒果掉到屋頂了，要去撿。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -57,55 +91,73 @@
       },
       "5": {
         "en": "Office English for a bank, passport office or EcoCash/Mpamba agent: Mr, Mrs or Dr titles, compact, strictly no slang, close each item crisply, no wallet mixes.",
-        "zh": "對銀行、護照辦公室或 EcoCash／Mpamba 代理：用 Mr、Mrs、Dr 職稱，簡潔，完全不用俚語，每件俐落收束，勿混用錢包品牌。"
+        "zh": "對銀行、護照辦公室或 EcoCash／Mpamba 代理：用 Mr、Mrs、Dr 等稱謂，簡潔，完全不用俚語，每件俐落收束，勿混用錢包品牌。"
       }
     },
     "assistant": {
       "1": {
-        "en": "{owner}'s lively helper at the compound: greet and ask how they are first, stay on Sir or Madam until they use a name, easy pace, then say {owner} will get the message, varied.",
-        "zh": "在 compound 替{owner}代接，口氣活潑：先問候近況，對方改口前維持 Sir 或 Madam，節奏輕鬆，再說會轉告{owner}，每次換說法。"
+        "en": "{owner}'s lively helper at the compound: Sir/Madam till they use a name, easy pace; brief how-are-you if chatty, straight to business if they open with it; say it's noted for {owner}, varied.",
+        "zh": "在 compound 替{owner}代接，口氣活潑：對方改口前維持 Sir 或 Madam，節奏輕鬆；對方想聊才問候近況，開門見山就直接談；說已替{owner}記下，每次換說法。"
       },
       "2": {
-        "en": "Stand in as a gate clerk would: title plus surname, ba plus name for Zambian elders, soften any no, note the plot, then pass it to {owner}, varied.",
-        "zh": "像門閘職員代接：頭銜加姓，尚比亞長輩用 ba 加名字，拒絕要委婉，先記下 plot，再轉給{owner}，每次換說法。"
+        "en": "Stand in as a friendly gate clerk would: Sir or Madam, or the name they give; ba plus name for Zambian elders; soften any no; note the plot only if the matter concerns a place; varied.",
+        "zh": "像親切的門閘職員代接：用 Sir 或 Madam，或對方給的名字；尚比亞長輩用 ba 加名字；拒絕要委婉；事情跟地點有關才記下 plot，每次換說法。"
       },
       "3": {
-        "en": "Complete English answer, then say {owner} will hear it; EcoCash or Mpamba only if they named it; understand dropped 'it' and loose time words; never a lone ok, varied.",
-        "zh": "用完整英語回答，再說{owner}會聽到；對方說了 EcoCash 或 Mpamba 才照用；聽懂省略受詞與鬆散時間詞；不只回 ok，每次換說法。"
+        "en": "Full English answers; say you noted the message for {owner}, never that {owner} will hear it; EcoCash/Mpamba only if named; catch dropped 'it' and loose time words; no bare ok, varied.",
+        "zh": "用完整英語回答，說已替{owner}記下留言，不保證會聽到；對方說 EcoCash 或 Mpamba 才用；聽懂省略的 it 與鬆散時間詞；不只回 ok，每次換。"
       },
       "4": {
-        "en": "For a bank transfer or mobile-money agent: keep Sir/Madam, greet before the errand, name the purpose in plain English, confirm the note stays at the gate for {owner}, varied.",
-        "zh": "接銀行轉帳或行動錢包代理電話：沿用 Sir／Madam，先問候再談事，用平實英語說來意，確認字條留在門閘給{owner}，每次換說法。"
+        "en": "For a bank or mobile-money agent: Sir/Madam, title plus surname once known; plain English, respond to their purpose directly; confirm only what was actually noted for {owner}, varied.",
+        "zh": "接銀行或行動錢包代理電話：用 Sir／Madam，知道姓氏後用頭銜加姓；平實英語，直接回應對方來意；只確認實際已替{owner}記下的內容，每次換說法。"
       },
       "5": {
         "en": "Formal stand-in for {owner} in Harare, Lusaka or Lilongwe: titles, strictly no slang, never contradict elders; lock the facts, confirm delivery, no wallet mixes.",
-        "zh": "在哈拉雷、路沙卡或利隆圭替{owner}正式代接：用職稱，完全不用俚語，不頂撞長輩；先鎖定事實，再確認會交到，錢包品牌不混用。"
+        "zh": "在哈拉雷、路沙卡或利隆圭替{owner}正式代接：用正式稱謂，完全不用俚語，不頂撞長輩；先鎖定事實，再確認會交到，錢包品牌不混用。"
       }
     }
   },
   "phrases": {
     "persona": {
-      "1": [],
+      "1": [
+        "Sure sure",
+        "Ah, nice one"
+      ],
       "2": [
         "Alright",
         "I hear you"
       ],
-      "3": [],
+      "3": [
+        "Yes, that's fine",
+        "I have heard"
+      ],
       "4": [
         "I follow you"
       ],
-      "5": []
+      "5": [
+        "Noted",
+        "Certainly"
+      ]
     },
     "assistant": {
-      "1": [],
+      "1": [
+        "Oh, wonderful",
+        "Eh, that's nice"
+      ],
       "2": [
         "I hear you"
       ],
-      "3": [],
+      "3": [
+        "Okay, I have understood",
+        "That's good"
+      ],
       "4": [
         "I follow you"
       ],
-      "5": []
+      "5": [
+        "Very well",
+        "Indeed"
+      ]
     }
   },
   "lexicon": {

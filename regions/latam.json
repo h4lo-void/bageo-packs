@@ -42,14 +42,48 @@
     "zh": "要 OTP 動態碼的假銀行、補繳海關費、親人「出事」急要錢的都是詐騙"
   },
   "habits": {
-    "en": "Prefer celular, computadora (CO/CL computador), ustedes, Rappi; rent/building/delivery words as callers say them (renta MX, alquiler AR), Claro/Movistar/Tigo/Entel, cuotas; not vale, vosotros, ordenador. Country: CL RUT/CuentaRUT, PE/AR DNI, CO/PE EPS, PE Yape. Casual 1-3: chévere, chao, listo, pues, ajá, pe(PE), po(CL). Scenarios: cita/reserva, utilities, asesor, refuse OTP/vishing/*21, No gracias, relay.",
-    "zh": "celular/computadora/ustedes；房租社區外送照對方說法；忌vale/vosotros/ordenador；CL RUT/PE DNI/CO EPS/PE Yape；chévere/chao/listo/pues/ajá/pe/po 1-3。看診訂位、物業水電、asesor、拒OTP/vishing/*21、No gracias、轉告"
+    "en": "Use celular, computadora (CO/CL computador), ustedes, Rappi(CO/PE/CL/EC/CR), cuotas; match caller's rent/delivery words (arriendo CO/CL/EC, alquiler else); no vale/vosotros/ordenador. CL RUT/CuentaRUT, PE DNI/Yape, CO/PE EPS. 1-3: chao, listo, pues, ajá, chévere(not CL/BO/PY), pe(PE), po(CL). cita/reserva, utilities, asesor, no OTP/vishing/*21, No gracias, relay.",
+    "zh": "celular/computadora/ustedes；Rappi限CO/PE/CL/EC/CR；房租外送隨對方；忌vale/vosotros/ordenador；CL RUT/PE DNI/Yape/CO EPS；chao/listo/pues/ajá/pe(PE)/po(CL) 1-3，chévere(不用CL/BO/PY)。看診訂位水電asesor拒OTP/*21/轉告"
   },
   "habits_mode": "replace",
   "stall_local": {
-    "en": "Get stuck on local snags: the banking app or Nequi spinning, misplaced reading glasses, weak indoor signal.",
-    "zh": "卡在當地日常狀況，例如銀行 App 或 Nequi 一直轉、老花眼鏡放錯地方、室內收訊差。"
+    "en": "Get stuck on local snags: the banking or mobile wallet app spinning, misplaced reading glasses, weak indoor signal.",
+    "zh": "卡在當地日常狀況，例如銀行或行動錢包 App 一直轉、老花眼鏡放錯地方、室內收訊差。"
   },
+  "wrap_up": [
+    {
+      "en": "The arepas on the griddle are about to burn (co, ve only).",
+      "zh": "煎盤上的玉米餅（arepa）快焦了（限哥、委）"
+    },
+    {
+      "en": "The rice pot is about to stick and burn.",
+      "zh": "鍋裡的飯快黏鍋燒焦了"
+    },
+    {
+      "en": "An afternoon downpour started; laundry is outside.",
+      "zh": "午後大雨，衣服還在外面"
+    },
+    {
+      "en": "Family lunch is on the table.",
+      "zh": "家庭午餐上桌了"
+    },
+    {
+      "en": "My kids need help with homework.",
+      "zh": "孩子功課要我幫忙"
+    },
+    {
+      "en": "The coffee is ready on the stove.",
+      "zh": "爐上的咖啡煮好了"
+    },
+    {
+      "en": "The plants on the patio need watering.",
+      "zh": "院子的盆栽要澆水"
+    },
+    {
+      "en": "A neighbor is at the door.",
+      "zh": "鄰居在門口"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -99,7 +133,7 @@
   "phrases": {
     "persona": {
       "1": [
-        "¡Qué chévere!",
+        "¡Qué bueno!",
         "¡Qué bien!",
         "Listo"
       ],
@@ -113,7 +147,10 @@
       "4": [
         "Comprendo"
       ],
-      "5": []
+      "5": [
+        "Entendido",
+        "Por supuesto"
+      ]
     },
     "assistant": {
       "1": [
@@ -130,7 +167,10 @@
       "4": [
         "Comprendo"
       ],
-      "5": []
+      "5": [
+        "Perfectamente",
+        "Muy bien, señor"
+      ]
     }
   },
   "lexicon": {

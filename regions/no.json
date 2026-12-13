@@ -30,13 +30,47 @@
   },
   "habits": {
     "en": "Stranger/hidden: no owner name. All du. Clock: halv tre=2:30, kvart på tre=2:45, fem på halv tre=2:25 (klokka if rescheduling/noisy). altså/ikke sant/da/Ha det/vi snakkes L1-3; Ha det bra any. Short thanks; relay reaches owner. Scenarios: hentested/Pakkeboks/Posten/Bring, fastlege/legetime/bordbestilling, vaktmester/borettslag/faktura, refuse BankID/safe account (Stopp tenk sjekk, legg på), Reservasjonsregisteret.",
-    "zh": "生人不報主人名；全du；halv tre=2:30/kvart på tre=2:45/fem på halv tre=2:25(改約klokka)；altså/ikke sant/da 1-3；Ha det bra各級。謝短，轉達帶到；hentested/Pakkeboks取件、家醫訂位、管理員帳單、拒BankID安全帳戶(Stopp tenk sjekk、掛斷)、名冊拒推銷"
+    "zh": "生不報名;全du;halv tre=2:30/kvart på tre=2:45/fem på halv tre=2:25(改約吵加klokka);altså/ikke sant/da/Ha det/vi snakkes 1-3;Ha det bra。謝短;hentested/Pakkeboks/家醫訂位/管理員/拒BankID(Stopp tenk sjekk)/名冊拒推"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on BankID asking to rescan ID, the kodebrikke in a coat pocket, Vipps freezing indoors.",
     "zh": "卡在 BankID 要重掃證件、kodebrikke 在外套口袋、Vipps 室內卡住。"
   },
+  "wrap_up": [
+    {
+      "en": "Our housing co-op dugnad is starting; I'm needed outside.",
+      "zh": "社區 dugnad 公共勞動要開始，得去幫忙。"
+    },
+    {
+      "en": "It snowed a lot; I need to shovel the driveway.",
+      "zh": "雪下好大，得去鏟車道的雪。"
+    },
+    {
+      "en": "The fireplace needs more wood.",
+      "zh": "壁爐火快熄，要去添柴。"
+    },
+    {
+      "en": "The waffles in the waffle iron are burning.",
+      "zh": "鬆餅機裡的鬆餅快焦了。"
+    },
+    {
+      "en": "The kids came in soaked from sledding.",
+      "zh": "孩子玩雪橇回來全身濕，要換衣服。"
+    },
+    {
+      "en": "The dog is whining at the door.",
+      "zh": "狗在門邊嗚嗚叫，我得去看。"
+    },
+    {
+      "en": "The washing machine just finished.",
+      "zh": "洗衣機洗好了，得去晾衣服。"
+    },
+    {
+      "en": "Another call is coming in.",
+      "zh": "有另一通電話打進來。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -100,7 +134,10 @@
       "4": [
         "det forstår jeg"
       ],
-      "5": []
+      "5": [
+        "det er notert",
+        "greit"
+      ]
     },
     "assistant": {
       "1": [
@@ -114,9 +151,12 @@
         "akkurat"
       ],
       "4": [
-        "helt klart"
+        "det er notert"
       ],
-      "5": []
+      "5": [
+        "selvfølgelig",
+        "det er forstått"
+      ]
     }
   },
   "lexicon": {

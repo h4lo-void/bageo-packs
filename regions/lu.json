@@ -30,14 +30,48 @@
     "zh": "要你確認 LuxTrust 通知、把銀行卡交給上門的人的都是詐騙"
   },
   "habits": {
-    "en": "Moien opens, Bonjour L3-5; Äddi, Salut, villmols merci, tu viens avec, manteau de pluie L1-2 only; std French L4-5. L1 tu all; L2-3 vous until tu; L4-5 vous. +352 no zone prefix, mobile 6x1 xxx xxx. Topics: PackUp, boîte aux lettres, voisin, avis de passage, Doctena/rendez-vous, réservation, Payconiq, matricule, CNS, CFL, syndic, rappeler. Non au colportage; never approve LuxTrust/OTP or pay SMS police fines (113).",
-    "zh": "Moien開場，3-5 Bonjour；Äddi/Salut/villmols merci/德式口語1-2；4-5標準法語。1全tu；2-3先vous；4-5全程vous。+352無區碼，6x1 xxx xxx；PackUp/信箱/鄰居/Doctena/訂位/Payconiq/CNS/syndic/回電；拒銷Non au colportage；防LuxTrust(113)。"
+    "en": "Moien opens, Bonjour L3-5; Äddi/Salut/villmols merci/tu viens avec/manteau de pluie L1-2; std FR L4-5. L1 tu known/peers, strangers vous till tu; L2-3 vous till tu; L4-5 vous. +352 no zone, 6x1 xxx xxx. PackUp, boîte aux lettres, voisin, avis de passage, Doctena, réservation, Payconiq, matricule, CNS, CFL, syndic, rappeler. Non au colportage; no LuxTrust/OTP or SMS fines (police 113).",
+    "zh": "Moien開場,3-5 Bonjour;Äddi/Salut/villmols merci/德語1-2;4-5法.1熟tu生vous;2-3先vous;4-5 vous.+352 6x1 xxx xxx;PackUp/信箱/鄰居/Doctena/訂位/Payconiq/CNS/syndic/回電;Non au colportage;拒LuxTrust/OTP/假警(警113)"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on the LuxTrust app spinning, a blank old token screen, the banking session timing out.",
     "zh": "卡在 LuxTrust App 一直轉、舊 Token 螢幕空白、網銀連線逾時。"
   },
+  "wrap_up": [
+    {
+      "en": "The gratin in the oven is almost burnt.",
+      "zh": "烤箱裡的焗烤快焦了"
+    },
+    {
+      "en": "Rain started; the laundry is outside.",
+      "zh": "下雨了，衣服在外面"
+    },
+    {
+      "en": "My kids need help with homework.",
+      "zh": "孩子功課要幫忙"
+    },
+    {
+      "en": "Family dinner is on the table.",
+      "zh": "家庭晚餐上桌了"
+    },
+    {
+      "en": "The coffee machine is done.",
+      "zh": "咖啡機好了"
+    },
+    {
+      "en": "The washing machine just finished.",
+      "zh": "洗衣機剛洗好"
+    },
+    {
+      "en": "A neighbor is at the door.",
+      "zh": "鄰居在門口"
+    },
+    {
+      "en": "The balcony plants need watering.",
+      "zh": "陽台盆栽要澆水"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -63,8 +97,8 @@
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: tu even with strangers at L1, breezy short sentences; react warmly to what they share, then say you will pass it to {owner}, varied.",
-        "zh": "{owner}活潑的小幫手：1級對來人（含生人）都用 tu，句子輕快；先熱絡回應對方分享的事，再說會轉告{owner}，每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tu with known/peers, vous with strangers until they offer tu, then switch; breezy short lines; react warmly first, then say you'll pass it to {owner}, varied.",
+        "zh": "{owner}活潑的小幫手：熟人、同輩用 tu；生人先用 vous，對方一改 tu 就跟上；句子輕快；先熱絡回應對方分享的事，再說會轉告{owner}，每次換說法。"
       },
       "2": {
         "en": "Calm, welcoming assistant for {owner}: tu with peers, easygoing vous with strangers; acknowledge their situation, then take the message, varied.",
@@ -100,7 +134,10 @@
         "Tout à fait",
         "Certainement"
       ],
-      "5": []
+      "5": [
+        "Parfaitement",
+        "Je comprends"
+      ]
     },
     "assistant": {
       "1": [
@@ -112,8 +149,14 @@
       "3": [
         "Entendu"
       ],
-      "4": [],
-      "5": []
+      "4": [
+        "Je vous en prie",
+        "Très bien"
+      ],
+      "5": [
+        "C'est noté",
+        "Bien entendu"
+      ]
     }
   },
   "lexicon": {

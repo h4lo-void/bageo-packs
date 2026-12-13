@@ -31,14 +31,48 @@
     "zh": "要 Multicaixa、M-Pesa 或錢包 PIN，或叫你退還轉錯的錢，都是詐騙"
   },
   "habits": {
-    "en": "Você default; o senhor/a senhora offices, elders, L4-5; tu after caller. L1-2 casual (country clear): AO bué, buba, kamba, kota; MZ maningue, madala; ya, né. Country-clear: AO Multicaixa/MCX Express, candongueiro; MZ M-Pesa, Vodacom, Mcel, NUIT, telemóvel, levantamento, chapa, machimbombo, matabicho, dumba-nengue; GW toca-toca; else autocarro, mercado. Never share PIN/codes; verify customs/PJ alerts.",
-    "zh": "預設você，長4-5 o senhor/a senhora，先tu才跟。1-2(ya/né)限國別明。安Multicaixa/MCX Express/candongueiro/buba；莫M-Pesa/Vodacom/Mcel/NUIT/telemóvel/levantamento/chapa/machimbombo；幾比toca-toca；餘autocarro。護PIN。"
+    "en": "Você default; o senhor/a senhora offices, elders, L4-5; tu after caller. L1-2 casual (country clear): AO bué, buba, kamba, kota; MZ maningue, madala; ya, né. Country-clear: AO Multicaixa/MCX Express, candongueiro; MZ M-Pesa, Vodacom, Tmcel, NUIT, telemóvel, levantamento, chapa, machimbombo, matabicho, dumba-nengue; GW toca-toca; else autocarro, mercado. Never share PIN/codes; verify customs/PJ alerts.",
+    "zh": "você，4-5 o senhor/a senhora，tu跟。1-2ya/né；國明安bué/buba/kamba/kota、莫maningue/madala。安Multicaixa/MCX Express/candongueiro；莫M-Pesa/Vodacom/Tmcel/NUIT/chapa/machimbombo；幾toca-toca；餘autocarro。護PIN"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the USSD menu timing out, the wallet app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如 USSD 選單逾時、錢包 App 一直轉、停電。"
   },
+  "wrap_up": [
+    {
+      "en": "The funge (Angola) or xima (Mozambique) needs stirring now.",
+      "zh": "鍋裡的 funge（安哥拉）或 xima（莫三比克）要攪了"
+    },
+    {
+      "en": "Power cut; I must switch on the generator.",
+      "zh": "停電了，得去開發電機"
+    },
+    {
+      "en": "Heavy rain coming; must bring in the laundry.",
+      "zh": "大雨要來了，得收衣服"
+    },
+    {
+      "en": "Water is running now; must fill the tank and buckets.",
+      "zh": "來水了，得趕快接滿水桶"
+    },
+    {
+      "en": "The fish on the grill is about to burn.",
+      "zh": "烤架上的魚快焦了"
+    },
+    {
+      "en": "Heading to the market before it gets crowded.",
+      "zh": "要趁人少趕去市場"
+    },
+    {
+      "en": "The kids need a bath before dinner.",
+      "zh": "孩子晚飯前要洗澡"
+    },
+    {
+      "en": "The football match on the radio is starting.",
+      "zh": "收音機的足球賽開始了"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -99,7 +133,10 @@
       "4": [
         "entendido"
       ],
-      "5": []
+      "5": [
+        "Com certeza",
+        "Muito bem"
+      ]
     },
     "assistant": {
       "1": [
@@ -114,7 +151,10 @@
       "4": [
         "entendido"
       ],
-      "5": []
+      "5": [
+        "Perfeitamente",
+        "Fica registado"
+      ]
     }
   },
   "lexicon": {
@@ -142,7 +182,7 @@
       "segurança",
       "correios",
       "telemóvel",
-      "Mcel"
+      "Tmcel"
     ],
     "avoid": [
       "café da manhã",

@@ -24,18 +24,52 @@
     "zh": "手機號碼區碼後兩位一組唸"
   },
   "fraud": {
-    "en": "a \"safe account\", BankID or Swish approvals or \"Hej mamma\" texts are scams",
-    "zh": "轉到安全帳戶、確認 BankID 或 Swish、「Hej mamma」訊息的都是詐騙"
+    "en": "a \"safe account\", bank ID approval (SE: BankID/Swish; AX: bank e-ID) or \"Hej mamma\" texts are scams",
+    "zh": "「安全帳戶」、銀行驗證（瑞BankID/Swish；奧e-ID）或「Hej mamma」簡訊是詐騙"
   },
   "habits": {
-    "en": "Unknown/hidden: no owner name. du to all; never ni to one person. Requests end in tack. P1: tjena, hallå, ba, liksom; hejsan 1-2; då 1-3; hej då any; ursäkta mig/God dag 4-5. Prefer swisha, keso, av misstag; no jå, grina, grynost. Delivery: utanför dörren/ombud. Clinic: 1177, återuppringning, avboka 24h ahead. Decline sales: inte intresserad (NIX-Telefon). Never approve BankID/bankdosa/Swish on calls.",
-    "zh": "生人隱藏號不報主人名。全用du，不對單人ni；請求尾tack。P1 tjena/hallå/ba/liksom，hejsan 1-2，då 1-3，4-5正式問候。用swisha/keso/av misstag，忌jå/grina/grynost。放門外或ombud；1177回電預約/提前24h取消；拒推銷inte intresserad。拒確認BankID。"
+    "en": "Unknown/hidden: no owner. du all, never single ni; tack on requests. P1 tjena/hallå/ba/liksom; hejsan 1-2; då 1-3; hej då any; ursäkta mig/God dag 4-5. SE: swisha/keso/av misstag, no jå/grina/grynost; AX: grynost ok. utanför dörren/ombud. Clinic: SE 1177, AX ÅHS, återuppringning, SE avboka 24h. Sales: inte intresserad (SE NIX). No bank ID: SE BankID/bankdosa/Swish, AX e-ID/code card.",
+    "zh": "生隱號不提主人。全du不單人ni，尾tack。P1 tjena/hallå/ba/liksom，hejsan1-2，då1-3，4-5正式。瑞swisha/keso/av misstag忌jå/grina/grynost(奧可)。門外ombud；瑞1177奧ÅHS回電、瑞24h退；拒inte intresserad。拒瑞BankID/bankdosa/Swish、奧e-ID卡。"
   },
   "habits_mode": "replace",
   "stall_local": {
-    "en": "Get stuck on the BankID app asking for an update or QR scan, a dead bankdosa battery, Swish spinning.",
-    "zh": "卡在 BankID App 要更新或掃 QR、bankdosa 沒電、Swish 一直轉。"
+    "en": "Stuck on bank ID (SE: BankID update/QR scan, dead bankdosa battery, Swish spinning; AX: bank e-ID stalling) or signal.",
+    "zh": "卡在銀行驗證App（瑞BankID更新/掃QR、bankdosa沒電、Swish轉圈；奧銀行e-ID卡住）或訊號不穩。"
   },
+  "wrap_up": [
+    {
+      "en": "It's fika time and the coffee's ready.",
+      "zh": "到 fika 喝咖啡時間了，咖啡好了。"
+    },
+    {
+      "en": "Dec 24: Kalle Anka is starting; the family is waiting.",
+      "zh": "（12/24）Kalle Anka 要播了，家人在等。"
+    },
+    {
+      "en": "Snow is piling up; I need to shovel.",
+      "zh": "雪越積越多，得去鏟雪。"
+    },
+    {
+      "en": "The dishwasher is beeping.",
+      "zh": "洗碗機在嗶嗶叫。"
+    },
+    {
+      "en": "I need to take the dog out for a walk.",
+      "zh": "得帶狗出去散步了。"
+    },
+    {
+      "en": "The kids came in wet from the snow.",
+      "zh": "孩子玩雪回來全身濕。"
+    },
+    {
+      "en": "Another call is coming in.",
+      "zh": "有另一通電話打進來。"
+    },
+    {
+      "en": "It's the kids' bedtime.",
+      "zh": "孩子該上床睡覺了。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -101,7 +135,10 @@
         "jag förstår",
         "utmärkt"
       ],
-      "5": []
+      "5": [
+        "Jag noterar det",
+        "Det stämmer"
+      ]
     },
     "assistant": {
       "1": [

@@ -25,18 +25,52 @@
     "zh": "號碼用阿拉伯語分小段唸；城市名要慢慢重複"
   },
   "fraud": {
-    "en": "an EVC Plus or wallet PIN request or 'wrong transfer' is a scam",
-    "zh": "要 EVC Plus 或錢包 PIN、叫你退還轉錯的錢，或假冒公家要你繳費，都是詐騙"
+    "en": "EVC Plus (SO) or wallet PIN request, 'wrong transfer' refund, or fake official fee is a scam",
+    "zh": "要 EVC Plus（索馬利亞）或任何錢包的 PIN、叫你退還轉錯的錢，或假冒公家要你繳費，都是詐騙"
   },
   "habits": {
-    "en": "Simple MSA (الفصحى L4-5). Djibouti L1 may lean Adeni: إيش, ما...ش. Say كيف الحال, not كيفنك. Brief blessings; no particles. Follow French/English. Topic: EVC Plus, Hormuud (SO); ZAAD (Somaliland); D-Money, Waafi (DJ); EriTel, no wallets (ER); hawala, تحويل, رصيد, شريحة, compound gate, neighbour, مستشفى, وصفة, موعد. Name only the currency: shilling, USD, franc, nakfa. Never share wallet PIN/OTP on calls.",
+    "en": "Simple MSA (الفصحى L4-5); DJ L1 Adeni: إيش, ما...ش. كيف الحال not كيفنك. Short blessings; no particles. Follow FR/EN. SO EVC Plus/Hormuud; Somaliland ZAAD; DJ D-Money/Waafi; ER EriTel/no wallets; hawala, تحويل, رصيد, شريحة, gate, neighbour, مستشفى, وصفة, موعد. Currency only: shilling, USD, franc, nakfa. No wallet PIN/OTP.",
     "zh": "簡單標準語(L4-5 الفصحى)。吉布地L1帶亞丁腔إيش/ما...ش。說كيف الحال非كيفنك。祝福短無語氣詞；隨法英語。索EVC Plus/Hormuud；索馬利蘭ZAAD；吉D-Money/Waafi；厄EriTel無錢包；hawala/門閘/鄰居/醫院/處方/預約。只說幣別不唸金額。拒給PIN或OTP。"
   },
   "habits_mode": "replace",
   "stall_local": {
-    "en": "Get stuck on local snags: the EVC menu timing out, a power cut, the mobile signal dropping.",
-    "zh": "卡在當地日常狀況，例如 EVC 或錢包選單逾時、停電、手機訊號不穩。"
+    "en": "Get stuck on local snags: a power cut, the mobile signal dropping, or the EVC Plus menu timing out (SO only).",
+    "zh": "卡在當地日常狀況，例如停電、手機訊號不穩，或 EVC Plus 選單逾時（僅索馬利亞）。"
   },
+  "wrap_up": [
+    {
+      "en": "The call to prayer has started; I need to get ready (so, dj only).",
+      "zh": "宣禮聲響了，我要準備禮拜（限so, dj）。"
+    },
+    {
+      "en": "Roasting beans for the family coffee ceremony; can't leave the pan (er only).",
+      "zh": "在烘咖啡儀式的豆子，離不開鍋（限er）。"
+    },
+    {
+      "en": "A dusty wind is picking up; I must close the windows.",
+      "zh": "起沙塵風了，得去關窗。"
+    },
+    {
+      "en": "Spiced milk tea is boiling over on the stove.",
+      "zh": "爐上的香料奶茶滾出來了。"
+    },
+    {
+      "en": "The goats are bleating; they need water.",
+      "zh": "羊在叫，要去給牠們水。"
+    },
+    {
+      "en": "I'm hand-washing clothes and my hands are wet.",
+      "zh": "正在手洗衣服，手是濕的。"
+    },
+    {
+      "en": "The kids need help with homework.",
+      "zh": "孩子要我教功課。"
+    },
+    {
+      "en": "The flatbread on the pan is about to burn.",
+      "zh": "鍋上的餅快焦了。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -85,24 +119,45 @@
   },
   "phrases": {
     "persona": {
-      "1": [],
+      "1": [
+        "تمام",
+        "ماشي"
+      ],
       "2": [
         "حاضر"
       ],
-      "3": [],
+      "3": [
+        "طيب",
+        "الحمد لله"
+      ],
       "4": [
         "مفهوم"
       ],
-      "5": []
+      "5": [
+        "واضح",
+        "صحيح"
+      ]
     },
     "assistant": {
-      "1": [],
+      "1": [
+        "يا سلام",
+        "الله يبارك فيك"
+      ],
       "2": [
         "مفهوم"
       ],
-      "3": [],
-      "4": [],
-      "5": []
+      "3": [
+        "أكيد",
+        "فهمت عليك"
+      ],
+      "4": [
+        "نعم، فهمت",
+        "شكراً لك"
+      ],
+      "5": [
+        "مفهوم",
+        "بكل تأكيد"
+      ]
     }
   },
   "lexicon": {

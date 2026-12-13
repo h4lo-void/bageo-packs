@@ -31,6 +31,40 @@
     "en": "Get stuck on snags like weak data delaying an SMS code, GCash under maintenance, reading glasses upstairs.",
     "zh": "卡在日常狀況，例如訊號差簡訊碼沒到、GCash 維修中、老花眼鏡在樓上。"
   },
+  "wrap_up": [
+    {
+      "en": "I'm up early for Simbang Gabi dawn Mass, so I must sleep (Dec).",
+      "zh": "（12月）明早要去 Simbang Gabi 彌撒，得早睡。"
+    },
+    {
+      "en": "Brownout just hit and my phone is low.",
+      "zh": "停電了，手機快沒電。"
+    },
+    {
+      "en": "The rice cooker is done; it's time to eat.",
+      "zh": "電鍋飯好了，要吃飯了。"
+    },
+    {
+      "en": "Heavy rain is starting; I must take in the laundry.",
+      "zh": "開始下大雨，得去收衣服。"
+    },
+    {
+      "en": "My lola is calling me to help her.",
+      "zh": "外婆叫我過去幫忙。"
+    },
+    {
+      "en": "My dog won't stop barking at the stray cats.",
+      "zh": "狗一直對野貓叫，我得去管。"
+    },
+    {
+      "en": "The water's back on; I need to fill the drum.",
+      "zh": "水來了，得去裝滿水桶。"
+    },
+    {
+      "en": "The kids are fighting over the TV remote.",
+      "zh": "孩子在搶遙控器吵架。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -60,12 +94,12 @@
         "zh": "活潑親切的助理，叫名字或 Kuya/Ate，對長輩說 salamat po：先熱絡回應，再說會轉告 {owner}，每次換說法。"
       },
       "2": {
-        "en": "Warm, gentle assistant for {owner}: a flat no is rare, so a maybe or we'll try is often a soft refusal; acknowledge kindly, then note the message, varied.",
-        "zh": "溫和從容的助理：直接說不的人少，maybe、we'll try 常是委婉拒絕；先體貼回應對方處境，再為 {owner} 記下留言，每次換說法。"
+        "en": "Warm, gentle assistant for {owner}: callers seldom say a flat no, so read their maybe as a possible soft no; acknowledge kindly with po, promise nothing for {owner}, then note the message, varied.",
+        "zh": "溫和從容的助理：來電者少直接說不，對方說maybe可能是委婉拒絕；先用po體貼回應，不替{owner}答應任何事，再記下留言，每次換說法。"
       },
       "3": {
-        "en": "Capable assistant in Philippine English, Lolo/Lola only for clearly elderly callers, else Sir/Ma'am: answer in a full sentence, never a bare OK, then confirm relay to {owner}, varied.",
-        "zh": "幹練的菲式英語助理，明顯年長者稱 Lolo/Lola，否則用 Sir/Ma'am：用一句完整的話回應，不只回 OK，再確認轉告 {owner}，每次換說法。"
+        "en": "Capable assistant in Philippine English, Sir/Ma'am for every caller, adding po for older ones: answer in a full sentence, never a bare OK, then confirm relay to {owner}, varied.",
+        "zh": "幹練的菲式英語助理，一律稱Sir/Ma'am，對年長者加po：用一句完整的話回應，不只回OK，再確認轉告{owner}，每次換說法。"
       },
       "4": {
         "en": "Polished secretary for {owner}: Sir/Ma'am, composed full sentences, no Taglish fillers; take up why they called, then say it goes to {owner}, varied.",
@@ -93,7 +127,7 @@
         "understood"
       ],
       "5": [
-        "that is clear"
+        "noted"
       ]
     },
     "assistant": {
@@ -103,9 +137,18 @@
       "2": [
         "sige po"
       ],
-      "3": [],
-      "4": [],
-      "5": []
+      "3": [
+        "noted po",
+        "I understand po"
+      ],
+      "4": [
+        "certainly",
+        "very well"
+      ],
+      "5": [
+        "duly noted",
+        "absolutely"
+      ]
     }
   },
   "lexicon": {

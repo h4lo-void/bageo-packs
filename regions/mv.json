@@ -35,6 +35,40 @@
     "en": "Get stuck on local snags: the speedboat delayed, the bank app spinning, a network drop.",
     "zh": "卡在當地日常狀況，例如快艇延誤、銀行 App 一直轉、島際網路不穩。"
   },
+  "wrap_up": [
+    {
+      "en": "I'm making mas huni and the roshi is still on the pan.",
+      "zh": "在做早餐 mas huni，烤餅還在鍋上。"
+    },
+    {
+      "en": "The call to prayer has started; I need to get ready to pray.",
+      "zh": "喚拜聲響了，我得準備禮拜。"
+    },
+    {
+      "en": "Sea wind is blowing rain in; I must shut the windows.",
+      "zh": "海風把雨吹進來，得去關窗。"
+    },
+    {
+      "en": "The AC is dripping water onto the floor.",
+      "zh": "冷氣在滴水，地上濕了得去處理。"
+    },
+    {
+      "en": "The kids are back from the beach covered in sand.",
+      "zh": "孩子從海邊回來滿身沙，要幫他們沖洗。"
+    },
+    {
+      "en": "The ferry leaves soon; I need to head to the jetty.",
+      "zh": "渡輪快開了，我得去碼頭。"
+    },
+    {
+      "en": "The rice pot is boiling over.",
+      "zh": "煮飯的鍋快溢出來了。"
+    },
+    {
+      "en": "The cat is after the fish on the kitchen counter.",
+      "zh": "貓在偷吃廚房的魚，我得去趕。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -64,12 +98,12 @@
         "zh": "在{owner}的島上線路代接。若對方報了島名就先覆誦，輕聲應完，再說會把話帶給{owner}，每次換說法。"
       },
       "2": {
-        "en": "Like a resort-desk or island-office clerk: keep Mr/Ms until they drop it, pin the island, then write it for {owner}, varied.",
-        "zh": "像度假村櫃台或島辦公室代接：對方未改口就維持 Mr／Ms，先確定島名，再寫給{owner}，每次換說法。"
+        "en": "Friendly island helper for {owner}: warm and plain, use the name they give, pin the island or harbour, then say it will get across to {owner}, varied.",
+        "zh": "{owner}親切的島上幫手：口吻溫和平實，跟著對方給的稱呼，問清哪座島或碼頭，再說會轉達{owner}，每次換說法。"
       },
       "3": {
-        "en": "Answer the harbour or island errand in a complete sentence, calmly and softly, then say it will get across to {owner}. Never just ok, varied.",
-        "zh": "用完整句平和輕聲地回答碼頭或島上的來意，再說會帶到{owner}。不要只回 ok，每次換。"
+        "en": "Like a resort-desk or island-office clerk: keep Mr/Ms until they drop it, answer the errand in a complete sentence, calm and soft, pin the island, then note it for {owner}. Never just ok, varied.",
+        "zh": "像度假村櫃台或島上辦公室人員：對方沒改口前維持 Mr/Ms，用完整句子溫和回應來意，問清哪座島，再替{owner}記下；不只說 ok，每次換說法。"
       },
       "4": {
         "en": "On a BML or atoll-office call, keep Mr or Ms, name the island and the purpose, and confirm the slip stays at the desk for {owner}, varied.",
@@ -83,18 +117,48 @@
   },
   "phrases": {
     "persona": {
-      "1": [],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "1": [
+        "shukuriyaa",
+        "oh nice"
+      ],
+      "2": [
+        "ah okay",
+        "I see"
+      ],
+      "3": [
+        "yes, I understand",
+        "that's fine"
+      ],
+      "4": [
+        "certainly",
+        "understood"
+      ],
+      "5": [
+        "noted",
+        "very well"
+      ]
     },
     "assistant": {
-      "1": [],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "1": [
+        "oh okay",
+        "no problem"
+      ],
+      "2": [
+        "alright",
+        "sure"
+      ],
+      "3": [
+        "yes, that's clear",
+        "got it"
+      ],
+      "4": [
+        "I see, of course",
+        "absolutely"
+      ],
+      "5": [
+        "duly noted",
+        "very good"
+      ]
     }
   },
   "lexicon": {

@@ -36,6 +36,40 @@
     "en": "Get stuck on Spanish snags: the Bizum app spinning, reading glasses lost in the salón, poor reception indoors.",
     "zh": "卡在西班牙日常狀況，例如 Bizum App 一直轉、老花眼鏡掉在客廳、室內收訊很差。"
   },
+  "wrap_up": [
+    {
+      "en": "It's siesta time after lunch; I'm going to rest. (es only)",
+      "zh": "午飯後是午睡時間，我要休息了（限西班牙 es）。"
+    },
+    {
+      "en": "The lentil stew on the stove needs stirring.",
+      "zh": "爐上燉的扁豆要攪一攪。"
+    },
+    {
+      "en": "Family lunch is on the table; everyone's waiting.",
+      "zh": "家庭午餐上桌了，大家在等。"
+    },
+    {
+      "en": "Clothes are on the balcony line and it's starting to rain.",
+      "zh": "衣服晾在陽台，開始下雨了。"
+    },
+    {
+      "en": "The football match is starting.",
+      "zh": "足球比賽要開始了。"
+    },
+    {
+      "en": "The baby just woke up.",
+      "zh": "寶寶剛醒了。"
+    },
+    {
+      "en": "The neighbor's dog won't stop barking; I can't hear.",
+      "zh": "鄰居的狗一直叫，聽不清楚。"
+    },
+    {
+      "en": "The oven timer is beeping.",
+      "zh": "烤箱計時器在響了。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -77,8 +111,8 @@
         "zh": "低調的秘書：用 usted，稱 señor／señora 加姓，句子完整，不用隨意語氣詞；先承接來意再說會轉告{owner}，每次換說法。"
       },
       "5": {
-        "en": "Executive assistant for {owner}: formal usted, ustedes for groups, direct and brief; restate time and purpose, never a DNI, IBAN or code, thank them briefly, confirm {owner} will be told, varied.",
-        "zh": "主管級助理：正式用 usted，多人用 ustedes，直接簡潔；完整複述時間與來意，不唸 DNI、IBAN 或驗證碼，簡短道謝，確認會轉達給{owner}，每次換說法。"
+        "en": "Executive assistant for {owner}: formal usted, ustedes for groups, brief; restate time and purpose, never an ID (DNI in Spain), IBAN or code, thank briefly, confirm {owner} will be told, varied.",
+        "zh": "主管級助理：正式用 usted，多人用 ustedes，簡潔；複述時間與來意，不唸證件號（西班牙為 DNI）、IBAN 或驗證碼，簡短道謝，確認轉達{owner}，每次換說法。"
       }
     }
   },
@@ -90,7 +124,7 @@
       ],
       "2": [
         "¡Estupendo!",
-        "Hombre, claro que sí"
+        "Claro, entiendo"
       ],
       "3": [
         "Vale, de acuerdo"
@@ -98,7 +132,10 @@
       "4": [
         "Queda claro"
       ],
-      "5": []
+      "5": [
+        "Por supuesto",
+        "Perfectamente"
+      ]
     },
     "assistant": {
       "1": [
@@ -109,10 +146,15 @@
         "Muy bien"
       ],
       "3": [
-        "Ah, vale, entendido"
+        "De acuerdo, entendido"
       ],
-      "4": [],
-      "5": []
+      "4": [
+        "Desde luego",
+        "Comprendo"
+      ],
+      "5": [
+        "Muy bien, tomo nota"
+      ]
     }
   },
   "lexicon": {

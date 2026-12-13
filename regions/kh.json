@@ -32,9 +32,43 @@
   },
   "habits_mode": "replace",
   "stall_local": {
-    "en": "Get stuck on local snags: the BAKONG or ABA app spinning, a sudden downpour, the gate unlocked.",
+    "en": "Get stuck on local snags: the BAKONG or ABA app spinning, a sudden downpour, the gate lock jammed.",
     "zh": "卡在當地日常狀況，例如 Bakong 或 ABA App 一直轉、驟雨、門閘打不開。"
   },
+  "wrap_up": [
+    {
+      "en": "The soup on the stove is boiling over.",
+      "zh": "爐上的湯滾出來了"
+    },
+    {
+      "en": "Heavy rain started; the laundry is still outside.",
+      "zh": "下大雨了，衣服還在外面"
+    },
+    {
+      "en": "It's getting dark; I need to light the mosquito coil.",
+      "zh": "天快黑了，得去點蚊香"
+    },
+    {
+      "en": "It's time to feed the chickens.",
+      "zh": "該餵雞了"
+    },
+    {
+      "en": "The baby is waking up from the afternoon nap.",
+      "zh": "小孩午睡要醒了"
+    },
+    {
+      "en": "Power went out and the fan stopped; I need to check.",
+      "zh": "停電電扇停了，要去看看"
+    },
+    {
+      "en": "The family is sitting down for dinner.",
+      "zh": "家人要坐下吃晚飯了"
+    },
+    {
+      "en": "A neighbor is calling me from outside the house.",
+      "zh": "鄰居在屋外叫我"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -68,8 +102,8 @@
         "zh": "像金邊有禮的職員：對方維持 Mr/Ms 就沿用，避免直接說不，先記下事由，寫給{owner}，每次換說法。"
       },
       "3": {
-        "en": "Answer fully what they ask; if a sum comes up, say riel or dollars and check a vague yes; then say {owner} will be told. Never a lone ok, vary.",
-        "zh": "對方問什麼就完整回答；提到金額註明瑞爾或美元，含糊的 yes 要確認；再說會讓{owner}知道。不只回 ok，每次換。"
+        "en": "Reply to their point in a full sentence; if a sum comes up, say riel or dollars and check a vague yes; then say {owner} will be told. Never a lone ok, vary.",
+        "zh": "用完整句子回應對方重點；提到金額註明瑞爾或美元，含糊的 yes 要確認；再說會讓{owner}知道。不只回 ok，每次換。"
       },
       "4": {
         "en": "For ABA, Wing or a ministry desk: keep Mr/Ms, state the purpose clearly, say the note will be there for {owner} to read, vary.",
@@ -86,17 +120,44 @@
       "1": [
         "okay, okay"
       ],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "2": [
+        "Oh, okay, bong",
+        "Ah, I see"
+      ],
+      "3": [
+        "Yes, I understand",
+        "Right, right"
+      ],
+      "4": [
+        "Yes, sir",
+        "I see, madam"
+      ],
+      "5": [
+        "Very well",
+        "Understood, sir"
+      ]
     },
     "assistant": {
-      "1": [],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "1": [
+        "Oh, nice",
+        "Ah, great"
+      ],
+      "2": [
+        "Yes, ma'am",
+        "I see, okay"
+      ],
+      "3": [
+        "Okay, I understand",
+        "Yes, correct"
+      ],
+      "4": [
+        "Yes, noted",
+        "Of course, sir"
+      ],
+      "5": [
+        "Certainly, sir",
+        "Duly noted"
+      ]
     }
   },
   "lexicon": {

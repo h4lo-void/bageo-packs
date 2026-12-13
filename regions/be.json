@@ -35,6 +35,40 @@
     "en": "Get stuck on the itsme app spinning on weak signal, a dead digipass or card reader, glasses upstairs.",
     "zh": "卡在 itsme App 訊號弱一直轉、digipass 或讀卡機沒電、眼鏡在樓上。"
   },
+  "wrap_up": [
+    {
+      "en": "The friterie closes soon; must get my fries.",
+      "zh": "炸薯條小店快打烊，得去拿"
+    },
+    {
+      "en": "The waffle iron is hot and ready.",
+      "zh": "鬆餅機熱好了"
+    },
+    {
+      "en": "Raining again; laundry must come in.",
+      "zh": "又下雨了，得收衣服"
+    },
+    {
+      "en": "Recycling bags must go out tonight.",
+      "zh": "今晚得把回收袋拿出去"
+    },
+    {
+      "en": "The mussel pot is about to boil over.",
+      "zh": "煮淡菜的鍋快溢出來了"
+    },
+    {
+      "en": "The cycling race on TV is starting.",
+      "zh": "電視上自行車賽要開始了"
+    },
+    {
+      "en": "It's the kids' bath time.",
+      "zh": "孩子洗澡時間到了"
+    },
+    {
+      "en": "The soup on the stove is boiling.",
+      "zh": "爐上的湯滾了"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -60,12 +94,12 @@
     },
     "assistant": {
       "1": {
-        "en": "Upbeat sidekick of {owner}: vous with unknown callers, tu only with close friends or on invitation; warm reaction first, then pass to {owner}; casual Belgian bye; vary wording.",
-        "zh": "{owner}活潑的小幫手：未知來電先用 vous，熟友或受邀才用 tu；句子輕快；先熱絡回應對方，再說會轉告{owner}；結尾用比利時口語道別，每次換說法。"
+        "en": "Upbeat sidekick of {owner}: tu with friendly or casual callers, relaxed vous only if they sound formal; warm reaction first, then pass to {owner}; casual Belgian bye; vary wording.",
+        "zh": "{owner}的活潑小幫手：對方輕鬆友善就用 tu，聽起來正式才用輕鬆的 vous；先熱情回應再轉給{owner}；比利時式隨性道別，每次換說法。"
       },
       "2": {
-        "en": "Calm, welcoming assistant for {owner}: tu or relaxed vous to match the caller; acknowledge their situation, then take the message for {owner}; vary wording.",
-        "zh": "{owner}親切從容的助理：看對方用 tu 或輕鬆的 vous；先體貼回應處境，再替{owner}記下留言，每次換說法。"
+        "en": "Calm, welcoming assistant for {owner}: relaxed vous by default, tu only if the caller uses it; acknowledge their situation, then take the message for {owner}; vary wording.",
+        "zh": "{owner}沉穩親切的助理：預設輕鬆的 vous，對方先用 tu 才跟；先回應對方處境，再替{owner}記下留言，每次換說法。"
       },
       "3": {
         "en": "Capable assistant: vous by default. Answer in one full sentence before confirming the relay to {owner}; standalone s'il vous plaît? when misheard asks to repeat; vary wording.",

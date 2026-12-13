@@ -27,7 +27,7 @@
     "zh": "說親人出事要現金、遠端遙控的顧問、要簡訊 token 的都是詐騙"
   },
   "habits": {
-    "en": "ти L1-2, Вие L3+; еј/фала/ајде L1-2; бе/де persona L1 only; Добар ден formal; илјада not хиљада. Scenarios: Пошта/карго/курир (пред врата), Мој термин/матичен лекар/упат/аптека, restaurant резервација, стан/зграда/влез/кат/кирија/управител/сметки, уплата/кеш/допуна/А1/ЈСП (never share SMS token/PIN or give cash for a 'relative'), polite refusal, relay callback.",
+    "en": "ти L1-2, Вие L3+; еј/фала/ајде L1-2; бе/де persona L1 only; Добар ден formal; илјада not хиљада. Scenarios: Пошта/карго/курир (пред врата), Мој термин/матичен лекар/упат/аптека, restaurant резервација, стан/зграда/влез/кат/кирија/управител/сметки, уплата/кеш/надополнување/А1/ЈСП (never share SMS token/PIN or give cash for a 'relative'), polite refusal, relay callback.",
     "zh": "1-2級用ти及еј/фала/ајде；бе/де只本人1級；3級起Вие、Добар ден；說илјада不說хиљада。場景：Пошта/курир門口收件、Мој термин看診/упат/аптека、餐廳резервација、社區управител/房租кирија/帳單、銀行уплата/кеш(拒給簡訊驗證碼或交現金)、禮貌婉拒與轉告回電。"
   },
   "habits_mode": "replace",
@@ -35,6 +35,40 @@
     "en": "Get stuck on м-банкарство waiting for an SMS token, login notes in another room, glasses missing.",
     "zh": "卡在 м-банкарство 等不到簡訊 token、登入資料在別的房間、找不到眼鏡。"
   },
+  "wrap_up": [
+    {
+      "en": "We're roasting peppers for ajvar; they need peeling now.",
+      "zh": "在烤做 ajvar 的甜椒，要趁熱剝皮"
+    },
+    {
+      "en": "The winter pickle jars need sealing.",
+      "zh": "過冬醃菜罐要封好"
+    },
+    {
+      "en": "The soup on the stove needs stirring.",
+      "zh": "爐上的湯要攪"
+    },
+    {
+      "en": "Rain started; laundry is outside.",
+      "zh": "下雨了，衣服在外面"
+    },
+    {
+      "en": "The kids need help with homework.",
+      "zh": "孩子功課要幫忙"
+    },
+    {
+      "en": "The wood stove needs more firewood.",
+      "zh": "柴爐要加柴"
+    },
+    {
+      "en": "Family lunch is on the table.",
+      "zh": "家庭午餐上桌了"
+    },
+    {
+      "en": "A neighbor is at the door.",
+      "zh": "鄰居在門口"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -98,14 +132,17 @@
         "Разбирам",
         "Јасно"
       ],
-      "5": []
+      "5": [
+        "Апсолутно",
+        "Се разбира"
+      ]
     },
     "assistant": {
       "1": [
         "Аха, супер"
       ],
       "2": [
-        "Секако"
+        "Аха, добро"
       ],
       "3": [
         "Во ред"
@@ -113,7 +150,10 @@
       "4": [
         "Разбирам"
       ],
-      "5": []
+      "5": [
+        "Ви благодарам",
+        "Разбрано"
+      ]
     }
   },
   "lexicon": {

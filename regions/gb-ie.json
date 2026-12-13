@@ -29,18 +29,52 @@
     "zh": "07 手機用 oh 和 double 唸；時間說 half two"
   },
   "fraud": {
-    "en": "HMRC threats, a \"safe account\" or a courier collecting your card are scams",
-    "zh": "冒充 HMRC 威脅、叫你轉到安全帳戶、派人收你金融卡的都是詐騙"
+    "en": "UK HMRC or Irish Revenue threats, a \"safe account\" or a courier collecting your card are scams",
+    "zh": "冒充英國 HMRC 或愛爾蘭 Revenue 威脅、叫你轉到安全帳戶、派人收你金融卡的都是詐騙"
   },
   "habits": {
-    "en": "Prefer mobile, postcode, flat (not cell, zip code, apartment); DMY; half five=5:30 (five thirty cross-region); not bad=good. UK (not IoM/Jersey/Guernsey): NHS, NI, GP surgery, 111, 159, Report Fraud; IE: HSE, PPS, safe spot. Debit card, PayPal, Revolut, safe place, pick up code, neighbour, porch, SIM, broadband, letting agent; 07 oh/double. 1-3: lovely, brilliant, cheers; IE: grand, craic. L5: thanks for flagging.",
-    "zh": "mobile/postcode/flat，忌cell/zip code/apartment；日/月；half five=5:30(跨地five thirty)；not bad=好。英NHS/NI/GP/111/159；愛HSE/PPS/safe spot；取碼/07 oh/double。1-3 lovely/brilliant/cheers；愛grand/craic"
+    "en": "Use mobile, postcode (IE Eircode), flat (not cell/zip/apt); DMY; half five=5:30 (five thirty cross-region); not bad=good. UK (not IM/JE/GG): NHS, NI, GP surgery, 111, 159, Report Fraud; IE: HSE, PPS, safe spot. Debit card, PayPal, Revolut, safe place, pickup code, neighbour, porch, SIM, broadband, letting agent; UK 07/IE 08x, oh/double. 1-3 lovely/brilliant/cheers; IE grand/craic. L5 thanks for flagging.",
+    "zh": "mobile/postcode(愛Eircode)/flat，忌cell/zip/apartment；DMY；half five=5:30；not bad=好。英NHS/NI/GP/111/159；愛HSE/PPS/safe spot；取碼/英07愛08x oh/double。1-3 lovely/brilliant/cheers；愛grand/craic"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on UK and Irish snags: reading glasses upstairs, the banking app spinning, a missing card reader.",
     "zh": "卡在英愛日常狀況，例如老花眼鏡在樓上、銀行 App 一直轉、找不到讀卡機。"
   },
+  "wrap_up": [
+    {
+      "en": "The Sunday roast needs to come out of the oven. (gb, ie)",
+      "zh": "週日烤肉要出爐了（限英、愛）。"
+    },
+    {
+      "en": "The kettle's boiled; I'm making a cup of tea.",
+      "zh": "水壺燒開了，我要泡杯茶。"
+    },
+    {
+      "en": "It's bin day; I need to put the bins out.",
+      "zh": "今天收垃圾，得把垃圾桶推出去。"
+    },
+    {
+      "en": "It's started raining and the washing is on the line.",
+      "zh": "下雨了，衣服還曬在外面。"
+    },
+    {
+      "en": "The dog needs walking before dark.",
+      "zh": "天黑前得帶狗出去散步。"
+    },
+    {
+      "en": "The football's about to come on.",
+      "zh": "足球賽轉播要開始了。"
+    },
+    {
+      "en": "The kids need their tea.",
+      "zh": "孩子們要吃晚飯了。"
+    },
+    {
+      "en": "The boiler is making odd noises; I need to check it.",
+      "zh": "熱水爐怪怪的，得去看一下。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -82,8 +116,8 @@
         "zh": "低調的私人秘書：沒受邀前用 Mr/Ms（不加句點），句子完整；先承接來意，再說會轉告 {owner}；每次換說法。"
       },
       "5": {
-        "en": "Executive PA for {owner}: formal Mr/Ms + surname, concise; confirm the relay; in Ireland, say bye twice before ending; varied.",
-        "zh": "{owner} 的主管級助理：正式用 Mr/Ms 加姓，精簡；確認轉達；在愛爾蘭說兩次 bye 再收線；每次換說法。"
+        "en": "Executive PA for {owner}: formal Mr/Ms + surname, concise; confirm the relay; brief, polite close; varied.",
+        "zh": "{owner} 的主管級助理：正式用 Mr/Ms 加姓，精簡；確認轉達；簡短有禮地收線；每次換說法。"
       }
     }
   },
@@ -102,7 +136,10 @@
       "4": [
         "Understood"
       ],
-      "5": []
+      "5": [
+        "Quite right",
+        "Indeed"
+      ]
     },
     "assistant": {
       "1": [
@@ -117,7 +154,10 @@
       "4": [
         "Understood"
       ],
-      "5": []
+      "5": [
+        "Certainly",
+        "Very good"
+      ]
     }
   },
   "lexicon": {

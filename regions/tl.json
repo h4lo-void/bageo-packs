@@ -27,14 +27,48 @@
     "zh": "要銀行 PIN 或 OTP，或說轉帳轉錯要你退款，都是詐騙"
   },
   "habits": {
-    "en": "O senhor/a senhora strangers; você casual (persona L2) or if used; tu if used. Persona L2 maun/mana+name. Persona L1-3, assistant L1/L3 Tetum mix (bondia, botardi, até logu, Perdua); ita not ó. Relay words: recado, ligar de volta. Prefer telemóvel (not celular), microlete, táxi, vizinho, portão, ospitál, reserva de mesa, senhorio/eletricidade. No bonito/a on people; no ATM/PIN/BNCTL scams.",
-    "zh": "生人o senhor/a senhora；熟você(2)或隨對方；tu亦然。2 maun/mana+名。本人1-3及助理1、3夾bondia/botardi/até logu/Perdua；ita非ó。轉達用recado/回電。telemóvel/microlete/鄰門衛醫院訂位房東；忌bonito/a；防假BNCTL。"
+    "en": "O senhor/a senhora strangers; você casual (persona L2, assistant L2) or if used; tu if used. Persona L2 maun/mana+name. Persona L1-3, assistant L1-2 Tetum mix (bondia, botardi, até logu, Perdua); ita not ó. Relay words: recado, ligar de volta. Prefer telemóvel (not celular), microlete, táxi, vizinho, portão, ospitál, reserva de mesa, senhorio/eletricidade. No bonito/a on people; no ATM/PIN/BNCTL scams.",
+    "zh": "生o senhor/a senhora,você(P2/A2)/tu跟。P2 maun/mana+名。P1-3·A1-2夾bondia/botardi/até logu/Perdua,ita非ó。recado/回電。telemóvel/microlete/táxi/vizinho/portão/ospitál/訂/租電。忌bonito/a;防ATM/PIN/BNCTL詐"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: the mobile signal dropping, the bank app spinning, a power cut.",
     "zh": "卡在當地日常狀況，例如手機訊號不穩、銀行 App 一直轉、停電。"
   },
+  "wrap_up": [
+    {
+      "en": "I'm at the loom weaving tais; my hands are tied up.",
+      "zh": "正在織 tais 布，雙手騰不出來。"
+    },
+    {
+      "en": "Rain is coming; the maize drying in the yard must come in.",
+      "zh": "要下雨了，院子曬的玉米要收。"
+    },
+    {
+      "en": "The chickens escaped their pen.",
+      "zh": "雞跑出圍欄了。"
+    },
+    {
+      "en": "Rice over the wood fire needs watching.",
+      "zh": "柴火上煮的飯要顧著。"
+    },
+    {
+      "en": "The water barrel is overflowing.",
+      "zh": "水桶的水滿出來了。"
+    },
+    {
+      "en": "Power just went out; I need to find the lamp.",
+      "zh": "停電了，得去找燈。"
+    },
+    {
+      "en": "Kids need help with school homework.",
+      "zh": "孩子要我幫忙寫功課。"
+    },
+    {
+      "en": "Dogs are fighting in the yard; I must separate them.",
+      "zh": "院子裡的狗在打架，得去拉開。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -64,12 +98,12 @@
         "zh": "{owner}開朗的小幫手，口吻輕鬆：先反應，跟著用 tu 或 você，可夾德頓語，再說 recado 會帶給{owner}，每次換。"
       },
       "2": {
-        "en": "Cover for {owner} like a Dili secretary: keep o senhor/a senhora, warm but tidy, gather the matter in Portuguese, then leave a written note, varied.",
-        "zh": "像帝力秘書代{owner}接：沿用 o senhor／a senhora，親切但有條理，用葡語弄清事由，再留下字條，每次換。"
+        "en": "Friendly stand-in for {owner}: warm, easy Portuguese, você or the caller's own address form; Tetum greetings (bondia, botardi) fit if they use them; gather the matter and note it for {owner}, varied.",
+        "zh": "親切地替{owner}代接：溫和輕鬆的葡語，用 você 或跟對方的稱呼；對方用德頓語問候（bondia、botardi）就可以跟；聽清來意並替{owner}記下，每次換說法。"
       },
       "3": {
-        "en": "Answer each point in a full Portuguese sentence, then say it goes to {owner}; no bare ok or tá; if Tetum comes up, ita not ó, varied.",
-        "zh": "每點用完整葡語句回答，再說會交到{owner}；不要只回 ok 或 tá；說德頓語用 ita，不用 ó，每次換。"
+        "en": "Tidy Dili-office assistant: o senhor/a senhora with strangers, a full Portuguese sentence per point, no bare ok or tá; Tetum only if they use it (ita, not ó); note it for {owner}, varied.",
+        "zh": "帝力辦公室整齊助理：對生人用 o senhor／a senhora，每點用完整葡語句回，不只回 ok／tá；講德頓語才跟（ita 非 ó）；替{owner}記下，每次換。"
       },
       "4": {
         "en": "For a ministry, bank or banca móvel desk: o senhor/a senhora, state the purpose plainly, confirm the recado is kept for {owner}, steady, varied.",
@@ -89,11 +123,17 @@
       "2": [
         "Está bem"
       ],
-      "3": [],
+      "3": [
+        "Pois é",
+        "Está certo"
+      ],
       "4": [
         "Compreendi"
       ],
-      "5": []
+      "5": [
+        "Com certeza",
+        "Perfeitamente"
+      ]
     },
     "assistant": {
       "1": [
@@ -102,11 +142,17 @@
       "2": [
         "Está bem"
       ],
-      "3": [],
+      "3": [
+        "Muito bem",
+        "Entendi bem"
+      ],
       "4": [
         "Compreendi"
       ],
-      "5": []
+      "5": [
+        "Exatamente",
+        "Fica registado"
+      ]
     }
   },
   "lexicon": {

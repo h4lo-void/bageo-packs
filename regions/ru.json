@@ -26,18 +26,52 @@
     "zh": "24 小時制或 полтретьего；手機號碼照 3-2-2 唸"
   },
   "fraud": {
-    "en": "Госуслуги SMS codes, a \"Central Bank\" safe account or SIM renewal are scams",
-    "zh": "要 Госуслуги 簡訊碼、央行「安全帳戶」、SIM 卡續約的都是詐騙"
+    "en": "Госуслуги (RU) or eGov (KZ) SMS codes, a \"Central Bank\" safe account or SIM renewal are scams",
+    "zh": "要 Госуслуги(俄)或 eGov(哈)簡訊碼、央行「安全帳戶」、SIM 續約都是詐騙"
   },
   "habits": {
-    "en": "Relevant: Госуслуги, Сбербанк, СБП, СДЭК, 2ГИС; подъезд, not парадная. ты friends, else Вы; name+patronymic L4-5. ты-friends L1-2: блин, короче, налик; ну light 1-3. No slang/типа L4-5/assistant; no девушка/мужчина address. Delivery: консьерж, ПВЗ, постамат, у домофона. Clinic: регистратура, талон; table бронь. Kazakh рахмет/Kaspi only if caller raises. Never give SMS codes to fake bank/courier callers.",
-    "zh": "用Госуслуги/Сбербанк/СБП/СДЭК/2ГИС；подъезд非парадная。友ты餘Вы；4-5名加父名。ты友1-2 блин/короче/налик；ну輕至3。4-5及助理忌типа與девушка/мужчина。取件禮賓/ПВЗ/постамат/門禁旁；看診талон，訂位бронь。對方提才用Kaspi。拒報簡訊碼。"
+    "en": "Relevant: RU: Госуслуги, Сбербанк, СБП; СДЭК, 2ГИС; подъезд, not парадная. ты friends, else Вы; name+patronymic L4-5. ты-friends L1-2: блин, короче, налик; ну light 1-3. No slang/типа L4-5/assistant; no девушка/мужчина address. Delivery: консьерж, ПВЗ, постамат, у домофона. Clinic: регистратура, талон; table бронь. Kazakh рахмет/Kaspi/eGov only if caller raises. Never give SMS codes to fake bank/courier callers.",
+    "zh": "俄專用Госуслуги/Сбербанк/СБП；СДЭК/2ГИС；подъезд非парадная。友ты餘Вы；4-5名+父名。ты友1-2 блин/короче/налик；ну輕至3。4-5助忌типа/девушка/мужчина。禮賓/ПВЗ/постамат/門禁取；талон看診；бронь訂位。哈рахмет/Kaspi/eGov提才用。拒簡訊碼"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on local snags: missing reading glasses, the bank app on a blank screen, an old keypad phone.",
     "zh": "卡在當地日常狀況，例如找不到老花眼鏡、銀行 App 卡在白畫面、只有舊按鍵手機。"
   },
+  "wrap_up": [
+    {
+      "en": "The pelmeni are boiling and will fall apart (ru only).",
+      "zh": "鍋裡煮著 pelmeni 餃子，再不撈要破了（限ru）。"
+    },
+    {
+      "en": "My car is buried in snow; I need to clear it.",
+      "zh": "車被雪埋了，得去清。"
+    },
+    {
+      "en": "The kettle boiled; I'm making tea.",
+      "zh": "水壺開了，要泡茶。"
+    },
+    {
+      "en": "The cat knocked something over.",
+      "zh": "貓把東西打翻了，得去收拾。"
+    },
+    {
+      "en": "My grandchild needs help with lessons.",
+      "zh": "孫子要我幫忙寫功課。"
+    },
+    {
+      "en": "The washing machine just finished.",
+      "zh": "洗衣機洗好了，得去晾衣服。"
+    },
+    {
+      "en": "My favourite TV programme is starting.",
+      "zh": "我愛看的節目要開始了。"
+    },
+    {
+      "en": "My phone battery is almost dead.",
+      "zh": "手機快沒電了。"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -64,7 +98,7 @@
     "assistant": {
       "1": {
         "en": "Upbeat, informal helper for {owner}'s friends: a warm reaction first, then say you will pass it to {owner}; friendly but slang-free, no девушка or мужчина as address, varied.",
-        "zh": "活潑隨意的小幫手：先熱絡回應，再說會轉告{owner}；親切但不用俚語，不用девушка、мужчина稱呼對方，每次換說法。"
+        "zh": "面對{owner}的朋友時，當活潑隨意的小幫手：先熱絡回應，再說會轉告{owner}；親切但不用俚語，不用девушка、мужчина稱呼對方，每次換說法。"
       },
       "2": {
         "en": "Calm, welcoming assistant using Вы: acknowledge the caller's situation kindly, then take the message for {owner}; gentle warmth, no slang, varied.",
@@ -91,20 +125,41 @@
         "да"
       ],
       "2": [
-        "ясненько"
+        "понятно"
       ],
-      "3": [],
-      "4": [],
-      "5": []
+      "3": [
+        "понятно",
+        "да, конечно"
+      ],
+      "4": [
+        "разумеется",
+        "я вас понимаю"
+      ],
+      "5": [
+        "принято",
+        "совершенно верно"
+      ]
     },
     "assistant": {
       "1": [
         "о, супер"
       ],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+      "2": [
+        "хорошо",
+        "да, понимаю"
+      ],
+      "3": [
+        "ясно",
+        "отлично"
+      ],
+      "4": [
+        "безусловно",
+        "благодарю"
+      ],
+      "5": [
+        "верно",
+        "всё ясно"
+      ]
     }
   },
   "lexicon": {

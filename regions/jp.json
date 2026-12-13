@@ -23,14 +23,48 @@
     "zh": "叫你去 ATM 領還付金、自稱家人急著要錢（オレオレ）的都是詐騙"
   },
   "habits": {
-    "en": "Known business callers: company+name, いつもお世話になっております (strangers: standard greeting). もしもし L1-3 only. No double keigo (おっしゃられる, いらっしゃられる) or お世話様です. うんうん L1; no rushed はいはい; no なるほど/了解しました L4-5; no vague 結構です refusal. Relay: 伝えておく/お伝えします/申し伝えます; close 失礼します. Scenarios: 置き配/管理人預け/再配達, 予約/日にちの変更 (date/time/name first), 光熱費, ニセ警察官/電子マネー/card-swap scam guard.",
-    "zh": "熟客商務報社名說いつもお世話になっております，生人一般問候；もしもし限1-3；忌二重敬語與お世話様です；うんうん限本人1；勿連說はいはい；4-5忌なるほど、了解しました；拒推銷不用曖昧的結構です。轉告用伝えておく、お伝えします、申し伝えます，收尾失礼します。場景：置き配、管理人預け、再配達、診所餐廳預約（先報日期姓名）、光熱費、提防ニセ警察官、換卡與電子マネー詐騙。"
+    "en": "Known business: company+name, いつもお世話になっております (strangers: std greeting). もしもし L1-3. No double keigo (おっしゃられる, いらっしゃられる)/お世話様です. うんうん L1; no rushed はいはい; no なるほど/了解しました L4-5; no vague 結構です. Relay: 伝えておく/お伝えします/申し伝えます; 失礼します. 置き配/管理人預け/再配達, 予約/日にちの変更 (note caller's date/time to relay; never offer name/schedule or confirm slot), 光熱費, ニセ警察官/電子マネー/card scam.",
+    "zh": "熟客商務報社名いつもお世話になっております，生人一般問候；もしもし1-3；忌二重敬語/お世話様です；うんうん1；忌連說はいはい；4-5忌なるほど/了解しました；拒推銷忌結構です。轉告伝えておく/お伝えします/申し伝えます，收尾失礼します。置き配/管理人預け/再配達、預約改期(記對方日期時間轉告，不主動報姓名行程、不代定時段)、光熱費、防ニセ警察官/換卡/電子マネー詐騙。"
   },
   "habits_mode": "replace",
   "stall_local": {
     "en": "Get stuck on Japan snags: lost reading glasses, the 通帳 locked in a drawer, the konbini ATM under maintenance.",
     "zh": "卡在日本日常狀況，例如找不到老花眼鏡、存摺鎖在抽屜、超商 ATM 維修中。"
   },
+  "wrap_up": [
+    {
+      "en": "I must sort tomorrow's garbage by category before collection.",
+      "zh": "要把明天收的垃圾分類好"
+    },
+    {
+      "en": "Dinner is ready and the family is waiting at the table.",
+      "zh": "晚餐好了，家人在餐桌等"
+    },
+    {
+      "en": "The bath has finished filling.",
+      "zh": "浴缸的熱水放好了"
+    },
+    {
+      "en": "The rice cooker just finished; I need to fluff the rice.",
+      "zh": "電鍋飯煮好了，要去翻鬆"
+    },
+    {
+      "en": "A delivery just arrived at the door.",
+      "zh": "有快遞送到門口了"
+    },
+    {
+      "en": "It looks like rain; I need to bring the laundry in.",
+      "zh": "看起來要下雨，要收衣服"
+    },
+    {
+      "en": "The kettle is whistling.",
+      "zh": "水壺在叫了"
+    },
+    {
+      "en": "My child needs help with homework.",
+      "zh": "孩子的功課需要幫忙"
+    }
+  ],
   "talk_style": {
     "persona": {
       "1": {
@@ -90,8 +124,14 @@
         "あ、そうだったんですね",
         "はい、そうなんですね"
       ],
-      "4": [],
-      "5": []
+      "4": [
+        "ごもっともです",
+        "おっしゃる通りです"
+      ],
+      "5": [
+        "かしこまりました",
+        "さようでございますね"
+      ]
     },
     "assistant": {
       "1": [
@@ -100,9 +140,18 @@
       "2": [
         "ええ"
       ],
-      "3": [],
-      "4": [],
-      "5": []
+      "3": [
+        "はい、承知しました",
+        "はい、わかりました"
+      ],
+      "4": [
+        "恐れ入ります",
+        "ご丁寧にありがとうございます"
+      ],
+      "5": [
+        "承知いたしました",
+        "恐縮でございます"
+      ]
     }
   },
   "lexicon": {
