@@ -3071,14 +3071,6 @@
       "status": "ai_checked",
       "back": "Longest such call"
     },
-    "console.f_stall_model": {
-      "status": "ai_checked",
-      "back": "Model for keeping the conversation going"
-    },
-    "console.f_stall_model_h": {
-      "status": "ai_checked",
-      "back": "Empty uses the normal model."
-    },
     "console.g_prompt_d": {
       "status": "ai_checked",
       "back": "All optional."
@@ -6259,7 +6251,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "A pack changes the console, not calls."
+      "back": "All of them work for calls. Download one so you can also use it in the notifications and this application."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6283,11 +6275,11 @@
     },
     "console.ex_lvl_console": {
       "status": "ai_checked",
-      "back": "Control panel and notifications"
+      "back": "Calls, notifications and the application."
     },
     "console.ex_lvl_notify": {
       "status": "ai_checked",
-      "back": "Notifications and summaries"
+      "back": "Calls and notifications together."
     },
     "console.ex_more": {
       "status": "ai_checked",
@@ -6563,7 +6555,7 @@
     },
     "console.m_empty_calls": {
       "status": "ai_checked",
-      "back": "Calls will show up here."
+      "back": "Calls that Bageo processes are shown here."
     },
     "console.m_er_sim": {
       "status": "ai_checked",
@@ -7864,6 +7856,146 @@
     "notify.n_live_who_owner_note": {
       "status": "ai_checked",
       "back": "You told AI"
+    },
+    "console.bk_exp_has": {
+      "status": "ai_checked",
+      "back": "The file is going to contain: {list}."
+    },
+    "console.bk_exp_plain": {
+      "status": "ai_checked",
+      "back": "Without a password, everybody who has this file can read it."
+    },
+    "console.bk_plain_b": {
+      "status": "ai_checked",
+      "back": "Whoever receives the file can see the keys and your personal data."
+    },
+    "console.bk_plain_ok": {
+      "status": "ai_checked",
+      "back": "Export without encryption"
+    },
+    "console.bk_plain_t": {
+      "status": "ai_checked",
+      "back": "An export without encrypting?"
+    },
+    "console.m_ai_on_desc": {
+      "status": "ai_checked",
+      "back": "The calls go first over to the AI."
+    },
+    "console.m_ai_warn_desc": {
+      "status": "ai_checked",
+      "back": "On, but it cannot answer yet."
+    },
+    "console.m_empty_calls_t": {
+      "status": "ai_checked",
+      "back": "No processed calls exist yet."
+    },
+    "console.m_f_all": {
+      "status": "ai_checked",
+      "back": "All the processed ones."
+    },
+    "console.m_nset_blocked": {
+      "status": "ai_checked",
+      "back": "It has no force."
+    },
+    "console.m_nset_g_cal": {
+      "status": "ai_checked",
+      "back": "The calendar plus meetings."
+    },
+    "console.m_nset_off": {
+      "status": "ai_checked",
+      "back": "Notifications on the phone are switched off, so these settings will not work."
+    },
+    "console.m_nset_persist": {
+      "status": "ai_checked",
+      "back": "A current notification."
+    },
+    "console.m_nset_silent": {
+      "status": "ai_checked",
+      "back": "With no sound."
+    },
+    "console.m_nset_sys": {
+      "status": "ai_checked",
+      "back": "Open the system notification settings"
+    },
+    "console.m_setup_all": {
+      "status": "ai_checked",
+      "back": "Show all steps"
+    },
+    "console.m_setup_left": {
+      "status": "ai_checked",
+      "back": "Steps that are left over: {n}."
+    },
+    "console.m_setup_less": {
+      "status": "ai_checked",
+      "back": "Show less"
+    },
+    "console.ph_nerr_agent_not_ready": {
+      "status": "ai_checked",
+      "back": "Bageo is still starting up. Try once more after a little while."
+    },
+    "console.ph_nerr_busy": {
+      "status": "ai_checked",
+      "back": "It is still being switched. Wait a little."
+    },
+    "console.ph_nerr_dialer_failed": {
+      "status": "ai_checked",
+      "back": "The default phone application did not change. Try once more."
+    },
+    "console.ph_nerr_dnd_failed": {
+      "status": "ai_checked",
+      "back": "“Do not disturb” did not change. Try once more."
+    },
+    "console.ph_nerr_dnd_mode": {
+      "status": "ai_checked",
+      "back": "“Do not disturb” is still on. Turn “{mode}” off in Settings → Modes."
+    },
+    "console.ph_nerr_in_call": {
+      "status": "ai_checked",
+      "back": "It cannot be switched during a call. Close it first."
+    },
+    "console.ph_nerr_no_module": {
+      "status": "ai_checked",
+      "back": "Bageo Uplink does not work. Turn it on in Magisk or KernelSU, then restart the phone."
+    },
+    "console.ph_nerr_other": {
+      "status": "ai_checked",
+      "back": "The switching did not succeed. Try once more."
+    },
+    "console.ph_nerr_save_failed": {
+      "status": "ai_checked",
+      "back": "The mode was not kept. Try once more."
+    },
+    "console.ph_nerr_screening_failed": {
+      "status": "ai_checked",
+      "back": "The call check did not change. Try once more."
+    },
+    "console.ph_nerr_sync_failed": {
+      "status": "ai_checked",
+      "back": "The contacts did not get synced. Try once more."
+    },
+    "console.ph_nerr_volume_low": {
+      "status": "ai_checked",
+      "back": "The ringing sound is quiet. Make it stronger with the sound buttons."
+    },
+    "console.pv_ended": {
+      "status": "ai_checked",
+      "back": "It concluded."
+    },
+    "console.pv_paused": {
+      "status": "ai_checked",
+      "back": "It is on a pause."
+    },
+    "console.sv_spam_check_hangup": {
+      "status": "ai_checked",
+      "back": "Check every call, hang up"
+    },
+    "console.sv_spam_check_stall": {
+      "status": "ai_checked",
+      "back": "Check every call, keep the conversation going"
+    },
+    "console.sv_spam_hangup": {
+      "status": "ai_checked",
+      "back": "Hang up on fraud calls"
     }
   }
 }

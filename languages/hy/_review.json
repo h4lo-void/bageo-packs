@@ -3081,14 +3081,6 @@
       "status": "ai_checked",
       "back": "Longest such call"
     },
-    "console.f_stall_model": {
-      "status": "ai_checked",
-      "back": "Model for keeping them in conversation"
-    },
-    "console.f_stall_model_h": {
-      "status": "ai_checked",
-      "back": "Empty uses the normal model."
-    },
     "console.g_prompt_d": {
       "status": "ai_checked",
       "back": "All optional."
@@ -6269,7 +6261,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "A pack changes the console, not calls."
+      "back": "All of these work for calls. Please download one so that you also use it in the notifications and in this app."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6293,11 +6285,11 @@
     },
     "console.ex_lvl_console": {
       "status": "ai_checked",
-      "back": "Control panel and notifications"
+      "back": "Calls, notifications, the app"
     },
     "console.ex_lvl_notify": {
       "status": "ai_checked",
-      "back": "Notifications and summaries"
+      "back": "Calls plus notifications"
     },
     "console.ex_more": {
       "status": "ai_checked",
@@ -6573,7 +6565,7 @@
     },
     "console.m_empty_calls": {
       "status": "ai_checked",
-      "back": "Calls will show up here."
+      "back": "Calls processed by Bageo are seen here."
     },
     "console.m_er_sim": {
       "status": "ai_checked",
@@ -7874,6 +7866,146 @@
     "notify.n_live_who_owner_note": {
       "status": "ai_checked",
       "back": "You told the AI"
+    },
+    "console.bk_exp_has": {
+      "status": "ai_checked",
+      "back": "The file is going to contain this: {list}."
+    },
+    "console.bk_exp_plain": {
+      "status": "ai_checked",
+      "back": "Without a password, any person who has the file can read it."
+    },
+    "console.bk_plain_b": {
+      "status": "ai_checked",
+      "back": "Whoever receives the file will see your keys and your personal data."
+    },
+    "console.bk_plain_ok": {
+      "status": "ai_checked",
+      "back": "Export with ciphering left off"
+    },
+    "console.bk_plain_t": {
+      "status": "ai_checked",
+      "back": "Export with ciphering left off?"
+    },
+    "console.m_ai_on_desc": {
+      "status": "ai_checked",
+      "back": "The calls go to the AI beforehand."
+    },
+    "console.m_ai_warn_desc": {
+      "status": "ai_checked",
+      "back": "It is turned on, but it cannot answer yet."
+    },
+    "console.m_empty_calls_t": {
+      "status": "ai_checked",
+      "back": "There is still no processed call"
+    },
+    "console.m_f_all": {
+      "status": "ai_checked",
+      "back": "All of the processed ones"
+    },
+    "console.m_nset_blocked": {
+      "status": "ai_checked",
+      "back": "It is not in power"
+    },
+    "console.m_nset_g_cal": {
+      "status": "ai_checked",
+      "back": "A calendar and the meetings"
+    },
+    "console.m_nset_off": {
+      "status": "ai_checked",
+      "back": "The phone's notifications are switched off, therefore these settings will not work."
+    },
+    "console.m_nset_persist": {
+      "status": "ai_checked",
+      "back": "A current notification"
+    },
+    "console.m_nset_silent": {
+      "status": "ai_checked",
+      "back": "Voiceless"
+    },
+    "console.m_nset_sys": {
+      "status": "ai_checked",
+      "back": "Open up the notification settings of the system"
+    },
+    "console.m_setup_all": {
+      "status": "ai_checked",
+      "back": "Show every one of the steps there"
+    },
+    "console.m_setup_left": {
+      "status": "ai_checked",
+      "back": "The steps left over: {n}"
+    },
+    "console.m_setup_less": {
+      "status": "ai_checked",
+      "back": "Show fewer of them"
+    },
+    "console.ph_nerr_agent_not_ready": {
+      "status": "ai_checked",
+      "back": "Bageo is still starting. Try again after a short moment."
+    },
+    "console.ph_nerr_busy": {
+      "status": "ai_checked",
+      "back": "It is still in the process of changing. Wait a short moment."
+    },
+    "console.ph_nerr_dialer_failed": {
+      "status": "ai_checked",
+      "back": "Changing the default phone app did not succeed. Try again."
+    },
+    "console.ph_nerr_dnd_failed": {
+      "status": "ai_checked",
+      "back": "It did not succeed in changing Do-not-disturb. Try again."
+    },
+    "console.ph_nerr_dnd_mode": {
+      "status": "ai_checked",
+      "back": "Do-not-disturb remains on. Switch «{mode}» off in the Settings → Modes part."
+    },
+    "console.ph_nerr_in_call": {
+      "status": "ai_checked",
+      "back": "It is not possible to change it during a call. Disconnect first."
+    },
+    "console.ph_nerr_no_module": {
+      "status": "ai_checked",
+      "back": "Bageo Uplink is not working. Turn it on in Magisk or KernelSU, then restart the phone."
+    },
+    "console.ph_nerr_other": {
+      "status": "ai_checked",
+      "back": "Changing it did not succeed. Try again."
+    },
+    "console.ph_nerr_save_failed": {
+      "status": "ai_checked",
+      "back": "The mode could not be kept. Try again."
+    },
+    "console.ph_nerr_screening_failed": {
+      "status": "ai_checked",
+      "back": "Filtering the calls could not be changed. Try again."
+    },
+    "console.ph_nerr_sync_failed": {
+      "status": "ai_checked",
+      "back": "Synchronizing the contacts did not succeed. Try again."
+    },
+    "console.ph_nerr_volume_low": {
+      "status": "ai_checked",
+      "back": "The ring sound is low. Raise it with the sound buttons."
+    },
+    "console.pv_ended": {
+      "status": "ai_checked",
+      "back": "Brought to completion"
+    },
+    "console.pv_paused": {
+      "status": "ai_checked",
+      "back": "Stopped for a pause"
+    },
+    "console.sv_spam_check_hangup": {
+      "status": "ai_checked",
+      "back": "Check every call, disconnect"
+    },
+    "console.sv_spam_check_stall": {
+      "status": "ai_checked",
+      "back": "Check every call, keep them in a conversation"
+    },
+    "console.sv_spam_hangup": {
+      "status": "ai_checked",
+      "back": "Disconnect if it is a fraud"
     }
   }
 }

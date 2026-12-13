@@ -3078,14 +3078,6 @@
       "status": "ai_checked",
       "back": "Longest such call"
     },
-    "console.f_stall_model": {
-      "status": "ai_checked",
-      "back": "Model for keeping the conversation going"
-    },
-    "console.f_stall_model_h": {
-      "status": "ai_checked",
-      "back": "Empty uses the normal model."
-    },
     "console.g_prompt_d": {
       "status": "ai_checked",
       "back": "All optional."
@@ -6276,7 +6268,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "A pack changes the console, not calls."
+      "back": "All of them work for calls. Download one so you can use it in notifications and in this application too."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6300,11 +6292,11 @@
     },
     "console.ex_lvl_console": {
       "status": "ai_checked",
-      "back": "Console and notifications"
+      "back": "Calls, notifications and application."
     },
     "console.ex_lvl_notify": {
       "status": "ai_checked",
-      "back": "Notifications and summaries"
+      "back": "Calls along with notifications."
     },
     "console.ex_more": {
       "status": "ai_checked",
@@ -6580,7 +6572,7 @@
     },
     "console.m_empty_calls": {
       "status": "ai_checked",
-      "back": "Calls will show up here."
+      "back": "Calls that Bageo settles will show up here."
     },
     "console.m_er_sim": {
       "status": "ai_checked",
@@ -7881,6 +7873,146 @@
     "notify.n_live_who_owner_note": {
       "status": "ai_checked",
       "back": "You told the AI"
+    },
+    "console.bk_exp_has": {
+      "status": "ai_checked",
+      "back": "The file will contain the items: {list}."
+    },
+    "console.bk_exp_plain": {
+      "status": "ai_checked",
+      "back": "Without a password, anyone who has the file can read it."
+    },
+    "console.bk_plain_b": {
+      "status": "ai_checked",
+      "back": "Whoever gains the file will see your keys and personal particulars."
+    },
+    "console.bk_plain_ok": {
+      "status": "ai_checked",
+      "back": "Export in an unencrypted way."
+    },
+    "console.bk_plain_t": {
+      "status": "ai_checked",
+      "back": "Export with no encryption?"
+    },
+    "console.m_ai_on_desc": {
+      "status": "ai_checked",
+      "back": "Calls go to the AI at the very start."
+    },
+    "console.m_ai_warn_desc": {
+      "status": "ai_checked",
+      "back": "Turned on, but it cannot take the call yet."
+    },
+    "console.m_empty_calls_t": {
+      "status": "ai_checked",
+      "back": "No settled calls so far."
+    },
+    "console.m_f_all": {
+      "status": "ai_checked",
+      "back": "All the settled ones."
+    },
+    "console.m_nset_blocked": {
+      "status": "ai_checked",
+      "back": "It does not hold."
+    },
+    "console.m_nset_g_cal": {
+      "status": "ai_checked",
+      "back": "Calendar and the meetings."
+    },
+    "console.m_nset_off": {
+      "status": "ai_checked",
+      "back": "The phone's notifications are turned off, so these settings will not work."
+    },
+    "console.m_nset_persist": {
+      "status": "ai_checked",
+      "back": "A running notification."
+    },
+    "console.m_nset_silent": {
+      "status": "ai_checked",
+      "back": "Quiet one."
+    },
+    "console.m_nset_sys": {
+      "status": "ai_checked",
+      "back": "Open the system settings of notifications."
+    },
+    "console.m_setup_all": {
+      "status": "ai_checked",
+      "back": "Show the complete list of steps."
+    },
+    "console.m_setup_left": {
+      "status": "ai_checked",
+      "back": "Steps remaining: {n}."
+    },
+    "console.m_setup_less": {
+      "status": "ai_checked",
+      "back": "Show less."
+    },
+    "console.ph_nerr_agent_not_ready": {
+      "status": "ai_checked",
+      "back": "Bageo is still launching. Try it again after a while."
+    },
+    "console.ph_nerr_busy": {
+      "status": "ai_checked",
+      "back": "It keeps switching. Wait a while."
+    },
+    "console.ph_nerr_dialer_failed": {
+      "status": "ai_checked",
+      "back": "The default phone application could not be changed. Try it again."
+    },
+    "console.ph_nerr_dnd_failed": {
+      "status": "ai_checked",
+      "back": "The Do Not Disturb mode could not be changed. Try it again."
+    },
+    "console.ph_nerr_dnd_mode": {
+      "status": "ai_checked",
+      "back": "Do Not Disturb is still turned on. Turn “{mode}” off in Settings → Modes."
+    },
+    "console.ph_nerr_in_call": {
+      "status": "ai_checked",
+      "back": "It is not possible to switch during a call. Hang up before that."
+    },
+    "console.ph_nerr_no_module": {
+      "status": "ai_checked",
+      "back": "Bageo Uplink is not running now. Switch it on in Magisk or KernelSU and restart the telephone."
+    },
+    "console.ph_nerr_other": {
+      "status": "ai_checked",
+      "back": "The switch did not succeed. Try it again."
+    },
+    "console.ph_nerr_save_failed": {
+      "status": "ai_checked",
+      "back": "The mode could not be stored. Try it again."
+    },
+    "console.ph_nerr_screening_failed": {
+      "status": "ai_checked",
+      "back": "Filtering of calls could not be changed. Try it again."
+    },
+    "console.ph_nerr_sync_failed": {
+      "status": "ai_checked",
+      "back": "The contacts could not be synchronized. Try it again."
+    },
+    "console.ph_nerr_volume_low": {
+      "status": "ai_checked",
+      "back": "The ringing has been muted. Make it louder with the volume buttons."
+    },
+    "console.pv_ended": {
+      "status": "ai_checked",
+      "back": "It is done."
+    },
+    "console.pv_paused": {
+      "status": "ai_checked",
+      "back": "It stands paused."
+    },
+    "console.sv_spam_check_hangup": {
+      "status": "ai_checked",
+      "back": "Check every call, then hang up."
+    },
+    "console.sv_spam_check_stall": {
+      "status": "ai_checked",
+      "back": "Check every call, and continue the call."
+    },
+    "console.sv_spam_hangup": {
+      "status": "ai_checked",
+      "back": "Hang up fraudulent calls."
     }
   }
 }
