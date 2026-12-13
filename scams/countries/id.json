@@ -4,7 +4,8 @@
   "iso": "id",
   "calling_code": "+62",
   "languages": [
-    "id"
+    "id",
+    "jv"
   ],
   "prevalence_note": "OJK (Indonesia Anti-Scam Centre / Satgas PASTI), DJP Pajak & Komdigi 2025-2026: courier package (`cek resi apk`) and digital wedding invite (`undangan apk`) malware, fake bank Rp150.000 monthly transaction-fee hike notices, OJK/Coretax tax impersonation demanding OTP or 'rekening aman', and giveaway 'biaya admin' scams dominate.",
   "cross_border_note": "Cross-border alert: +62 numbers calling foreign SIMs (especially TW, JP, KR, HK) are frequently spoofed VoIP routes used by cross-border fraud rings, while domestic Indonesian victims receive WhatsApp calls/files from disposable +62 and foreign virtual numbers.",
@@ -195,6 +196,96 @@
       "sources": [
         "https://www.komdigi.go.id/berita/berita-hoaks/detail/hoaks-tautan-pendaftaran-program-undian-rejeki-wondr-bank-bni",
         "https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Booklet-Waspada-Penipuan-Scam-OJK.aspx"
+      ]
+    },
+    {
+      "id": "id_bank_ojk_coretax_jv",
+      "typology": "fake_bank_account_alert",
+      "name": "Penipuan Bank, OJK utawa Pajak Coretax: OTP, APK, Rekening Aman",
+      "name_en": "Fake Indonesian bank, OJK or DJP Coretax officer demanding OTP, APK install or safe account",
+      "prevalence": "very_high",
+      "lang": "jv",
+      "context_keywords": [
+        "petugas pajak",
+        "rekening diblokir",
+        "nganyari cathetan pajak"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "dhuwit menyang rekening sing aman",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "pasangna aplikasi layang",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "cocokna nik karo npwp",
+          "weight": 2,
+          "hard": false
+        },
+        {
+          "text": "tuduhna layar whatsapp kuwi",
+          "weight": 2,
+          "hard": false
+        }
+      ],
+      "signals_en": "Impersonates bank security, OJK, or DJP Coretax claiming mandatory NIK-NPWP tax synchronization or suspicious activity; asks for OTP, WhatsApp `.apk` tax-app install, screen sharing, or transfer to `rekening aman`.",
+      "legit_en": "DJP Pajak, OJK, and Indonesian banks direct users strictly to official `.go.id` portals or branch counters and never send `.apk` files on WhatsApp or request OTPs.",
+      "bait_tactics": [
+        "Ethok ethok sinyal hp lemes lan aplikasi isih loading suwe, jaluk dijelasake alon alon saka wiwitan",
+        "Golek kacamata maca karo takon kantor pajak endi sing nangani",
+        "Ethok ethok lali berkas npwp lan isih mbongkar map lawas ing lemari"
+      ],
+      "sources": [
+        "https://ojk.go.id/id/Publikasi/Info-Hoax/Pages/Waspada-Penipuan-Mengatasnamakan-OJK-dan-Anggota-Dewan-Komisioner-OJK.aspx",
+        "https://disdukcapil.banyuwangikab.go.id/artikel/hati-hati-penipuan-transaksi-keuangan-atas-nama-dukcapil"
+      ]
+    },
+    {
+      "id": "id_kurir_resi_undangan_apk_jv",
+      "typology": "fake_customs_parcel",
+      "name": "Penipuan Kurir Paket cek resi apk lan Undangan APK",
+      "name_en": "Fake parcel courier 'cek resi.apk' or digital wedding invitation 'undangan.apk' SMS-stealing scam",
+      "prevalence": "very_high",
+      "lang": "jv",
+      "context_keywords": [
+        "paket ketahan",
+        "layang undangan",
+        "wong kurir ngirim barang"
+      ],
+      "red_flag_keywords": [
+        {
+          "text": "bukak file resi kuwi",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "pasangna aplikasi undangan kuwi",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "turunna file apk kuwi",
+          "weight": 2,
+          "hard": true
+        },
+        {
+          "text": "wenehi akses sms kuwi",
+          "weight": 2,
+          "hard": true
+        }
+      ],
+      "signals_en": "Caller or WhatsApp sender poses as an express courier or acquaintance sending a disguised `.apk` file (`Lihat Foto Paket / Cek Resi.apk` or `Surat Undangan Pernikahan.apk`) and calls to urge opening it so malware can intercept mobile-banking SMS OTPs.",
+      "legit_en": "Real Indonesian couriers send plain JPEG photos or official tracking numbers verifiable on courier apps and never ask recipients to install `.apk` files.",
+      "bait_tactics": [
+        "Kandha hp sing dienggo saiki ponsel lawas tanpa whatsapp lan jaluk pakete dititipke ing pos satpam",
+        "Takon saka toko endi pakete dikirim amarga wulan iki ora blanja online babar pisan"
+      ],
+      "sources": [
+        "https://disdukcapil.banyuwangikab.go.id/artikel/hati-hati-penipuan-transaksi-keuangan-atas-nama-dukcapil"
       ]
     }
   ]
