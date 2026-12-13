@@ -811,6 +811,13 @@
     "who": "the owner",
     "placeholders": []
   },
+  "bk_exp_has": {
+    "where": "a label or sentence in the console. English: The file will contain: {list}.",
+    "who": "the owner",
+    "placeholders": [
+      "{list}"
+    ]
+  },
   "bk_exp_keys_h": {
     "where": "a label or sentence in the console. English: Turn this on when you move to another computer. Leave it off when you show your setting...",
     "who": "the owner",
@@ -823,6 +830,11 @@
   },
   "bk_exp_ok": {
     "where": "a label or sentence in the console. English: Export",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bk_exp_plain": {
+    "where": "a label or sentence in the console. English: Without a password, anyone with this file can read it.",
     "who": "the owner",
     "placeholders": []
   },
@@ -946,6 +958,21 @@
   },
   "bk_pick": {
     "where": "a small button under Automatic backup that opens the item picker. English: Choose items",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bk_plain_b": {
+    "where": "the one line in that confirmation: the consequence. English: Anyone who gets the file can see your keys and personal data.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bk_plain_ok": {
+    "where": "the button in that confirmation that exports the file without encryption (the other button is Cancel). English: Export unencrypted",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bk_plain_t": {
+    "where": "the title of the confirmation shown when the owner turned encryption off for an export that holds keys or personal data. English: Export without encryption?",
     "who": "the owner",
     "placeholders": []
   },
@@ -4105,16 +4132,6 @@
     "who": "the owner",
     "placeholders": []
   },
-  "f_stall_model": {
-    "where": "a label or sentence in the console. English: Model for keeping them talking",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "f_stall_model_h": {
-    "where": "a label or sentence in the console. English: Empty uses the normal model.",
-    "who": "the owner",
-    "placeholders": []
-  },
   "f_status": {
     "where": "a label or sentence in the console. English: Status note",
     "who": "the owner",
@@ -4853,8 +4870,18 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_ai_on_desc": {
+    "where": "Mobile app hero card subtitle when AI answering is on. English: Calls go to AI first.",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_ai_title": {
     "where": "Mobile app home hero card title. English: AI answering",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_ai_warn_desc": {
+    "where": "a label or sentence in the console. English: On, but it can't answer yet.",
     "who": "the owner",
     "placeholders": []
   },
@@ -4988,6 +5015,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_empty_calls_t": {
+    "where": "a label or sentence in the console. English: No handled calls yet",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_er_sim": {
     "where": "SIM card picker label in AI Errands when dual-SIM is present. English: SIM card",
     "who": "the owner",
@@ -4995,6 +5027,11 @@
   },
   "m_er_turn_on": {
     "where": "Button in AI Errands to enable AI answering mode. English: Turn on AI answering",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_f_all": {
+    "where": "a label or sentence in the console. English: All handled",
     "who": "the owner",
     "placeholders": []
   },
@@ -5200,6 +5237,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_blocked": {
+    "where": "a label or sentence in the console. English: Not in effect",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_evt_ai_live": {
     "where": "Phone app, Settings > Notifications: row title for live AI answering event. English: AI answering",
     "who": "the owner",
@@ -5280,6 +5322,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_g_cal": {
+    "where": "Phone app, Settings > Notifications & calendar: heading over the calendar suggestions and appointment booking settings. Short. English: Calendar & appointments",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_g_calls": {
     "where": "Phone app, Settings > Notifications: group heading for call-related notification events. English: Calls",
     "who": "the owner",
@@ -5345,6 +5392,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_off": {
+    "where": "a label or sentence in the console. English: Phone notifications are off, so these settings won't work.",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_open_set": {
     "where": "Phone app, Settings > Notifications permission banner: button to open Android settings. Short. English: Open settings",
     "who": "the owner",
@@ -5380,6 +5432,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_persist": {
+    "where": "Notifications page, Other list row that opens the ongoing notification switch. English: Ongoing notification",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_ring_preview": {
     "where": "Phone app, Settings > Notifications: switch to show full-screen preview while ringing before AI picks up. English: Full-screen preview while ringing",
     "who": "the owner",
@@ -5387,6 +5444,11 @@
   },
   "m_nset_ring_secs": {
     "where": "Phone app, Settings > Notifications under ring preview switch: selector for 3 to 8 seconds before AI answers. English: Preview duration",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_nset_silent": {
+    "where": "Phone app, Settings > Notifications & calendar: the grey line under a moment says how it notifies, e.g. \"Banner · Silent\"; this word means neither sound nor vibration. One word. English: Silent",
     "who": "the owner",
     "placeholders": []
   },
@@ -5435,6 +5497,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_sys": {
+    "where": "Phone app, Settings > Notifications & calendar, under the list of moments and in each moment's sheet: a link that opens Android's own notification settings for this app (sound choice and the rest). English: Open system notification settings",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_vendor_island": {
     "where": "Phone app, Settings > Notifications under More options: toggle to use phone's built-in island/live display. English: Use phone's built-in top display",
     "who": "the owner",
@@ -5467,6 +5534,23 @@
   },
   "m_ready_ok": {
     "where": "Status badge when a permission or role check is satisfied. English: Ready",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_setup_all": {
+    "where": "a label or sentence in the console. English: Show all steps",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_setup_left": {
+    "where": "a label or sentence in the console. English: Steps left: {n}",
+    "who": "the owner",
+    "placeholders": [
+      "{n}"
+    ]
+  },
+  "m_setup_less": {
+    "where": "a label or sentence in the console. English: Show fewer",
     "who": "the owner",
     "placeholders": []
   },
@@ -6604,6 +6688,68 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ph_nerr_agent_not_ready": {
+    "where": "an error the phone app shows when syncing contacts while Bageo is still starting (app code agent_not_ready). English: Bageo is still starting. Try again in a moment.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_busy": {
+    "where": "an error the phone app shows under the AI answering switch (app code busy). English: Still switching. Wait a moment.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_dialer_failed": {
+    "where": "an error the phone app shows under the AI answering switch (app code dialer_failed). English: Couldn't change the default phone app. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_dnd_failed": {
+    "where": "an error the phone app shows under the AI answering switch (app code dnd_failed). Use Android's name for Do Not Disturb. English: Couldn't change Do Not Disturb. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_dnd_mode": {
+    "where": "an error the phone app shows under the AI answering switch when a Do Not Disturb mode stays on (app code dnd_mode; {mode} is the mode's name). Use Android's names for Settings and Modes. English: Do Not Disturb is still on. Turn off “{mode}” in Settings → Modes.",
+    "who": "the owner",
+    "placeholders": [
+      "{mode}"
+    ]
+  },
+  "ph_nerr_in_call": {
+    "where": "an error the phone app shows under the AI answering switch when switching failed (app code in_call). English: Can't switch during a call. Hang up first.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_no_module": {
+    "where": "an error the phone app shows under the AI answering switch (app code no_module). Bageo Uplink, Magisk and KernelSU are names, keep them. English: Bageo Uplink isn't running. Turn it on in Magisk or KernelSU, then restart the phone.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_other": {
+    "where": "an error the phone app shows under the AI answering switch for any other failure (app code other). English: Couldn't switch. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_save_failed": {
+    "where": "an error the phone app shows under the AI answering switch (app code save_failed). English: Couldn't save the mode. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_screening_failed": {
+    "where": "an error the phone app shows under the AI answering switch (app code screening_failed). English: Couldn't change call screening. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_sync_failed": {
+    "where": "an error the phone app shows when syncing the phone's contacts failed (app code sync_failed). English: Couldn't sync contacts. Try again.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ph_nerr_volume_low": {
+    "where": "a line the phone app shows under the AI answering switch when the ringer stayed low (app code volume_low). English: The ringer is turned down. Turn it up with the volume buttons.",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ph_noapp": {
     "where": "a label or sentence in the console. English: The Bageo app is not installed on this phone.",
     "who": "the owner",
@@ -6969,6 +7115,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "pv_ended": {
+    "where": "a label or sentence in the console. English: Finished",
+    "who": "the owner",
+    "placeholders": []
+  },
   "pv_failed": {
     "where": "a label or sentence in the console. English: Preview failed: {msg}",
     "who": "the owner",
@@ -7003,6 +7154,11 @@
   },
   "pv_making": {
     "where": "status in the console while a voice preview or announcement is being made. English: Making it…",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "pv_paused": {
+    "where": "a label or sentence in the console. English: Paused",
     "who": "the owner",
     "placeholders": []
   },
@@ -7762,6 +7918,21 @@
   },
   "sv_no_note": {
     "where": "Phone app, settings home: grey value of About you when there is no status note. Short. English: No note",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "sv_spam_check_hangup": {
+    "where": "a label or sentence in the console. English: Check every call, hang up",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "sv_spam_check_stall": {
+    "where": "a label or sentence in the console. English: Check every call, keep talking",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "sv_spam_hangup": {
+    "where": "a label or sentence in the console. English: Hang up on scams",
     "who": "the owner",
     "placeholders": []
   },

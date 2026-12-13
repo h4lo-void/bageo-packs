@@ -3069,14 +3069,6 @@
       "status": "ai_checked",
       "back": "Maximum duration of such a call"
     },
-    "console.f_stall_model": {
-      "status": "ai_checked",
-      "back": "Model for keeping them in the conversation"
-    },
-    "console.f_stall_model_h": {
-      "status": "ai_checked",
-      "back": "Empty uses the normal model."
-    },
     "console.g_prompt_d": {
       "status": "ai_checked",
       "back": "All optional."
@@ -6268,7 +6260,7 @@
     },
     "console.ex_desc": {
       "status": "ai_checked",
-      "back": "A pack changes the console, not calls."
+      "back": "Every one of these can be used on calls. Get one if you also want it in alerts and this application."
     },
     "console.ex_download": {
       "status": "ai_checked",
@@ -6292,11 +6284,11 @@
     },
     "console.ex_lvl_console": {
       "status": "ai_checked",
-      "back": "Web console and notifications"
+      "back": "Phone calls, alerts, and the application"
     },
     "console.ex_lvl_notify": {
       "status": "ai_checked",
-      "back": "Notifications and summaries"
+      "back": "Phone calls plus alerts"
     },
     "console.ex_more": {
       "status": "ai_checked",
@@ -6572,7 +6564,7 @@
     },
     "console.m_empty_calls": {
       "status": "ai_checked",
-      "back": "Calls will show up here."
+      "back": "Calls that Bageo takes care of appear in this list."
     },
     "console.m_er_sim": {
       "status": "ai_checked",
@@ -7873,6 +7865,146 @@
     "notify.n_live_who_owner_note": {
       "status": "ai_checked",
       "back": "You told the AI"
+    },
+    "console.bk_exp_has": {
+      "status": "ai_checked",
+      "back": "This file includes: {list}."
+    },
+    "console.bk_exp_plain": {
+      "status": "ai_checked",
+      "back": "If there is no password, whoever has this file can open it."
+    },
+    "console.bk_plain_b": {
+      "status": "ai_checked",
+      "back": "Whoever obtains the file can view your keys and private information."
+    },
+    "console.bk_plain_ok": {
+      "status": "ai_checked",
+      "back": "Save the file with no encryption"
+    },
+    "console.bk_plain_t": {
+      "status": "ai_checked",
+      "back": "Save this without encrypting it?"
+    },
+    "console.m_ai_on_desc": {
+      "status": "ai_checked",
+      "back": "Incoming calls are sent to the AI before anything else."
+    },
+    "console.m_ai_warn_desc": {
+      "status": "ai_checked",
+      "back": "Switched on, but answering is not ready."
+    },
+    "console.m_empty_calls_t": {
+      "status": "ai_checked",
+      "back": "No calls have been taken care of yet"
+    },
+    "console.m_f_all": {
+      "status": "ai_checked",
+      "back": "Every one that was handled"
+    },
+    "console.m_nset_blocked": {
+      "status": "ai_checked",
+      "back": "Not applied"
+    },
+    "console.m_nset_g_cal": {
+      "status": "ai_checked",
+      "back": "Calendar and meetings"
+    },
+    "console.m_nset_off": {
+      "status": "ai_checked",
+      "back": "Alerts on the phone are disabled, so these options have no effect."
+    },
+    "console.m_nset_persist": {
+      "status": "ai_checked",
+      "back": "A notification that stays on screen"
+    },
+    "console.m_nset_silent": {
+      "status": "ai_checked",
+      "back": "No sound"
+    },
+    "console.m_nset_sys": {
+      "status": "ai_checked",
+      "back": "Open the phone's own alert settings"
+    },
+    "console.m_setup_all": {
+      "status": "ai_checked",
+      "back": "Display every step"
+    },
+    "console.m_setup_left": {
+      "status": "ai_checked",
+      "back": "Remaining steps: {n}"
+    },
+    "console.m_setup_less": {
+      "status": "ai_checked",
+      "back": "Show less"
+    },
+    "console.ph_nerr_agent_not_ready": {
+      "status": "ai_checked",
+      "back": "Bageo has not finished starting. Wait a bit and retry."
+    },
+    "console.ph_nerr_busy": {
+      "status": "ai_checked",
+      "back": "The switch is not finished. Please wait."
+    },
+    "console.ph_nerr_dialer_failed": {
+      "status": "ai_checked",
+      "back": "The default dialer app could not be changed. Retry."
+    },
+    "console.ph_nerr_dnd_failed": {
+      "status": "ai_checked",
+      "back": "The do-not-disturb setting could not be updated. Please retry."
+    },
+    "console.ph_nerr_dnd_mode": {
+      "status": "ai_checked",
+      "back": "A do-not-disturb mode is still active. Switch off “{mode}” under Settings, then Modes."
+    },
+    "console.ph_nerr_in_call": {
+      "status": "ai_checked",
+      "back": "Switching is blocked while a call is active. End the call first."
+    },
+    "console.ph_nerr_no_module": {
+      "status": "ai_checked",
+      "back": "Bageo Uplink is not running. Enable it from Magisk or KernelSU, and then reboot the phone."
+    },
+    "console.ph_nerr_other": {
+      "status": "ai_checked",
+      "back": "The switch failed. Please retry."
+    },
+    "console.ph_nerr_save_failed": {
+      "status": "ai_checked",
+      "back": "The mode could not be saved. Please retry."
+    },
+    "console.ph_nerr_screening_failed": {
+      "status": "ai_checked",
+      "back": "Call screening could not be changed. Please retry."
+    },
+    "console.ph_nerr_sync_failed": {
+      "status": "ai_checked",
+      "back": "Contacts could not be synced. Please retry."
+    },
+    "console.ph_nerr_volume_low": {
+      "status": "ai_checked",
+      "back": "The ring volume is low. Raise it using the volume keys."
+    },
+    "console.pv_ended": {
+      "status": "ai_checked",
+      "back": "Completed"
+    },
+    "console.pv_paused": {
+      "status": "ai_checked",
+      "back": "On hold"
+    },
+    "console.sv_spam_check_hangup": {
+      "status": "ai_checked",
+      "back": "Screen each call, then end it"
+    },
+    "console.sv_spam_check_stall": {
+      "status": "ai_checked",
+      "back": "Screen each call and stay on the line"
+    },
+    "console.sv_spam_hangup": {
+      "status": "ai_checked",
+      "back": "End the call if it is a scam"
     }
   }
 }
