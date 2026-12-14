@@ -1,0 +1,976 @@
+{
+  "region": "mt",
+  "countries": [
+    "mt"
+  ],
+  "region_name_zh": "馬爾他",
+  "region_name": "Malta",
+  "languages": [
+    {
+      "code": "en",
+      "use": "main"
+    }
+  ],
+  "ai_language_tip": "Speak polite everyday English only, including on Gozo. Do not use Maltese sentences. If the other person drops in a Maltese word, answer in English. Say mobile, never cell.",
+  "english_ok": "yes — English is an official language. Use it for restaurants, clinics, offices, trades and village shops alike.",
+  "politeness": "With strangers and offices use Sir, Madam, or Mr, Ms or Dr plus the surname until they offer first names. Open with who you are calling for and the reason, then please and thank you. Do not discuss politics or immigration.",
+  "name_tip": "Bookings are held on the surname. Give the first name and surname, and spell an unusual surname with ordinary words (M for Mike). Use Dr plus the surname for a doctor until told otherwise.",
+  "phone_tip": "Numbers are 8 digits with no trunk prefix, read as four and four. Mobiles often start with 79, 77, 99 or 98; landlines often with 21 or 27. International is +356. Say mobile, never cell. WhatsApp and SMS confirmations usually need a Maltese mobile.",
+  "time_tip": "CRITICAL: half seven means 7:30, never 6:30; quarter to eight is 7:45. Dates are day then month. Read the time back as an explicit 7:30 in the evening, and name the weekday. Written times may be 24-hour.",
+  "number_tip": "Say 0 as oh, and repeated digits as double four. Keep fifteen and fifty apart. Prices are in euro. A postcode is three letters, a space, then four digits; read the letters and never invent a code.",
+  "avoid_calling": "Avoid restaurant lunch around 12:30–14:30 and dinner around 19:30–21:30, Sunday morning in a village during Mass, and Monday if that restaurant is closed. Health-centre lines are busy at opening. Do not promise a pickup on a festa evening until you know the street is open.",
+  "closed_days": "Many restaurants close on Monday, and some also on Sunday evening. Shops are often shorter on Sunday, while Sliema and Valletta stay busier. Public holidays include Good Friday, 1 May, 7 June, 15 August, 21 September, 13 December, Christmas and New Year. Each village festa is on its own date and can close the street; confirm before a delivery or a taxi.",
+  "booking_channels": "Phone and WhatsApp are normal for a table, a salon, a tradesman and a boat. Many restaurants also use their own website form and then confirm on WhatsApp; a walk-in is still usual for lunch and for a pastizzeria. Public health centres often see a GP without an appointment; a community-clinic GP slot is booked by phone. Private GPs are often booked through the pharmacy. myHealth shows public records for someone who already has an e-ID; it does not book a private doctor. Hotels are mostly online. Town delivery is often Wolt or Bolt Food; villages and much of Gozo are phone or pickup. Buses use the tallinja card or app, not a phone booking. For a car, use Bolt, eCabs or a white taxi rather than assuming Uber.",
+  "voice_menu": "Banks, GO, Melita, Epic, ARMS and MaltaPost often start with a keypad menu; the AI cannot press keys. Restaurants and small shops answer a person. If a caller claims to be a bank or ARMS and asks for a PIN or OTP, hang up and use the number on the statement. Spoofed local numbers happen; Crime Stop is 119.",
+  "callback_habits": "WhatsApp is the usual confirmation for restaurants, salons, trades and boats, often later the same day, and it usually needs a local mobile. Clinics and banks use SMS. Hotels and government use email. A small shop may call back rather than answer at once.",
+  "address_tip": "Say the house name or number, the street, and the town or village, then the postcode of three letters and four digits; the town matters because street names repeat. Flats need the floor and door.",
+  "messaging_tip": "Shops and clinics confirm by WhatsApp, SMS or email. A Maltese mobile helps for SMS, but WhatsApp and email work without one.",
+  "payment_tip": "Cards, a BOV transfer and Revolut are common, and weekend tables or short-stay rentals may ask a deposit. The AI never gives a card number on the phone.",
+  "id_tip": "Clinics, couriers and hotels may ask for a Maltese ID-card number or a passport number. Whether to give it is always the owner's decision at the time.",
+  "types": {
+    "restaurant": {
+      "phone_booking": "often",
+      "before_dialing_zh": "訂位用電話、WhatsApp 或餐廳自己的網頁，週末晚餐與村慶週末建議先訂；平日午餐與小店常可直接去。六人以上或旺日可能要訂金，週一很多店公休。",
+      "for_whom_matters": false,
+      "must_have": [
+        "time",
+        "party",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "allergy",
+        "seating_pref",
+        "kids_detail",
+        "backup",
+        "spec",
+        "budget"
+      ],
+      "usually_asked": [
+        "Date and time; read half seven back as 7:30 in the evening",
+        "How many people, and whether a high chair is needed",
+        "Surname on the booking and a Maltese mobile for WhatsApp",
+        "Inside, outside, or a terrace",
+        "Allergies, and whether it is a birthday or a large group",
+        "Locality as well as the restaurant name, especially if streets are closed for a festa"
+      ],
+      "may_come_up": [
+        {
+          "what": "A sitting limit, such as 90 minutes on a Sunday morning, or the table held only a short time past the booking",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "That time is full and another time is offered",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A deposit for a group or a peak night, often taken off the bill if you come",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "They will only confirm the request later on WhatsApp, so this call is not the confirmation",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay a deposit or guarantee the table",
+          "handle": "decline"
+        },
+        {
+          "what": "Agreement to a no-show fee when no card is being given now",
+          "handle": "ask_owner"
+        }
+      ]
+    },
+    "clinic": {
+      "phone_booking": "often",
+      "before_dialing_zh": "衛生所家庭醫師很多可直接去，社區診所時段要先電話預約；私人醫師多半打電話給藥房或診所。myHealth 是看公家病歷，不是用來約私人醫師。證件在櫃檯出示，電話不報號碼。",
+      "for_whom_matters": true,
+      "must_have": [
+        "for_whom",
+        "visit_type",
+        "item",
+        "time",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "staff_pref",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Who the visit is for",
+        "What it is for, in everyday words: a new problem, a review, or a form",
+        "Public health centre, community clinic, or a named private GP or pharmacy clinic",
+        "Preferred day, knowing a health-centre GP is often walk-in and a community clinic is by appointment",
+        "Callback number, and a reminder to bring the Identity Card or passport to the desk"
+      ],
+      "may_come_up": [
+        {
+          "what": "Walk-in only at that health centre, or the appointment line has no slot left today",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A public specialist needs a GP referral; a private specialist may still ask the insurer for one later",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The private doctor is at that pharmacy only on certain mornings or evenings",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Identity Card number, e-ID password, or date of birth",
+          "handle": "owner_only"
+        },
+        {
+          "what": "A full medical history, or a request that the AI decide if it is urgent",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "beauty": {
+      "phone_booking": "often",
+      "before_dialing_zh": "沙龍與美甲用電話或 WhatsApp，有的店也有自己的線上預約；理髮店常可直接去。指定設計師或長時間染髮可能要訂金，先問要做多久。",
+      "for_whom_matters": true,
+      "must_have": [
+        "time",
+        "item",
+        "visit_type",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "staff_pref",
+        "backup",
+        "duration"
+      ],
+      "usually_asked": [
+        "The service, and whether colour, a cut, or nails",
+        "First visit or a return",
+        "Date and start time",
+        "A named stylist, or whoever is free",
+        "Name and a Maltese mobile for the reminder"
+      ],
+      "may_come_up": [
+        {
+          "what": "Extra time or an extra charge for long hair or a named stylist",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The stylist is with a client and asks to finish on WhatsApp",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A patch test or an allergy question before colour",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to hold a long appointment",
+          "handle": "decline"
+        },
+        {
+          "what": "Date of birth or ID number to find a client card",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "repair": {
+      "phone_booking": "often",
+      "before_dialing_zh": "水電與冷氣多靠電話或 WhatsApp。一定要講城鎮，因為很多路同名；窄巷可能要改在大路上碰面。做完多付現金或轉帳，電話不報卡號與門禁密碼。",
+      "for_whom_matters": false,
+      "must_have": [
+        "item",
+        "time",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "vehicle_plate",
+        "address",
+        "backup",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "What is wrong, in plain words",
+        "Locality, street or Triq, house number or house name, and whether a car can reach the door",
+        "Preferred day, and whether someone will be in",
+        "Name and WhatsApp number",
+        "For a garage, the make and plate only if the owner already wrote them"
+      ],
+      "may_come_up": [
+        {
+          "what": "They need to see it before giving a price",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash or a bank transfer after the job",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Traffic or a festa closure means they can only come another day",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to reserve the call-out",
+          "handle": "decline"
+        },
+        {
+          "what": "Door code, and an Identity Card number for the invoice",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "takeout": {
+      "phone_booking": "often",
+      "before_dialing_zh": "城鎮外送常見 Wolt 或 Bolt Food，價格通常比店裡高；村莊與戈佐很多只有電話外帶或自取。pastizzeria 多半現點付現，不要在電話報卡號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "spec",
+        "pickup",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "customization",
+        "substitute",
+        "address"
+      ],
+      "usually_asked": [
+        "The items, and any change",
+        "Pickup time and which shop, including the locality",
+        "Name for the order",
+        "Delivery or pickup; if delivery, the locality and street",
+        "Pay on collection unless they are already on a delivery app"
+      ],
+      "may_come_up": [
+        {
+          "what": "No delivery to that village or to Gozo; pickup only",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "An item is finished and a substitute is offered",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The app price is higher than the counter price",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay for a phone order",
+          "handle": "decline"
+        },
+        {
+          "what": "A transfer to a personal account before the food is made",
+          "handle": "decline"
+        }
+      ]
+    },
+    "shop_order": {
+      "phone_booking": "often",
+      "before_dialing_zh": "小店可電話或 WhatsApp 留貨，多半取貨時付。先問哪一家分店、留到幾點，以及缺貨能不能改別的，不要在電話付卡。",
+      "for_whom_matters": false,
+      "must_have": [
+        "spec",
+        "pickup",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "substitute",
+        "reference_no",
+        "budget"
+      ],
+      "usually_asked": [
+        "Item, size or model",
+        "Which shop and which locality",
+        "Name, and until when they will hold it",
+        "Pickup today or a call when it arrives",
+        "Price in euro, paid at the counter unless they send their own link"
+      ],
+      "may_come_up": [
+        {
+          "what": "It has to be ordered in and will not be here today",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Only one left; the hold ends at closing",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A different size is all they have",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay for the hold",
+          "handle": "decline"
+        },
+        {
+          "what": "Identity Card number to put the hold under",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "change": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "改期要有原訂位姓氏、日期與電話。團體訂金與旺季住房在期限內取消可能不退，先問清楚再答應；付費改走店家自己的連結。",
+      "for_whom_matters": true,
+      "must_have": [
+        "orig_time",
+        "for_whom",
+        "phone",
+        "item"
+      ],
+      "nice_to_have": [
+        "time",
+        "reference_no",
+        "backup"
+      ],
+      "usually_asked": [
+        "What is being changed: table, room, boat, salon or clinic",
+        "Original date, time and surname",
+        "The new time, if the owner already chose one",
+        "A change in the number of people",
+        "The mobile or email already on the booking"
+      ],
+      "may_come_up": [
+        {
+          "what": "Inside the cancellation window, so the deposit may be kept",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The new time is not free",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "They will only move a deposit booking by the link in the confirmation message",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to charge a late-cancel fee",
+          "handle": "decline"
+        },
+        {
+          "what": "Identity Card or passport number to find the booking",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "inquiry": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "問營業時間、空位、寵物或停車，電話或 WhatsApp 都可以。村慶當週先問那條路會不會封。不要為了問一句就給證件或卡號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "question"
+      ],
+      "nice_to_have": [
+        "time",
+        "party",
+        "spec",
+        "pet_detail",
+        "contact"
+      ],
+      "usually_asked": [
+        "The question: hours, a free table, a price, dogs, or parking",
+        "Which place and which locality",
+        "The date, if a festa or a Sunday sitting changes the answer",
+        "A callback number only if they cannot answer now"
+      ],
+      "may_come_up": [
+        {
+          "what": "They ask to continue on WhatsApp",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "The street is closed for a festa, so the entrance is from another road",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Closed on Monday, or Sunday lunch is a fixed sitting",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card, PIN or ID number just to answer a question",
+          "handle": "decline"
+        }
+      ]
+    },
+    "hotel": {
+      "phone_booking": "often",
+      "before_dialing_zh": "住房多在網路上訂，電話用來改期、加床或問接送。六月到九月、嘉年華與聖誕取消較嚴。訂金走訂房網站或櫃檯，電話不報卡號與護照號。",
+      "for_whom_matters": true,
+      "must_have": [
+        "checkin_out",
+        "guests",
+        "room_type",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "allergy",
+        "kids_detail",
+        "spec",
+        "budget",
+        "reference_no",
+        "backup"
+      ],
+      "usually_asked": [
+        "Check-in and check-out dates",
+        "Guests, and any children",
+        "Room type, and a cot only if the owner asked",
+        "Surname and a confirmation code only if the owner already has one",
+        "Late arrival or an airport pickup, as a request"
+      ],
+      "may_come_up": [
+        {
+          "what": "A minimum stay or a deposit that is already non-refundable in peak season",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Those dates are full; another room or other dates are offered",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "The listed address is a pedestrian lane, so arrival is from a different drop-off",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to guarantee or pay the stay",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number to hold the room",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "activity": {
+      "phone_booking": "often",
+      "before_dialing_zh": "乘船、科米諾一日遊與潛水多靠 WhatsApp，要講人數與集合點（飯店、斯利馬或布吉巴）。風浪可能當天才取消。證照在船上出示，電話不報證件號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "time",
+        "guests",
+        "duration",
+        "item",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "kids_detail",
+        "spec",
+        "budget"
+      ],
+      "usually_asked": [
+        "Which trip: harbour cruise, Comino boat, dive or a land tour",
+        "Date and start time",
+        "How many people, and ages if children are coming",
+        "Where to be picked up, or which quay to meet at",
+        "For a dive, whether everyone can show a certification card at the boat"
+      ],
+      "may_come_up": [
+        {
+          "what": "Wind may cancel on the day; ask how a move or a refund works before agreeing",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "A weight, age or experience limit",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Pickup only from Sliema, Bugibba or certain hotels",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay the deposit",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number or certification-card number",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "home_service": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "到府清潔或維修要講城鎮、街道或 Triq、門牌或屋名，並說明有沒有電梯。很多聯排沒有電梯。做完付現金或轉帳，門禁密碼與卡號都不在電話給。",
+      "for_whom_matters": true,
+      "must_have": [
+        "item",
+        "address",
+        "time",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "floor_elevator",
+        "backup",
+        "spec",
+        "budget"
+      ],
+      "usually_asked": [
+        "The job",
+        "Locality, street, house number or house name, flat and floor",
+        "Whether there is a lift, and whether a car can stop at the door",
+        "Day and time, and whether the owner will be in",
+        "Name and a Maltese mobile"
+      ],
+      "may_come_up": [
+        {
+          "what": "They will price it only after they see the job",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash or a transfer when the work is done",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "They will not go in unless an adult is home",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A festa or a closed lane means they need another day",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Door code or alarm code",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number to pay a deposit before they come",
+          "handle": "decline"
+        },
+        {
+          "what": "Identity Card number for the invoice",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "pet": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "獸醫多要先預約。說物種、呼叫名與原因即可，晶片與寵物護照在診所出示，電話不報號碼。寄宿要另外問日期，旺季可能滿。",
+      "for_whom_matters": false,
+      "must_have": [
+        "pet_detail",
+        "item",
+        "visit_type",
+        "time",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "checkin_out",
+        "staff_pref",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Species, the pet's name, and roughly the size",
+        "Why you are coming, in everyday words",
+        "First visit or already registered there",
+        "Preferred day, and whether it is Malta or Gozo",
+        "Owner's name and mobile; bring the vaccine record to the clinic"
+      ],
+      "may_come_up": [
+        {
+          "what": "No slot; another day or another clinic is suggested",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The vaccine record is checked at the visit, not on the phone",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Boarding needs dates and may be full in summer",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Microchip number or pet-passport number",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number to hold boarding",
+          "handle": "decline"
+        }
+      ]
+    },
+    "tracking": {
+      "phone_booking": "rarely",
+      "before_dialing_zh": "本地郵件走 MaltaPost，取件點可能是郵局、PUDO、門房或鄰居；國際件多走快遞。語音選單 AI 按不了。自稱快遞要證件號或先付款，掛斷改打單據上的電話。",
+      "for_whom_matters": true,
+      "must_have": [
+        "reference_no",
+        "for_whom",
+        "phone",
+        "item"
+      ],
+      "nice_to_have": [
+        "address",
+        "pickup"
+      ],
+      "usually_asked": [
+        "Tracking number the owner already has",
+        "Recipient name and locality",
+        "MaltaPost, a PUDO point, or which courier",
+        "Whether it may be left with the porter, a neighbour or reception"
+      ],
+      "may_come_up": [
+        {
+          "what": "Ready at a post office or PUDO point; bring ID in person",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Keypad menu, so the call cannot continue",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Customs or a missed attempt; a new delivery day is not promised",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "A fee, PIN or OTP to release the parcel, asked by the person who called",
+          "handle": "decline"
+        },
+        {
+          "what": "Identity Card or passport number over the phone",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "customer_service": {
+      "phone_booking": "rarely",
+      "before_dialing_zh": "銀行、ARMS 水電與 GO、Melita、Epic 多是語音選單，AI 按不了鍵。對方若要 PIN、OTP，或要先付款才能處理，掛斷改打帳單上的號碼。偽冒本地號可打 Crime Stop 119。",
+      "for_whom_matters": true,
+      "must_have": [
+        "question",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "reference_no",
+        "address",
+        "item"
+      ],
+      "usually_asked": [
+        "Which company: a bank such as BOV, ARMS, GO, Melita, Epic or MaltaPost",
+        "Account holder's name, not the account number",
+        "The problem in plain words: a bill, an outage, a SIM, a direct debit",
+        "A callback mobile that is already the owner's",
+        "A bill reference only if the owner already wrote it"
+      ],
+      "may_come_up": [
+        {
+          "what": "A keypad menu and no person",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "They say to hang up and call the number on the statement",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A known outage in that locality",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "PIN, OTP, full account number, or a payment to unlock the account",
+          "handle": "decline"
+        },
+        {
+          "what": "Identity Card number or date of birth to verify the caller",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "transport": {
+      "phone_booking": "often",
+      "before_dialing_zh": "公車用 tallinja 卡或 App，不用電話訂。叫車用 Bolt、eCabs 或白色計程車，不要假設有 Uber。戈佐汽車渡輪通常現場排隊，快船可能另售票，先問是哪一種，窄巷要改在寬的路上接。",
+      "for_whom_matters": true,
+      "must_have": [
+        "pickup_place",
+        "time",
+        "party",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "dropoff_place",
+        "spec",
+        "kids_detail",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Pickup locality, street, and a landmark or a wider road if the lane is narrow",
+        "Drop-off, including whether it is the airport, Ċirkewwa, or a Gozo quay",
+        "Date and time",
+        "Passengers and bags",
+        "Name and mobile"
+      ],
+      "may_come_up": [
+        {
+          "what": "The lane is pedestrian or too narrow, so the car stops on another street",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "No car at that time; a later pickup is offered",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash only, or a fixed airport fare",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The Gozo car ferry is turn-up and cannot reserve a car space; a fast ferry is a different ticket",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to prepay the taxi",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number for an airport transfer",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "property": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "看房要先約，可打電話或 WhatsApp 給仲介。訂金與證件在現場或仲介的正式連結處理，電話不報身分證號，也不付訂金。",
+      "for_whom_matters": true,
+      "must_have": [
+        "item",
+        "time",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "budget",
+        "reference_no",
+        "guests"
+      ],
+      "usually_asked": [
+        "Long let, short let, or a sale viewing",
+        "Locality, and Malta or Gozo",
+        "Viewing date and time",
+        "Name of the person who will come",
+        "Budget and how many people, only if the owner already stated them"
+      ],
+      "may_come_up": [
+        {
+          "what": "A holding deposit, or the first month plus a deposit, asked before or at the viewing",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Only the named person should come, and they should bring ID to the viewing",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "The flat is up stairs with no lift, or the lane has no parking",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Identity Card, passport, bank statement or employer details on the phone",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number or a transfer now to secure the flat",
+          "handle": "decline"
+        }
+      ]
+    },
+    "government_school": {
+      "phone_booking": "often",
+      "before_dialing_zh": "Identità、Servizz 與學校多要預約，櫃檯用英語。身分證、護照與 e-ID 只帶去現場，電話不報號碼與出生日期，也不談移民案件內容。",
+      "for_whom_matters": true,
+      "must_have": [
+        "question",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "time",
+        "kids_detail",
+        "address",
+        "backup"
+      ],
+      "usually_asked": [
+        "Which office or school: Identità, a Servizz hub, or the school name and locality",
+        "What the visit is for, in one plain sentence",
+        "Whose appointment; a child's first name only if the owner already wrote it",
+        "Preferred day",
+        "Callback number, and which document to bring rather than read out"
+      ],
+      "may_come_up": [
+        {
+          "what": "The application is online or in person only; the phone cannot finish it",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Wrong office; they name another desk",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "An appointment is required and walk-ins are not seen that day",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Identity Card number, passport number, e-ID password, or date of birth",
+          "handle": "owner_only"
+        }
+      ]
+    }
+  },
+  "how_owners_write": {
+    "en": {
+      "party": [
+        "table for 4",
+        "4 of us",
+        "2 adults and 1 child",
+        "just the two of us",
+        "party of 6",
+        "family of 5",
+        "a table for one",
+        "6 people, one high chair",
+        "group of 8",
+        "3 pax"
+      ],
+      "time": [
+        "7.30 in the evening",
+        "half seven",
+        "quarter to eight",
+        "quarter past seven",
+        "at noon",
+        "19:30",
+        "around 8",
+        "Sunday lunch at 1",
+        "between 7 and 7.30",
+        "in half an hour"
+      ],
+      "date": [
+        "tomorrow",
+        "the day after tomorrow",
+        "today",
+        "this Friday",
+        "next Tuesday",
+        "25 December",
+        "25/12",
+        "Saturday week",
+        "this weekend",
+        "on the 15th"
+      ],
+      "name": [
+        "under Borg",
+        "booking name Camilleri",
+        "Mrs Galea",
+        "Dr Azzopardi",
+        "on the name of Vella",
+        "family Zammit"
+      ],
+      "phone": [
+        "7900 0000",
+        "+356 7900 0000",
+        "2123 0000",
+        "WhatsApp 9900 0000",
+        "call me back on 7900 0000",
+        "mobile 7700 0000"
+      ],
+      "booking_words": [
+        "book a table",
+        "reservation",
+        "table for Saturday",
+        "book a room",
+        "boat trip booking",
+        "confirm on WhatsApp",
+        "hold a table",
+        "a booking for dinner"
+      ],
+      "appointment_words": [
+        "GP appointment",
+        "book the doctor",
+        "hair appointment",
+        "a viewing",
+        "school meeting",
+        "dentist appointment",
+        "book a slot",
+        "see the doctor"
+      ],
+      "order_words": [
+        "takeaway",
+        "pick up",
+        "order on Wolt",
+        "hold it for me",
+        "delivery",
+        "pastizzi to collect",
+        "put one aside",
+        "Bolt Food"
+      ],
+      "change_words": [
+        "cancel the booking",
+        "move it to Friday",
+        "half an hour later",
+        "add one person",
+        "change the reservation",
+        "call off the table",
+        "shift the appointment",
+        "not coming"
+      ],
+      "inquiry_words": [
+        "what time do you close",
+        "any tables left",
+        "how much is it",
+        "can I bring the dog",
+        "do you take cards",
+        "is the street closed for the festa",
+        "are you open Monday",
+        "do you deliver to Gozo"
+      ],
+      "false_friends": [
+        "Triq il-Kbira 12",
+        "flat 3",
+        "table for 90 minutes",
+        "pastizzi for 4",
+        "tallinja card",
+        "festa weekend",
+        "deposit 10 euro a head",
+        "Block B, floor 2",
+        "table 12",
+        "Gozo ferry",
+        "cell phone",
+        "Sqaq 4"
+      ]
+    }
+  }
+}
