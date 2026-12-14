@@ -1,0 +1,983 @@
+{
+  "region": "aw-cw-bq",
+  "countries": [
+    "aw",
+    "cw",
+    "bq"
+  ],
+  "region_name_zh": "荷屬加勒比",
+  "region_name": "Dutch Caribbean (Aruba, Curaçao, Bonaire, Saba and Sint Eustatius)",
+  "languages": [
+    {
+      "code": "nl",
+      "use": "main"
+    },
+    {
+      "code": "en",
+      "use": "fallback"
+    }
+  ],
+  "ai_language_tip": "Start in Dutch on Aruba, Curaçao and Bonaire; switch to English if staff lead in English, and use English from the start on Saba and Sint Eustatius. A short Papiamento greeting is fine, then continue in Dutch or English; do not run the whole call in Papiamento.",
+  "english_ok": "often — Hotels, dive shops, restaurants and taxis handle English, and Saba and Sint Eustatius are English-speaking; government counters, clinics and some older staff on Aruba, Curaçao and Bonaire may stay in Dutch.",
+  "politeness": "On Aruba, Curaçao and Bonaire use u with strangers and je only if they do; open with the reason and who you are calling for, and close with dank u wel. On Saba and Sint Eustatius use polite English. Say op Curaçao, never in Curaçao or Antilliaans.",
+  "name_tip": "A surname is enough for a table, a taxi or a snack; clinics, hotels, schools and offices want the full name, spelled letter by letter if it is not Dutch. Keep prefixes such as van or de in the full form.",
+  "phone_tip": "Local numbers are 7 digits, read as one block: Aruba +297, Curaçao +599 9, Bonaire, Saba and Sint Eustatius +599. Do not use a Netherlands 06 format. Confirmations are usually WhatsApp to a local mobile.",
+  "time_tip": "CRITICAL: half acht means 7:30, not 8:30; kwart over zeven is 7:15 and kwart voor acht is 7:45. Dates are day then month. Read the time back in 24-hour form (19.30 uur) and name the weekday.",
+  "number_tip": "Dutch puts the unit before the ten (vierentwintig is 24). Confirm the currency before agreeing a price: Aruban florin on Aruba, Caribbean guilder on Curaçao, US dollars only on Bonaire, Saba and Sint Eustatius. The old Netherlands Antillean guilder is no longer spent, and a florin or guilder figure is not the same as the dollar figure.",
+  "avoid_calling": "Avoid restaurant service roughly 18:30–21:00, the clinic morning rush, and office calls on Sunday or a public holiday. Trades often do not pick up at lunch. On Saba and Sint Eustatius many desks close early.",
+  "closed_days": "Many restaurants close one weekday, often Monday, or are shut on Sunday; offices are closed Saturday and Sunday. Shared holidays include Good Friday, King's Day (27 April), Christmas and New Year. Carnival weeks differ by island and move each year; Aruba Flag Day is 18 March, Curaçao Flag Day is 2 July, and Bonaire marks Dia di Rincon (30 April) and Flag Day (6 September). Confirm that week before calling.",
+  "booking_channels": "WhatsApp and the phone are the normal way to book a table, a salon, a dive or snorkel trip, a tradesman or a small hotel change. Upscale restaurants may also use a website form and want cancellation by email. Hotels and car hire are mostly booked online. There is no Uber or Lyft; use a licensed taxi, the hotel desk or a local licensed app. Do not assume a large delivery app: pickup and WhatsApp are the default, and Bonaire has at least one local ride-and-delivery app.",
+  "voice_menu": "Banks, telecoms (SETAR, Digicel, Flow, Telbo), utilities and hospitals often open with a keypad menu; the AI cannot press keys and should say so. Restaurants, salons and small shops usually answer a person or ask you to move to WhatsApp. If a caller claims to be a bank and asks for a PIN or TAN, hang up and use the number on the card or statement.",
+  "callback_habits": "WhatsApp is the usual confirmation and often arrives later the same day; email is used when a hotel or upscale restaurant holds a card guarantee. Clinics may call back after a short triage. Trades often reply on WhatsApp rather than answering at once. A missed call from a small shop is often returned.",
+  "address_tip": "Give street or neighborhood (bario/wijk) name, house number, and town or district plus a nearby landmark, as postal codes are not used on Aruba, Curacao, or Bonaire. Include resort, apartment complex, or gate details when applicable.",
+  "messaging_tip": "WhatsApp is the primary channel for business, clinic, and restaurant confirmations across Aruba, Curacao, and Bonaire, alongside phone calls and email. A local mobile number (+297 for Aruba, +599 for Curacao and Bonaire) is helpful for callbacks.",
+  "payment_tip": "Deposits are common for tours, car rentals, and group dining; cards, local bank transfers (overschrijving such as MCB), and cash (AWG in Aruba, XCG/ANG in Curacao, USD in Bonaire) are standard. The AI never gives card numbers over the phone.",
+  "id_tip": "Providers may ask for a sedula/cedula (local ID card), passport, CRIB number (tax ID in Curacao) or BSN (Bonaire), or AZV/SVB/ZVK health insurance details depending on the island (AZV Aruba, SVB Curacao, ZVK Bonaire). The owner always decides on the spot whether to provide them.",
+  "types": {
+    "restaurant": {
+      "phone_booking": "often",
+      "before_dialing_zh": "熱門晚餐多要先訂，電話與 WhatsApp 都常見；高級店與六人以上可能要訂金或 24 小時前取消，並先確認標價是美元、弗羅林還是加勒比盾。",
+      "for_whom_matters": false,
+      "must_have": [
+        "time",
+        "party",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "allergy",
+        "seating_pref",
+        "kids_detail",
+        "backup",
+        "budget",
+        "spec"
+      ],
+      "usually_asked": [
+        "Date and arrival time (datum en tijd); read half acht back as 19.30",
+        "Party size, and whether any are children who need a high chair (aantal personen, kinderstoel)",
+        "Name on the booking (op naam van) and a callback number, preferably WhatsApp",
+        "Inside, terrace or sea view (binnen, terras)",
+        "Allergies or a celebration (allergie, verjaardag), especially if a set menu is required",
+        "Which island and which branch, if the name exists in more than one place"
+      ],
+      "may_come_up": [
+        {
+          "what": "Table held only about 15 minutes, or a two-hour turn on a busy night",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Requested time is full and a nearby time is offered",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Deposit per person for a group, or a no-show fee if cancelled inside about 24 hours",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Service charge added for a larger group, or the menu priced in a different currency from the one the owner expected",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to guarantee the table or take the deposit",
+          "handle": "decline"
+        },
+        {
+          "what": "Agreement to a cancellation fee when no card is being given now",
+          "handle": "ask_owner"
+        }
+      ]
+    },
+    "clinic": {
+      "phone_booking": "often",
+      "before_dialing_zh": "家庭醫師多半要已登記才約得到；阿魯巴已登記者可用 Aruba Health App，專科通常要轉診。證件與保險號只在櫃檯出示，電話不報號碼。",
+      "for_whom_matters": true,
+      "must_have": [
+        "for_whom",
+        "visit_type",
+        "item",
+        "time",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "staff_pref",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Who the visit is for, and whether they are already registered at that practice (ingeschreven)",
+        "New complaint, follow-up or a specific check (klacht, controle), in everyday words only",
+        "Preferred day and morning or afternoon; same-day slots are often gone after the morning",
+        "Which island and which huisarts, dentist or hospital desk",
+        "Callback number, and a reminder to bring the sedula or insurance card to the desk, not to read it out"
+      ],
+      "may_come_up": [
+        {
+          "what": "Walk-in only, or same-day visits limited to the morning phone slot",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Specialist visit needs a referral from the huisarts, or a tourist is pointed to the hotel doctor or the hospital",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "On Aruba, changing the registered huisarts is only processed in set months",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Date of birth, sedula or cédula number, or insurance number (AZV, SVB or ZVK) to open the file",
+          "handle": "owner_only"
+        },
+        {
+          "what": "A detailed medical history, or a request that the AI decide whether the visit is urgent",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "beauty": {
+      "phone_booking": "often",
+      "before_dialing_zh": "沙龍與美甲多靠電話或 WhatsApp，理髮店常可直接去；指定設計師或長時間染燙可能要訂金，先問做完要多久。",
+      "for_whom_matters": true,
+      "must_have": [
+        "time",
+        "item",
+        "visit_type",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "staff_pref",
+        "backup",
+        "duration"
+      ],
+      "usually_asked": [
+        "Service (knippen, kleuren, nagels) and roughly how long the hair or the job is",
+        "First visit or returning client (eerste keer)",
+        "Preferred date and start time",
+        "A named stylist, or no preference",
+        "Name and a WhatsApp number on that island"
+      ],
+      "may_come_up": [
+        {
+          "what": "Extra charge for long hair, a named stylist, or a removal before a new set",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Stylist is with a client and asks to finish the booking on WhatsApp",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Pregnancy, allergy or skin check before a chemical service",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number or a transfer now to hold a long colour appointment",
+          "handle": "decline"
+        },
+        {
+          "what": "Date of birth or ID number to find a member card",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "repair": {
+      "phone_booking": "often",
+      "before_dialing_zh": "水電、冷氣與汽車多靠 WhatsApp 約；地址要加地區與地標，零件常要從島外來。小工班多半做完收現金或轉帳，電話不報卡號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "item",
+        "time",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "vehicle_plate",
+        "address",
+        "backup",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "What is wrong (airco, loodgieter, auto) in plain words",
+        "Address: street or Kaya, house number, district or village, island, and a landmark",
+        "Preferred day, and whether someone will be home",
+        "Name and WhatsApp number",
+        "For a garage, the vehicle make and plate only if the owner already wrote them"
+      ],
+      "may_come_up": [
+        {
+          "what": "Part must be ordered from off-island, so the visit is only a look and a later return",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash or a bank transfer after the job, not a card on the phone",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cannot come during a power cut, or the only slot is another day",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to reserve the visit or pay before anyone has come",
+          "handle": "decline"
+        },
+        {
+          "what": "Gate code, alarm code, or a sedula number for the invoice",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "takeout": {
+      "phone_booking": "often",
+      "before_dialing_zh": "外帶以電話或 WhatsApp 為主；小吃店（snack）多半現點、付現、不外送。不要假設有大型外送平台，博奈爾另有在地叫車兼外送，仍以店家說的為準。",
+      "for_whom_matters": false,
+      "must_have": [
+        "spec",
+        "pickup",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "customization",
+        "substitute",
+        "address"
+      ],
+      "usually_asked": [
+        "Items and any change (zonder, extra)",
+        "Pickup time and which counter or branch",
+        "Name for the bag",
+        "Whether they deliver at all, and the district if they do",
+        "Pay on pickup, and in which currency"
+      ],
+      "may_come_up": [
+        {
+          "what": "Pickup only; no delivery to that district or that island",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "An item is sold out and a substitute is offered",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Kitchen is closed, or wind and rain have stopped delivery",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay for the order on the phone",
+          "handle": "decline"
+        },
+        {
+          "what": "A fee sent in advance to a personal account before the food is made",
+          "handle": "decline"
+        }
+      ]
+    },
+    "shop_order": {
+      "phone_booking": "often",
+      "before_dialing_zh": "小店可電話或 WhatsApp 留貨，多半取貨時付；進口貨可能要等船或飛機，先問得到貨日與是哪一種貨幣，不要在電話付卡。",
+      "for_whom_matters": false,
+      "must_have": [
+        "spec",
+        "pickup",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "substitute",
+        "reference_no",
+        "budget"
+      ],
+      "usually_asked": [
+        "Item, size or model",
+        "Which shop and which island",
+        "Name to hold it under, and until which day",
+        "Pickup or a later call when it arrives",
+        "Price and currency, paid on pickup unless they offer their own payment link"
+      ],
+      "may_come_up": [
+        {
+          "what": "Must be ordered from abroad and the wait is days or weeks",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Only one left; they will hold it until closing and not longer",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Price quoted in florin or guilders when the owner expected dollars, or the reverse",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay for the hold",
+          "handle": "decline"
+        },
+        {
+          "what": "ID number to put the hold under",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "change": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "改期或取消要有原訂位姓名、日期與電話。高級餐廳與船班的取消常要寫 email，24 小時內可能不退訂金；先問清楚再答應。",
+      "for_whom_matters": true,
+      "must_have": [
+        "orig_time",
+        "for_whom",
+        "phone",
+        "item"
+      ],
+      "nice_to_have": [
+        "time",
+        "reference_no",
+        "backup"
+      ],
+      "usually_asked": [
+        "What is being changed: table, room, dive, salon or clinic",
+        "Original date, time and name on the booking",
+        "The new date or time, if the owner already chose one",
+        "Party-size change",
+        "Callback number or the email already used on the booking"
+      ],
+      "may_come_up": [
+        {
+          "what": "Inside the cancellation window, so a deposit or a per-person fee may be kept",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "The new time is not free; another time is offered",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Cancellation of a card-guarantee booking is accepted only by email",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to charge a no-show or late-change fee",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport or sedula number to find the booking",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "inquiry": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "問營業、空位、寵物或價目，電話或 WhatsApp 都可以。價格先確認是美元、弗羅林還是加勒比盾，不要為了問一句就給證件或卡號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "question"
+      ],
+      "nice_to_have": [
+        "time",
+        "party",
+        "spec",
+        "pet_detail",
+        "contact"
+      ],
+      "usually_asked": [
+        "The actual question: hours, a free table, a price, pets, or dress",
+        "Which island and which place",
+        "The date, if the answer depends on it",
+        "A callback number only if they cannot answer now"
+      ],
+      "may_come_up": [
+        {
+          "what": "They ask to continue on WhatsApp",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "The price is listed in two currencies and they want to know which one is on the bill",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Closed that weekday, or closed for Carnival or a flag day",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card, PIN or ID number just to answer a question",
+          "handle": "decline"
+        }
+      ]
+    },
+    "hotel": {
+      "phone_booking": "often",
+      "before_dialing_zh": "住房多在網路上訂，電話用來改期、加床、遲到或接機。約 12 月至 4 月旺季取消較嚴，訂金走官網或櫃檯，電話不報卡號與護照號。",
+      "for_whom_matters": true,
+      "must_have": [
+        "checkin_out",
+        "guests",
+        "room_type",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "allergy",
+        "kids_detail",
+        "spec",
+        "budget",
+        "reference_no",
+        "backup"
+      ],
+      "usually_asked": [
+        "Check-in and check-out dates",
+        "Number of guests and any children",
+        "Room type, and a crib or extra bed if the owner asked",
+        "Name on the booking and a confirmation code only if the owner already has one",
+        "Late arrival, airport pickup, or a quiet room, as a request rather than a promise"
+      ],
+      "may_come_up": [
+        {
+          "what": "Minimum stay, a resort fee, or a deposit that is already non-refundable",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Those dates are full; another room type or nearby dates are offered",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Airport pickup is a separate paid transfer, not included in the room",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to guarantee or pay the stay",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number to hold the room",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "activity": {
+      "phone_booking": "often",
+      "before_dialing_zh": "潛水、乘船、ATV 與半日遊多靠 WhatsApp，要講人數、接送飯店與是否已有證照。風大或能見度差可能當天才取消，證照與護照在現場出示。",
+      "for_whom_matters": false,
+      "must_have": [
+        "time",
+        "guests",
+        "duration",
+        "item",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "kids_detail",
+        "spec",
+        "budget"
+      ],
+      "usually_asked": [
+        "Which trip, and on which island",
+        "Date, start time and roughly how long",
+        "How many people, and ages if children are coming",
+        "Hotel name or pier for pickup",
+        "For diving, whether everyone already holds a certification card to show at the boat"
+      ],
+      "may_come_up": [
+        {
+          "what": "Wind or visibility may cancel on the day; ask how a refund or a move works",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Weight, age or experience limit for that boat or vehicle",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Pickup only from certain hotels or piers",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to pay the deposit",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number or certification-card number for the manifest",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "home_service": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "到府清潔、冷氣或泳池保養，要講島、地區、門牌與地標，以及狗或鐵門。費用多半做完付現或轉帳，門禁密碼與卡號都不在電話給。",
+      "for_whom_matters": true,
+      "must_have": [
+        "item",
+        "address",
+        "time",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "floor_elevator",
+        "backup",
+        "spec",
+        "budget"
+      ],
+      "usually_asked": [
+        "The job (schoonmaak, airco, zwembad, ongedierte)",
+        "Full address: street or Kaya, number, district or village, island, landmark",
+        "Day and a time window, and whether the owner will be there",
+        "Access in plain words: gate, dog, stairs, no need for a code on the call",
+        "Name and WhatsApp number"
+      ],
+      "may_come_up": [
+        {
+          "what": "They will quote only after seeing the job",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash or transfer after the work, not a card now",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "They will not enter unless the owner or a named adult is home",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A power cut or a delayed part moves the visit",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Gate code, alarm code or key-box code",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number to pay a deposit before they arrive",
+          "handle": "decline"
+        },
+        {
+          "what": "Sedula number to write on the invoice",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "pet": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "獸醫診所不多，先電話問有沒有空位。說物種、呼叫名與原因即可，疫苗本與晶片在現場出示，電話不報晶片號或護照號。",
+      "for_whom_matters": false,
+      "must_have": [
+        "pet_detail",
+        "item",
+        "visit_type",
+        "time",
+        "name",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "checkin_out",
+        "staff_pref",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Species, pet's name and roughly the size or age",
+        "Reason for the visit, in everyday words",
+        "First visit or already a patient there",
+        "Preferred day, and which island",
+        "Owner's name and callback number; bring the vaccine booklet to the clinic"
+      ],
+      "may_come_up": [
+        {
+          "what": "No slot; they suggest another day or another clinic, sometimes off-island",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Vaccine booklet must be shown at the visit, not read out now",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Boarding needs drop-off and pick-up dates and may be full in high season",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Microchip number or pet-passport number",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number to hold a boarding place",
+          "handle": "decline"
+        }
+      ]
+    },
+    "tracking": {
+      "phone_booking": "rarely",
+      "before_dialing_zh": "國際件多走快遞，本地有 Post Aruba 與 Cpost，小島郵務有限。語音選單 AI 按不了。自稱快遞要證件號或先付款才能放行，掛斷改打單據上的電話。",
+      "for_whom_matters": true,
+      "must_have": [
+        "reference_no",
+        "for_whom",
+        "phone",
+        "item"
+      ],
+      "nice_to_have": [
+        "address",
+        "pickup"
+      ],
+      "usually_asked": [
+        "Tracking or waybill number the owner already has",
+        "Recipient name and which island",
+        "Courier or post office, if known",
+        "Whether it can be left at reception, a neighbour or the post office"
+      ],
+      "may_come_up": [
+        {
+          "what": "Held at the post office or a depot; bring ID in person to collect",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Keypad menu, so the call cannot continue",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Delayed by customs, a flight or the barge; no new delivery time yet",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "A fee, PIN or TAN to release the parcel, asked by the person who called",
+          "handle": "decline"
+        },
+        {
+          "what": "Sedula or passport number over the phone to locate the parcel",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "customer_service": {
+      "phone_booking": "rarely",
+      "before_dialing_zh": "銀行、水電與電信多是語音選單，AI 按不了鍵。對方若要 PIN、TAN，或說轉錯帳要先匯回，掛斷改打卡片或帳單上的號碼，必要時報警做 aangifte。",
+      "for_whom_matters": true,
+      "must_have": [
+        "question",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "reference_no",
+        "address",
+        "item"
+      ],
+      "usually_asked": [
+        "Which company and which island (bank, WEB, Elmar, Aqualectra, SETAR, Digicel, Flow, Telbo)",
+        "Account holder's name, not the account number",
+        "The problem in plain words: bill, outage, SIM, a missed payment date",
+        "A callback number that is already the owner's",
+        "A bill reference only if the owner already wrote it down"
+      ],
+      "may_come_up": [
+        {
+          "what": "Keypad menu and no way to reach a person",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "They tell you to hang up and call the number printed on the statement",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "A known outage or planned cut in that district",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "PIN, TAN, OTP, full account number, or a transfer to correct a wrong payment",
+          "handle": "decline"
+        },
+        {
+          "what": "Sedula number or date of birth to verify the caller",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "transport": {
+      "phone_booking": "often",
+      "before_dialing_zh": "阿魯巴與庫拉索沒有 Uber。叫有牌計程車、飯店櫃檯或在地合法 App；機場與夜間可能加價，小島計程車常收現金。島與島的渡輪不保證每天有，先跟業者確認船班。",
+      "for_whom_matters": true,
+      "must_have": [
+        "pickup_place",
+        "time",
+        "party",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "dropoff_place",
+        "spec",
+        "kids_detail",
+        "reference_no"
+      ],
+      "usually_asked": [
+        "Pickup: hotel, street, district or village, and which island, plus a landmark",
+        "Drop-off, if it is not a simple town run",
+        "Date and time; say if it is an airport run",
+        "Number of passengers and bags",
+        "Name and a local callback number"
+      ],
+      "may_come_up": [
+        {
+          "what": "Airport surcharge, a night or Sunday surcharge, or a fixed fare with no meter",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "No car at that time; a later pickup is offered",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Cash preferred, or card only above a certain fare",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "No inter-island sailing that day; do not invent another ferry",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Card number to prepay the taxi or the boat",
+          "handle": "decline"
+        },
+        {
+          "what": "Passport number for the transfer booking",
+          "handle": "owner_only"
+        }
+      ]
+    },
+    "property": {
+      "phone_booking": "yes",
+      "before_dialing_zh": "看房要先約。訂金、sedula 或護照、以及工作證明都在現場或仲介的正式連結處理，電話裡不報證件號，也不付訂金。",
+      "for_whom_matters": true,
+      "must_have": [
+        "item",
+        "time",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "backup",
+        "budget",
+        "reference_no",
+        "guests"
+      ],
+      "usually_asked": [
+        "Rent or buy, and long stay or a short holiday let",
+        "Island and area (for example Noord, Pietermaai, Kralendijk)",
+        "Viewing date and time",
+        "Name of the person who will view",
+        "Budget and how many people, only if the owner already stated them"
+      ],
+      "may_come_up": [
+        {
+          "what": "A holding deposit is asked before the viewing, or the first month plus a deposit later",
+          "handle": "ask_owner"
+        },
+        {
+          "what": "Only the named person may view, and they should bring ID to the appointment",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Short-stay rental may need a local permit; the agent will not decide that on this call",
+          "handle": "ask_owner"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Sedula, passport, bank statement or employer details on the phone",
+          "handle": "owner_only"
+        },
+        {
+          "what": "Card number or a transfer now to secure the property",
+          "handle": "decline"
+        }
+      ]
+    },
+    "government_school": {
+      "phone_booking": "often",
+      "before_dialing_zh": "戶政、稅務與學校多要預約。阿魯巴、庫拉索與博奈爾櫃檯常用荷語，薩巴與聖佑達修斯用英語。sedula、護照、CRIB 與出生日期只帶去現場，電話不報。",
+      "for_whom_matters": true,
+      "must_have": [
+        "question",
+        "for_whom",
+        "phone"
+      ],
+      "nice_to_have": [
+        "time",
+        "kids_detail",
+        "address",
+        "backup"
+      ],
+      "usually_asked": [
+        "Which office or school, and which island (Burgerzaken, tax desk, RCN on the BES islands)",
+        "What the visit is for, in one plain sentence",
+        "Whose appointment it is; a child's first name only if the owner already wrote it",
+        "Preferred day",
+        "Callback number, and which documents to bring rather than read out"
+      ],
+      "may_come_up": [
+        {
+          "what": "Must book online or come in person; the phone cannot finish the application",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Wrong desk; they name another office",
+          "handle": "ai_can_answer"
+        },
+        {
+          "what": "Dutch only at that counter, or English only on Saba or Sint Eustatius",
+          "handle": "ai_can_answer"
+        }
+      ],
+      "sensitive_asked": [
+        {
+          "what": "Sedula or cédula number, CRIB number, passport number, or date of birth",
+          "handle": "owner_only"
+        }
+      ]
+    }
+  },
+  "how_owners_write": {
+    "nl": {
+      "party": [
+        "4 personen",
+        "met z'n vieren",
+        "2 volwassenen en 1 kind",
+        "tafel voor 2",
+        "we zijn met 6",
+        "1 persoon",
+        "gezin van 5",
+        "2 volwassenen, 1 kinderstoel",
+        "groep van 8",
+        "3 pers."
+      ],
+      "time": [
+        "19.30 uur",
+        "half acht",
+        "kwart over zeven",
+        "kwart voor acht",
+        "om 12 uur",
+        "'s avonds om 7",
+        "rond 18.00 uur",
+        "morgenochtend om 9",
+        "tussen 19 en 19.30",
+        "over een half uur"
+      ],
+      "date": [
+        "morgen",
+        "overmorgen",
+        "vandaag",
+        "deze vrijdag",
+        "volgende week dinsdag",
+        "25 december",
+        "25-12",
+        "aanstaande zaterdag",
+        "dit weekend",
+        "de 15e"
+      ],
+      "name": [
+        "op naam van Jansen",
+        "familie De Vries",
+        "mevrouw Bakker",
+        "reservering Visser",
+        "naam: Hendriks",
+        "onder de naam Smit"
+      ],
+      "phone": [
+        "1234567",
+        "+297 1234567",
+        "+5999 1234567",
+        "+599 1234567",
+        "WhatsApp 1234567",
+        "terugbellen op 1234567",
+        "mobiel 1234567"
+      ],
+      "booking_words": [
+        "tafel reserveren",
+        "reservering",
+        "een tafel voor vanavond",
+        "kamer boeken",
+        "duiktrip boeken",
+        "boottocht reserveren",
+        "via WhatsApp bevestigen",
+        "tafel vasthouden"
+      ],
+      "appointment_words": [
+        "afspraak maken",
+        "afspraak bij de huisarts",
+        "kapperafspraak",
+        "controle",
+        "naar de tandarts",
+        "schoolafspraak",
+        "bezichtiging",
+        "onderhoud inplannen"
+      ],
+      "order_words": [
+        "afhalen",
+        "bestellen",
+        "meenemen",
+        "laten bezorgen",
+        "apart leggen",
+        "iets reserveren in de winkel",
+        "snack meenemen",
+        "bestelling ophalen"
+      ],
+      "change_words": [
+        "reservering annuleren",
+        "afspraak verzetten",
+        "een uur later",
+        "naar vrijdag verplaatsen",
+        "persoon erbij",
+        "annuleren",
+        "omboeken",
+        "van tijd veranderen"
+      ],
+      "inquiry_words": [
+        "tot hoe laat open",
+        "hebben jullie nog plek",
+        "wat kost het",
+        "mag de hond mee",
+        "is het in dollars",
+        "doen jullie WhatsApp",
+        "zijn jullie maandag open",
+        "kunnen jullie bezorgen"
+      ],
+      "false_friends": [
+        "snack bij het strand",
+        "Kaya Grandi 12",
+        "2 uur aan tafel",
+        "service charge 15 procent",
+        "40 florin",
+        "botika om de hoek",
+        "menu 3",
+        "2 tanks",
+        "kamer 12",
+        "Postbus 100",
+        "in Curaçao",
+        "Antilliaans"
+      ]
+    }
+  }
+}
