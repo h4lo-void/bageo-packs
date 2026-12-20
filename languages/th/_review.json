@@ -8781,6 +8781,254 @@
     "chat.yes": {
       "status": "ai_checked",
       "back": "Go ahead"
+    },
+    "errand.er_label_decide": {
+      "status": "ai_checked",
+      "back": "You decide"
+    },
+    "errand.er_label_details": {
+      "status": "ai_checked",
+      "back": "Details"
+    },
+    "errand.er_label_next": {
+      "status": "ai_checked",
+      "back": "Next"
+    },
+    "errand.er_label_not_confirmed": {
+      "status": "ai_checked",
+      "back": "The other side has not confirmed yet"
+    },
+    "errand.er_label_unconfirmed": {
+      "status": "ai_checked",
+      "back": "The AI decided something you did not answer ({}); look carefully, and if it does not suit you, call back to change it"
+    },
+    "errand.er_label_when": {
+      "status": "ai_checked",
+      "back": "The agreed time"
+    },
+    "errand.er_live_asking": {
+      "status": "ai_checked",
+      "back": "The AI is asking you: {}"
+    },
+    "errand.er_live_cancelled": {
+      "status": "ai_checked",
+      "back": "Cancelled"
+    },
+    "errand.er_live_dialing": {
+      "status": "ai_checked",
+      "back": "Calling"
+    },
+    "errand.er_live_ended": {
+      "status": "ai_checked",
+      "back": "The call has ended"
+    },
+    "errand.er_live_picked_up": {
+      "status": "ai_checked",
+      "back": "The other side picked up"
+    },
+    "errand.er_live_queued": {
+      "status": "ai_checked",
+      "back": "Waiting for the phone to be free"
+    },
+    "errand.er_live_same_number": {
+      "status": "ai_checked",
+      "back": "Waiting for the earlier call to this number to end first"
+    },
+    "errand.er_outcome_done": {
+      "status": "ai_checked",
+      "back": "Finished"
+    },
+    "errand.er_outcome_failed": {
+      "status": "ai_checked",
+      "back": "The call did not connect"
+    },
+    "errand.er_outcome_need_owner": {
+      "status": "ai_checked",
+      "back": "You decide"
+    },
+    "errand.er_outcome_no_answer": {
+      "status": "ai_checked",
+      "back": "They did not pick up"
+    },
+    "errand.er_outcome_not_done": {
+      "status": "ai_checked",
+      "back": "Not completed"
+    },
+    "errand.er_outcome_partial": {
+      "status": "ai_checked",
+      "back": "Partly finished"
+    },
+    "errand.er_outcome_voicemail": {
+      "status": "ai_checked",
+      "back": "Voice message: a message was left"
+    },
+    "errand.er_reason_carrier": {
+      "status": "ai_checked",
+      "back": "The provider's message: {}"
+    },
+    "errand.er_reason_failed": {
+      "status": "ai_checked",
+      "back": "The call could not be placed"
+    },
+    "errand.er_reason_keypad": {
+      "status": "ai_checked",
+      "back": "A voice menu that needs buttons pressed"
+    },
+    "errand.er_reason_no_ai": {
+      "status": "ai_checked",
+      "back": "Not called yet: AI answers calls is off, or there is no AI key; set it in Settings and try again"
+    },
+    "errand.er_reason_no_phone": {
+      "status": "ai_checked",
+      "back": "There is no connected phone that can call out"
+    },
+    "errand.er_reason_no_result": {
+      "status": "ai_checked",
+      "back": "The result has not been written; see the transcript"
+    },
+    "errand.er_reason_no_sim_for_country": {
+      "status": "ai_checked",
+      "back": "There is no SIM that can call this country"
+    },
+    "errand.er_reason_number_busy": {
+      "status": "ai_checked",
+      "back": "The earlier call to this number took too long; waited more than 25 minutes and still did not call"
+    },
+    "errand.er_reason_phone_busy": {
+      "status": "ai_checked",
+      "back": "The phone stayed busy; waited more than 10 minutes and still did not call"
+    },
+    "errand.er_reason_restarted": {
+      "status": "ai_checked",
+      "back": "Bageo started again; this call has not finished"
+    },
+    "errand.er_reason_send_failed": {
+      "status": "ai_checked",
+      "back": "The call order did not reach the phone"
+    },
+    "errand.er_reason_sim_unknown": {
+      "status": "ai_checked",
+      "back": "It is not known which SIM to call with"
+    },
+    "errand.er_reason_wrong_sim": {
+      "status": "ai_checked",
+      "back": "The phone called from another SIM (it may have been swapped) and hung up at once. Call that phone once so the SIMs are learned again, then try again"
+    },
+    "errand.er_redial_gave_up": {
+      "status": "ai_checked",
+      "back": "Called {n} times in {min} minutes, and not once connected"
+    },
+    "errand.er_redial_voicemail": {
+      "status": "ai_checked",
+      "back": "Voice message: no message was left"
+    },
+    "errand.er_redial_wait": {
+      "status": "ai_checked",
+      "back": "Call until someone answers: try {n} did not connect, will call again at {time}"
+    },
+    "errand.er_still_open": {
+      "status": "ai_checked",
+      "back": "Not finished yet, for you to decide: {}"
+    },
+    "errand.er_title": {
+      "status": "ai_checked",
+      "back": "Have the AI call for you"
+    },
+    "errand.plan_e_bad_grab_min": {
+      "status": "ai_checked",
+      "back": "Set the redial time as a whole number from {low} to {high} minutes"
+    },
+    "errand.plan_e_bad_time": {
+      "status": "ai_checked",
+      "back": "This time is not clear. Write the date and time, for example 12/1 08:00"
+    },
+    "errand.plan_e_grab_needs_time": {
+      "status": "ai_checked",
+      "back": "Only a timed call keeps redialing. Also give the time to call"
+    },
+    "errand.plan_e_line_reserved": {
+      "status": "ai_checked",
+      "back": "This phone will soon be used for a timed call ({who}, {when}). Pick another phone"
+    },
+    "errand.plan_e_line_taken": {
+      "status": "ai_checked",
+      "back": "This phone is already booked then by {who} ({when}). Pick another phone or time"
+    },
+    "errand.plan_e_need_line": {
+      "status": "ai_checked",
+      "back": "A timed call needs a phone and a SIM to call with"
+    },
+    "errand.plan_e_not_scheduled": {
+      "status": "ai_checked",
+      "back": "This call has already started or ended; the time cannot be changed"
+    },
+    "errand.plan_e_number_taken": {
+      "status": "ai_checked",
+      "back": "{who} ({when}) is already redialing that number then. Pick another time"
+    },
+    "errand.plan_e_past_time": {
+      "status": "ai_checked",
+      "back": "This time has passed. Pick a later time"
+    },
+    "errand.plan_e_time_skipped": {
+      "status": "ai_checked",
+      "back": "This time does not exist; the clock skips it because of summer time. Pick another time"
+    },
+    "errand.plan_e_too_far": {
+      "status": "ai_checked",
+      "back": "It can be set at most {days} days ahead"
+    },
+    "errand.plan_e_too_many_open": {
+      "status": "ai_checked",
+      "back": "There are already {max} AI calls that have not ended. Cancel some, or wait for them to end"
+    },
+    "errand.plan_grab": {
+      "status": "ai_checked",
+      "back": "If it does not connect, it calls again after {gap} seconds until someone answers, for no more than {min} minutes"
+    },
+    "errand.plan_line": {
+      "status": "ai_checked",
+      "back": "Calls from"
+    },
+    "errand.plan_line_auto": {
+      "status": "ai_checked",
+      "back": "{line} (chosen for you: free then)"
+    },
+    "errand.plan_missed": {
+      "status": "ai_checked",
+      "back": "Bageo was not running at the set time, so this call was not made"
+    },
+    "errand.plan_not_open": {
+      "status": "ai_checked",
+      "back": "They said booking is not open yet"
+    },
+    "errand.plan_once": {
+      "status": "ai_checked",
+      "back": "Only one call"
+    },
+    "errand.plan_queue_long": {
+      "status": "ai_checked",
+      "back": "Waited too long in their queue; nobody came to answer"
+    },
+    "errand.plan_restored": {
+      "status": "ai_checked",
+      "back": "Cancelled when the backup was restored"
+    },
+    "errand.plan_scheduled": {
+      "status": "ai_checked",
+      "back": "Time set; it will call by itself when the time comes"
+    },
+    "errand.plan_started": {
+      "status": "ai_checked",
+      "back": "The time has come; calling now"
+    },
+    "errand.plan_status": {
+      "status": "ai_checked",
+      "back": "Set for {when}"
+    },
+    "errand.plan_when": {
+      "status": "ai_checked",
+      "back": "When"
     }
   }
 }
