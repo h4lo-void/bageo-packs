@@ -332,7 +332,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "the system counted this as sales / fraud ({t}); stalling is off, so the AI answered in the usual way"
+      "back": "the system judged it a sales / scam call ({t}); stalling is off, so the AI answered as usual"
     },
     "notify.h_stall_released": {
       "status": "ai_checked",
@@ -348,17 +348,17 @@
     },
     "notify.h_urgent_failed": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent: the phone called the owner but could not get through, and the AI said the owner would call back soon; this call was not counted as sales or fraud for stalling, so call back soon",
+      "back": "the caller said it was urgent: the phone called the owner but did not get through, and the AI told the caller the owner would call back soon; this call was not treated as a sales or scam call to stall, so the to-do is to call them back as soon as possible",
       "note": "fixed: \"could not get through\" and the not-to-stall clause"
     },
     "notify.h_urgent_merged": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent: the phone called the owner, who answered and was joined with the caller, and the AI left; this call was not counted as sales or fraud for stalling",
+      "back": "the caller said it was urgent: the phone called the owner, who picked up and was put through to the caller, and the AI left; this call was not treated as a sales or scam call to stall",
       "note": "fixed: the not-to-stall clause"
     },
     "notify.h_urgent_transfer": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent and the owner was informed immediately; this call was not counted as sales or fraud for stalling, so call back soon",
+      "back": "the caller said it was urgent and the owner was alerted at once; this call was not treated as a sales or scam call to stall, so the to-do is to call them back as soon as possible",
       "note": "fixed: the not-to-stall clause"
     },
     "notify.list_sep": {
@@ -404,7 +404,7 @@
     },
     "notify.n_errand_ask_title": {
       "status": "ai_checked",
-      "back": "The AI errand call is waiting for your answer"
+      "back": "AI errand needs your answer"
     },
     "notify.n_errand_ask_to": {
       "status": "ai_checked",
@@ -1199,7 +1199,7 @@
     },
     "console.sv_stall_on": {
       "status": "ai_checked",
-      "back": "Keep them talking"
+      "back": "Keep them in conversation"
     },
     "console.tab_calls": {
       "status": "ai_checked",
@@ -4523,7 +4523,7 @@
     },
     "console.tab_errands": {
       "status": "ai_checked",
-      "back": "Errands"
+      "back": "Calls the AI places for you"
     },
     "console.er_new": {
       "status": "ai_checked",
@@ -5000,7 +5000,7 @@
     },
     "console.ct_tab_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "List for keeping them in conversation"
     },
     "console.ct_kind": {
       "status": "ai_checked",
@@ -5020,7 +5020,7 @@
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "List for keeping them in conversation"
     },
     "console.wl_call_terms_full": {
       "status": "ai_checked",
@@ -5144,11 +5144,11 @@
     },
     "console.k_ai_errand": {
       "status": "ai_checked",
-      "back": "AI errand call"
+      "back": "A call the AI places for you"
     },
     "console.ev_ai_errand": {
       "status": "ai_checked",
-      "back": "AI errand call"
+      "back": "A call the AI places for you"
     },
     "console.ev_whitelist_urgent_call_merged": {
       "status": "ai_checked",
@@ -7473,7 +7473,7 @@
     },
     "console.m_nset_evt_ai_question_d": {
       "status": "ai_checked",
-      "back": "Asks you for a decision during an AI errand call."
+      "back": "Ask you to decide during an AI errand call."
     },
     "console.m_nset_evt_errand_result": {
       "status": "ai_checked",
@@ -7481,7 +7481,7 @@
     },
     "console.m_nset_evt_errand_result_d": {
       "status": "ai_checked",
-      "back": "Sends the result after AI finishes the errand call."
+      "back": "Send the outcome after AI finishes an errand call."
     },
     "console.m_nset_evt_important_call": {
       "status": "ai_checked",
@@ -8161,7 +8161,7 @@
     },
     "console.vb_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "List for keeping them in conversation"
     },
     "console.mcp_actions": {
       "status": "ai_checked",
@@ -8581,7 +8581,7 @@
     },
     "chat.errands_head": {
       "status": "ai_checked",
-      "back": "AI calls"
+      "back": "Calls the AI places for you"
     },
     "chat.expired": {
       "status": "ai_checked",
