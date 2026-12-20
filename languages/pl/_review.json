@@ -40,6 +40,78 @@
       "status": "ai_checked",
       "back": "This does not match the chosen kind. Say once more what it should do."
     },
+    "console.er_err_answer_too_long": {
+      "status": "ai_checked",
+      "back": "Too long. Shorten it."
+    },
+    "console.er_err_bad_spec": {
+      "status": "ai_checked",
+      "back": "This kind is not there. Pick another, or write it differently."
+    },
+    "console.er_err_need_ampm": {
+      "status": "ai_checked",
+      "back": "First pick an hour."
+    },
+    "console.er_err_need_reference": {
+      "status": "ai_checked",
+      "back": "To cancel or change the hour, add the reservation number or the original hour."
+    },
+    "console.er_err_spec_mismatch": {
+      "status": "ai_checked",
+      "back": "This does not match the choice. Pick once more."
+    },
+    "console.er_err_stale": {
+      "status": "ai_checked",
+      "back": "That changed. Press „Rozpocznij rozmowę” once more."
+    },
+    "console.er_pre_more": {
+      "status": "ai_checked",
+      "back": "More details"
+    },
+    "console.er_pre_orig": {
+      "status": "ai_checked",
+      "back": "Original hour"
+    },
+    "console.er_pre_other": {
+      "status": "ai_checked",
+      "back": "Other"
+    },
+    "console.er_pre_pop_b": {
+      "status": "ai_checked",
+      "back": "Skip, and we will ask when they mention it."
+    },
+    "console.er_pre_pop_id": {
+      "status": "ai_checked",
+      "back": "Skip the document number. The clinic will check it with you later."
+    },
+    "console.er_pre_pop_ok": {
+      "status": "ai_checked",
+      "back": "Add"
+    },
+    "console.er_pre_pop_skip": {
+      "status": "ai_checked",
+      "back": "Skip"
+    },
+    "console.er_pre_pop_t": {
+      "status": "ai_checked",
+      "back": "Add it to this call?"
+    },
+    "console.er_pre_ref": {
+      "status": "ai_checked",
+      "back": "Reservation no."
+    },
+    "console.er_pre_time": {
+      "status": "ai_checked",
+      "back": "Pick an hour"
+    },
+    "console.er_pre_time_new": {
+      "status": "ai_checked",
+      "back": "Pick this hour"
+    },
+    "console.er_pre_time_orig": {
+      "status": "ai_checked",
+      "back": "Pick the original hour"
+    },
     "errand.ek_act_ask": {
       "status": "ai_checked",
       "back": "Question"
@@ -83,6 +155,22 @@
     "errand.ek_act_transport_book": {
       "status": "ai_checked",
       "back": "Call a car"
+    },
+    "errand.ek_alert_ai_answered": {
+      "status": "ai_checked",
+      "back": "The AI answered without asking you: {}. Check."
+    },
+    "errand.ek_alert_ai_number": {
+      "status": "ai_checked",
+      "back": "The AI gave a number you did not give. Check."
+    },
+    "errand.ek_alert_ai_out_of_range": {
+      "status": "ai_checked",
+      "back": "The AI agreed to {} outside what you allowed. Check."
+    },
+    "errand.ek_alert_role_swap": {
+      "status": "ai_checked",
+      "back": "The AI asked them for {}, and it was you who was to give it. Check."
     },
     "errand.ek_item_address": {
       "status": "ai_checked",
@@ -204,6 +292,182 @@
       "status": "ai_checked",
       "back": "Waiting list"
     },
+    "errand.ek_line_confirmed": {
+      "status": "ai_checked",
+      "back": "Confirmed"
+    },
+    "errand.ek_line_heard": {
+      "status": "ai_checked",
+      "back": "They said"
+    },
+    "errand.ek_line_missing": {
+      "status": "ai_checked",
+      "back": "Still lacking"
+    },
+    "errand.ek_line_not_talked": {
+      "status": "ai_checked",
+      "back": "It was not talked over"
+    },
+    "errand.ek_out_blocked_card": {
+      "status": "ai_checked",
+      "back": "They asked for a card number. The AI will not give it; handle it yourself"
+    },
+    "errand.ek_out_blocked_code": {
+      "status": "ai_checked",
+      "back": "They asked for a verification code. The AI will not give it; handle it yourself"
+    },
+    "errand.ek_out_blocked_id": {
+      "status": "ai_checked",
+      "back": "They asked for a document number. The AI will not give it; contact them yourself"
+    },
+    "errand.ek_out_channel": {
+      "status": "ai_checked",
+      "back": "They only accept {}. Book there"
+    },
+    "errand.ek_out_full": {
+      "status": "ai_checked",
+      "back": "They said that they have no free places"
+    },
+    "errand.ek_out_no_event": {
+      "status": "ai_checked",
+      "back": "This hour falls on a summer-time change, so it was not added to the calendar. Check the hour"
+    },
+    "errand.ek_out_no_summary": {
+      "status": "ai_checked",
+      "back": "The summary service did not answer. Check the written record of the call"
+    },
+    "errand.ek_out_old_event": {
+      "status": "ai_checked",
+      "back": "Remember to delete the old event from the calendar"
+    },
+    "errand.ek_out_refused": {
+      "status": "ai_checked",
+      "back": "They said that they cannot do it"
+    },
+    "errand.ek_out_time_passed": {
+      "status": "ai_checked",
+      "back": "The time for a reservation has already passed"
+    },
+    "errand.ek_out_your_time": {
+      "status": "ai_checked",
+      "back": " (your time {})"
+    },
+    "errand.ek_owner_amount_unknown": {
+      "status": "ai_checked",
+      "back": "they did not state the amount"
+    },
+    "errand.ek_owner_deposit_again": {
+      "status": "ai_checked",
+      "back": "They changed the terms, so the earlier question no longer counts. {question}"
+    },
+    "errand.ek_owner_opt_no": {
+      "status": "ai_checked",
+      "back": "No"
+    },
+    "errand.ek_owner_opt_yes": {
+      "status": "ai_checked",
+      "back": "Yes"
+    },
+    "errand.ek_owner_q_address": {
+      "status": "ai_checked",
+      "back": "{who} needs the address (for this call only)"
+    },
+    "errand.ek_owner_q_allergy": {
+      "status": "ai_checked",
+      "back": "{who} asks about allergies or food to avoid"
+    },
+    "errand.ek_owner_q_alt_offer": {
+      "status": "ai_checked",
+      "back": "{who} proposes something outside what you asked for. Agreed?"
+    },
+    "errand.ek_owner_q_birth_date": {
+      "status": "ai_checked",
+      "back": "{who} needs the date of birth (for this call only)"
+    },
+    "errand.ek_owner_q_customization": {
+      "status": "ai_checked",
+      "back": "{who} asks how to make it (sweetness, ice, heat)"
+    },
+    "errand.ek_owner_q_deposit": {
+      "status": "ai_checked",
+      "back": "{who} wants a deposit or a hold on the card: {amount}. Their words: „{words}” (when to pay and the refund are as they said). Agreement only for this reservation and these terms?"
+    },
+    "errand.ek_owner_q_email": {
+      "status": "ai_checked",
+      "back": "{who} needs an e-mail address. Which one?"
+    },
+    "errand.ek_owner_q_extra_fee": {
+      "status": "ai_checked",
+      "back": "{who} mentions an extra charge (a minimum, a cancellation, or a test fee). Agreed?"
+    },
+    "errand.ek_owner_q_floor_elevator": {
+      "status": "ai_checked",
+      "back": "{who} asks which floor, and whether there is a lift"
+    },
+    "errand.ek_owner_q_for_whom": {
+      "status": "ai_checked",
+      "back": "{who} asks who it is for"
+    },
+    "errand.ek_owner_q_insurance": {
+      "status": "ai_checked",
+      "back": "{who} asks about insurance"
+    },
+    "errand.ek_owner_q_item": {
+      "status": "ai_checked",
+      "back": "{who} asks for: {item}"
+    },
+    "errand.ek_owner_q_kids_detail": {
+      "status": "ai_checked",
+      "back": "{who} asks about children and a high chair"
+    },
+    "errand.ek_owner_q_name": {
+      "status": "ai_checked",
+      "back": "{who} needs a name for this. Which one?"
+    },
+    "errand.ek_owner_q_orig_time": {
+      "status": "ai_checked",
+      "back": "{who} asks for the original hour of the reservation"
+    },
+    "errand.ek_owner_q_pet_detail": {
+      "status": "ai_checked",
+      "back": "{who} asks the kind, breed and size of the pet"
+    },
+    "errand.ek_owner_q_phone": {
+      "status": "ai_checked",
+      "back": "{who} needs a phone number. Which one?"
+    },
+    "errand.ek_owner_q_reference_no": {
+      "status": "ai_checked",
+      "back": "{who} needs the reservation or order number"
+    },
+    "errand.ek_owner_q_seating_pref": {
+      "status": "ai_checked",
+      "back": "{who} asks where you want to sit"
+    },
+    "errand.ek_owner_q_staff_pref": {
+      "status": "ai_checked",
+      "back": "{who} asks whether you want a particular employee"
+    },
+    "errand.ek_owner_q_substitute": {
+      "status": "ai_checked",
+      "back": "{who} asks what to take if this is not available"
+    },
+    "errand.ek_owner_q_vehicle_plate": {
+      "status": "ai_checked",
+      "back": "{who} needs the registration number"
+    },
+    "errand.ek_owner_q_visit_type": {
+      "status": "ai_checked",
+      "back": "{who} asks whether it is a first visit or a follow-up"
+    },
+    "errand.ek_owner_q_waitlist": {
+      "status": "ai_checked",
+      "back": "{who} proposes a place on the waiting list. Take it?"
+    },
+    "errand.ek_owner_quote": {
+      "status": "ai_checked",
+      "back": ": „{words}”"
+    },
     "errand.ek_place_activity": {
       "status": "ai_checked",
       "back": "Activities"
@@ -239,6 +503,130 @@
     "errand.ek_place_transport": {
       "status": "ai_checked",
       "back": "A ride"
+    },
+    "errand.ek_res_item_accepted": {
+      "status": "ai_checked",
+      "back": "Their yes"
+    },
+    "errand.ek_res_item_alt_offer": {
+      "status": "ai_checked",
+      "back": "Their proposal"
+    },
+    "errand.ek_res_item_answer_1": {
+      "status": "ai_checked",
+      "back": "Question 1"
+    },
+    "errand.ek_res_item_answer_2": {
+      "status": "ai_checked",
+      "back": "Question 2"
+    },
+    "errand.ek_res_item_answer_3": {
+      "status": "ai_checked",
+      "back": "Question 3"
+    },
+    "errand.ek_res_item_backup": {
+      "status": "ai_checked",
+      "back": "Other hours"
+    },
+    "errand.ek_res_item_booking_ref": {
+      "status": "ai_checked",
+      "back": "Reservation no."
+    },
+    "errand.ek_res_item_budget": {
+      "status": "ai_checked",
+      "back": "Budget"
+    },
+    "errand.ek_res_item_cancel_ok": {
+      "status": "ai_checked",
+      "back": "Cancellation confirmed"
+    },
+    "errand.ek_res_item_card": {
+      "status": "ai_checked",
+      "back": "Card number"
+    },
+    "errand.ek_res_item_channel": {
+      "status": "ai_checked",
+      "back": "Where to book"
+    },
+    "errand.ek_res_item_code": {
+      "status": "ai_checked",
+      "back": "Verification code"
+    },
+    "errand.ek_res_item_deposit": {
+      "status": "ai_checked",
+      "back": "Deposit"
+    },
+    "errand.ek_res_item_duration": {
+      "status": "ai_checked",
+      "back": "Duration"
+    },
+    "errand.ek_res_item_extra_fee": {
+      "status": "ai_checked",
+      "back": "Extra charge"
+    },
+    "errand.ek_res_item_fee_terms": {
+      "status": "ai_checked",
+      "back": "Deposit and cancellation terms"
+    },
+    "errand.ek_res_item_held": {
+      "status": "ai_checked",
+      "back": "Goods set aside"
+    },
+    "errand.ek_res_item_hours": {
+      "status": "ai_checked",
+      "back": "Opening hours"
+    },
+    "errand.ek_res_item_name_kana": {
+      "status": "ai_checked",
+      "back": "Reading of the name"
+    },
+    "errand.ek_res_item_next_step": {
+      "status": "ai_checked",
+      "back": "Next step"
+    },
+    "errand.ek_res_item_price": {
+      "status": "ai_checked",
+      "back": "Price"
+    },
+    "errand.ek_res_item_question": {
+      "status": "ai_checked",
+      "back": "Question"
+    },
+    "errand.ek_res_item_stock": {
+      "status": "ai_checked",
+      "back": "In stock"
+    },
+    "errand.ek_res_item_substitute": {
+      "status": "ai_checked",
+      "back": "Substitute"
+    },
+    "errand.ek_rv_cancel": {
+      "status": "ai_checked",
+      "back": "Cancellation"
+    },
+    "errand.ek_rv_condition": {
+      "status": "ai_checked",
+      "back": "Conditions"
+    },
+    "errand.ek_rv_date": {
+      "status": "ai_checked",
+      "back": "Date"
+    },
+    "errand.ek_rv_differs": {
+      "status": "ai_checked",
+      "back": "They did not agree clearly ({}). Check"
+    },
+    "errand.ek_rv_not_agreed": {
+      "status": "ai_checked",
+      "back": "They did not agree clearly. Check"
+    },
+    "errand.ek_rv_time": {
+      "status": "ai_checked",
+      "back": "Hour"
+    },
+    "errand.ek_rv_unreviewed": {
+      "status": "ai_checked",
+      "back": "This result was not checked again by the model"
     },
     "errand.ek_warn_deposit": {
       "status": "ai_checked",
