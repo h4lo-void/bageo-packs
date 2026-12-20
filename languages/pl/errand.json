@@ -27,7 +27,7 @@
     "er_reason_no_result": "Nie zapisano wyniku; zobacz transkrypcję",
     "er_reason_wrong_sim": "Telefon zadzwonił z innej karty SIM (może po wymianie) i od razu się rozłączył. Zadzwoń raz na ten telefon, żeby karty SIM zostały poznane na nowo, i spróbuj jeszcze raz",
     "er_reason_number_busy": "Wcześniejsze połączenie na ten numer trwało za długo; czekano ponad 25 minut i nie wybrano numeru",
-    "er_reason_no_ai": "Nie wybrano numeru: „Odbiera AI” jest wyłączone albo nie ma klucza AI; ustaw to w Ustawieniach i spróbuj jeszcze raz",
+    "er_reason_no_ai": "Nie wybrano numeru: „Odbiera AI” jest wyłączone albo nie ma klucza API Gemini; ustaw to w Ustawieniach i spróbuj jeszcze raz",
     "er_reason_sim_unknown": "Nie wiadomo, którą kartą SIM dzwonić",
     "er_reason_no_sim_for_country": "Nie ma karty SIM, która może dzwonić do tego kraju",
     "er_live_dialing": "Wybieranie",
@@ -42,7 +42,7 @@
     "er_redial_gave_up": "Dzwoniono {n} razy w {min} minut i ani razu nie dodzwoniono się",
     "er_redial_voicemail": "Poczta głosowa: bez wiadomości",
     "plan_scheduled": "Zaplanowano: samo zadzwoni o tej godzinie",
-    "plan_started": "Czas minął: dzwoni teraz",
+    "plan_started": "Nadeszła pora: dzwoni teraz",
     "plan_when": "Kiedy",
     "plan_line": "Dzwoni z",
     "plan_line_auto": "{line} (wybrany: wolny o tej godzinie)",
@@ -51,7 +51,7 @@
     "plan_status": "Zaplanowano na {when}",
     "plan_missed": "Bageo nie działało o zaplanowanej godzinie, więc to połączenie nie zostało wykonane",
     "plan_not_open": "Powiedzieli, że rezerwacje jeszcze nie są otwarte",
-    "plan_queue_long": "Za długo czekano w ich kolejce; nikt nie podszedł",
+    "plan_queue_long": "Za długo czekano w ich kolejce; nikt się nie zgłosił",
     "plan_e_bad_time": "Ta godzina jest niejasna. Napisz datę i godzinę, np. 12/1 08:00.",
     "plan_e_past_time": "Ta godzina już minęła. Wybierz późniejszą.",
     "plan_e_too_far": "Możesz planować najwyżej {days} dni do przodu.",
@@ -64,6 +64,6 @@
     "plan_e_time_skipped": "Tej godziny nie ma: zegar ją pomija przez czas letni. Wybierz inną.",
     "plan_e_bad_grab_min": "Podaj, jak długo ponawiać, jako liczbę całkowitą od {low} do {high} minut.",
     "plan_e_grab_needs_time": "Tylko zaplanowane połączenie wciąż ponawia. Podaj też godzinę połączenia.",
-    "plan_restored": "Anulowano przy przywracaniu kopii"
+    "plan_restored": "Anulowano przy przywracaniu kopii zapasowej"
   }
 }
