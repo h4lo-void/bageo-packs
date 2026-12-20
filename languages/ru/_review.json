@@ -1180,10 +1180,6 @@
       "status": "ai_checked",
       "back": "Needs an AI key"
     },
-    "console.sv_dnd_ai": {
-      "status": "ai_checked",
-      "back": "AI on Do Not Disturb"
-    },
     "console.sv_fix": {
       "status": "ai_checked",
       "back": "Needs a look"
@@ -6530,11 +6526,11 @@
     },
     "console.m_daily_sound": {
       "status": "ai_checked",
-      "back": "Daily sound mode"
+      "back": "Keep phone notification sounds during AI calls"
     },
     "console.m_daily_sound_h": {
       "status": "ai_checked",
-      "back": "Mute calls only. Keep other sounds."
+      "back": "Off: the whole phone stays silent while AI answers."
     },
     "console.m_dial": {
       "status": "ai_checked",
@@ -6578,7 +6574,7 @@
     },
     "console.m_persist_notif": {
       "status": "ai_checked",
-      "back": "Show ongoing notification while AI is active"
+      "back": "Show a status bar icon while AI answering is on"
     },
     "console.m_ready_ok": {
       "status": "ai_checked",
@@ -6606,11 +6602,11 @@
     },
     "console.m_sg_notify": {
       "status": "ai_checked",
-      "back": "Notifications & calendar"
+      "back": "Notifications"
     },
     "console.m_sg_phone": {
       "status": "ai_checked",
-      "back": "Phone alerts & Do Not Disturb"
+      "back": "Appointments and calendar"
     },
     "console.m_sg_scam": {
       "status": "ai_checked",
@@ -7530,15 +7526,11 @@
     },
     "console.m_nset_g_calls": {
       "status": "ai_checked",
-      "back": "Calls"
+      "back": "In calls and scam alerts"
     },
     "console.m_nset_g_channels": {
       "status": "ai_checked",
-      "back": "Notification channels"
-    },
-    "console.m_nset_g_other": {
-      "status": "ai_checked",
-      "back": "Other"
+      "back": "Forward to chats"
     },
     "console.m_nset_how": {
       "status": "ai_checked",
@@ -7594,7 +7586,7 @@
     },
     "console.m_nset_perm_overlay_d": {
       "status": "ai_checked",
-      "back": "Shows a capsule at the top over apps; otherwise banners are used."
+      "back": "Shows a small card at the top over other apps; uses banners otherwise."
     },
     "console.m_nset_perm_overlay_t": {
       "status": "ai_checked",
@@ -7634,7 +7626,7 @@
     },
     "console.m_nset_st_float_d": {
       "status": "ai_checked",
-      "back": "Capsule at the top over apps; tap to view or tell the AI."
+      "back": "Small card at the top over other apps; tap to open."
     },
     "console.m_nset_st_full": {
       "status": "ai_checked",
@@ -7892,17 +7884,9 @@
       "status": "ai_checked",
       "back": "Is not in effect"
     },
-    "console.m_nset_g_cal": {
-      "status": "ai_checked",
-      "back": "Calendar and meetings."
-    },
     "console.m_nset_off": {
       "status": "ai_checked",
-      "back": "Phone notifications are off, so these settings will not work."
-    },
-    "console.m_nset_persist": {
-      "status": "ai_checked",
-      "back": "Constant notification"
+      "back": "Bageo notifications are off on this phone, so settings below won't work."
     },
     "console.m_nset_silent": {
       "status": "ai_checked",
@@ -8199,6 +8183,162 @@
     "console.mcp_actions_h": {
       "status": "ai_checked",
       "back": "Tasks, answers, phone mode, lists."
+    },
+    "console.m_nset_btn_sound_on": {
+      "status": "ai_checked",
+      "back": "Turn on sound"
+    },
+    "console.m_nset_diag_chan_t": {
+      "status": "ai_checked",
+      "back": "“{name}” is off in system settings, so it won't pop up."
+    },
+    "console.m_nset_diag_daily_d": {
+      "status": "ai_checked",
+      "back": "“{name}” is currently off."
+    },
+    "console.m_nset_diag_daily_t": {
+      "status": "ai_checked",
+      "back": "Notifications stay silent during AI calls"
+    },
+    "console.m_nset_diag_quiet_d": {
+      "status": "ai_checked",
+      "back": "Notifications stay silent for now."
+    },
+    "console.m_nset_diag_quiet_t": {
+      "status": "ai_checked",
+      "back": "Phone is in Do Not Disturb or silent mode"
+    },
+    "console.m_nset_fb_full": {
+      "status": "ai_checked",
+      "back": "Banner (full screen not allowed)"
+    },
+    "console.m_nset_fb_overlay": {
+      "status": "ai_checked",
+      "back": "Banner (floating not allowed)"
+    },
+    "console.m_nset_fb_pop": {
+      "status": "ai_checked",
+      "back": "Shade only (pop-up off in system)"
+    },
+    "console.m_nset_fwd_h": {
+      "status": "ai_checked",
+      "back": "Telegram, Discord, Webhook, etc. Phone notifications are not affected."
+    },
+    "console.m_nset_fwd_on": {
+      "status": "ai_checked",
+      "back": "Also send notifications to chats"
+    },
+    "console.m_nset_g_after": {
+      "status": "ai_checked",
+      "back": "After the call and to-do"
+    },
+    "console.m_nset_g_sound": {
+      "status": "ai_checked",
+      "back": "Sound and status bar"
+    },
+    "console.m_nset_g_urgent": {
+      "status": "ai_checked",
+      "back": "Needs you now"
+    },
+    "console.m_nset_grant": {
+      "status": "ai_checked",
+      "back": "Allow"
+    },
+    "console.m_nset_open_chan": {
+      "status": "ai_checked",
+      "back": "Open this notification's system settings"
+    },
+    "console.m_nset_smp_ai_live": {
+      "status": "ai_checked",
+      "back": "AI is answering Alex Lee's call"
+    },
+    "console.m_nset_smp_ai_question": {
+      "status": "ai_checked",
+      "back": "The restaurant asks: 6 pm or 7 pm?"
+    },
+    "console.m_nset_smp_errand_result": {
+      "status": "ai_checked",
+      "back": "Table booked tonight at 7 pm for 2"
+    },
+    "console.m_nset_smp_important_call": {
+      "status": "ai_checked",
+      "back": "Alex Lee is calling"
+    },
+    "console.m_nset_smp_name": {
+      "status": "ai_checked",
+      "back": "Alex Lee"
+    },
+    "console.m_nset_smp_reminder": {
+      "status": "ai_checked",
+      "back": "Alex Lee wants to meet tomorrow at 3 pm"
+    },
+    "console.m_nset_smp_scam": {
+      "status": "ai_checked",
+      "back": "Possible fake bank agent; be careful"
+    },
+    "console.m_nset_smp_summary": {
+      "status": "ai_checked",
+      "back": "Alex Lee · Package left at the front desk"
+    },
+    "console.m_nset_smp_urgent": {
+      "status": "ai_checked",
+      "back": "Alex Lee says it's urgent; please pick up"
+    },
+    "console.m_nset_st_chip": {
+      "status": "ai_checked",
+      "back": "Top live capsule"
+    },
+    "console.m_nset_st_chip_d": {
+      "status": "ai_checked",
+      "back": "Shows a live call capsule in the status bar; tap to see the conversation."
+    },
+    "console.m_nset_sv_count": {
+      "status": "ai_checked",
+      "back": "{n} on"
+    },
+    "console.m_nset_sv_perm_off": {
+      "status": "ai_checked",
+      "back": "Permission off"
+    },
+    "console.m_nset_sys_off": {
+      "status": "ai_checked",
+      "back": "Off in system settings"
+    },
+    "console.m_nset_test": {
+      "status": "ai_checked",
+      "back": "Try it"
+    },
+    "console.m_nset_test_fail": {
+      "status": "ai_checked",
+      "back": "Not sent. Check that phone notifications are on."
+    },
+    "console.m_nset_test_need_on": {
+      "status": "ai_checked",
+      "back": "Turn this notification on first."
+    },
+    "console.m_nset_test_sent": {
+      "status": "ai_checked",
+      "back": "Test notification sent"
+    },
+    "console.m_nset_w_blocked": {
+      "status": "ai_checked",
+      "back": "This notification is off in system settings and won't pop up."
+    },
+    "console.m_nset_w_full": {
+      "status": "ai_checked",
+      "back": "Needs the full-screen alert permission (banner for now)."
+    },
+    "console.m_nset_w_overlay": {
+      "status": "ai_checked",
+      "back": "Floating card needs the floating-window permission (banner for now)."
+    },
+    "console.m_nset_w_pop": {
+      "status": "ai_checked",
+      "back": "The system blocks pop-ups; it only goes to the shade."
+    },
+    "console.m_nset_w_sound": {
+      "status": "ai_checked",
+      "back": "The system has muted this notification."
     }
   }
 }
