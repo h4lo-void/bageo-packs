@@ -3,14 +3,14 @@
   "lang": "ro",
   "source": "b463ff14",
   "strings": {
-    "er_title": "Însărcinare pentru AI",
+    "er_title": "Apel AI pentru tine",
     "er_outcome_done": "Făcut",
     "er_outcome_partial": "Făcut în parte",
     "er_outcome_not_done": "Nefăcut",
     "er_outcome_need_owner": "Decizi tu",
     "er_outcome_no_answer": "N-au răspuns",
     "er_outcome_voicemail": "Mesagerie vocală: mesaj lăsat",
-    "er_outcome_failed": "Nu s-a putut suna",
+    "er_outcome_failed": "Apelul n-a intrat",
     "er_label_details": "Detalii",
     "er_label_next": "Apoi",
     "er_label_decide": "Decizi tu",
@@ -27,7 +27,7 @@
     "er_reason_no_result": "Nu s-a scris niciun rezultat; vezi transcrierea",
     "er_reason_wrong_sim": "Telefonul a sunat de pe alt SIM (poate a fost schimbat) și s-a închis imediat. Sună o dată la telefonul ăla ca SIM-urile să fie învățate din nou, apoi încearcă iar",
     "er_reason_number_busy": "Apelul anterior către numărul ăsta a durat prea mult; s-a așteptat peste 25 de minute fără să se formeze",
-    "er_reason_no_ai": "Nu s-a format: „AI răspunde la apeluri” e oprit sau lipsește cheia AI; setează în Setări și încearcă iar",
+    "er_reason_no_ai": "Nu s-a format: „AI răspunde la apeluri” e oprit sau lipsește cheia API Gemini; setează în Setări și încearcă iar",
     "er_reason_sim_unknown": "Nu se știe cu ce SIM să se formeze",
     "er_reason_no_sim_for_country": "Niciun SIM nu poate suna în țara asta",
     "er_live_dialing": "Se formează",
@@ -51,7 +51,7 @@
     "plan_status": "Programat pentru {when}",
     "plan_missed": "Bageo nu rula la ora programată, așa că apelul ăsta nu s-a făcut",
     "plan_not_open": "Au spus că rezervările nu sunt încă deschise",
-    "plan_queue_long": "S-a așteptat prea mult la coada lor; n-a venit nimeni",
+    "plan_queue_long": "S-a așteptat prea mult în coada lor; n-a răspuns nimeni",
     "plan_e_bad_time": "Ora aia nu e clară. Scrie data și ora, de ex. 12/1 08:00.",
     "plan_e_past_time": "Ora aia a trecut. Alege una mai târzie.",
     "plan_e_too_far": "Poți programa cu cel mult {days} zile înainte.",
@@ -64,6 +64,6 @@
     "plan_e_time_skipped": "Ora aia nu există: ceasul o sare din cauza orei de vară. Alege alta.",
     "plan_e_bad_grab_min": "Spune cât să continue reapelarea, un număr întreg de la {low} la {high} minute.",
     "plan_e_grab_needs_time": "Doar un apel programat continuă să reapeleze. Dă și ora apelului.",
-    "plan_restored": "Anulat când s-a restaurat o copie"
+    "plan_restored": "Anulat când s-a restaurat o copie de rezervă"
   }
 }

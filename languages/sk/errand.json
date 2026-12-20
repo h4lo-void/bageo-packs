@@ -3,14 +3,14 @@
   "lang": "sk",
   "source": "b463ff14",
   "strings": {
-    "er_title": "Poverenie AI",
+    "er_title": "Hovor AI za vás",
     "er_outcome_done": "Vybavené",
     "er_outcome_partial": "Vybavené sčasti",
     "er_outcome_not_done": "Nevybavené",
     "er_outcome_need_owner": "Rozhodnete vy",
     "er_outcome_no_answer": "Nezdvihli",
     "er_outcome_voicemail": "Hlasová schránka: správa nechaná",
-    "er_outcome_failed": "Nedovolali sa",
+    "er_outcome_failed": "Nedalo sa dovolať",
     "er_label_details": "Podrobnosti",
     "er_label_next": "Ďalej",
     "er_label_decide": "Rozhodnete vy",
@@ -26,8 +26,8 @@
     "er_reason_carrier": "Správa operátora: {}",
     "er_reason_no_result": "Výsledok sa nezapísal; pozrite si prepis",
     "er_reason_wrong_sim": "Telefón vytočil z inej SIM (možno sa vymenila) a hneď sa zložilo. Zavolajte raz na ten telefón, nech sa SIM znova spoznajú, a skúste znova",
-    "er_reason_number_busy": "Skorší hovor na toto číslo trval pridlhý; čakalo sa vyše 25 minút a nevytočilo sa",
-    "er_reason_no_ai": "Nevytočilo sa: „AI prijíma hovory“ je vypnuté alebo chýba kľúč AI; nastavte to v Nastaveniach a skúste znova",
+    "er_reason_number_busy": "Skorší hovor na toto číslo trval pridlho; čakalo sa vyše 25 minút a nevytočilo sa",
+    "er_reason_no_ai": "Nevytočilo sa: „AI prijíma hovory“ je vypnuté alebo chýba API kľúč Gemini; nastavte to v Nastaveniach a skúste znova",
     "er_reason_sim_unknown": "Nevedno, ktorou SIM volať",
     "er_reason_no_sim_for_country": "Žiadna SIM nevie volať do tejto krajiny",
     "er_live_dialing": "Vytáča sa",
@@ -42,7 +42,7 @@
     "er_redial_gave_up": "Volalo sa {n}-krát za {min} minút a ani raz sa nedovolalo",
     "er_redial_voicemail": "Hlasová schránka: správa nechaná nebola",
     "plan_scheduled": "Naplánované: samo vytočí v tom čase",
-    "plan_started": "Čas vypršal: vytáča teraz",
+    "plan_started": "Nastal čas: vytáča teraz",
     "plan_when": "Kedy",
     "plan_line": "Volá z",
     "plan_line_auto": "{line} (vybrané: voľné v tom čase)",
@@ -51,7 +51,7 @@
     "plan_status": "Naplánované na {when}",
     "plan_missed": "V naplánovanom čase Bageo nebežalo, takže tento hovor sa neurobil",
     "plan_not_open": "Povedali, že rezervácie ešte nie sú otvorené",
-    "plan_queue_long": "V ich fronte sa čakalo pridlho; nikto neprišiel",
+    "plan_queue_long": "V ich fronte sa čakalo pridlho; nikto sa neozval",
     "plan_e_bad_time": "Ten čas nie je jasný. Napíšte dátum a čas, napr. 12/1 08:00.",
     "plan_e_past_time": "Ten čas už prešiel. Vyberte neskorší.",
     "plan_e_too_far": "Plánovať sa dá najviac {days} dní dopredu.",
@@ -64,6 +64,6 @@
     "plan_e_time_skipped": "Ten čas neexistuje: hodiny ho preskočia pre letný čas. Vyberte iný.",
     "plan_e_bad_grab_min": "Zadajte, ako dlho opakovať, celé číslo od {low} do {high} minút.",
     "plan_e_grab_needs_time": "Opakovane vytáča len naplánovaný hovor. Dajte aj čas hovoru.",
-    "plan_restored": "Zrušené pri obnovení kópie"
+    "plan_restored": "Zrušené pri obnovení zálohy"
   }
 }

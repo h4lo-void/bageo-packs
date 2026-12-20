@@ -8768,7 +8768,7 @@
     },
     "errand.er_label_details": {
       "status": "ai_checked",
-      "back": "Details"
+      "back": "Particulars"
     },
     "errand.er_label_next": {
       "status": "ai_checked",
@@ -8780,7 +8780,7 @@
     },
     "errand.er_label_unconfirmed": {
       "status": "ai_checked",
-      "back": "On what you did not answer, the AI decided by itself ({}); look, and if it does not suit you, call back to change it"
+      "back": "The AI itself decided something you did not answer ({}); look, and call back to change it if it does not fit"
     },
     "errand.er_label_when": {
       "status": "ai_checked",
@@ -8788,15 +8788,15 @@
     },
     "errand.er_live_asking": {
       "status": "ai_checked",
-      "back": "The AI is asking you: {}"
+      "back": "AI is asking you: {}"
     },
     "errand.er_live_cancelled": {
       "status": "ai_checked",
-      "back": "Cancelled"
+      "back": "It has been cancelled"
     },
     "errand.er_live_dialing": {
       "status": "ai_checked",
-      "back": "Dialing"
+      "back": "Dialing now"
     },
     "errand.er_live_ended": {
       "status": "ai_checked",
@@ -8804,7 +8804,7 @@
     },
     "errand.er_live_picked_up": {
       "status": "ai_checked",
-      "back": "They picked up"
+      "back": "The other side picked up"
     },
     "errand.er_live_queued": {
       "status": "ai_checked",
@@ -8816,11 +8816,11 @@
     },
     "errand.er_outcome_done": {
       "status": "ai_checked",
-      "back": "It happened"
+      "back": "It is done"
     },
     "errand.er_outcome_failed": {
       "status": "ai_checked",
-      "back": "The call did not go through"
+      "back": "The call did not get through"
     },
     "errand.er_outcome_need_owner": {
       "status": "ai_checked",
@@ -8828,7 +8828,7 @@
     },
     "errand.er_outcome_no_answer": {
       "status": "ai_checked",
-      "back": "No answer"
+      "back": "There is no answer"
     },
     "errand.er_outcome_not_done": {
       "status": "ai_checked",
@@ -8836,7 +8836,7 @@
     },
     "errand.er_outcome_partial": {
       "status": "ai_checked",
-      "back": "Some of it happened"
+      "back": "Some of it is done"
     },
     "errand.er_outcome_voicemail": {
       "status": "ai_checked",
@@ -8844,11 +8844,11 @@
     },
     "errand.er_reason_carrier": {
       "status": "ai_checked",
-      "back": "Operator message: {}"
+      "back": "A carrier message: {}"
     },
     "errand.er_reason_failed": {
       "status": "ai_checked",
-      "back": "The call could not be placed"
+      "back": "The call could not be made"
     },
     "errand.er_reason_keypad": {
       "status": "ai_checked",
@@ -8856,7 +8856,7 @@
     },
     "errand.er_reason_no_ai": {
       "status": "ai_checked",
-      "back": "It was not dialed: AI answers calls is off, or there is no AI key; set it in Settings and try again"
+      "back": "Not dialed: AI lifts calls is off, or there is no Gemini API key; set it in Settings and try again"
     },
     "errand.er_reason_no_phone": {
       "status": "ai_checked",
@@ -8864,7 +8864,7 @@
     },
     "errand.er_reason_no_result": {
       "status": "ai_checked",
-      "back": "The result was not written; see the transcript"
+      "back": "No result was written; look at the transcript"
     },
     "errand.er_reason_no_sim_for_country": {
       "status": "ai_checked",
@@ -8872,11 +8872,11 @@
     },
     "errand.er_reason_number_busy": {
       "status": "ai_checked",
-      "back": "The earlier call to this number went on a long time; waited more than 25 minutes, and it was not dialed"
+      "back": "The earlier call to this number went on a long time; waited over 25 minutes, and it was not dialed"
     },
     "errand.er_reason_phone_busy": {
       "status": "ai_checked",
-      "back": "The phone stayed busy; waited more than 10 minutes, and it was not dialed"
+      "back": "The phone stayed busy; waited over 10 minutes, and it was not dialed"
     },
     "errand.er_reason_restarted": {
       "status": "ai_checked",
@@ -8892,11 +8892,11 @@
     },
     "errand.er_reason_wrong_sim": {
       "status": "ai_checked",
-      "back": "The phone dialed from another SIM (it may have been swapped) and was cut at once. Call that phone once so the SIMs are known again, then try again"
+      "back": "The phone dialed from another SIM (it may have been swapped); it was cut at once. Call that phone once so the SIMs are recognized again, then try again"
     },
     "errand.er_redial_gave_up": {
       "status": "ai_checked",
-      "back": "Called {n} times in {min} minutes, and not even once went through"
+      "back": "Called {n} times in {min} minutes, and not once got through"
     },
     "errand.er_redial_voicemail": {
       "status": "ai_checked",
@@ -8904,7 +8904,7 @@
     },
     "errand.er_redial_wait": {
       "status": "ai_checked",
-      "back": "Redial until an answer comes: try {n} did not go through, again at {time}"
+      "back": "Redial until an answer comes: try {n} did not get through, again at {time}"
     },
     "errand.er_still_open": {
       "status": "ai_checked",
@@ -8912,31 +8912,31 @@
     },
     "errand.er_title": {
       "status": "ai_checked",
-      "back": "A call the AI makes for you"
+      "back": "A call the AI makes instead"
     },
     "errand.plan_e_bad_grab_min": {
       "status": "ai_checked",
-      "back": "Give how long to redial as a whole number from {low} to {high} minutes."
+      "back": "Give how long to keep redialing, a whole number from {low} to {high} minutes."
     },
     "errand.plan_e_bad_time": {
       "status": "ai_checked",
-      "back": "That time is not clear. Write the date and time, for example 12/1 08:00."
+      "back": "That time is not clear. Write the date and time, e.g. 12/1 08:00."
     },
     "errand.plan_e_grab_needs_time": {
       "status": "ai_checked",
-      "back": "Only a set call keeps redialing. Also give the time of the call."
+      "back": "Only a scheduled call redials. Give the call time too."
     },
     "errand.plan_e_line_reserved": {
       "status": "ai_checked",
-      "back": "That phone is kept soon for a set call ({who}, {when}). Pick another phone."
+      "back": "That phone is already kept soon for a scheduled call ({who}, {when}). Pick another phone."
     },
     "errand.plan_e_line_taken": {
       "status": "ai_checked",
-      "back": "That phone is already set then for {who} ({when}). Pick another phone or time."
+      "back": "That phone is already set at that time for \"{who}\" ({when}). Pick another phone or time."
     },
     "errand.plan_e_need_line": {
       "status": "ai_checked",
-      "back": "A set call needs a phone and a SIM to dial from."
+      "back": "A scheduled call needs a phone and a SIM to dial from."
     },
     "errand.plan_e_not_scheduled": {
       "status": "ai_checked",
@@ -8944,11 +8944,11 @@
     },
     "errand.plan_e_number_taken": {
       "status": "ai_checked",
-      "back": "{who} ({when}) is dialing that number again then. Pick another time."
+      "back": "\"{who}\" ({when}) is already redialing that number at that time. Pick another time."
     },
     "errand.plan_e_past_time": {
       "status": "ai_checked",
-      "back": "That time has passed. Pick a later one."
+      "back": "That time has already passed. Pick a later one."
     },
     "errand.plan_e_time_skipped": {
       "status": "ai_checked",
@@ -8960,11 +8960,11 @@
     },
     "errand.plan_e_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls have not ended yet. Cancel some, or wait until they end."
+      "back": "{max} AI calls have not ended yet. Cancel some or wait until they end."
     },
     "errand.plan_grab": {
       "status": "ai_checked",
-      "back": "If it does not go through, dial again after {gap} seconds, until someone picks up, at most {min} minutes"
+      "back": "If it does not get through, redial after {gap} seconds until someone picks up, at most {min} minutes"
     },
     "errand.plan_line": {
       "status": "ai_checked",
@@ -8984,19 +8984,19 @@
     },
     "errand.plan_once": {
       "status": "ai_checked",
-      "back": "Only one call"
+      "back": "Just one call"
     },
     "errand.plan_queue_long": {
       "status": "ai_checked",
-      "back": "They waited a long time in their queue; nobody came"
+      "back": "Waited a long time in their queue; nobody answered"
     },
     "errand.plan_restored": {
       "status": "ai_checked",
-      "back": "Cancelled when the backup was brought back"
+      "back": "It was cancelled when a backup was restored"
     },
     "errand.plan_scheduled": {
       "status": "ai_checked",
-      "back": "Time set: it will dial by itself at that time"
+      "back": "A time was set: it will dial by itself at that time"
     },
     "errand.plan_started": {
       "status": "ai_checked",
@@ -9008,7 +9008,7 @@
     },
     "errand.plan_when": {
       "status": "ai_checked",
-      "back": "When"
+      "back": "At what time"
     }
   }
 }
