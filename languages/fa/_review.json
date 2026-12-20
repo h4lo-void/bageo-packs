@@ -332,7 +332,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "the system judged it an ad or a scam ({t}); keeping them waiting is off, so the AI answered normally",
+      "back": "the system judged it an ad / scam ({t}); holding them up by talking is off, so the AI answered normally",
       "note": "fixed: clearer wording of 'stalling is off'"
     },
     "notify.h_stall_released": {
@@ -349,7 +349,7 @@
     },
     "notify.h_urgent_failed": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent: the phone called the owner but did not connect, and the AI said the owner would call soon; this call was not counted as an ad or a scam to stall, so the to-do is to call back as soon as you can",
+      "back": "the caller said it was urgent: the phone called the owner but did not connect, and the AI said the owner would call soon; this call was not counted as ad or scam to hold up, so the remaining task is to call back as soon as possible",
       "note": "fixed: AI promise was ambiguous; the stall exclusion was dropped"
     },
     "notify.h_urgent_merged": {
@@ -359,7 +359,7 @@
     },
     "notify.h_urgent_transfer": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent and the owner was told at once; this call was not counted as an ad or a scam to stall, so the to-do is to call back as soon as you can",
+      "back": "the caller said it was urgent and the owner was informed at once; this call was not counted as ad or scam to hold up, so the remaining task is to call back as soon as possible",
       "note": "fixed: to-do wording was unclear"
     },
     "notify.list_sep": {
@@ -1202,7 +1202,7 @@
     },
     "console.sv_stall_on": {
       "status": "ai_checked",
-      "back": "Keep them waiting"
+      "back": "Keep them held up by talking"
     },
     "console.tab_calls": {
       "status": "ai_checked",
@@ -2062,7 +2062,7 @@
     },
     "console.ev_persona_scam_detected": {
       "status": "ai_checked",
-      "back": "Judged an ad or a scam (stalling is off)"
+      "back": "Judged ad / scam (holding them up by talking is off)"
     },
     "console.f_scam_blind": {
       "status": "ai_checked",
@@ -3065,7 +3065,7 @@
     },
     "console.f_stall": {
       "status": "ai_checked",
-      "back": "Keep them waiting"
+      "back": "Keep them held up by talking"
     },
     "console.f_stall_h": {
       "status": "ai_checked",
@@ -5683,7 +5683,7 @@
     },
     "console.bk_item_tasks": {
       "status": "ai_checked",
-      "back": "Remaining-work items"
+      "back": "Remaining tasks"
     },
     "console.bk_item_n": {
       "status": "ai_checked",
@@ -7975,7 +7975,7 @@
     },
     "console.sv_spam_check_stall": {
       "status": "ai_checked",
-      "back": "Check every call, keep them waiting"
+      "back": "Check every call, keep them held up by talking"
     },
     "console.sv_spam_hangup": {
       "status": "ai_checked",
@@ -8699,7 +8699,7 @@
     },
     "chat.no_errands": {
       "status": "ai_checked",
-      "back": "No call in your place yet."
+      "back": "No calls instead of you have been recorded yet."
     },
     "chat.no_phones": {
       "status": "ai_checked",
@@ -8979,7 +8979,7 @@
     },
     "errand.plan_e_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls are not finished yet. Cancel a few or wait for them to finish."
+      "back": "{max} AI calls instead of you aren't finished yet. Cancel some or wait for them to finish."
     },
     "errand.plan_grab": {
       "status": "ai_checked",

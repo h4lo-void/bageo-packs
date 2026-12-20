@@ -334,7 +334,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "Judged advertising or fraud ({t}); stalling is off, so the AI answered normally"
+      "back": "the system judged it a sales / scam call ({t}); keeping them talking was off, so the AI answered as usual"
     },
     "notify.h_stall_released": {
       "status": "ai_checked",
@@ -2063,7 +2063,7 @@
     },
     "console.ev_persona_scam_detected": {
       "status": "ai_checked",
-      "back": "Judged sales / scam (stalling off)"
+      "back": "Judged sales / scam (keeping them talking is off)"
     },
     "console.f_scam_blind": {
       "status": "ai_checked",
@@ -3265,7 +3265,7 @@
     },
     "console.rc_errands": {
       "status": "ai_checked",
-      "back": "AI calls per chat per hour"
+      "back": "AI calls on your behalf per chat per hour"
     },
     "console.rc_errands_h": {
       "status": "ai_checked",
@@ -4656,11 +4656,11 @@
     },
     "console.er_list": {
       "status": "ai_checked",
-      "back": "Your errands"
+      "back": "AI calls on your behalf"
     },
     "console.er_empty_title": {
       "status": "ai_checked",
-      "back": "No errands yet"
+      "back": "No AI calls on your behalf yet"
     },
     "console.er_st_queued": {
       "status": "ai_checked",
@@ -4904,7 +4904,7 @@
     },
     "console.er_delete_t": {
       "status": "ai_checked",
-      "back": "Delete this errand?"
+      "back": "Delete this AI call made on your behalf?"
     },
     "console.er_delete_b": {
       "status": "ai_checked",
@@ -4956,7 +4956,7 @@
     },
     "console.er_err_not_found": {
       "status": "ai_checked",
-      "back": "That errand or contact is gone."
+      "back": "That AI call made on your behalf or contact is gone."
     },
     "console.er_err_busy": {
       "status": "ai_checked",
@@ -4976,7 +4976,7 @@
     },
     "console.f_er_identity_h": {
       "status": "ai_checked",
-      "back": "You can still change it for each errand."
+      "back": "You can change it separately for each AI call made on your behalf."
     },
     "console.er_id_opt_assistant": {
       "status": "ai_checked",
@@ -5004,7 +5004,7 @@
     },
     "console.ct_tab_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "Keep-them-talking list"
     },
     "console.ct_kind": {
       "status": "ai_checked",
@@ -5024,7 +5024,7 @@
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "Keep-them-talking list"
     },
     "console.wl_call_terms_full": {
       "status": "ai_checked",
@@ -5480,7 +5480,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Older calls, texts, errands and to-dos are deleted."
+      "back": "Older calls, SMS, AI calls on your behalf and to-dos are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -5668,7 +5668,7 @@
     },
     "console.bk_item_errands": {
       "status": "ai_checked",
-      "back": "AI errands"
+      "back": "AI calls on your behalf"
     },
     "console.bk_item_calls": {
       "status": "ai_checked",
@@ -6244,7 +6244,7 @@
     },
     "console.lang_partial": {
       "status": "ai_checked",
-      "back": "Not yet: stall, scenario hints, and samples."
+      "back": "Not yet: keeping them talking, scenario hints and samples."
     },
     "console.lang_load_failed": {
       "status": "ai_checked",
@@ -6444,7 +6444,7 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Older calls, recordings, errands and to-dos are deleted."
+      "back": "Older calls, recordings, AI calls on your behalf and to-dos are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
@@ -7104,7 +7104,7 @@
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "back": "Removes {n} from the Blacklist or the Stall list."
+      "back": "Removes {n} from the blacklist or the keep-them-talking list."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -7476,7 +7476,7 @@
     },
     "console.m_nset_evt_ai_question_d": {
       "status": "ai_checked",
-      "back": "Asks you to decide during an AI errand call."
+      "back": "Asks you to decide during an AI call made on your behalf."
     },
     "console.m_nset_evt_errand_result": {
       "status": "ai_checked",
@@ -8164,7 +8164,7 @@
     },
     "console.vb_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "Keep-them-talking list"
     },
     "console.mcp_actions": {
       "status": "ai_checked",
@@ -8420,7 +8420,7 @@
     },
     "chat.cmd_cancel": {
       "status": "ai_checked",
-      "back": "Stop an AI call"
+      "back": "Stop an AI call made on your behalf"
     },
     "chat.cmd_cancel_args": {
       "status": "ai_checked",
@@ -8548,7 +8548,7 @@
     },
     "chat.e_busy": {
       "status": "ai_checked",
-      "back": "That AI call is still under way."
+      "back": "This AI call made on your behalf is still going on."
     },
     "chat.e_decided": {
       "status": "ai_checked",
@@ -8576,7 +8576,7 @@
     },
     "chat.e_nothing_to_answer": {
       "status": "ai_checked",
-      "back": "No AI call is waiting for your answer right now. Send /help for the commands."
+      "back": "No AI call is waiting for your answer now. Send /help for the commands."
     },
     "chat.e_too_long": {
       "status": "ai_checked",
@@ -8584,7 +8584,7 @@
     },
     "chat.errands_head": {
       "status": "ai_checked",
-      "back": "Calls on your behalf"
+      "back": "AI calls on your behalf"
     },
     "chat.expired": {
       "status": "ai_checked",
@@ -8696,7 +8696,7 @@
     },
     "chat.no_errands": {
       "status": "ai_checked",
-      "back": "No AI calls yet."
+      "back": "There are no AI calls on your behalf yet."
     },
     "chat.no_phones": {
       "status": "ai_checked",
@@ -8976,7 +8976,7 @@
     },
     "errand.plan_e_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls on your behalf are not finished yet. Cancel some or wait until they end."
+      "back": "{max} AI calls on your behalf haven't finished yet. Cancel some or wait until they finish."
     },
     "errand.plan_grab": {
       "status": "ai_checked",
