@@ -1,5 +1,261 @@
 {
   "keys": {
+    "chat.ck_bad_spec": {
+      "status": "ai_checked",
+      "back": "This kind of call cannot be placed. Say it once more in ordinary words."
+    },
+    "chat.ck_card_again": {
+      "status": "ai_checked",
+      "back": "This item is still missing: {1}"
+    },
+    "chat.ck_card_confirm": {
+      "status": "ai_checked",
+      "back": "On the call these will be confirmed: {1}"
+    },
+    "chat.ck_card_how": {
+      "status": "ai_checked",
+      "back": "Answer this message, or reply \"آگے\" to place the call now or \"چھوڑیں\" to drop it ({1}, within 2 minutes)."
+    },
+    "chat.ck_card_more": {
+      "status": "ai_checked",
+      "back": "You may also add more, written as “label: detail”: {1}"
+    },
+    "chat.ck_card_optional": {
+      "status": "ai_checked",
+      "back": "{1}: fill these in the console or the phone app if you want"
+    },
+    "chat.ck_list_open": {
+      "status": "ai_checked",
+      "back": "Still missing: {1}"
+    },
+    "chat.ck_need_reference": {
+      "status": "ai_checked",
+      "back": "Cancelling or changing the time needs the booking number or the original time. Add that and send again."
+    },
+    "chat.ck_private_not_taken": {
+      "status": "ai_checked",
+      "back": "The chat will not store this: {1}. Put it in the console or the phone app."
+    },
+    "chat.ck_spec_mismatch": {
+      "status": "ai_checked",
+      "back": "This does not match the kind you chose. Say again what you want done."
+    },
+    "errand.ek_act_ask": {
+      "status": "ai_checked",
+      "back": "Ask a question"
+    },
+    "errand.ek_act_book": {
+      "status": "ai_checked",
+      "back": "Make a booking"
+    },
+    "errand.ek_act_cancel": {
+      "status": "ai_checked",
+      "back": "Cancel it"
+    },
+    "errand.ek_act_hold": {
+      "status": "ai_checked",
+      "back": "Hold the item"
+    },
+    "errand.ek_act_hotel_book": {
+      "status": "ai_checked",
+      "back": "Book a room"
+    },
+    "errand.ek_act_order": {
+      "status": "ai_checked",
+      "back": "Place an order"
+    },
+    "errand.ek_act_report": {
+      "status": "ai_checked",
+      "back": "Request a repair"
+    },
+    "errand.ek_act_reschedule": {
+      "status": "ai_checked",
+      "back": "A new time"
+    },
+    "errand.ek_act_restaurant_book": {
+      "status": "ai_checked",
+      "back": "Book a table"
+    },
+    "errand.ek_act_track": {
+      "status": "ai_checked",
+      "back": "Track an item"
+    },
+    "errand.ek_act_transport_book": {
+      "status": "ai_checked",
+      "back": "Book a ride"
+    },
+    "errand.ek_item_address": {
+      "status": "ai_checked",
+      "back": "Street address"
+    },
+    "errand.ek_item_allergy": {
+      "status": "ai_checked",
+      "back": "Any allergy"
+    },
+    "errand.ek_item_birth_date": {
+      "status": "ai_checked",
+      "back": "Birth date"
+    },
+    "errand.ek_item_checkin_out": {
+      "status": "ai_checked",
+      "back": "Arrival and departure"
+    },
+    "errand.ek_item_customization": {
+      "status": "ai_checked",
+      "back": "Extra notes"
+    },
+    "errand.ek_item_dropoff_place": {
+      "status": "ai_checked",
+      "back": "Where to drop off"
+    },
+    "errand.ek_item_email": {
+      "status": "ai_checked",
+      "back": "Email address"
+    },
+    "errand.ek_item_floor_elevator": {
+      "status": "ai_checked",
+      "back": "Which floor"
+    },
+    "errand.ek_item_for_whom": {
+      "status": "ai_checked",
+      "back": "Who it is for"
+    },
+    "errand.ek_item_guests": {
+      "status": "ai_checked",
+      "back": "How many guests"
+    },
+    "errand.ek_item_id_number": {
+      "status": "ai_checked",
+      "back": "Identity number"
+    },
+    "errand.ek_item_insurance": {
+      "status": "ai_checked",
+      "back": "Insurance details"
+    },
+    "errand.ek_item_item": {
+      "status": "ai_checked",
+      "back": "What the call is for"
+    },
+    "errand.ek_item_kids_detail": {
+      "status": "ai_checked",
+      "back": "The children"
+    },
+    "errand.ek_item_name": {
+      "status": "ai_checked",
+      "back": "The person's name"
+    },
+    "errand.ek_item_orig_time": {
+      "status": "ai_checked",
+      "back": "The original time"
+    },
+    "errand.ek_item_party": {
+      "status": "ai_checked",
+      "back": "How many people"
+    },
+    "errand.ek_item_pet_detail": {
+      "status": "ai_checked",
+      "back": "The pet"
+    },
+    "errand.ek_item_phone": {
+      "status": "ai_checked",
+      "back": "Phone number"
+    },
+    "errand.ek_item_pickup": {
+      "status": "ai_checked",
+      "back": "Time to pick up"
+    },
+    "errand.ek_item_pickup_place": {
+      "status": "ai_checked",
+      "back": "Where to pick up"
+    },
+    "errand.ek_item_reference_no": {
+      "status": "ai_checked",
+      "back": "Reference number"
+    },
+    "errand.ek_item_room_type": {
+      "status": "ai_checked",
+      "back": "Kind of room"
+    },
+    "errand.ek_item_seating_pref": {
+      "status": "ai_checked",
+      "back": "Seating preference"
+    },
+    "errand.ek_item_spec": {
+      "status": "ai_checked",
+      "back": "The item"
+    },
+    "errand.ek_item_staff_pref": {
+      "status": "ai_checked",
+      "back": "Preferred staff"
+    },
+    "errand.ek_item_time": {
+      "status": "ai_checked",
+      "back": "The date and time"
+    },
+    "errand.ek_item_vehicle_plate": {
+      "status": "ai_checked",
+      "back": "Vehicle plate"
+    },
+    "errand.ek_item_visit_type": {
+      "status": "ai_checked",
+      "back": "First visit or a follow-up"
+    },
+    "errand.ek_item_waitlist": {
+      "status": "ai_checked",
+      "back": "Waiting list"
+    },
+    "errand.ek_place_activity": {
+      "status": "ai_checked",
+      "back": "An activity"
+    },
+    "errand.ek_place_beauty": {
+      "status": "ai_checked",
+      "back": "A beauty salon"
+    },
+    "errand.ek_place_clinic": {
+      "status": "ai_checked",
+      "back": "A medical clinic"
+    },
+    "errand.ek_place_home_service": {
+      "status": "ai_checked",
+      "back": "A home visit"
+    },
+    "errand.ek_place_hotel": {
+      "status": "ai_checked",
+      "back": "A hotel"
+    },
+    "errand.ek_place_pet": {
+      "status": "ai_checked",
+      "back": "A pet place"
+    },
+    "errand.ek_place_repair": {
+      "status": "ai_checked",
+      "back": "A repair place"
+    },
+    "errand.ek_place_restaurant": {
+      "status": "ai_checked",
+      "back": "A restaurant"
+    },
+    "errand.ek_place_transport": {
+      "status": "ai_checked",
+      "back": "A ride service"
+    },
+    "errand.ek_warn_deposit": {
+      "status": "ai_checked",
+      "back": "Places like this often ask for a deposit or a card."
+    },
+    "errand.ek_warn_id": {
+      "status": "ai_checked",
+      "back": "Places like this often ask for an identity number. The AI will not speak it."
+    },
+    "errand.ek_warn_local_phone": {
+      "status": "ai_checked",
+      "back": "They may ask for a local phone number. The saved one may not work."
+    },
+    "errand.ek_warn_rarely": {
+      "status": "ai_checked",
+      "back": "Places like this seldom take bookings over the phone."
+    },
     "names.code": {
       "status": "ai_checked",
       "back": "ur"
