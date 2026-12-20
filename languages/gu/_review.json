@@ -280,7 +280,7 @@
     },
     "notify.f_callback_whitelist": {
       "status": "ai_checked",
-      "back": "This number isn't on the Whitelist; add it in Settings and try again."
+      "back": "This number is not on the whitelist; add it in settings and try again."
     },
     "notify.f_email_no_address": {
       "status": "ai_checked",
@@ -409,7 +409,7 @@
     },
     "notify.n_errand_ask_title": {
       "status": "ai_checked",
-      "back": "AI errand needs your answer"
+      "back": "The AI call on your behalf needs your answer"
     },
     "notify.n_errand_ask_to": {
       "status": "ai_checked",
@@ -1897,7 +1897,7 @@
     },
     "console.end_blocked": {
       "status": "ai_checked",
-      "back": "Blacklist. Refusal played, then hung up."
+      "back": "Blacklist. Declined, then the call was cut."
     },
     "console.end_spam": {
       "status": "ai_checked",
@@ -1921,15 +1921,15 @@
     },
     "console.d_block_ok": {
       "status": "ai_checked",
-      "back": "Add to Blacklist"
+      "back": "Add to the blacklist"
     },
     "console.d_block_done": {
       "status": "ai_checked",
-      "back": "{num} is now on the Blacklist"
+      "back": "{num} is on the blacklist now"
     },
     "console.d_blocked_already": {
       "status": "ai_checked",
-      "back": "{num} is already on the Blacklist"
+      "back": "{num} was already on the blacklist"
     },
     "console.d_copy_link": {
       "status": "ai_checked",
@@ -3129,7 +3129,7 @@
     },
     "console.g_blocked_d": {
       "status": "ai_checked",
-      "back": "Played when a call from the Blacklist or a hidden number is turned away. Manage the Blacklist in “Contacts”."
+      "back": "Played when a call from the blacklist or a hidden number is declined. Manage the blacklist under Contacts."
     },
     "console.b_reason": {
       "status": "ai_checked",
@@ -4656,11 +4656,11 @@
     },
     "console.er_list": {
       "status": "ai_checked",
-      "back": "Your errands"
+      "back": "Calls on your behalf"
     },
     "console.er_empty_title": {
       "status": "ai_checked",
-      "back": "No errands yet"
+      "back": "No call on your behalf yet"
     },
     "console.er_st_queued": {
       "status": "ai_checked",
@@ -4904,7 +4904,7 @@
     },
     "console.er_delete_t": {
       "status": "ai_checked",
-      "back": "Delete this errand?"
+      "back": "Delete this call on your behalf?"
     },
     "console.er_delete_b": {
       "status": "ai_checked",
@@ -4996,11 +4996,11 @@
     },
     "console.ct_tab_whitelist": {
       "status": "ai_checked",
-      "back": "Whitelist"
+      "back": "The whitelist"
     },
     "console.ct_tab_blacklist": {
       "status": "ai_checked",
-      "back": "Blacklist"
+      "back": "The blacklist"
     },
     "console.ct_tab_stall": {
       "status": "ai_checked",
@@ -5016,11 +5016,11 @@
     },
     "console.ct_kind_whitelist": {
       "status": "ai_checked",
-      "back": "Whitelist (can transfer)"
+      "back": "Whitelist (can be transferred)"
     },
     "console.ct_kind_blacklist": {
       "status": "ai_checked",
-      "back": "Blacklist (turned away, no AI)"
+      "back": "Blacklist (the call is declined at once, not by the AI)"
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
@@ -5304,7 +5304,7 @@
     },
     "console.bl_mode": {
       "status": "ai_checked",
-      "back": "When someone on the Blacklist calls:"
+      "back": "When a person on the blacklist calls:"
     },
     "console.bl_voice_link": {
       "status": "ai_checked",
@@ -5312,7 +5312,7 @@
     },
     "console.ct_bad_prefix": {
       "status": "ai_checked",
-      "back": "Only Blacklist numbers can end with *, with at least 3 digits before * (leading zeros don't count)."
+      "back": "Only a blacklist number may end with *, with at least 3 digits before the * (leading zeros do not count)."
     },
     "console.tab_sms": {
       "status": "ai_checked",
@@ -5656,7 +5656,7 @@
     },
     "console.bk_item_contacts": {
       "status": "ai_checked",
-      "back": "Contacts, Blacklist and Whitelist"
+      "back": "Contacts, the blacklist and the whitelist"
     },
     "console.bk_item_numbers": {
       "status": "ai_checked",
@@ -5956,7 +5956,7 @@
     },
     "console.f_wl_who_wl": {
       "status": "ai_checked",
-      "back": "Whitelist"
+      "back": "The whitelist"
     },
     "console.f_wl_who_contacts": {
       "status": "ai_checked",
@@ -6644,7 +6644,7 @@
     },
     "console.m_sync_starred": {
       "status": "ai_checked",
-      "back": "Starred contacts join the Whitelist"
+      "back": "Starred contacts are added to the whitelist"
     },
     "console.m_takeover": {
       "status": "ai_checked",
@@ -7092,11 +7092,11 @@
     },
     "console.bk_warn_new_whitelist": {
       "status": "ai_checked",
-      "back": "Adds {n} to the Whitelist. Confirm you know them."
+      "back": "{n} will be added to the whitelist. Make sure you know them."
     },
     "console.bk_warn_new_blacklist": {
       "status": "ai_checked",
-      "back": "Adds {n} to the Blacklist. Those calls are rejected."
+      "back": "{n} will be added to the blacklist. Those calls will be declined."
     },
     "console.bk_warn_new_contacts": {
       "status": "ai_checked",
@@ -7104,7 +7104,7 @@
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "back": "Removes {n} from the Blacklist or the Stall list."
+      "back": "Removes {n} from the blacklist or the keep-them-talking list."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -7476,15 +7476,15 @@
     },
     "console.m_nset_evt_ai_question_d": {
       "status": "ai_checked",
-      "back": "Ask you to decide during an AI errand call."
+      "back": "During an AI call on your behalf, it asks you to decide."
     },
     "console.m_nset_evt_errand_result": {
       "status": "ai_checked",
-      "back": "Result of the AI's task"
+      "back": "Result of a call on your behalf"
     },
     "console.m_nset_evt_errand_result_d": {
       "status": "ai_checked",
-      "back": "Send the outcome after AI finishes an errand call."
+      "back": "Sends the result after the AI call on your behalf ends."
     },
     "console.m_nset_evt_important_call": {
       "status": "ai_checked",
@@ -7492,7 +7492,7 @@
     },
     "console.m_nset_evt_important_call_d": {
       "status": "ai_checked",
-      "back": "Alert right away when someone on your Whitelist calls."
+      "back": "Alerts you at once when someone on your whitelist calls."
     },
     "console.m_nset_evt_reminder": {
       "status": "ai_checked",
@@ -7720,7 +7720,7 @@
     },
     "notify.n_live_evt_errand_result": {
       "status": "ai_checked",
-      "back": "AI errand results"
+      "back": "Results of calls on your behalf"
     },
     "notify.n_live_evt_important_call": {
       "status": "ai_checked",
@@ -8524,7 +8524,7 @@
     },
     "chat.cmd_white": {
       "status": "ai_checked",
-      "back": "Add to whitelist"
+      "back": "Add to the whitelist"
     },
     "chat.cmd_white_args": {
       "status": "ai_checked",
@@ -8636,7 +8636,7 @@
     },
     "chat.list_white": {
       "status": "ai_checked",
-      "back": "Added to whitelist: {1}"
+      "back": "Added to the whitelist: {1}"
     },
     "chat.live": {
       "status": "ai_checked",
@@ -8928,7 +8928,7 @@
     },
     "errand.er_title": {
       "status": "ai_checked",
-      "back": "An AI errand call"
+      "back": "An AI call on your behalf"
     },
     "errand.plan_e_bad_grab_min": {
       "status": "ai_checked",
@@ -8976,7 +8976,7 @@
     },
     "errand.plan_e_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls aren't over yet. Cancel some or wait until they end."
+      "back": "{max} calls on your behalf are not finished yet. Cancel some or wait until they finish."
     },
     "errand.plan_grab": {
       "status": "ai_checked",

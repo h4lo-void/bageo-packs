@@ -337,7 +337,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "the system judged it a sales / scam call ({t}); stalling is off, so the AI answered as usual",
+      "back": "the system took it as a sales or scam call ({t}); because keeping them talking is off, the AI answered normally",
       "note": "fixed: garbled wording"
     },
     "notify.h_stall_released": {
@@ -2067,7 +2067,7 @@
     },
     "console.ev_persona_scam_detected": {
       "status": "ai_checked",
-      "back": "Judged sales / scam (stalling off)"
+      "back": "Taken as sales or a scam (keeping them talking is off)"
     },
     "console.f_scam_blind": {
       "status": "ai_checked",
@@ -5485,7 +5485,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Older calls, texts, errands and to-dos are deleted."
+      "back": "Older calls, messages, calls in your place and to-dos are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -6252,7 +6252,7 @@
     },
     "console.lang_partial": {
       "status": "ai_checked",
-      "back": "Not yet: stall, scenario hints, and samples."
+      "back": "Not yet: keeping them talking, scenario hints and samples."
     },
     "console.lang_load_failed": {
       "status": "ai_checked",
@@ -6452,7 +6452,7 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Older calls, recordings, errands and to-dos are deleted."
+      "back": "Older calls, recordings, calls in your place and to-dos are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
@@ -7112,7 +7112,7 @@
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "back": "Removes {n} from the Blacklist or the Stall list."
+      "back": "Removes {n} from the blacklist or the keep-them-talking list."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -8500,7 +8500,7 @@
     },
     "chat.cmd_stall": {
       "status": "ai_checked",
-      "back": "Add to stall list"
+      "back": "Add to the keep-them-talking list"
     },
     "chat.cmd_stall_args": {
       "status": "ai_checked",
@@ -8524,7 +8524,7 @@
     },
     "chat.cmd_unblock": {
       "status": "ai_checked",
-      "back": "Remove from blacklist / stall list"
+      "back": "Remove from the blacklist / keep-them-talking list"
     },
     "chat.cmd_unblock_args": {
       "status": "ai_checked",
@@ -8636,7 +8636,7 @@
     },
     "chat.list_stall": {
       "status": "ai_checked",
-      "back": "Added to the stall list: {1}"
+      "back": "Added to the keep-them-talking list: {1}"
     },
     "chat.list_unblocked": {
       "status": "ai_checked",
@@ -8936,7 +8936,7 @@
     },
     "errand.er_title": {
       "status": "ai_checked",
-      "back": "The AI's errand call"
+      "back": "An AI call in your place"
     },
     "errand.plan_e_bad_grab_min": {
       "status": "ai_checked",
@@ -8984,7 +8984,7 @@
     },
     "errand.plan_e_too_many_open": {
       "status": "ai_checked",
-      "back": "{max} AI calls haven't ended yet. Call some off, or wait until they end."
+      "back": "{max} calls in your place are not finished yet. Cancel some, or wait."
     },
     "errand.plan_grab": {
       "status": "ai_checked",
