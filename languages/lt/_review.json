@@ -331,7 +331,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "the system judged it a sales / scam call ({t}); stalling is off, so the AI answered as usual"
+      "back": "the system judged it sales / scam ({t}); time stalling is off, so the AI answered as usual"
     },
     "notify.h_stall_released": {
       "status": "ai_checked",
@@ -567,7 +567,7 @@
     },
     "notify.s_stall_reply": {
       "status": "ai_checked",
-      "back": "Stuck for about {}"
+      "back": "Stalled for about {}"
     },
     "notify.s_stall_topic": {
       "status": "ai_checked",
@@ -1891,7 +1891,7 @@
     },
     "console.end_spam": {
       "status": "ai_checked",
-      "back": "Sales or scam. The AI stalled them."
+      "back": "Sales or scam. The AI stalled their time."
     },
     "console.end_normal": {
       "status": "ai_checked",
@@ -2051,7 +2051,7 @@
     },
     "console.ev_persona_scam_detected": {
       "status": "ai_checked",
-      "back": "Judged sales or a scam (without keeping them talking)"
+      "back": "Judged: sales / scam (without time stalling)"
     },
     "console.f_scam_blind": {
       "status": "ai_checked",
@@ -3251,7 +3251,7 @@
     },
     "console.rc_errands": {
       "status": "ai_checked",
-      "back": "AI calls per chat per hour"
+      "back": "AI calls on your behalf per chat per hour"
     },
     "console.rc_errands_h": {
       "status": "ai_checked",
@@ -3303,7 +3303,7 @@
     },
     "console.mcp_errands": {
       "status": "ai_checked",
-      "back": "Most AI calls per hour"
+      "back": "Most AI calls on your behalf per hour"
     },
     "console.mcp_errands_h": {
       "status": "ai_checked",
@@ -4887,7 +4887,7 @@
     },
     "console.er_delete_t": {
       "status": "ai_checked",
-      "back": "Delete this call for you?"
+      "back": "Delete this call made on your behalf?"
     },
     "console.er_delete_b": {
       "status": "ai_checked",
@@ -4939,7 +4939,7 @@
     },
     "console.er_err_not_found": {
       "status": "ai_checked",
-      "back": "That errand or contact is gone."
+      "back": "That call made on your behalf or contact no longer exists."
     },
     "console.er_err_busy": {
       "status": "ai_checked",
@@ -4959,7 +4959,7 @@
     },
     "console.f_er_identity_h": {
       "status": "ai_checked",
-      "back": "You can still change it for each errand."
+      "back": "You can still change it for each call made on your behalf."
     },
     "console.er_id_opt_assistant": {
       "status": "ai_checked",
@@ -4987,7 +4987,7 @@
     },
     "console.ct_tab_stall": {
       "status": "ai_checked",
-      "back": "Holding by a call"
+      "back": "Time-stalling list"
     },
     "console.ct_kind": {
       "status": "ai_checked",
@@ -5007,7 +5007,7 @@
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
-      "back": "Holding by a call"
+      "back": "Time-stalling list"
     },
     "console.wl_call_terms_full": {
       "status": "ai_checked",
@@ -5463,7 +5463,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Older calls, texts, errands and to-dos are deleted."
+      "back": "Older calls, SMS, AI calls made on your behalf and tasks are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -6227,7 +6227,7 @@
     },
     "console.lang_partial": {
       "status": "ai_checked",
-      "back": "Not yet: stall, scenario hints, and samples."
+      "back": "Not yet: time stalling, scenario hints and samples."
     },
     "console.lang_load_failed": {
       "status": "ai_checked",
@@ -6427,7 +6427,7 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Older calls, recordings, errands and to-dos are deleted."
+      "back": "Older calls, recordings, AI calls made on your behalf and tasks are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
@@ -7087,7 +7087,7 @@
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "back": "Removes {n} from the blacklist or from keep-them-talking."
+      "back": "Removed from the Blacklist or the time-stalling list: {n}."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -7459,7 +7459,7 @@
     },
     "console.m_nset_evt_ai_question_d": {
       "status": "ai_checked",
-      "back": "Asks you to decide during a call for an errand the AI is doing."
+      "back": "Asks you to decide during an AI call made on your behalf."
     },
     "console.m_nset_evt_errand_result": {
       "status": "ai_checked",
@@ -8303,7 +8303,7 @@
     },
     "console.vb_stall": {
       "status": "ai_checked",
-      "back": "Holding by a call"
+      "back": "Time-stalling list"
     },
     "console.mcp_actions": {
       "status": "ai_checked",
@@ -8403,7 +8403,7 @@
     },
     "chat.cmd_cancel": {
       "status": "ai_checked",
-      "back": "Stop an AI call"
+      "back": "Stop an AI call made on your behalf"
     },
     "chat.cmd_cancel_args": {
       "status": "ai_checked",
@@ -8475,7 +8475,7 @@
     },
     "chat.cmd_stall": {
       "status": "ai_checked",
-      "back": "Add to keep-them-talking"
+      "back": "Add to the time-stalling list"
     },
     "chat.cmd_stall_args": {
       "status": "ai_checked",
@@ -8499,7 +8499,7 @@
     },
     "chat.cmd_unblock": {
       "status": "ai_checked",
-      "back": "Remove from the blacklist / keep-them-talking"
+      "back": "Remove from blacklist / time-stalling list"
     },
     "chat.cmd_unblock_args": {
       "status": "ai_checked",
@@ -8531,7 +8531,7 @@
     },
     "chat.e_busy": {
       "status": "ai_checked",
-      "back": "That AI call is still under way."
+      "back": "This AI call made on your behalf is still going."
     },
     "chat.e_decided": {
       "status": "ai_checked",
@@ -8559,7 +8559,7 @@
     },
     "chat.e_nothing_to_answer": {
       "status": "ai_checked",
-      "back": "No AI call is waiting for your answer right now. Send /help for the commands."
+      "back": "No AI call made on your behalf is waiting for your answer now. Send /help for commands."
     },
     "chat.e_too_long": {
       "status": "ai_checked",
@@ -8611,7 +8611,7 @@
     },
     "chat.list_stall": {
       "status": "ai_checked",
-      "back": "Added to keep-them-talking: {1}"
+      "back": "Added to the time-stalling list: {1}"
     },
     "chat.list_unblocked": {
       "status": "ai_checked",
@@ -8723,7 +8723,7 @@
     },
     "chat.started": {
       "status": "ai_checked",
-      "back": "AI call to {1}: {2}"
+      "back": "AI call on your behalf to {1}: {2}"
     },
     "chat.summary": {
       "status": "ai_checked",

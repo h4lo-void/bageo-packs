@@ -498,8 +498,7 @@
     },
     "notify.s_todo": {
       "status": "ai_checked",
-      "back": "Items waiting for your decision",
-      "note": "'Tindak lanjut' (follow-up) chosen for the to-do label; used in three h_urgent lines."
+      "back": "Needs a decision"
     },
     "notify.s_unclear": {
       "status": "ai_checked",
@@ -543,7 +542,7 @@
     },
     "notify.tc_ignored_task": {
       "status": "ai_checked",
-      "back": "A waiting decision was ignored"
+      "back": "Needs a decision: ignored"
     },
     "notify.tc_in_progress": {
       "status": "ai_checked",
@@ -559,7 +558,7 @@
     },
     "notify.tc_task": {
       "status": "ai_checked",
-      "back": "Items waiting for your decision"
+      "back": "Needs a decision"
     },
     "notify.tc_transcript": {
       "status": "ai_checked",
@@ -1513,7 +1512,7 @@
     },
     "console.sl_todo": {
       "status": "ai_checked",
-      "back": "Items waiting for your decision"
+      "back": "Needs a decision"
     },
     "console.d_pending": {
       "status": "ai_checked",
@@ -1569,7 +1568,7 @@
     },
     "console.ap_panel": {
       "status": "ai_checked",
-      "back": "Items waiting for your decision"
+      "back": "Needs a decision"
     },
     "console.ap_confirm": {
       "status": "ai_checked",
@@ -4309,7 +4308,7 @@
     },
     "console.err_task_not_found": {
       "status": "ai_checked",
-      "back": "That waiting decision is gone."
+      "back": "That decision item no longer exists."
     },
     "console.err_fulfill_failed": {
       "status": "ai_checked",
@@ -4529,7 +4528,7 @@
     },
     "console.tab_errands": {
       "status": "ai_checked",
-      "back": "In your name"
+      "back": "Calls on your behalf"
     },
     "console.er_new": {
       "status": "ai_checked",
@@ -4662,8 +4661,7 @@
     },
     "console.er_empty_title": {
       "status": "ai_checked",
-      "back": "No AI representing you yet",
-      "note": "fixed: tugas meant to-dos"
+      "back": "No calls on your behalf yet"
     },
     "console.er_st_queued": {
       "status": "ai_checked",
@@ -4908,8 +4906,7 @@
     },
     "console.er_delete_t": {
       "status": "ai_checked",
-      "back": "Delete this AI call in your name?",
-      "note": "fixed: same name as the tab"
+      "back": "Delete the AI call on your behalf?"
     },
     "console.er_delete_b": {
       "status": "ai_checked",
@@ -4961,7 +4958,7 @@
     },
     "console.er_err_not_found": {
       "status": "ai_checked",
-      "back": "That errand or contact is gone."
+      "back": "The AI call on your behalf or the contact is gone."
     },
     "console.er_err_busy": {
       "status": "ai_checked",
@@ -4981,7 +4978,7 @@
     },
     "console.f_er_identity_h": {
       "status": "ai_checked",
-      "back": "You can still change it for each errand."
+      "back": "Can still be changed for each AI call on your behalf."
     },
     "console.er_id_opt_assistant": {
       "status": "ai_checked",
@@ -5489,7 +5486,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Older calls, texts, errands and to-dos are deleted."
+      "back": "Old calls, SMS, AI calls on your behalf and items needing a decision are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -5598,7 +5595,7 @@
     },
     "console.bk_calls_h": {
       "status": "ai_checked",
-      "back": "Texts and the decisions-waiting list are saved too. The file gets much larger."
+      "back": "SMS and the Needs a decision list are saved too. The file gets much larger."
     },
     "console.bk_files": {
       "status": "ai_checked",
@@ -5678,7 +5675,7 @@
     },
     "console.bk_item_errands": {
       "status": "ai_checked",
-      "back": "AI calls in your name"
+      "back": "AI calls on your behalf"
     },
     "console.bk_item_calls": {
       "status": "ai_checked",
@@ -5690,7 +5687,7 @@
     },
     "console.bk_item_tasks": {
       "status": "ai_checked",
-      "back": "Items waiting for your decision"
+      "back": "Items needing a decision"
     },
     "console.bk_item_n": {
       "status": "ai_checked",
@@ -6468,7 +6465,7 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Older calls, recordings, errands and to-dos are deleted."
+      "back": "Old calls, recordings, AI calls on your behalf and items needing a decision are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
@@ -8444,7 +8441,7 @@
     },
     "chat.cmd_cancel": {
       "status": "ai_checked",
-      "back": "Stop the AI call representing you"
+      "back": "Stop an AI call on your behalf"
     },
     "chat.cmd_cancel_args": {
       "status": "ai_checked",
@@ -8468,7 +8465,7 @@
     },
     "chat.cmd_errand": {
       "status": "ai_checked",
-      "back": "Have the AI make a call for you"
+      "back": "Have the AI call on your behalf"
     },
     "chat.cmd_errand_args": {
       "status": "ai_checked",
@@ -8532,7 +8529,7 @@
     },
     "chat.cmd_tasks": {
       "status": "ai_checked",
-      "back": "Decisions that are waiting"
+      "back": "Items awaiting a decision"
     },
     "chat.cmd_tasks_args": {
       "status": "ai_checked",
@@ -8576,7 +8573,7 @@
     },
     "chat.e_decided": {
       "status": "ai_checked",
-      "back": "That decision has already been made."
+      "back": "That item needing a decision is already settled."
     },
     "chat.e_no_phone": {
       "status": "ai_checked",
@@ -8608,7 +8605,7 @@
     },
     "chat.errands_head": {
       "status": "ai_checked",
-      "back": "In your name"
+      "back": "Calls on your behalf"
     },
     "chat.expired": {
       "status": "ai_checked",
@@ -8720,7 +8717,7 @@
     },
     "chat.no_errands": {
       "status": "ai_checked",
-      "back": "No AI calls representing you yet."
+      "back": "No AI calls on your behalf yet."
     },
     "chat.no_phones": {
       "status": "ai_checked",
@@ -8772,7 +8769,7 @@
     },
     "chat.tasks_head": {
       "status": "ai_checked",
-      "back": "Decisions that are waiting"
+      "back": "Items awaiting a decision"
     },
     "chat.tasks_how": {
       "status": "ai_checked",
