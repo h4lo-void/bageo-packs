@@ -8365,6 +8365,442 @@
     "console.mcp_actions_h": {
       "status": "ai_checked",
       "back": "Tasks, answers, phone mode, lists."
+    },
+    "chat.answered": {
+      "status": "ai_checked",
+      "back": "Your answer went to the AI."
+    },
+    "chat.ask_answer": {
+      "status": "ai_checked",
+      "back": "Answer the AI's question:\n“{1}”?"
+    },
+    "chat.ask_confirm": {
+      "status": "ai_checked",
+      "back": "Accept this to-do?\n{1}"
+    },
+    "chat.ask_errand": {
+      "status": "ai_checked",
+      "back": "Have the AI call {1} to:\n{2}"
+    },
+    "chat.ask_ignore": {
+      "status": "ai_checked",
+      "back": "Ignore this to-do?\n{1}"
+    },
+    "chat.ask_mode": {
+      "status": "ai_checked",
+      "back": "Switch {1} to “{2}”?"
+    },
+    "chat.ask_say": {
+      "status": "ai_checked",
+      "back": "Tell the AI on the call:\n“{1}”?"
+    },
+    "chat.busy_line": {
+      "status": "ai_checked",
+      "back": "in a call"
+    },
+    "chat.calls_head": {
+      "status": "ai_checked",
+      "back": "Calls"
+    },
+    "chat.cancelled": {
+      "status": "ai_checked",
+      "back": "Stopped: {1}"
+    },
+    "chat.closed": {
+      "status": "ai_checked",
+      "back": "Timed out; the AI went on."
+    },
+    "chat.cmd_answer": {
+      "status": "ai_checked",
+      "back": "Answer the question the AI asked you"
+    },
+    "chat.cmd_answer_args": {
+      "status": "ai_checked",
+      "back": "<text>"
+    },
+    "chat.cmd_block": {
+      "status": "ai_checked",
+      "back": "Add to blacklist"
+    },
+    "chat.cmd_block_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/reason]"
+    },
+    "chat.cmd_call": {
+      "status": "ai_checked",
+      "back": "View one call"
+    },
+    "chat.cmd_call_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_calls": {
+      "status": "ai_checked",
+      "back": "Recent calls"
+    },
+    "chat.cmd_calls_args": {
+      "status": "ai_checked",
+      "back": "[count] [date] [filter] [keyword]"
+    },
+    "chat.cmd_cancel": {
+      "status": "ai_checked",
+      "back": "Stop an AI call"
+    },
+    "chat.cmd_cancel_args": {
+      "status": "ai_checked",
+      "back": "[#]"
+    },
+    "chat.cmd_confirm": {
+      "status": "ai_checked",
+      "back": "Accept a to-do"
+    },
+    "chat.cmd_confirm_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_contacts": {
+      "status": "ai_checked",
+      "back": "Find a contact"
+    },
+    "chat.cmd_contacts_args": {
+      "status": "ai_checked",
+      "back": "<name>"
+    },
+    "chat.cmd_errand": {
+      "status": "ai_checked",
+      "back": "Have the AI make a call for you"
+    },
+    "chat.cmd_errand_args": {
+      "status": "ai_checked",
+      "back": "<number or contact> <what to get done>"
+    },
+    "chat.cmd_errands": {
+      "status": "ai_checked",
+      "back": "AI calls and their results"
+    },
+    "chat.cmd_errands_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_help": {
+      "status": "ai_checked",
+      "back": "List the commands"
+    },
+    "chat.cmd_help_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_ignore": {
+      "status": "ai_checked",
+      "back": "Ignore a to-do"
+    },
+    "chat.cmd_ignore_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_mode": {
+      "status": "ai_checked",
+      "back": "Switch answering mode"
+    },
+    "chat.cmd_mode_args": {
+      "status": "ai_checked",
+      "back": "<phone> ai|normal"
+    },
+    "chat.cmd_say": {
+      "status": "ai_checked",
+      "back": "Tell the AI something during its call"
+    },
+    "chat.cmd_say_args": {
+      "status": "ai_checked",
+      "back": "[#] <text>"
+    },
+    "chat.cmd_stall": {
+      "status": "ai_checked",
+      "back": "Add to stall list"
+    },
+    "chat.cmd_stall_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/note]"
+    },
+    "chat.cmd_status": {
+      "status": "ai_checked",
+      "back": "Bageo and phone status"
+    },
+    "chat.cmd_status_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_tasks": {
+      "status": "ai_checked",
+      "back": "Pending to-dos"
+    },
+    "chat.cmd_tasks_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_unblock": {
+      "status": "ai_checked",
+      "back": "Remove from blacklist / stall list"
+    },
+    "chat.cmd_unblock_args": {
+      "status": "ai_checked",
+      "back": "<number>"
+    },
+    "chat.cmd_white": {
+      "status": "ai_checked",
+      "back": "Add to whitelist"
+    },
+    "chat.cmd_white_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/note]"
+    },
+    "chat.confirm_how": {
+      "status": "ai_checked",
+      "back": "Reply 1 to go ahead, 2 to drop ({1}, 2 min)."
+    },
+    "chat.contacts_head": {
+      "status": "ai_checked",
+      "back": "Contacts"
+    },
+    "chat.dropped": {
+      "status": "ai_checked",
+      "back": "Dropped."
+    },
+    "chat.e_bad_number": {
+      "status": "ai_checked",
+      "back": "Invalid number."
+    },
+    "chat.e_busy": {
+      "status": "ai_checked",
+      "back": "That AI call is still under way."
+    },
+    "chat.e_decided": {
+      "status": "ai_checked",
+      "back": "That to-do was already decided."
+    },
+    "chat.e_no_phone": {
+      "status": "ai_checked",
+      "back": "No AI-mode phone connected."
+    },
+    "chat.e_no_sim": {
+      "status": "ai_checked",
+      "back": "No connected phone has a SIM for this country."
+    },
+    "chat.e_no_task": {
+      "status": "ai_checked",
+      "back": "Tell the AI what to do on the call."
+    },
+    "chat.e_not_allowed": {
+      "status": "ai_checked",
+      "back": "Emergency, short and premium-rate numbers are never dialed."
+    },
+    "chat.e_not_on_call": {
+      "status": "ai_checked",
+      "back": "That call is no longer active."
+    },
+    "chat.e_nothing_to_answer": {
+      "status": "ai_checked",
+      "back": "No AI call is waiting for your answer right now. Send /help for the commands."
+    },
+    "chat.e_too_long": {
+      "status": "ai_checked",
+      "back": "That text is too long."
+    },
+    "chat.errands_head": {
+      "status": "ai_checked",
+      "back": "AI calls"
+    },
+    "chat.expired": {
+      "status": "ai_checked",
+      "back": "Confirmation expired. Send the command again."
+    },
+    "chat.failed": {
+      "status": "ai_checked",
+      "back": "That didn't work ({1})."
+    },
+    "chat.finish_first": {
+      "status": "ai_checked",
+      "back": "Finish the card already waiting (reply 1 or 2)."
+    },
+    "chat.help_free": {
+      "status": "ai_checked",
+      "back": "Or just type what you need (e.g. “who called yesterday?”). Key actions ask first."
+    },
+    "chat.help_head": {
+      "status": "ai_checked",
+      "back": "Commands:"
+    },
+    "chat.help_more": {
+      "status": "ai_checked",
+      "back": "All commands: "
+    },
+    "chat.help_url": {
+      "status": "ai_checked",
+      "back": "https://github.com/h4lo-void/bageo-call/blob/main/docs/en/CHAT_COMMANDS.md"
+    },
+    "chat.hidden": {
+      "status": "ai_checked",
+      "back": "Hidden number"
+    },
+    "chat.hint": {
+      "status": "ai_checked",
+      "back": "I didn't get that. Send /help for the commands."
+    },
+    "chat.list_blocked": {
+      "status": "ai_checked",
+      "back": "Added to blacklist: {1}"
+    },
+    "chat.list_stall": {
+      "status": "ai_checked",
+      "back": "Added to the stall list: {1}"
+    },
+    "chat.list_unblocked": {
+      "status": "ai_checked",
+      "back": "Removed from list: {1}"
+    },
+    "chat.list_white": {
+      "status": "ai_checked",
+      "back": "Added to whitelist: {1}"
+    },
+    "chat.live": {
+      "status": "ai_checked",
+      "back": "Calls in progress: {1}"
+    },
+    "chat.many_contacts": {
+      "status": "ai_checked",
+      "back": "Multiple matches: {1}. Enter the number or full name."
+    },
+    "chat.mode_ai": {
+      "status": "ai_checked",
+      "back": "AI answers"
+    },
+    "chat.mode_done": {
+      "status": "ai_checked",
+      "back": "{1}: {2}"
+    },
+    "chat.mode_failed": {
+      "status": "ai_checked",
+      "back": "{1} was not switched: {2}"
+    },
+    "chat.mode_normal": {
+      "status": "ai_checked",
+      "back": "normal phone"
+    },
+    "chat.mode_why_in_call": {
+      "status": "ai_checked",
+      "back": "it is in a call"
+    },
+    "chat.mode_why_offline": {
+      "status": "ai_checked",
+      "back": "the phone is offline"
+    },
+    "chat.mode_why_timeout": {
+      "status": "ai_checked",
+      "back": "phone didn't respond"
+    },
+    "chat.mode_why_unsupported": {
+      "status": "ai_checked",
+      "back": "app doesn't support switching"
+    },
+    "chat.no": {
+      "status": "ai_checked",
+      "back": "Drop"
+    },
+    "chat.no_calls": {
+      "status": "ai_checked",
+      "back": "No calls match."
+    },
+    "chat.no_contact": {
+      "status": "ai_checked",
+      "back": "“{1}” not found."
+    },
+    "chat.no_contacts": {
+      "status": "ai_checked",
+      "back": "No contact matches."
+    },
+    "chat.no_errands": {
+      "status": "ai_checked",
+      "back": "No AI calls yet."
+    },
+    "chat.no_phones": {
+      "status": "ai_checked",
+      "back": "No phone connected to Bageo."
+    },
+    "chat.no_summary": {
+      "status": "ai_checked",
+      "back": "(no summary yet)"
+    },
+    "chat.no_tasks": {
+      "status": "ai_checked",
+      "back": "No pending to-dos."
+    },
+    "chat.not_found": {
+      "status": "ai_checked",
+      "back": "“{1}” not found. Check the number in /calls, /tasks or /errands."
+    },
+    "chat.offline": {
+      "status": "ai_checked",
+      "back": "offline"
+    },
+    "chat.open": {
+      "status": "ai_checked",
+      "back": "Open in the console"
+    },
+    "chat.phones": {
+      "status": "ai_checked",
+      "back": "Phones"
+    },
+    "chat.question": {
+      "status": "ai_checked",
+      "back": "The AI on the call to {1} asks you:\n{2}"
+    },
+    "chat.question_how": {
+      "status": "ai_checked",
+      "back": "Tap an answer or reply to this message within {1} seconds."
+    },
+    "chat.said": {
+      "status": "ai_checked",
+      "back": "Sent to the AI."
+    },
+    "chat.started": {
+      "status": "ai_checked",
+      "back": "AI call to {1}: {2}"
+    },
+    "chat.summary": {
+      "status": "ai_checked",
+      "back": "Summary"
+    },
+    "chat.tasks_head": {
+      "status": "ai_checked",
+      "back": "Pending to-dos"
+    },
+    "chat.tasks_how": {
+      "status": "ai_checked",
+      "back": "/confirm # to accept, /ignore # to ignore"
+    },
+    "chat.too_many": {
+      "status": "ai_checked",
+      "back": "Hourly limit ({1} calls) reached. Try later or use the console."
+    },
+    "chat.transcript": {
+      "status": "ai_checked",
+      "back": "Transcript (excerpt)"
+    },
+    "chat.untranslated": {
+      "status": "ai_checked",
+      "back": "Original"
+    },
+    "chat.usage": {
+      "status": "ai_checked",
+      "back": "Use: {1}"
+    },
+    "chat.use_button": {
+      "status": "ai_checked",
+      "back": "Press the button on the card to answer."
+    },
+    "chat.yes": {
+      "status": "ai_checked",
+      "back": "Go ahead"
     }
   }
 }
