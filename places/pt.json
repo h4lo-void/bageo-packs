@@ -73,6 +73,14 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually",
+        "optional_add": [
+          "birth_date",
+          "email"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "大型私立醫院（CUF、Luz、Lusíadas）總機有按鍵選單；獨立牙醫與私人診所可直接電話預約。",
       "for_whom_matters": true,
@@ -315,6 +323,10 @@
       "sensitive_asked": []
     },
     "hotel": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "sometimes"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "鄉村莊園（Turismo Rural / Quinta）與精品旅宿電話友善；連鎖飯店有按鍵總機且需信用卡擔保。",
       "for_whom_matters": true,

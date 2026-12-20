@@ -29,6 +29,11 @@
   "id_tip": "A clinic may ask for a birth date (생년월일) or, more rarely, a resident number (주민등록번호) or health-insurance details. The owner decides on the spot; do not volunteer the resident number.",
   "types": {
     "restaurant": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never",
+        "deposit": "sometimes"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "熱門餐廳多改用 CatchTable 現場候位或 Naver 預約訂金制；一般烤肉店、聚餐餐廳與日料仍可電話訂位。",
       "for_whom_matters": false,
@@ -116,6 +121,11 @@
       ]
     },
     "beauty": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never",
+        "deposit": "sometimes"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "韓國個人美甲、美睫工作室常採用100%預約金轉帳制（예약금），電話可能被要求改傳 KakaoTalk 匯款。",
       "for_whom_matters": true,
@@ -155,6 +165,10 @@
       ]
     },
     "repair": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "三星/LG/現代起亞官方服務中心為全國 ARS 按鍵專線；社區修車廠（카센터）與私修店可直接打。",
       "for_whom_matters": false,
@@ -387,6 +401,10 @@
       ]
     },
     "activity": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "密室逃脫、無人練習室與熱門球場多採線上預付；KTV（노래방）、螢幕高爾夫（스크린골프）常接電話訂房。",
       "for_whom_matters": false,
@@ -425,6 +443,10 @@
       ]
     },
     "home_service": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "到府服務須提供完整道路名地址與棟/號（동·호수）；大樓常有共同玄關密碼但 AI 絕不可代給。",
       "for_whom_matters": false,
@@ -580,6 +602,10 @@
       ]
     },
     "transport": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "日常叫車用 Kakao T；地方鄉鎮コール택시（Call Taxi）、機場大型車接送與租車行可電話預約。",
       "for_whom_matters": true,

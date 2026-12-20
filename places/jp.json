@@ -33,6 +33,12 @@
   "id_tip": "Clinics routinely ask for your health insurance status via a My Number Card used as insurance card or a shikaku kakunin-sho (eligibility confirmation), and hotels or rentals may ask for a residence card (zairyu card) or passport. The owner always decides on the spot whether to provide them.",
   "types": {
     "restaurant": {
+      "checklist": {
+        "schema": 1,
+        "optional_add": [
+          "name_kana"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "拉麵店、平價連鎖店多不接受預約，高級料亭或主廚套餐常要求綁定信用卡或預付，並請避開午晚餐尖峰時段撥打。",
       "for_whom_matters": false,
@@ -89,6 +95,12 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "optional_add": [
+          "insurance"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "大型綜合醫院初診常需介紹信（紹介状）否則加收高額選定療養費，且診所常問出生年月日核對病歷，AI無法代答生日。",
       "for_whom_matters": true,
@@ -416,6 +428,10 @@
       ]
     },
     "hotel": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "sometimes"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "商務連鎖飯店常有語音選單且官網訂房較便宜，外國旅客入住依法需現場出示護照，電話中AI絕不報護照號。",
       "for_whom_matters": true,

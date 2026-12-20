@@ -37,6 +37,10 @@
   "id_tip": "A clinic may ask the national ID number (身分證字號) or the NHI card (健保卡) number to open the chart. The owner decides whether to provide either; do not read them unless they agree now.",
   "types": {
     "restaurant": {
+      "checklist": {
+        "schema": 1,
+        "deposit": "sometimes"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "許多排隊名店與連鎖店只收 inline 訂位或現場候位，大桌與高價餐廳常需綁卡或付訂金。",
       "for_whom_matters": false,
@@ -98,6 +102,13 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually",
+        "optional_add": [
+          "insurance"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "台灣診所掛號極常詢問身分證字號與生日（AI 不會提供），大醫院多為按鍵語音掛號，初診也常規定必須現場填表掛號。",
       "for_whom_matters": true,

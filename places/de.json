@@ -73,6 +73,10 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "sometimes"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "德國診所（Arztpraxis）電話開放時段極窄（常僅早上接聽，週三週五下午休診），且必問「公保或私保（gesetzlich oder privat）」。",
       "for_whom_matters": true,
@@ -324,6 +328,14 @@
       "sensitive_asked": []
     },
     "hotel": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "sometimes",
+        "name_form": "family_first",
+        "optional_add": [
+          "birth_date"
+        ]
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "鄉鎮 Gasthof / Pension 很習慣電話與 Email 訂房；城市連鎖飯店多有語音選單並要求信用卡擔保。",
       "for_whom_matters": true,

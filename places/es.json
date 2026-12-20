@@ -90,6 +90,10 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "公立醫療（Centro de Salud）掛號需健保卡號（SIP/CIP）或 App；私立診所與牙醫可電話約但常問保險公司與 DNI。",
       "for_whom_matters": true,
@@ -341,6 +345,15 @@
       "sensitive_asked": []
     },
     "hotel": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually",
+        "name_form": "two_surnames",
+        "optional_add": [
+          "birth_date",
+          "email"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "鄉村旅宿（Casa rural）與小型旅館（Hostal）常接電話，但多要求信用卡擔保或匯款訂金；大型飯店走總機。",
       "for_whom_matters": true,

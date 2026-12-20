@@ -39,6 +39,10 @@
   "id_tip": "A surgery may ask a date of birth plus an NHS number in the UK or a PPS number in Ireland, and car hire may ask a licence or DVLA check code. The owner decides whether to give any of these.",
   "types": {
     "restaurant": {
+      "checklist": {
+        "schema": 1,
+        "deposit": "sometimes"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "英國與愛爾蘭許多餐廳（特別是週末或4人以上）會傳簡訊連結要求綁信用卡作爽約擔保。",
       "for_whom_matters": false,
@@ -87,6 +91,13 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never",
+        "optional_add": [
+          "birth_date"
+        ]
+      },
       "phone_booking": "often",
       "before_dialing_zh": "英國 NHS GP 有冗長按鍵選單、僅收已註冊病患且必核對生日與地址；私人診所、愛爾蘭 GP 與牙醫較易預約但仍常問生日。",
       "for_whom_matters": true,

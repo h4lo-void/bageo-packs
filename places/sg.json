@@ -41,6 +41,10 @@
   "id_tip": "Clinics, hotels and some counters ask an NRIC or FIN; private specialists may ask an insurance policy number, and visitors are asked for a passport. Whether to provide it is always the owner's decision at the time.",
   "types": {
     "restaurant": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "商場熱門餐廳多走 Chope 或 SevenRooms 線上留卡號保證，部分平價小店與熟食中心不接受訂位。",
       "for_whom_matters": false,
@@ -89,6 +93,10 @@
       ]
     },
     "clinic": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "政府綜合診療所（Polyclinic）須透過 HealthHub 預約；私人家庭診所（GP）與牙醫可電話約但常問身分證號。",
       "for_whom_matters": true,
@@ -132,6 +140,10 @@
       ]
     },
     "beauty": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "sometimes"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "多數美甲、美睫與SPA對新客可能要求 PayNow 訂金保留時段。",
       "for_whom_matters": true,
@@ -171,6 +183,10 @@
       ]
     },
     "repair": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "授權維修中心（如Apple、原廠車廠）多需線上預約或有語音選單；工業區車行（Ubi/Sin Ming）與手機店可直撥。",
       "for_whom_matters": false,
@@ -356,6 +372,10 @@
       "sensitive_asked": []
     },
     "hotel": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "usually"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "多數星級飯店總機有按鍵分機且轉訂房組，通常官網或訂房網價格較優並需信用卡擔保。",
       "for_whom_matters": true,
@@ -398,6 +418,10 @@
       ]
     },
     "activity": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "公立運動場（ActiveSG）與多數體驗課皆須線上預付，KTV（Teo Heng等）、高爾夫練習場與包場可電話約。",
       "for_whom_matters": false,
@@ -436,6 +460,10 @@
       ]
     },
     "home_service": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "必須提供完整地址與郵遞區號（6位數），公寓（Condo）常需提前向保安登記車牌。",
       "for_whom_matters": false,
@@ -480,6 +508,10 @@
       ]
     },
     "pet": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "yes",
       "before_dialing_zh": "獸醫、寵物美容與寄宿皆需預約，寄宿必查疫苗紀錄。",
       "for_whom_matters": false,
@@ -591,6 +623,10 @@
       ]
     },
     "transport": {
+      "checklist": {
+        "schema": 1,
+        "id_asked": "never"
+      },
       "phone_booking": "often",
       "before_dialing_zh": "一般叫車多用 Grab、Gojek 或 CDG Zig App；電話主要用於機場大車接送（MaxiCab）或租車公司。",
       "for_whom_matters": true,
