@@ -334,7 +334,7 @@
     },
     "notify.h_scam_stalling_off": {
       "status": "ai_checked",
-      "back": "the system judged it was an advertising call / scam ({t}); the stalling conversation is turned off, so the AI answered normally"
+      "back": "the system judged it an ad / scam call ({t}); keeping them in the conversation is off, so the AI answered normally"
     },
     "notify.h_stall_released": {
       "status": "ai_checked",
@@ -350,15 +350,15 @@
     },
     "notify.h_urgent_failed": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent: the phone called the owner but did not reach them, and the AI told the caller the owner would call them soon; the call was not treated as advertising or a stalling scam, so the to-do is to phone them as soon as possible"
+      "back": "the caller said it was urgent: the phone called the owner but did not reach them, and the AI told the caller the owner would call back soon; the call was not treated as an ad or scam to be kept in the conversation, so the pending item is to call back as soon as possible"
     },
     "notify.h_urgent_merged": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent: the phone called the owner, who answered and was connected with the caller, and the AI left; the call was not treated as advertising or a stalling scam"
+      "back": "the caller said it was urgent: the phone called the owner, who answered and was connected with the caller, and the AI left; the call was not treated as an ad or scam to be kept in the conversation"
     },
     "notify.h_urgent_transfer": {
       "status": "ai_checked",
-      "back": "the caller said it was urgent and the owner was notified immediately; the call was not treated as advertising or a stalling scam, so the to-do is to call them as soon as possible"
+      "back": "the caller said it was urgent and the owner was notified at once; the call was not treated as an ad or scam to be kept in the conversation, so the pending item is to call them back as soon as possible"
     },
     "notify.list_sep": {
       "status": "ai_checked",
@@ -402,7 +402,7 @@
     },
     "notify.n_errand_ask_title": {
       "status": "ai_checked",
-      "back": "The AI call needs your answer"
+      "back": "The AI call on your behalf needs your answer"
     },
     "notify.n_errand_ask_to": {
       "status": "ai_checked",
@@ -1897,7 +1897,7 @@
     },
     "console.end_spam": {
       "status": "ai_checked",
-      "back": "Sales or scam. The AI stalled them."
+      "back": "Ad or scam. The AI kept them in the conversation."
     },
     "console.end_normal": {
       "status": "ai_checked",
@@ -2058,7 +2058,7 @@
     },
     "console.ev_persona_scam_detected": {
       "status": "ai_checked",
-      "back": "Judged advertising / fraud (stalling conversation inactive)"
+      "back": "Judged ad / scam (keeping them in the conversation is off)"
     },
     "console.f_scam_blind": {
       "status": "ai_checked",
@@ -3059,7 +3059,7 @@
     },
     "console.f_stall": {
       "status": "ai_checked",
-      "back": "Stalling conversation"
+      "back": "Keeping them in the conversation"
     },
     "console.f_stall_h": {
       "status": "ai_checked",
@@ -3261,11 +3261,11 @@
     },
     "console.rc_errands": {
       "status": "ai_checked",
-      "back": "Calls from the AI per chat per hour"
+      "back": "AI calls on your behalf per chat per hour"
     },
     "console.rc_errands_h": {
       "status": "ai_checked",
-      "back": "0 means no AI calls."
+      "back": "0 means no AI calls on your behalf."
     },
     "console.rc_msgs": {
       "status": "ai_checked",
@@ -3293,7 +3293,7 @@
     },
     "console.mcp_calls": {
       "status": "ai_checked",
-      "back": "Can it ask the AI for a call?"
+      "back": "May it ask for an AI call on your behalf?"
     },
     "console.mcp_c_off": {
       "status": "ai_checked",
@@ -3313,7 +3313,7 @@
     },
     "console.mcp_errands": {
       "status": "ai_checked",
-      "back": "Maximum calls from the AI per hour"
+      "back": "Maximum AI calls on your behalf per hour"
     },
     "console.mcp_errands_h": {
       "status": "ai_checked",
@@ -4525,7 +4525,7 @@
     },
     "console.tab_errands": {
       "status": "ai_checked",
-      "back": "Calls from the AI"
+      "back": "Calls instead of you"
     },
     "console.er_new": {
       "status": "ai_checked",
@@ -4653,11 +4653,11 @@
     },
     "console.er_list": {
       "status": "ai_checked",
-      "back": "The calls from the AI"
+      "back": "AI calls on your behalf"
     },
     "console.er_empty_title": {
       "status": "ai_checked",
-      "back": "No assignment yet"
+      "back": "No calls on your behalf"
     },
     "console.er_st_queued": {
       "status": "ai_checked",
@@ -4877,7 +4877,7 @@
     },
     "console.er_fu_title": {
       "status": "ai_checked",
-      "back": "Answer and a new call from the AI"
+      "back": "Reply and a new AI call on your behalf"
     },
     "console.er_fu_go": {
       "status": "ai_checked",
@@ -4901,7 +4901,7 @@
     },
     "console.er_delete_t": {
       "status": "ai_checked",
-      "back": "Delete this assignment?"
+      "back": "Delete this AI call?"
     },
     "console.er_delete_b": {
       "status": "ai_checked",
@@ -4953,7 +4953,7 @@
     },
     "console.er_err_not_found": {
       "status": "ai_checked",
-      "back": "That errand or contact is gone."
+      "back": "That AI call on your behalf or the contact no longer exists."
     },
     "console.er_err_busy": {
       "status": "ai_checked",
@@ -4970,11 +4970,11 @@
     },
     "console.f_er_identity": {
       "status": "ai_checked",
-      "back": "Call from the AI: call as"
+      "back": "AI call on your behalf: call as"
     },
     "console.f_er_identity_h": {
       "status": "ai_checked",
-      "back": "You can still change it for each errand."
+      "back": "You can still change it for each AI call on your behalf."
     },
     "console.er_id_opt_assistant": {
       "status": "ai_checked",
@@ -5002,7 +5002,7 @@
     },
     "console.ct_tab_stall": {
       "status": "ai_checked",
-      "back": "Delay list"
+      "back": "List for keeping them in conversation"
     },
     "console.ct_kind": {
       "status": "ai_checked",
@@ -5022,7 +5022,7 @@
     },
     "console.ct_kind_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "List for keeping them in conversation"
     },
     "console.wl_call_terms_full": {
       "status": "ai_checked",
@@ -5146,11 +5146,11 @@
     },
     "console.k_ai_errand": {
       "status": "ai_checked",
-      "back": "Call from the AI"
+      "back": "AI call on your behalf"
     },
     "console.ev_ai_errand": {
       "status": "ai_checked",
-      "back": "Call from the AI"
+      "back": "AI call on your behalf"
     },
     "console.ev_whitelist_urgent_call_merged": {
       "status": "ai_checked",
@@ -5479,7 +5479,7 @@
     },
     "console.f_keep_h": {
       "status": "ai_checked",
-      "back": "Older calls, texts, errands and to-dos are deleted."
+      "back": "Older calls, SMS, AI calls on your behalf and pending items are deleted."
     },
     "console.f_phone_wifi": {
       "status": "ai_checked",
@@ -5667,7 +5667,7 @@
     },
     "console.bk_item_errands": {
       "status": "ai_checked",
-      "back": "Calls from the AI"
+      "back": "AI calls on your behalf"
     },
     "console.bk_item_calls": {
       "status": "ai_checked",
@@ -6244,7 +6244,7 @@
     },
     "console.lang_partial": {
       "status": "ai_checked",
-      "back": "Not yet: stall, scenario hints, and samples."
+      "back": "Not yet: keeping them in the conversation, scenario hints and samples."
     },
     "console.lang_load_failed": {
       "status": "ai_checked",
@@ -6444,7 +6444,7 @@
     },
     "console.f_keep_h_phone": {
       "status": "ai_checked",
-      "back": "Older calls, recordings, errands and to-dos are deleted."
+      "back": "Older calls, recordings, AI calls on your behalf and pending items are deleted."
     },
     "console.m_ai_off_desc": {
       "status": "ai_checked",
@@ -7104,7 +7104,7 @@
     },
     "console.bk_warn_unlisted": {
       "status": "ai_checked",
-      "back": "Removes {n} from the Blacklist or the Stall list."
+      "back": "Removes {n} from the Blacklist or the list for keeping them in conversation."
     },
     "console.signout_btn": {
       "status": "ai_checked",
@@ -7476,15 +7476,15 @@
     },
     "console.m_nset_evt_ai_question_d": {
       "status": "ai_checked",
-      "back": "It asks you to decide during a call from the AI."
+      "back": "Asks you to decide during an AI call on your behalf."
     },
     "console.m_nset_evt_errand_result": {
       "status": "ai_checked",
-      "back": "Result of a call from the AI"
+      "back": "Result of a call on your behalf"
     },
     "console.m_nset_evt_errand_result_d": {
       "status": "ai_checked",
-      "back": "It sends the result when the AI finishes a call on your behalf."
+      "back": "Sends the result when the AI finishes a call on your behalf."
     },
     "console.m_nset_evt_important_call": {
       "status": "ai_checked",
@@ -7720,7 +7720,7 @@
     },
     "notify.n_live_evt_errand_result": {
       "status": "ai_checked",
-      "back": "Results of calls from the AI"
+      "back": "Results of calls on your behalf"
     },
     "notify.n_live_evt_important_call": {
       "status": "ai_checked",
@@ -8164,7 +8164,7 @@
     },
     "console.vb_stall": {
       "status": "ai_checked",
-      "back": "Stall list"
+      "back": "List for keeping them in conversation"
     },
     "console.mcp_actions": {
       "status": "ai_checked",
@@ -8341,6 +8341,1435 @@
     "console.m_nset_w_sound": {
       "status": "ai_checked",
       "back": "The system has muted this notification."
+    },
+    "chat.answered": {
+      "status": "ai_checked",
+      "back": "Your answer went to the AI."
+    },
+    "chat.ask_answer": {
+      "status": "ai_checked",
+      "back": "Answer the AI's question:\n“{1}”?"
+    },
+    "chat.ask_confirm": {
+      "status": "ai_checked",
+      "back": "Accept this to-do?\n{1}"
+    },
+    "chat.ask_errand": {
+      "status": "ai_checked",
+      "back": "Should the AI call ({1}) for:\n{2}"
+    },
+    "chat.ask_ignore": {
+      "status": "ai_checked",
+      "back": "Ignore this to-do?\n{1}"
+    },
+    "chat.ask_mode": {
+      "status": "ai_checked",
+      "back": "Switch {1} to “{2}”?"
+    },
+    "chat.ask_say": {
+      "status": "ai_checked",
+      "back": "Should you tell the AI in the call:\n«{1}»?"
+    },
+    "chat.busy_line": {
+      "status": "ai_checked",
+      "back": "in a call"
+    },
+    "chat.calls_head": {
+      "status": "ai_checked",
+      "back": "Calls"
+    },
+    "chat.cancelled": {
+      "status": "ai_checked",
+      "back": "Stopped: {1}"
+    },
+    "chat.ck_bad_spec": {
+      "status": "ai_checked",
+      "back": "This kind of call is not available. Say it again in simple words (formal you)."
+    },
+    "chat.ck_card_again": {
+      "status": "ai_checked",
+      "back": "Still required: {1}"
+    },
+    "chat.ck_card_confirm": {
+      "status": "ai_checked",
+      "back": "It will be confirmed on the call: {1}"
+    },
+    "chat.ck_card_how": {
+      "status": "ai_checked",
+      "back": "Reply to this message (formal you), or «Continue» for a call, or «Cancel» ({1}, 2 minutes)."
+    },
+    "chat.ck_card_more": {
+      "status": "ai_checked",
+      "back": "You can also add (formal you), as «point: detail»: {1}"
+    },
+    "chat.ck_card_optional": {
+      "status": "ai_checked",
+      "back": "{1}: add it in the console or in the phone app if you want (formal you)"
+    },
+    "chat.ck_list_open": {
+      "status": "ai_checked",
+      "back": "Still missing: {1}"
+    },
+    "chat.ck_need_reference": {
+      "status": "ai_checked",
+      "back": "For cancellation or a time change, add the booking number or the original time and send it again (formal you)."
+    },
+    "chat.ck_private_not_taken": {
+      "status": "ai_checked",
+      "back": "The chat does not keep it and threw it away: {1}. Add it in the console or in the phone app (formal you)."
+    },
+    "chat.ck_spec_mismatch": {
+      "status": "ai_checked",
+      "back": "This does not match the kind you picked (formal you). Say again what you want (formal you)."
+    },
+    "chat.closed": {
+      "status": "ai_checked",
+      "back": "Timed out; the AI went on."
+    },
+    "chat.cmd_answer": {
+      "status": "ai_checked",
+      "back": "Answer the question the AI asked you"
+    },
+    "chat.cmd_answer_args": {
+      "status": "ai_checked",
+      "back": "<text>"
+    },
+    "chat.cmd_block": {
+      "status": "ai_checked",
+      "back": "Add to blacklist"
+    },
+    "chat.cmd_block_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/reason]"
+    },
+    "chat.cmd_call": {
+      "status": "ai_checked",
+      "back": "View one call"
+    },
+    "chat.cmd_call_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_calls": {
+      "status": "ai_checked",
+      "back": "Recent calls"
+    },
+    "chat.cmd_calls_args": {
+      "status": "ai_checked",
+      "back": "[count] [date] [filter] [keyword]"
+    },
+    "chat.cmd_cancel": {
+      "status": "ai_checked",
+      "back": "Stop AI call on your behalf"
+    },
+    "chat.cmd_cancel_args": {
+      "status": "ai_checked",
+      "back": "[#]"
+    },
+    "chat.cmd_confirm": {
+      "status": "ai_checked",
+      "back": "Accept a to-do"
+    },
+    "chat.cmd_confirm_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_contacts": {
+      "status": "ai_checked",
+      "back": "Find a contact"
+    },
+    "chat.cmd_contacts_args": {
+      "status": "ai_checked",
+      "back": "<name>"
+    },
+    "chat.cmd_errand": {
+      "status": "ai_checked",
+      "back": "Ask the AI to call on your behalf"
+    },
+    "chat.cmd_errand_args": {
+      "status": "ai_checked",
+      "back": "<number or contact> <what to get done>"
+    },
+    "chat.cmd_errands": {
+      "status": "ai_checked",
+      "back": "II calls and their results"
+    },
+    "chat.cmd_errands_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_help": {
+      "status": "ai_checked",
+      "back": "List the commands"
+    },
+    "chat.cmd_help_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_ignore": {
+      "status": "ai_checked",
+      "back": "Ignore a to-do"
+    },
+    "chat.cmd_ignore_args": {
+      "status": "ai_checked",
+      "back": "<#>"
+    },
+    "chat.cmd_mode": {
+      "status": "ai_checked",
+      "back": "Switch answering mode"
+    },
+    "chat.cmd_mode_args": {
+      "status": "ai_checked",
+      "back": "<phone> ai|normal"
+    },
+    "chat.cmd_say": {
+      "status": "ai_checked",
+      "back": "Tell the AI something during its call"
+    },
+    "chat.cmd_say_args": {
+      "status": "ai_checked",
+      "back": "[#] <text>"
+    },
+    "chat.cmd_stall": {
+      "status": "ai_checked",
+      "back": "Put on the list for keeping them in conversation"
+    },
+    "chat.cmd_stall_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/note]"
+    },
+    "chat.cmd_status": {
+      "status": "ai_checked",
+      "back": "Bageo and phone status"
+    },
+    "chat.cmd_status_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_tasks": {
+      "status": "ai_checked",
+      "back": "Pending to-dos"
+    },
+    "chat.cmd_tasks_args": {
+      "status": "ai_checked",
+      "back": ""
+    },
+    "chat.cmd_unblock": {
+      "status": "ai_checked",
+      "back": "Remove from blacklist / the list for keeping them in conversation"
+    },
+    "chat.cmd_unblock_args": {
+      "status": "ai_checked",
+      "back": "<number>"
+    },
+    "chat.cmd_white": {
+      "status": "ai_checked",
+      "back": "Add to whitelist"
+    },
+    "chat.cmd_white_args": {
+      "status": "ai_checked",
+      "back": "<number> [name/note]"
+    },
+    "chat.confirm_how": {
+      "status": "ai_checked",
+      "back": "Reply 1 to go ahead, 2 to drop ({1}, 2 min)."
+    },
+    "chat.contacts_head": {
+      "status": "ai_checked",
+      "back": "Contacts"
+    },
+    "chat.dropped": {
+      "status": "ai_checked",
+      "back": "Dropped."
+    },
+    "chat.e_bad_number": {
+      "status": "ai_checked",
+      "back": "Invalid number."
+    },
+    "chat.e_busy": {
+      "status": "ai_checked",
+      "back": "That II call is still under way."
+    },
+    "chat.e_decided": {
+      "status": "ai_checked",
+      "back": "That to-do was already decided."
+    },
+    "chat.e_no_phone": {
+      "status": "ai_checked",
+      "back": "No AI-mode phone connected."
+    },
+    "chat.e_no_sim": {
+      "status": "ai_checked",
+      "back": "No connected phone has a SIM for this country."
+    },
+    "chat.e_no_task": {
+      "status": "ai_checked",
+      "back": "Tell the AI what to do on the call."
+    },
+    "chat.e_not_allowed": {
+      "status": "ai_checked",
+      "back": "Emergency, short and premium-rate numbers are never dialed."
+    },
+    "chat.e_not_on_call": {
+      "status": "ai_checked",
+      "back": "That call is no longer active."
+    },
+    "chat.e_nothing_to_answer": {
+      "status": "ai_checked",
+      "back": "No II call is waiting for your answer right now. Send /help for the commands."
+    },
+    "chat.e_too_long": {
+      "status": "ai_checked",
+      "back": "That text is too long."
+    },
+    "chat.errands_head": {
+      "status": "ai_checked",
+      "back": "Calls on your behalf"
+    },
+    "chat.expired": {
+      "status": "ai_checked",
+      "back": "Confirmation expired. Send the command again."
+    },
+    "chat.failed": {
+      "status": "ai_checked",
+      "back": "That didn't work ({1})."
+    },
+    "chat.finish_first": {
+      "status": "ai_checked",
+      "back": "Finish the card already waiting (reply 1 or 2)."
+    },
+    "chat.help_free": {
+      "status": "ai_checked",
+      "back": "Or just type what you need (e.g. “who called yesterday?”). Key actions ask first."
+    },
+    "chat.help_head": {
+      "status": "ai_checked",
+      "back": "Commands:"
+    },
+    "chat.help_more": {
+      "status": "ai_checked",
+      "back": "All commands: "
+    },
+    "chat.help_url": {
+      "status": "ai_checked",
+      "back": "https://github.com/h4lo-void/bageo-call/blob/main/docs/en/CHAT_COMMANDS.md"
+    },
+    "chat.hidden": {
+      "status": "ai_checked",
+      "back": "Number withheld"
+    },
+    "chat.hint": {
+      "status": "ai_checked",
+      "back": "I didn't get that. Send /help for the commands."
+    },
+    "chat.list_blocked": {
+      "status": "ai_checked",
+      "back": "Added to blacklist: {1}"
+    },
+    "chat.list_stall": {
+      "status": "ai_checked",
+      "back": "Added to the list for keeping them in conversation: {1}"
+    },
+    "chat.list_unblocked": {
+      "status": "ai_checked",
+      "back": "Removed from list: {1}"
+    },
+    "chat.list_white": {
+      "status": "ai_checked",
+      "back": "Added to whitelist: {1}"
+    },
+    "chat.live": {
+      "status": "ai_checked",
+      "back": "Calls in progress: {1}"
+    },
+    "chat.many_contacts": {
+      "status": "ai_checked",
+      "back": "Multiple matches: {1}. Enter the number or full name."
+    },
+    "chat.mode_ai": {
+      "status": "ai_checked",
+      "back": "AI answers"
+    },
+    "chat.mode_done": {
+      "status": "ai_checked",
+      "back": "{1}: {2}"
+    },
+    "chat.mode_failed": {
+      "status": "ai_checked",
+      "back": "{1} was not switched: {2}"
+    },
+    "chat.mode_normal": {
+      "status": "ai_checked",
+      "back": "normal phone"
+    },
+    "chat.mode_why_in_call": {
+      "status": "ai_checked",
+      "back": "it is in a call"
+    },
+    "chat.mode_why_offline": {
+      "status": "ai_checked",
+      "back": "the phone is offline"
+    },
+    "chat.mode_why_timeout": {
+      "status": "ai_checked",
+      "back": "phone didn't respond"
+    },
+    "chat.mode_why_unsupported": {
+      "status": "ai_checked",
+      "back": "app doesn't support switching"
+    },
+    "chat.no": {
+      "status": "ai_checked",
+      "back": "Drop"
+    },
+    "chat.no_calls": {
+      "status": "ai_checked",
+      "back": "No calls match."
+    },
+    "chat.no_contact": {
+      "status": "ai_checked",
+      "back": "“{1}” not found."
+    },
+    "chat.no_contacts": {
+      "status": "ai_checked",
+      "back": "No contact matches."
+    },
+    "chat.no_errands": {
+      "status": "ai_checked",
+      "back": "No AI call on your behalf yet."
+    },
+    "chat.no_phones": {
+      "status": "ai_checked",
+      "back": "No phone connected to Bageo."
+    },
+    "chat.no_summary": {
+      "status": "ai_checked",
+      "back": "(no summary yet)"
+    },
+    "chat.no_tasks": {
+      "status": "ai_checked",
+      "back": "No pending to-dos."
+    },
+    "chat.not_found": {
+      "status": "ai_checked",
+      "back": "“{1}” not found. Check the number in /calls, /tasks or /errands."
+    },
+    "chat.offline": {
+      "status": "ai_checked",
+      "back": "offline"
+    },
+    "chat.open": {
+      "status": "ai_checked",
+      "back": "Open in the console"
+    },
+    "chat.phones": {
+      "status": "ai_checked",
+      "back": "Phones"
+    },
+    "chat.question": {
+      "status": "ai_checked",
+      "back": "The AI on the call to {1} asks you:\n{2}"
+    },
+    "chat.question_how": {
+      "status": "ai_checked",
+      "back": "Tap an answer or reply to this message within {1} seconds."
+    },
+    "chat.said": {
+      "status": "ai_checked",
+      "back": "Sent to the AI."
+    },
+    "chat.started": {
+      "status": "ai_checked",
+      "back": "II call to {1}: {2}"
+    },
+    "chat.summary": {
+      "status": "ai_checked",
+      "back": "Summary"
+    },
+    "chat.tasks_head": {
+      "status": "ai_checked",
+      "back": "Pending to-dos"
+    },
+    "chat.tasks_how": {
+      "status": "ai_checked",
+      "back": "/confirm # to accept, /ignore # to ignore"
+    },
+    "chat.too_many": {
+      "status": "ai_checked",
+      "back": "Hourly limit ({1} calls) reached. Try later or use the console."
+    },
+    "chat.transcript": {
+      "status": "ai_checked",
+      "back": "Transcript (excerpt)"
+    },
+    "chat.untranslated": {
+      "status": "ai_checked",
+      "back": "Original"
+    },
+    "chat.usage": {
+      "status": "ai_checked",
+      "back": "Use: {1}"
+    },
+    "chat.use_button": {
+      "status": "ai_checked",
+      "back": "Press the button on the card to answer."
+    },
+    "chat.yes": {
+      "status": "ai_checked",
+      "back": "Go ahead"
+    },
+    "errand.ek_act_ask": {
+      "status": "ai_checked",
+      "back": "A question"
+    },
+    "errand.ek_act_book": {
+      "status": "ai_checked",
+      "back": "A booking"
+    },
+    "errand.ek_act_cancel": {
+      "status": "ai_checked",
+      "back": "Cancel the booking"
+    },
+    "errand.ek_act_hold": {
+      "status": "ai_checked",
+      "back": "Item reservation"
+    },
+    "errand.ek_act_hotel_book": {
+      "status": "ai_checked",
+      "back": "A room"
+    },
+    "errand.ek_act_order": {
+      "status": "ai_checked",
+      "back": "An order"
+    },
+    "errand.ek_act_report": {
+      "status": "ai_checked",
+      "back": "A repair request"
+    },
+    "errand.ek_act_reschedule": {
+      "status": "ai_checked",
+      "back": "A new time"
+    },
+    "errand.ek_act_restaurant_book": {
+      "status": "ai_checked",
+      "back": "A table"
+    },
+    "errand.ek_act_track": {
+      "status": "ai_checked",
+      "back": "Tracking"
+    },
+    "errand.ek_act_transport_book": {
+      "status": "ai_checked",
+      "back": "Taxi call"
+    },
+    "errand.ek_item_address": {
+      "status": "ai_checked",
+      "back": "The address"
+    },
+    "errand.ek_item_allergy": {
+      "status": "ai_checked",
+      "back": "An allergy"
+    },
+    "errand.ek_item_birth_date": {
+      "status": "ai_checked",
+      "back": "Birth date"
+    },
+    "errand.ek_item_checkin_out": {
+      "status": "ai_checked",
+      "back": "Arrival and departure"
+    },
+    "errand.ek_item_customization": {
+      "status": "ai_checked",
+      "back": "Extra notes"
+    },
+    "errand.ek_item_deposit": {
+      "status": "ai_checked",
+      "back": "Advance payment"
+    },
+    "errand.ek_item_dropoff_place": {
+      "status": "ai_checked",
+      "back": "Drop-off place"
+    },
+    "errand.ek_item_email": {
+      "status": "ai_checked",
+      "back": "Email"
+    },
+    "errand.ek_item_floor_elevator": {
+      "status": "ai_checked",
+      "back": "The floor"
+    },
+    "errand.ek_item_for_whom": {
+      "status": "ai_checked",
+      "back": "Who it is for"
+    },
+    "errand.ek_item_guests": {
+      "status": "ai_checked",
+      "back": "The guests"
+    },
+    "errand.ek_item_id_number": {
+      "status": "ai_checked",
+      "back": "Identity number"
+    },
+    "errand.ek_item_insurance": {
+      "status": "ai_checked",
+      "back": "Insurance cover"
+    },
+    "errand.ek_item_item": {
+      "status": "ai_checked",
+      "back": "What it is for"
+    },
+    "errand.ek_item_kids_detail": {
+      "status": "ai_checked",
+      "back": "The children"
+    },
+    "errand.ek_item_name": {
+      "status": "ai_checked",
+      "back": "The name"
+    },
+    "errand.ek_item_orig_time": {
+      "status": "ai_checked",
+      "back": "The original time"
+    },
+    "errand.ek_item_party": {
+      "status": "ai_checked",
+      "back": "How many people"
+    },
+    "errand.ek_item_pet_detail": {
+      "status": "ai_checked",
+      "back": "Pet"
+    },
+    "errand.ek_item_phone": {
+      "status": "ai_checked",
+      "back": "Phone number"
+    },
+    "errand.ek_item_pickup": {
+      "status": "ai_checked",
+      "back": "Collection time"
+    },
+    "errand.ek_item_pickup_place": {
+      "status": "ai_checked",
+      "back": "Boarding"
+    },
+    "errand.ek_item_reference_no": {
+      "status": "ai_checked",
+      "back": "Reference number"
+    },
+    "errand.ek_item_room_type": {
+      "status": "ai_checked",
+      "back": "Type of room"
+    },
+    "errand.ek_item_seating_pref": {
+      "status": "ai_checked",
+      "back": "Seat choice"
+    },
+    "errand.ek_item_spec": {
+      "status": "ai_checked",
+      "back": "The item"
+    },
+    "errand.ek_item_staff_pref": {
+      "status": "ai_checked",
+      "back": "Staff member"
+    },
+    "errand.ek_item_substitute": {
+      "status": "ai_checked",
+      "back": "Substitute"
+    },
+    "errand.ek_item_time": {
+      "status": "ai_checked",
+      "back": "Date and the time"
+    },
+    "errand.ek_item_vehicle_plate": {
+      "status": "ai_checked",
+      "back": "License plate"
+    },
+    "errand.ek_item_visit_type": {
+      "status": "ai_checked",
+      "back": "First visit or a follow-up"
+    },
+    "errand.ek_item_waitlist": {
+      "status": "ai_checked",
+      "back": "Waiting list"
+    },
+    "errand.ek_place_activity": {
+      "status": "ai_checked",
+      "back": "An activity"
+    },
+    "errand.ek_place_beauty": {
+      "status": "ai_checked",
+      "back": "A salon"
+    },
+    "errand.ek_place_clinic": {
+      "status": "ai_checked",
+      "back": "A clinic"
+    },
+    "errand.ek_place_home_service": {
+      "status": "ai_checked",
+      "back": "A home visit"
+    },
+    "errand.ek_place_hotel": {
+      "status": "ai_checked",
+      "back": "A hotel"
+    },
+    "errand.ek_place_pet": {
+      "status": "ai_checked",
+      "back": "Pet"
+    },
+    "errand.ek_place_repair": {
+      "status": "ai_checked",
+      "back": "A repair"
+    },
+    "errand.ek_place_restaurant": {
+      "status": "ai_checked",
+      "back": "Restaurant"
+    },
+    "errand.ek_place_transport": {
+      "status": "ai_checked",
+      "back": "Taxi"
+    },
+    "errand.ek_warn_deposit": {
+      "status": "ai_checked",
+      "back": "This sort of place often wants a deposit or a card."
+    },
+    "errand.ek_warn_id": {
+      "status": "ai_checked",
+      "back": "This kind of place often asks for an identity number. The AI will not say it."
+    },
+    "errand.ek_warn_local_phone": {
+      "status": "ai_checked",
+      "back": "They might ask for a local phone number. The saved one may not work."
+    },
+    "errand.ek_warn_rarely": {
+      "status": "ai_checked",
+      "back": "This sort of place seldom takes a booking by phone."
+    },
+    "errand.er_label_decide": {
+      "status": "ai_checked",
+      "back": "You decide"
+    },
+    "errand.er_label_details": {
+      "status": "ai_checked",
+      "back": "The particulars"
+    },
+    "errand.er_label_next": {
+      "status": "ai_checked",
+      "back": "The following"
+    },
+    "errand.er_label_not_confirmed": {
+      "status": "ai_checked",
+      "back": "It was not confirmed by the other side"
+    },
+    "errand.er_label_unconfirmed": {
+      "status": "ai_checked",
+      "back": "The AI decided something you didn't answer ({}); check it and, if it doesn't suit you, call back to change it"
+    },
+    "errand.er_label_when": {
+      "status": "ai_checked",
+      "back": "The hour that was agreed"
+    },
+    "errand.er_live_asking": {
+      "status": "ai_checked",
+      "back": "AI asks you: {}"
+    },
+    "errand.er_live_cancelled": {
+      "status": "ai_checked",
+      "back": "It was cancelled"
+    },
+    "errand.er_live_dialing": {
+      "status": "ai_checked",
+      "back": "Calling"
+    },
+    "errand.er_live_ended": {
+      "status": "ai_checked",
+      "back": "The call ended"
+    },
+    "errand.er_live_picked_up": {
+      "status": "ai_checked",
+      "back": "They answered"
+    },
+    "errand.er_live_queued": {
+      "status": "ai_checked",
+      "back": "Waiting for the phone to become free"
+    },
+    "errand.er_live_same_number": {
+      "status": "ai_checked",
+      "back": "Waiting for the previous call to this number to end"
+    },
+    "errand.er_outcome_done": {
+      "status": "ai_checked",
+      "back": "It was done"
+    },
+    "errand.er_outcome_failed": {
+      "status": "ai_checked",
+      "back": "Didn't connect"
+    },
+    "errand.er_outcome_need_owner": {
+      "status": "ai_checked",
+      "back": "You decide"
+    },
+    "errand.er_outcome_no_answer": {
+      "status": "ai_checked",
+      "back": "Without an answer"
+    },
+    "errand.er_outcome_not_done": {
+      "status": "ai_checked",
+      "back": "It was not done"
+    },
+    "errand.er_outcome_partial": {
+      "status": "ai_checked",
+      "back": "Done in part"
+    },
+    "errand.er_outcome_voicemail": {
+      "status": "ai_checked",
+      "back": "Answering machine: a message was left"
+    },
+    "errand.er_reason_carrier": {
+      "status": "ai_checked",
+      "back": "Provider message: {}"
+    },
+    "errand.er_reason_failed": {
+      "status": "ai_checked",
+      "back": "The call couldn't start"
+    },
+    "errand.er_reason_keypad": {
+      "status": "ai_checked",
+      "back": "A voice menu that needs keys to be pressed"
+    },
+    "errand.er_reason_no_ai": {
+      "status": "ai_checked",
+      "back": "Not called: “The AI answers calls” is off or the Gemini API key is missing; set it in Settings and try again"
+    },
+    "errand.er_reason_no_phone": {
+      "status": "ai_checked",
+      "back": "No phone that can call is connected"
+    },
+    "errand.er_reason_no_result": {
+      "status": "ai_checked",
+      "back": "A result was not written; see the transcript"
+    },
+    "errand.er_reason_no_sim_for_country": {
+      "status": "ai_checked",
+      "back": "No SIM can call this country"
+    },
+    "errand.er_reason_number_busy": {
+      "status": "ai_checked",
+      "back": "The previous call to this number lasted too long; waited over 25 minutes without calling"
+    },
+    "errand.er_reason_phone_busy": {
+      "status": "ai_checked",
+      "back": "The phone stayed busy; waited over 10 minutes without calling"
+    },
+    "errand.er_reason_restarted": {
+      "status": "ai_checked",
+      "back": "Bageo restarted; this call didn't finish"
+    },
+    "errand.er_reason_send_failed": {
+      "status": "ai_checked",
+      "back": "The call order didn't reach the phone"
+    },
+    "errand.er_reason_sim_unknown": {
+      "status": "ai_checked",
+      "back": "Doesn't know which SIM to call with"
+    },
+    "errand.er_reason_wrong_sim": {
+      "status": "ai_checked",
+      "back": "The phone called from another SIM (maybe it changed); the call closed at once. Call this phone once so it learns the SIMs again, and try again"
+    },
+    "errand.er_redial_gave_up": {
+      "status": "ai_checked",
+      "back": "Called {n} times in {min} minutes and never connected"
+    },
+    "errand.er_redial_voicemail": {
+      "status": "ai_checked",
+      "back": "Answering machine: no message was left"
+    },
+    "errand.er_redial_wait": {
+      "status": "ai_checked",
+      "back": "Redial until answered: try {n} didn't get through, again at {time}"
+    },
+    "errand.er_still_open": {
+      "status": "ai_checked",
+      "back": "Still open, you decide: {}"
+    },
+    "errand.er_title": {
+      "status": "ai_checked",
+      "back": "AI call on your behalf"
+    },
+    "errand.plan_e_bad_grab_min": {
+      "status": "ai_checked",
+      "back": "Set how long to redial: a whole number from {low} to {high} minutes."
+    },
+    "errand.plan_e_bad_time": {
+      "status": "ai_checked",
+      "back": "The time isn't clear. Write the date and time, e.g. 1/12 08:00."
+    },
+    "errand.plan_e_grab_needs_time": {
+      "status": "ai_checked",
+      "back": "Only a scheduled call keeps redialing. Also give the time."
+    },
+    "errand.plan_e_line_reserved": {
+      "status": "ai_checked",
+      "back": "This phone is booked soon for a scheduled call ({who}, {when}). Pick another."
+    },
+    "errand.plan_e_line_taken": {
+      "status": "ai_checked",
+      "back": "This phone is already booked then for “{who}” ({when}). Pick another phone or time."
+    },
+    "errand.plan_e_need_line": {
+      "status": "ai_checked",
+      "back": "A scheduled call needs a phone and a SIM from which it will call."
+    },
+    "errand.plan_e_not_scheduled": {
+      "status": "ai_checked",
+      "back": "This call has already started or ended; the time can't be changed."
+    },
+    "errand.plan_e_number_taken": {
+      "status": "ai_checked",
+      "back": "The call for “{who}” ({when}) is already redialing this number then. Pick another time."
+    },
+    "errand.plan_e_past_time": {
+      "status": "ai_checked",
+      "back": "This time has passed. Pick a later one."
+    },
+    "errand.plan_e_time_skipped": {
+      "status": "ai_checked",
+      "back": "This time doesn't exist: the clock skips it for summer time. Pick another."
+    },
+    "errand.plan_e_too_far": {
+      "status": "ai_checked",
+      "back": "You can program up to {days} days forward."
+    },
+    "errand.plan_e_too_many_open": {
+      "status": "ai_checked",
+      "back": "{max} calls on your behalf haven't finished. Cancel some or wait."
+    },
+    "errand.plan_grab": {
+      "status": "ai_checked",
+      "back": "If it doesn't get through, it calls again after {gap} s until someone answers, at most {min} minutes"
+    },
+    "errand.plan_line": {
+      "status": "ai_checked",
+      "back": "It calls from"
+    },
+    "errand.plan_line_auto": {
+      "status": "ai_checked",
+      "back": "{line} (picked: free then)"
+    },
+    "errand.plan_missed": {
+      "status": "ai_checked",
+      "back": "Bageo wasn't running at the scheduled time, so this call wasn't made"
+    },
+    "errand.plan_not_open": {
+      "status": "ai_checked",
+      "back": "They said the bookings are not open yet"
+    },
+    "errand.plan_once": {
+      "status": "ai_checked",
+      "back": "A single call only"
+    },
+    "errand.plan_queue_long": {
+      "status": "ai_checked",
+      "back": "Waited too long in their queue; nobody came on the line"
+    },
+    "errand.plan_restored": {
+      "status": "ai_checked",
+      "back": "It was cancelled when a backup copy was restored"
+    },
+    "errand.plan_scheduled": {
+      "status": "ai_checked",
+      "back": "Scheduled: it will call by itself at that time"
+    },
+    "errand.plan_started": {
+      "status": "ai_checked",
+      "back": "The time has come: calling now"
+    },
+    "errand.plan_status": {
+      "status": "ai_checked",
+      "back": "It is scheduled for {when}"
+    },
+    "errand.plan_when": {
+      "status": "ai_checked",
+      "back": "At what time"
+    }
+,
+    "console.er_pre_more": {
+      "status": "ai_checked",
+      "back": "More details"
+    },
+    "console.er_pre_other": {
+      "status": "ai_checked",
+      "back": "Other"
+    },
+    "console.er_pre_time": {
+      "status": "ai_checked",
+      "back": "Choose a time"
+    },
+    "console.er_pre_pop_t": {
+      "status": "ai_checked",
+      "back": "Add it to this call?"
+    },
+    "console.er_pre_pop_b": {
+      "status": "ai_checked",
+      "back": "Skip; you will be asked if they mention it."
+    },
+    "console.er_pre_pop_skip": {
+      "status": "ai_checked",
+      "back": "Skip"
+    },
+    "console.er_pre_pop_ok": {
+      "status": "ai_checked",
+      "back": "Add"
+    },
+    "console.er_pre_ref": {
+      "status": "ai_checked",
+      "back": "Booking number"
+    },
+    "console.er_pre_orig": {
+      "status": "ai_checked",
+      "back": "Original time"
+    },
+    "console.er_err_bad_spec": {
+      "status": "ai_checked",
+      "back": "This kind is not available. Choose another, or rewrite it."
+    },
+    "console.er_err_spec_mismatch": {
+      "status": "ai_checked",
+      "back": "That does not match what you chose. Choose again."
+    },
+    "console.er_err_need_reference": {
+      "status": "ai_checked",
+      "back": "To cancel or change the time, add the booking number or the original time."
+    },
+    "console.er_err_need_ampm": {
+      "status": "ai_checked",
+      "back": "Choose a time first."
+    },
+    "console.er_pre_time_new": {
+      "status": "ai_checked",
+      "back": "Choose this time"
+    },
+    "console.er_pre_time_orig": {
+      "status": "ai_checked",
+      "back": "Choose the original time"
+    },
+    "console.er_pre_pop_id": {
+      "status": "ai_checked",
+      "back": "Skip the ID. The clinic will check it with you later."
+    },
+    "console.er_err_answer_too_long": {
+      "status": "ai_checked",
+      "back": "Too long. Shorten it."
+    },
+    "console.er_err_stale": {
+      "status": "ai_checked",
+      "back": "That changed. Press «Start the call» again."
+    },
+    "errand.ek_line_confirmed": {
+      "status": "ai_checked",
+      "back": "Confirmed"
+    },
+    "errand.ek_line_heard": {
+      "status": "ai_checked",
+      "back": "They said"
+    },
+    "errand.ek_line_missing": {
+      "status": "ai_checked",
+      "back": "Still missing"
+    },
+    "errand.ek_line_not_talked": {
+      "status": "ai_checked",
+      "back": "Not discussed"
+    },
+    "errand.ek_out_full": {
+      "status": "ai_checked",
+      "back": "They said they are full"
+    },
+    "errand.ek_out_channel": {
+      "status": "ai_checked",
+      "back": "They only take it through {}. Book there."
+    },
+    "errand.ek_out_blocked_id": {
+      "status": "ai_checked",
+      "back": "They asked for an ID number. The AI will not give it, so contact them yourself."
+    },
+    "errand.ek_out_blocked_card": {
+      "status": "ai_checked",
+      "back": "They asked for a card number. The AI will not give it, so handle it yourself."
+    },
+    "errand.ek_out_blocked_code": {
+      "status": "ai_checked",
+      "back": "They asked for a verification code. The AI will not give it, so handle it yourself."
+    },
+    "errand.ek_out_time_passed": {
+      "status": "ai_checked",
+      "back": "The time to book has already passed"
+    },
+    "errand.ek_out_no_summary": {
+      "status": "ai_checked",
+      "back": "The summary service did not answer. See the transcript."
+    },
+    "errand.ek_out_your_time": {
+      "status": "ai_checked",
+      "back": " (your time {})"
+    },
+    "errand.ek_out_old_event": {
+      "status": "ai_checked",
+      "back": "Remember to delete the old calendar event"
+    },
+    "errand.ek_alert_ai_number": {
+      "status": "ai_checked",
+      "back": "The AI said a number you did not give. Check."
+    },
+    "errand.ek_alert_ai_answered": {
+      "status": "ai_checked",
+      "back": "The AI answered without asking you: {}. Check."
+    },
+    "errand.ek_alert_ai_out_of_range": {
+      "status": "ai_checked",
+      "back": "The AI agreed to {} outside what you allowed. Check."
+    },
+    "errand.ek_alert_role_swap": {
+      "status": "ai_checked",
+      "back": "The AI asked them for {}, and that was yours to give. Check."
+    },
+    "errand.ek_rv_not_agreed": {
+      "status": "ai_checked",
+      "back": "They did not clearly agree. Check"
+    },
+    "errand.ek_rv_differs": {
+      "status": "ai_checked",
+      "back": "They did not clearly agree ({}). Check"
+    },
+    "errand.ek_rv_date": {
+      "status": "ai_checked",
+      "back": "Date"
+    },
+    "errand.ek_rv_time": {
+      "status": "ai_checked",
+      "back": "Time"
+    },
+    "errand.ek_rv_condition": {
+      "status": "ai_checked",
+      "back": "Conditions"
+    },
+    "errand.ek_rv_cancel": {
+      "status": "ai_checked",
+      "back": "Cancellation"
+    },
+    "errand.ek_rv_unreviewed": {
+      "status": "ai_checked",
+      "back": "This result was not checked again by the model"
+    },
+    "errand.ek_out_refused": {
+      "status": "ai_checked",
+      "back": "They said they cannot do it"
+    },
+    "errand.ek_out_no_event": {
+      "status": "ai_checked",
+      "back": "This time falls on a daylight-saving change, so it was not added to the calendar. Check the time"
+    },
+    "errand.ek_res_item_accepted": {
+      "status": "ai_checked",
+      "back": "Their yes"
+    },
+    "errand.ek_res_item_cancel_ok": {
+      "status": "ai_checked",
+      "back": "The cancellation was confirmed"
+    },
+    "errand.ek_res_item_held": {
+      "status": "ai_checked",
+      "back": "The item was held"
+    },
+    "errand.ek_res_item_booking_ref": {
+      "status": "ai_checked",
+      "back": "Booking number"
+    },
+    "errand.ek_res_item_fee_terms": {
+      "status": "ai_checked",
+      "back": "Deposit and cancellation terms"
+    },
+    "errand.ek_res_item_channel": {
+      "status": "ai_checked",
+      "back": "Where to book"
+    },
+    "errand.ek_res_item_deposit": {
+      "status": "ai_checked",
+      "back": "Deposit"
+    },
+    "errand.ek_res_item_extra_fee": {
+      "status": "ai_checked",
+      "back": "Extra fee"
+    },
+    "errand.ek_res_item_alt_offer": {
+      "status": "ai_checked",
+      "back": "Their offer"
+    },
+    "errand.ek_res_item_price": {
+      "status": "ai_checked",
+      "back": "Price"
+    },
+    "errand.ek_res_item_hours": {
+      "status": "ai_checked",
+      "back": "Hours"
+    },
+    "errand.ek_res_item_stock": {
+      "status": "ai_checked",
+      "back": "In stock"
+    },
+    "errand.ek_res_item_next_step": {
+      "status": "ai_checked",
+      "back": "Next step"
+    },
+    "errand.ek_res_item_answer_1": {
+      "status": "ai_checked",
+      "back": "Question 1"
+    },
+    "errand.ek_res_item_answer_2": {
+      "status": "ai_checked",
+      "back": "Question 2"
+    },
+    "errand.ek_res_item_answer_3": {
+      "status": "ai_checked",
+      "back": "Question 3"
+    },
+    "errand.ek_res_item_substitute": {
+      "status": "ai_checked",
+      "back": "Substitute"
+    },
+    "errand.ek_res_item_backup": {
+      "status": "ai_checked",
+      "back": "Other times"
+    },
+    "errand.ek_res_item_budget": {
+      "status": "ai_checked",
+      "back": "Budget"
+    },
+    "errand.ek_res_item_duration": {
+      "status": "ai_checked",
+      "back": "Duration"
+    },
+    "errand.ek_res_item_name_kana": {
+      "status": "ai_checked",
+      "back": "Name reading"
+    },
+    "errand.ek_res_item_question": {
+      "status": "ai_checked",
+      "back": "Question"
+    },
+    "errand.ek_res_item_card": {
+      "status": "ai_checked",
+      "back": "Card number"
+    },
+    "errand.ek_res_item_code": {
+      "status": "ai_checked",
+      "back": "Verification code"
+    },
+    "errand.ek_owner_q_item": {
+      "status": "ai_checked",
+      "back": "{who} asks for: {item}"
+    },
+    "errand.ek_owner_q_name": {
+      "status": "ai_checked",
+      "back": "{who} needs a name. Which one?"
+    },
+    "errand.ek_owner_q_phone": {
+      "status": "ai_checked",
+      "back": "{who} needs a phone. Which one?"
+    },
+    "errand.ek_owner_q_email": {
+      "status": "ai_checked",
+      "back": "{who} needs an e-mail. Which one?"
+    },
+    "errand.ek_owner_q_allergy": {
+      "status": "ai_checked",
+      "back": "{who} asks about allergies or food to avoid"
+    },
+    "errand.ek_owner_q_kids_detail": {
+      "status": "ai_checked",
+      "back": "{who} asks about children and a high chair"
+    },
+    "errand.ek_owner_q_seating_pref": {
+      "status": "ai_checked",
+      "back": "{who} asks where you want to sit"
+    },
+    "errand.ek_owner_q_staff_pref": {
+      "status": "ai_checked",
+      "back": "{who} asks whether you want a particular staff member"
+    },
+    "errand.ek_owner_q_customization": {
+      "status": "ai_checked",
+      "back": "{who} asks how you want it (sweet, ice, spice)"
+    },
+    "errand.ek_owner_q_insurance": {
+      "status": "ai_checked",
+      "back": "{who} asks about insurance"
+    },
+    "errand.ek_owner_q_birth_date": {
+      "status": "ai_checked",
+      "back": "{who} needs the date of birth (only for this call)"
+    },
+    "errand.ek_owner_q_address": {
+      "status": "ai_checked",
+      "back": "{who} needs the address (only for this call)"
+    },
+    "errand.ek_owner_q_for_whom": {
+      "status": "ai_checked",
+      "back": "{who} asks who it is for"
+    },
+    "errand.ek_owner_q_visit_type": {
+      "status": "ai_checked",
+      "back": "{who} asks whether it is a first visit or a follow-up examination"
+    },
+    "errand.ek_owner_q_floor_elevator": {
+      "status": "ai_checked",
+      "back": "{who} asks which floor and whether there is a lift"
+    },
+    "errand.ek_owner_q_vehicle_plate": {
+      "status": "ai_checked",
+      "back": "{who} needs the licence plate"
+    },
+    "errand.ek_owner_q_reference_no": {
+      "status": "ai_checked",
+      "back": "{who} needs the booking or order number"
+    },
+    "errand.ek_owner_q_orig_time": {
+      "status": "ai_checked",
+      "back": "{who} asks the time of the original booking"
+    },
+    "errand.ek_owner_q_pet_detail": {
+      "status": "ai_checked",
+      "back": "{who} asks the pet's kind, breed and size"
+    },
+    "errand.ek_owner_q_alt_offer": {
+      "status": "ai_checked",
+      "back": "{who} offers something outside what you asked. Do you agree?"
+    },
+    "errand.ek_owner_q_extra_fee": {
+      "status": "ai_checked",
+      "back": "{who} mentions an extra fee (a minimum, a cancellation or a test). Do you agree?"
+    },
+    "errand.ek_owner_q_waitlist": {
+      "status": "ai_checked",
+      "back": "{who} offers a place on a waitlist. Will you take it?"
+    },
+    "errand.ek_owner_q_substitute": {
+      "status": "ai_checked",
+      "back": "{who} asks what to take if it is sold out"
+    },
+    "errand.ek_owner_q_deposit": {
+      "status": "ai_checked",
+      "back": "{who} wants a deposit or a card hold: {amount}. Their words: «{words}» (when to pay and the refund terms are as they said). Do you agree only for this booking and these terms?"
+    },
+    "errand.ek_owner_quote": {
+      "status": "ai_checked",
+      "back": ": «{words}»"
+    },
+    "errand.ek_owner_opt_yes": {
+      "status": "ai_checked",
+      "back": "Yes"
+    },
+    "errand.ek_owner_opt_no": {
+      "status": "ai_checked",
+      "back": "No"
+    },
+    "errand.ek_owner_amount_unknown": {
+      "status": "ai_checked",
+      "back": "the amount was not said"
+    },
+    "errand.ek_owner_deposit_again": {
+      "status": "ai_checked",
+      "back": "They changed the terms, so the earlier question no longer counts. {question}"
+    },
+    "console.er_ck_col_item": {
+      "status": "ai_checked",
+      "back": "Item"
+    },
+    "console.er_ck_col_status": {
+      "status": "ai_checked",
+      "back": "State"
+    },
+    "console.er_ck_col_value": {
+      "status": "ai_checked",
+      "back": "Content"
+    },
+    "console.er_ck_item_other": {
+      "status": "ai_checked",
+      "back": "Other item"
+    },
+    "console.er_ck_progress": {
+      "status": "ai_checked",
+      "back": "Confirmed {n} of {m}"
+    },
+    "console.er_ck_st_confirmed": {
+      "status": "ai_checked",
+      "back": "Confirmed"
+    },
+    "console.er_ck_st_decide": {
+      "status": "ai_checked",
+      "back": "Your decision is needed"
+    },
+    "console.er_ck_st_declined": {
+      "status": "ai_checked",
+      "back": "They said no"
+    },
+    "console.er_ck_st_heard": {
+      "status": "ai_checked",
+      "back": "They said"
+    },
+    "console.er_ck_st_missing": {
+      "status": "ai_checked",
+      "back": "Still missing"
+    },
+    "console.er_ck_st_not_talked": {
+      "status": "ai_checked",
+      "back": "Not discussed"
+    },
+    "console.er_ck_st_refused": {
+      "status": "ai_checked",
+      "back": "The AI declined"
+    },
+    "console.er_ck_st_unconfirmed": {
+      "status": "ai_checked",
+      "back": "It was not confirmed by the other side"
+    },
+    "console.er_ck_warn_ai_answered": {
+      "status": "ai_checked",
+      "back": "The AI answered without asking you: {item}. Check."
+    },
+    "console.er_ck_warn_ai_answered_plain": {
+      "status": "ai_checked",
+      "back": "The AI answered without asking you. Check."
+    },
+    "console.er_ck_warn_ai_number": {
+      "status": "ai_checked",
+      "back": "The AI said a number you did not give. Check."
+    },
+    "console.er_ck_warn_ai_out_of_range": {
+      "status": "ai_checked",
+      "back": "The AI agreed to {item} outside what you allowed. Check."
+    },
+    "console.er_ck_warn_ai_out_of_range_plain": {
+      "status": "ai_checked",
+      "back": "The AI agreed to something outside what you allowed. Check."
+    },
+    "console.er_ck_warn_other": {
+      "status": "ai_checked",
+      "back": "This call has something to check. See the transcript."
+    },
+    "console.er_ck_warn_role_swap": {
+      "status": "ai_checked",
+      "back": "The AI asked them for {item}, and you were supposed to give it. Check."
+    },
+    "console.er_ck_warn_role_swap_plain": {
+      "status": "ai_checked",
+      "back": "The AI asked them for a detail that you were supposed to give. Check."
+    },
+    "chat.ck_model_unreachable": {
+      "status": "ai_checked",
+      "back": "A connection to the AI model is not possible at this moment. Try again shortly."
+    },
+    "console.er_err_model_unreachable": {
+      "status": "ai_checked",
+      "back": "A connection to the AI model is not possible at this moment. Try again shortly."
     }
   }
 }
