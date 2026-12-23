@@ -1497,6 +1497,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ct_imp_formats_phone": {
+    "where": "Phone app, Import contacts: which files work. Say AI, not the name of the AI service. English: vCard, CSV, Excel, Word and text files all work. PDFs and pictures are read by the AI, ...",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ct_imp_found": {
     "where": "a label or sentence in the console. English: Found {n} in {file}.",
     "who": "the owner",
@@ -2311,6 +2316,11 @@
   },
   "er_brief_ask_only": {
     "where": "Status when nothing may be decided, only asked. English: Ask only",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "er_brief_asks_first": {
+    "where": "One line on the dial-before card when the owner wrote that the AI may decide or order by itself: it asks them first all the same. The chat card and MCP say the same sentence. English: The AI asks you first and won't agree to anything on its own.",
     "who": "the owner",
     "placeholders": []
   },
@@ -5114,16 +5124,6 @@
     "who": "the owner",
     "placeholders": []
   },
-  "m_ai_silence": {
-    "where": "a switch in Advanced on the phone: Do Not Disturb is on and the phone is silent while AI answering is on. English: Do Not Disturb while AI answers",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "m_ai_silence_h": {
-    "where": "one line under that switch: what happens when it is on. English: The whole phone goes silent, notifications too.",
-    "who": "the owner",
-    "placeholders": []
-  },
   "m_ai_title": {
     "where": "Mobile app home hero card title. English: AI answering",
     "who": "the owner",
@@ -5221,6 +5221,16 @@
   },
   "m_chk_sms_d": {
     "where": "the phone app's permissions card, under the label above. English: Used to text appointment results.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_daily_sound": {
+    "where": "a label or sentence in the console. English: Keep phone notification sounds during AI calls",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_daily_sound_h": {
+    "where": "a label or sentence in the console. English: Off: the whole phone stays silent while AI answers.",
     "who": "the owner",
     "placeholders": []
   },
@@ -5493,6 +5503,13 @@
       "{name}"
     ]
   },
+  "m_nset_diag_daily_d": {
+    "where": "warning banner text; {name} is the label of the switch Keep phone notification sounds during AI calls. English: “{name}” is currently off.",
+    "who": "the owner",
+    "placeholders": [
+      "{name}"
+    ]
+  },
   "m_nset_diag_daily_t": {
     "where": "warning banner title: notification sounds stay muted while AI answers. English: Notifications stay silent during AI calls",
     "who": "the owner",
@@ -5507,13 +5524,6 @@
     "where": "warning banner title: the phone is in Do Not Disturb or silent mode. English: Phone is in Do Not Disturb or silent mode",
     "who": "the owner",
     "placeholders": []
-  },
-  "m_nset_diag_silence_d": {
-    "where": "warning banner text; {name} is the label of the switch Do Not Disturb while AI answers. English: “{name}” is currently on.",
-    "who": "the owner",
-    "placeholders": [
-      "{name}"
-    ]
   },
   "m_nset_evt_ai_live": {
     "where": "Phone app, Settings > Notifications: row title for live AI answering event. English: AI answering",
@@ -5635,6 +5645,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "m_nset_g_sound": {
+    "where": "heading of the card with the phone sound and status bar switches. English: Sound & status bar",
+    "who": "the owner",
+    "placeholders": []
+  },
   "m_nset_g_urgent": {
     "where": "heading above the notification moments that need the owner right away. English: Needs you now",
     "who": "the owner",
@@ -5742,6 +5757,11 @@
   },
   "m_nset_ring_preview": {
     "where": "Phone app, Settings > Notifications: switch to show full-screen preview while ringing before AI picks up. English: Full-screen preview while ringing",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "m_nset_ring_secs": {
+    "where": "Phone app, Settings > Notifications under ring preview switch: selector for 3 to 8 seconds before AI answers. English: Preview duration",
     "who": "the owner",
     "placeholders": []
   },
@@ -5940,11 +5960,6 @@
   },
   "m_ready_ok": {
     "where": "Status badge when a permission or role check is satisfied. English: Ready",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "m_ring_preview_h": {
-    "where": "one line under the switch Full-screen preview while ringing, on the page with how long the phone rings before the AI answers: with the preview on it rings 3 seconds or more. English: Rings at least 3 seconds.",
     "who": "the owner",
     "placeholders": []
   },
