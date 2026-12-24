@@ -3072,7 +3072,7 @@
     },
     "console.f_stall_h": {
       "status": "ai_checked",
-      "back": "Gives nothing and agrees to nothing. Off: declines and hangs up."
+      "back": "Inactive: rejects and hangs up. The “Stall list” keeps talking."
     },
     "console.f_stall_max": {
       "status": "ai_checked",
@@ -5588,7 +5588,7 @@
     },
     "console.bk_calls_h": {
       "status": "ai_checked",
-      "back": "Texts and the To do list come along too. The file gets much bigger."
+      "back": "SMS, “To do” and appointments are also included. The file gets much bigger."
     },
     "console.bk_files": {
       "status": "ai_checked",
@@ -5680,7 +5680,7 @@
     },
     "console.bk_item_tasks": {
       "status": "ai_checked",
-      "back": "To do items"
+      "back": "Pending tasks and appointments"
     },
     "console.bk_item_n": {
       "status": "ai_checked",
@@ -9186,13 +9186,9 @@
       "status": "ai_checked",
       "back": "Add"
     },
-    "console.f_er_sim_cc": {
-      "status": "ai_checked",
-      "back": "Country"
-    },
     "console.f_er_sim_contact": {
       "status": "ai_checked",
-      "back": "Per SIM"
+      "back": "Different name or number according to the SIM region (optional)"
     },
     "console.f_er_sim_remove": {
       "status": "ai_checked",
@@ -9202,30 +9198,6 @@
       "status": "ai_checked",
       "back": "The AI asks you first and doesn't accept anything on its own."
     },
-    "console.m_daily_sound": {
-      "status": "ai_checked",
-      "back": "Keep notification sounds while the AI answers"
-    },
-    "console.m_daily_sound_h": {
-      "status": "ai_checked",
-      "back": "Off: the whole phone stays silent while the AI answers."
-    },
-    "console.ct_imp_formats_phone": {
-      "status": "ai_checked",
-      "back": "vCard, CSV, Excel, Word and text files all work. PDFs and pictures are read by the AI, which needs your AI key. Up to 10 MB."
-    },
-    "console.m_nset_ring_secs": {
-      "status": "ai_checked",
-      "back": "Preview duration"
-    },
-    "console.m_nset_g_sound": {
-      "status": "ai_checked",
-      "back": "Sound and status bar"
-    },
-    "console.m_nset_diag_daily_d": {
-      "status": "ai_checked",
-      "back": "“{name}” is off now."
-    },
     "notify.n_interrupted": {
       "status": "ai_checked",
       "back": "A call was cut off"
@@ -9233,6 +9205,730 @@
     "errand.er_reason_model_unreachable": {
       "status": "ai_checked",
       "back": "The AI model can't be reached right now. Try again in a moment."
+    },
+    "console.sms_c_paid_number": {
+      "status": "ai_checked",
+      "back": "paid or service number"
+    },
+    "console.sms_c_abroad": {
+      "status": "ai_checked",
+      "back": "number abroad, not sent automatically"
+    },
+    "console.sms_c_limit": {
+      "status": "ai_checked",
+      "back": "told too many times"
+    },
+    "console.ap_call_limit": {
+      "status": "ai_checked",
+      "back": "Told too many times. Contact them yourself."
+    },
+    "console.err_backup_dir_network": {
+      "status": "ai_checked",
+      "back": "Network folders can only be set on the computer running Bageo. Open the console there at http://localhost:8787 and set them there."
+    },
+    "console.f_appt_call_mode": {
+      "status": "ai_checked",
+      "back": "Appointment calls"
+    },
+    "console.appt_note": {
+      "status": "ai_checked",
+      "back": "Write it down and ask me"
+    },
+    "console.appt_cal": {
+      "status": "ai_checked",
+      "back": "Check the phone calendar"
+    },
+    "console.f_appt_note_h": {
+      "status": "ai_checked",
+      "back": "Decide on the “Appointments” tab or in the notification."
+    },
+    "console.f_appt_accept": {
+      "status": "ai_checked",
+      "back": "If it is free"
+    },
+    "console.appt_hold": {
+      "status": "ai_checked",
+      "back": "Hold it until I accept"
+    },
+    "console.appt_direct": {
+      "status": "ai_checked",
+      "back": "Book right away"
+    },
+    "console.appt_direct_contacts": {
+      "status": "ai_checked",
+      "back": "Book contacts right away"
+    },
+    "console.f_appt_direct_h": {
+      "status": "ai_checked",
+      "back": "It is put in your calendar and you are notified"
+    },
+    "console.f_appt_days": {
+      "status": "ai_checked",
+      "back": "Days"
+    },
+    "console.f_appt_hours": {
+      "status": "ai_checked",
+      "back": "Hours"
+    },
+    "console.f_appt_from": {
+      "status": "ai_checked",
+      "back": "From"
+    },
+    "console.f_appt_to": {
+      "status": "ai_checked",
+      "back": "To"
+    },
+    "console.f_appt_len": {
+      "status": "ai_checked",
+      "back": "Length"
+    },
+    "console.f_appt_range2": {
+      "status": "ai_checked",
+      "back": "Second time range"
+    },
+    "console.f_appt_buffer": {
+      "status": "ai_checked",
+      "back": "Gap between"
+    },
+    "console.f_appt_notice": {
+      "status": "ai_checked",
+      "back": "Minimum notice"
+    },
+    "console.f_appt_hold": {
+      "status": "ai_checked",
+      "back": "Hold for"
+    },
+    "console.f_appt_event_remind": {
+      "status": "ai_checked",
+      "back": "Remind me beforehand"
+    },
+    "console.f_appt_horizon": {
+      "status": "ai_checked",
+      "back": "Book up to"
+    },
+    "console.f_appt_caller_changes": {
+      "status": "ai_checked",
+      "back": "Callers can cancel or change"
+    },
+    "console.f_appt_calendars": {
+      "status": "ai_checked",
+      "back": "Calendars"
+    },
+    "console.f_appt_cal_write": {
+      "status": "ai_checked",
+      "back": "Add appointments to"
+    },
+    "console.f_appt_cal_watch": {
+      "status": "ai_checked",
+      "back": "Check these"
+    },
+    "console.unit_hours": {
+      "status": "ai_checked",
+      "back": "hours"
+    },
+    "console.appt_range_dur": {
+      "status": "ai_checked",
+      "back": "Enter from {min} to {max}"
+    },
+    "console.appt_err_days": {
+      "status": "ai_checked",
+      "back": "Pick at least one day"
+    },
+    "console.appt_err_hours": {
+      "status": "ai_checked",
+      "back": "The end must be after the start"
+    },
+    "console.appt_cal_need": {
+      "status": "ai_checked",
+      "back": "Allow the calendar to check times"
+    },
+    "console.appt_cal_readonly": {
+      "status": "ai_checked",
+      "back": "Read only: appointments are not added"
+    },
+    "console.appt_cal_none": {
+      "status": "ai_checked",
+      "back": "No calendar to check. Show one in the calendar app"
+    },
+    "console.appt_cal_gone": {
+      "status": "ai_checked",
+      "back": "The chosen calendar is gone. Pick another"
+    },
+    "console.appt_cal_err": {
+      "status": "ai_checked",
+      "back": "Could not read the calendar"
+    },
+    "console.appt_cal_phone": {
+      "status": "ai_checked",
+      "back": "Set this on the phone"
+    },
+    "console.f_appt_cal_only": {
+      "status": "ai_checked",
+      "back": "Checking the calendar works only in the standalone phone app"
+    },
+    "console.tab_bookings": {
+      "status": "ai_checked",
+      "back": "Appointments"
+    },
+    "console.bo_settings": {
+      "status": "ai_checked",
+      "back": "Appointment settings"
+    },
+    "console.bo_next_free": {
+      "status": "ai_checked",
+      "back": "Next free times"
+    },
+    "console.bo_sec_wait": {
+      "status": "ai_checked",
+      "back": "Needs you"
+    },
+    "console.bo_sec_past": {
+      "status": "ai_checked",
+      "back": "Past and cancelled"
+    },
+    "console.bo_empty_cal": {
+      "status": "ai_checked",
+      "back": "When someone calls to book, the AI checks the calendar and lists it here."
+    },
+    "console.bo_empty_direct": {
+      "status": "ai_checked",
+      "back": "Free times are booked into the calendar and listed here."
+    },
+    "console.bo_empty_note": {
+      "status": "ai_checked",
+      "back": "When someone calls to book, the AI takes a note so you decide here."
+    },
+    "console.bo_st_conflict": {
+      "status": "ai_checked",
+      "back": "Time conflict"
+    },
+    "console.bo_st_expired": {
+      "status": "ai_checked",
+      "back": "Hold ended"
+    },
+    "console.bo_st_change": {
+      "status": "ai_checked",
+      "back": "Wants a new time"
+    },
+    "console.bo_st_not_in_cal": {
+      "status": "ai_checked",
+      "back": "Not in the calendar"
+    },
+    "console.bo_owner_changed": {
+      "status": "ai_checked",
+      "back": "Time changed by you"
+    },
+    "console.bo_cal_deleted": {
+      "status": "ai_checked",
+      "back": "Deleted from the calendar"
+    },
+    "console.bo_by_caller": {
+      "status": "ai_checked",
+      "back": "Cancelled by the caller"
+    },
+    "console.bo_expired_h": {
+      "status": "ai_checked",
+      "back": "The caller has not heard back yet"
+    },
+    "console.bo_unheard": {
+      "status": "ai_checked",
+      "back": "The caller may not have heard the appointment was booked"
+    },
+    "console.bo_was": {
+      "status": "ai_checked",
+      "back": "Previously {time}"
+    },
+    "console.bo_hold_until": {
+      "status": "ai_checked",
+      "back": "Held until {time}"
+    },
+    "console.f_appt_remind": {
+      "status": "ai_checked",
+      "back": "Send a reminder by text"
+    },
+    "console.f_appt_remind_h": {
+      "status": "ai_checked",
+      "back": "From your number; may cost money"
+    },
+    "console.f_appt_remind_before": {
+      "status": "ai_checked",
+      "back": "How long before"
+    },
+    "console.bo_remind_sent": {
+      "status": "ai_checked",
+      "back": "Reminded"
+    },
+    "console.bo_remind_missed": {
+      "status": "ai_checked",
+      "back": "Not reminded"
+    },
+    "console.bo_remind_unknown": {
+      "status": "ai_checked",
+      "back": "The reminder may not have been sent"
+    },
+    "console.bo_remind_cannot": {
+      "status": "ai_checked",
+      "back": "Cannot send the reminder"
+    },
+    "console.bo_notes": {
+      "status": "ai_checked",
+      "back": "Caller's message"
+    },
+    "console.bo_cancel": {
+      "status": "ai_checked",
+      "back": "Cancel the appointment"
+    },
+    "console.bo_cancel_q": {
+      "status": "ai_checked",
+      "back": "Cancel this appointment?"
+    },
+    "console.bo_cancel_cal": {
+      "status": "ai_checked",
+      "back": "Removes it from the calendar"
+    },
+    "console.bo_restore_q": {
+      "status": "ai_checked",
+      "back": "Restore this appointment?"
+    },
+    "console.bo_rewrite": {
+      "status": "ai_checked",
+      "back": "Add again"
+    },
+    "console.bo_tell": {
+      "status": "ai_checked",
+      "back": "Tell the caller"
+    },
+    "console.bo_view_cal": {
+      "status": "ai_checked",
+      "back": "View in the calendar"
+    },
+    "console.bo_no_cal_app": {
+      "status": "ai_checked",
+      "back": "No calendar app can open it"
+    },
+    "console.bo_err_conflict": {
+      "status": "ai_checked",
+      "back": "This time is taken. Press again to book anyway."
+    },
+    "console.bo_err_already_decided": {
+      "status": "ai_checked",
+      "back": "This one was already handled."
+    },
+    "console.bo_err_not_found": {
+      "status": "ai_checked",
+      "back": "This appointment is no longer there."
+    },
+    "console.bo_err_past": {
+      "status": "ai_checked",
+      "back": "That time has passed."
+    },
+    "console.bo_err_outside_rules": {
+      "status": "ai_checked",
+      "back": "Outside appointment hours. Pick another time."
+    },
+    "console.bo_err_offline": {
+      "status": "ai_checked",
+      "back": "Open Bageo on the phone and try again."
+    },
+    "console.bo_err_no_permission": {
+      "status": "ai_checked",
+      "back": "Allow the calendar and try again."
+    },
+    "console.bo_err_read_only": {
+      "status": "ai_checked",
+      "back": "The calendar is read-only."
+    },
+    "console.bo_err_changed": {
+      "status": "ai_checked",
+      "back": "This event was changed. Check it yourself."
+    },
+    "console.bo_err_gone": {
+      "status": "ai_checked",
+      "back": "The event is no longer in the calendar."
+    },
+    "console.appt_tell": {
+      "status": "ai_checked",
+      "back": "How to tell the caller"
+    },
+    "console.appt_tell_call": {
+      "status": "ai_checked",
+      "back": "AI phone call"
+    },
+    "console.appt_booked_sms": {
+      "status": "ai_checked",
+      "back": "Send a text once the appointment is booked"
+    },
+    "console.f_appt_ask": {
+      "status": "ai_checked",
+      "back": "What to ask"
+    },
+    "console.f_appt_ask_none": {
+      "status": "ai_checked",
+      "back": "Nothing"
+    },
+    "console.f_appt_ask_name": {
+      "status": "ai_checked",
+      "back": "Name"
+    },
+    "console.f_appt_ask_phone": {
+      "status": "ai_checked",
+      "back": "Phone"
+    },
+    "console.f_appt_ask_people": {
+      "status": "ai_checked",
+      "back": "People"
+    },
+    "console.f_appt_ask_purpose": {
+      "status": "ai_checked",
+      "back": "What it is for"
+    },
+    "console.f_appt_ask_note": {
+      "status": "ai_checked",
+      "back": "Note"
+    },
+    "console.f_appt_ask_add_ph": {
+      "status": "ai_checked",
+      "back": "Add your own"
+    },
+    "console.f_appt_ask_add": {
+      "status": "ai_checked",
+      "back": "Add"
+    },
+    "console.f_appt_ask_safe": {
+      "status": "ai_checked",
+      "back": "Card numbers, passwords or codes are not asked."
+    },
+    "console.f_appt_ask_empty": {
+      "status": "ai_checked",
+      "back": "Type something first"
+    },
+    "console.f_appt_ask_dup": {
+      "status": "ai_checked",
+      "back": "Already on the list"
+    },
+    "console.f_appt_ask_long": {
+      "status": "ai_checked",
+      "back": "Up to {n} characters"
+    },
+    "console.f_appt_ask_del": {
+      "status": "ai_checked",
+      "back": "Remove {x}"
+    },
+    "console.f_appt_ask_sep": {
+      "status": "ai_checked",
+      "back": ": "
+    },
+    "console.bo_keep": {
+      "status": "ai_checked",
+      "back": "Not now"
+    },
+    "console.bo_restore": {
+      "status": "ai_checked",
+      "back": "Restore"
+    },
+    "console.bo_call": {
+      "status": "ai_checked",
+      "back": "Call"
+    },
+    "console.bo_go_set": {
+      "status": "ai_checked",
+      "back": "Open settings"
+    },
+    "console.bo_retell": {
+      "status": "ai_checked",
+      "back": "Tell them again"
+    },
+    "console.bo_new_time": {
+      "status": "ai_checked",
+      "back": "New time"
+    },
+    "console.f_appt_ui_h": {
+      "status": "ai_checked",
+      "back": "Off: appointments are hidden and the AI takes none."
+    },
+    "console.bo_off_q": {
+      "status": "ai_checked",
+      "back": "Turn off appointments?"
+    },
+    "console.bo_off_b": {
+      "status": "ai_checked",
+      "back": "Appointments still open: {n}. Calendar events stay."
+    },
+    "console.bo_off_unknown": {
+      "status": "ai_checked",
+      "back": "Events already in the calendar stay."
+    },
+    "console.bo_off_ok": {
+      "status": "ai_checked",
+      "back": "Turn off"
+    },
+    "console.bo_add": {
+      "status": "ai_checked",
+      "back": "Add to the calendar"
+    },
+    "console.bo_timeoff": {
+      "status": "ai_checked",
+      "back": "Time off"
+    },
+    "console.bo_timeoff_from": {
+      "status": "ai_checked",
+      "back": "From"
+    },
+    "console.bo_timeoff_to": {
+      "status": "ai_checked",
+      "back": "To"
+    },
+    "console.bo_timeoff_next": {
+      "status": "ai_checked",
+      "back": "Next"
+    },
+    "console.bo_timeoff_none": {
+      "status": "ai_checked",
+      "back": "No appointments on these days."
+    },
+    "console.bo_timeoff_booked": {
+      "status": "ai_checked",
+      "back": "Appointments on these days: {n}"
+    },
+    "console.bo_timeoff_cancel": {
+      "status": "ai_checked",
+      "back": "Cancel and notify"
+    },
+    "console.bo_timeoff_stop": {
+      "status": "ai_checked",
+      "back": "Just stop new ones"
+    },
+    "console.bo_off_way_sms": {
+      "status": "ai_checked",
+      "back": "Notifying sends a text"
+    },
+    "console.bo_off_way_call": {
+      "status": "ai_checked",
+      "back": "Notifying is an AI phone call"
+    },
+    "console.bo_off_way_none": {
+      "status": "ai_checked",
+      "back": "Nobody will be told"
+    },
+    "console.bo_timeoff_until": {
+      "status": "ai_checked",
+      "back": "Time off until {day}"
+    },
+    "console.bo_timeoff_range": {
+      "status": "ai_checked",
+      "back": "Time off {from}–{to}"
+    },
+    "console.bo_timeoff_day": {
+      "status": "ai_checked",
+      "back": "Time off on {day}"
+    },
+    "console.bo_timeoff_end": {
+      "status": "ai_checked",
+      "back": "End the time off"
+    },
+    "console.bo_timeoff_pending": {
+      "status": "ai_checked",
+      "back": "{n} still to cancel"
+    },
+    "console.bo_timeoff_err_date": {
+      "status": "ai_checked",
+      "back": "Pick today or later."
+    },
+    "console.bo_timeoff_err_full": {
+      "status": "ai_checked",
+      "back": "You can keep 20 periods of time off."
+    },
+    "console.bo_more_n": {
+      "status": "ai_checked",
+      "back": "{n} more"
+    },
+    "console.bo_not_told": {
+      "status": "ai_checked",
+      "back": "Caller not told"
+    },
+    "console.bo_err_too_many": {
+      "status": "ai_checked",
+      "back": "Told too many times. Contact them yourself."
+    },
+    "console.bo_err_too_soon": {
+      "status": "ai_checked",
+      "back": "Just sent. Try again in a minute."
+    },
+    "console.bo_err_calendar_error": {
+      "status": "ai_checked",
+      "back": "The calendar did not take it. Try again."
+    },
+    "notify.ap_d_phone": {
+      "status": "ai_checked",
+      "back": "Phone"
+    },
+    "notify.ap_d_people": {
+      "status": "ai_checked",
+      "back": "People"
+    },
+    "notify.ap_d_note": {
+      "status": "ai_checked",
+      "back": "Note"
+    },
+    "notify.ap_booked": {
+      "status": "ai_checked",
+      "back": "Appointment booked"
+    },
+    "notify.ap_cancel": {
+      "status": "ai_checked",
+      "back": "Cancel the appointment"
+    },
+    "notify.ap_cancelled": {
+      "status": "ai_checked",
+      "back": "Appointment cancelled"
+    },
+    "notify.ap_restored": {
+      "status": "ai_checked",
+      "back": "Appointment restored"
+    },
+    "notify.ap_moved": {
+      "status": "ai_checked",
+      "back": "Appointment time changed"
+    },
+    "notify.ap_change_from": {
+      "status": "ai_checked",
+      "back": "They want to change the time. It was {}."
+    },
+    "notify.ap_unheard": {
+      "status": "ai_checked",
+      "back": "They may not have heard that the appointment is booked."
+    },
+    "notify.ap_untold": {
+      "status": "ai_checked",
+      "back": "It is in the calendar now, but they do not know the appointment is booked."
+    },
+    "notify.ap_busy_again": {
+      "status": "ai_checked",
+      "back": "This time is taken. Accept again to book anyway."
+    },
+    "notify.ap_open_app": {
+      "status": "ai_checked",
+      "back": "Open Bageo on the phone and try again."
+    },
+    "notify.ap_not_in_calendar": {
+      "status": "ai_checked",
+      "back": "Not in the calendar yet."
+    },
+    "notify.ap_event_edited": {
+      "status": "ai_checked",
+      "back": "This event was changed. Check it yourself: {}"
+    },
+    "notify.ap_change_failed": {
+      "status": "ai_checked",
+      "back": "The calendar could not be changed. The appointment stays as it was."
+    },
+    "notify.ap_past": {
+      "status": "ai_checked",
+      "back": "That time has passed."
+    },
+    "notify.ap_hold_ending": {
+      "status": "ai_checked",
+      "back": "The hold for {} ends soon. Accept?"
+    },
+    "notify.ap_voided": {
+      "status": "ai_checked",
+      "back": "Removed from the calendar: {} (agreed on the call; contact them if this is wrong)"
+    },
+    "notify.ap_sms_cancelled": {
+      "status": "ai_checked",
+      "back": "Sorry, the appointment on {} is cancelled. Write to me to find another time."
+    },
+    "notify.ap_sms_moved": {
+      "status": "ai_checked",
+      "back": "The appointment is now {}."
+    },
+    "notify.ap_sms_remind": {
+      "status": "ai_checked",
+      "back": "A reminder: we will see each other {}."
+    },
+    "notify.ap_remind_missed": {
+      "status": "ai_checked",
+      "back": "Not reminded: {}"
+    },
+    "notify.ap_remind_unknown": {
+      "status": "ai_checked",
+      "back": "The reminder may not have been sent: {}"
+    },
+    "notify.ap_on_time_off": {
+      "status": "ai_checked",
+      "back": "Appointment during your time off: {}"
+    },
+    "notify.ap_sms_kept": {
+      "status": "ai_checked",
+      "back": "Sorry, {new} does not suit me. We are keeping {old}."
+    },
+    "notify.ap_sms_restored": {
+      "status": "ai_checked",
+      "back": "The appointment on {} goes ahead as planned."
+    },
+    "console.appt_auto_now": {
+      "status": "ai_checked",
+      "back": "Sends SMS when it can. If not, the AI calls the person who called as soon as you tap Accept."
+    },
+    "console.appt_call_now": {
+      "status": "ai_checked",
+      "back": "The AI calls the person who called as soon as you tap Accept."
+    },
+    "console.d_block_leave_stall": {
+      "status": "ai_checked",
+      "back": "Leaves the “Stall list”."
+    },
+    "console.d_block_leave_wl": {
+      "status": "ai_checked",
+      "back": "Leaves the “Whitelist”."
+    },
+    "console.d_del_appt_kept": {
+      "status": "ai_checked",
+      "back": "Appointments that were arranged remain."
+    },
+    "console.f_shop_mode": {
+      "status": "ai_checked",
+      "back": "Shop mode"
+    },
+    "console.f_shop_mode_h": {
+      "status": "ai_checked",
+      "back": "Treats callers as customers. Inactive: talks as with friends, family or colleagues."
+    },
+    "console.f_shop_name": {
+      "status": "ai_checked",
+      "back": "Shop name"
+    },
+    "console.f_shop_name_ph": {
+      "status": "ai_checked",
+      "back": "e.g. Sunset Café"
+    },
+    "console.f_shop_no_scam": {
+      "status": "ai_checked",
+      "back": "Scam protection is off while shop mode is on."
+    },
+    "console.imp_ring_off": {
+      "status": "ai_checked",
+      "back": "The alerts of “{name}” are off, so the phone won’t ring."
+    },
+    "console.imp_ring_off_go": {
+      "status": "ai_checked",
+      "back": "Notification settings"
+    },
+    "console.m_nset_all": {
+      "status": "ai_checked",
+      "back": "All phone notifications"
+    },
+    "console.m_nset_all_off": {
+      "status": "ai_checked",
+      "back": "Calls keep ringing and Telegram doesn’t change. There are no other alerts, not even the AI’s questions."
+    },
+    "console.ts_custom_shop": {
+      "status": "ai_checked",
+      "back": "Your own prompt is in use, so neither the talk style nor shop mode is applied."
+    },
+    "console.f_er_sim_contact_h": {
+      "status": "ai_checked",
+      "back": "Not needed if all your SIMs are from the same region. An empty field uses the name or number above."
     }
   }
 }

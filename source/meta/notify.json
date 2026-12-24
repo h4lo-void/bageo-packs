@@ -4,6 +4,16 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ap_booked": {
+    "where": "title and summary line of an appointment booked on the call",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_busy_again": {
+    "where": "reply to Accept when the time is taken; the next Accept books it",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ap_cal_link": {
     "where": "reply line with the link that adds the appointment to a calendar",
     "who": "the owner",
@@ -11,10 +21,32 @@
       "{}"
     ]
   },
+  "ap_cancel": {
+    "where": "button on the card of a booked appointment",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_cancelled": {
+    "where": "reply after the owner cancels an appointment",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ap_card_title": {
     "where": "title of the appointment card",
     "who": "the owner",
     "placeholders": []
+  },
+  "ap_change_failed": {
+    "where": "reply to a button when the calendar did not take the change",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_change_from": {
+    "where": "summary line and card of a change of time waiting for the owner: when it was",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
   },
   "ap_confirm": {
     "where": "button and action label for accepting an appointment (Telegram, notifications, chat replies)",
@@ -23,6 +55,21 @@
   },
   "ap_confirmed": {
     "where": "reply after the owner accepts an appointment",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_d_note": {
+    "where": "appointment card and calendar entry: row label of what to watch out for",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_d_people": {
+    "where": "appointment card and calendar entry: row label of how many people come",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_d_phone": {
+    "where": "appointment card and calendar entry: row label of the phone number the caller gave",
     "who": "the owner",
     "placeholders": []
   },
@@ -48,8 +95,44 @@
     "who": "the owner and the caller",
     "placeholders": []
   },
+  "ap_event_edited": {
+    "where": "result: the calendar event was changed by the owner and is left alone",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_hold_ending": {
+    "where": "title of the one reminder before a time kept for a caller is let go",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_moved": {
+    "where": "reply after the owner moves an appointment",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ap_name": {
     "where": "row label on the appointment card and calendar entry",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_not_in_calendar": {
+    "where": "result: the appointment stands but is not in the calendar",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_on_time_off": {
+    "where": "notification title: an appointment agreed before time off was set falls on that day; {} is the time",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_open_app": {
+    "where": "reply to a button when the phone is not connected",
     "who": "the owner",
     "placeholders": []
   },
@@ -60,10 +143,29 @@
       "{}"
     ]
   },
+  "ap_past": {
+    "where": "reply to a button when the appointment's time has passed",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ap_pending": {
     "where": "summary line of an appointment waiting for the owner",
     "who": "the owner",
     "placeholders": []
+  },
+  "ap_remind_missed": {
+    "where": "notification title: the reminder text to the caller did not go out; {} is the time",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_remind_unknown": {
+    "where": "notification title: the reminder text may not have gone out; {} is the time",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
   },
   "ap_replaced": {
     "where": "summary line and card: an earlier slot is still in the calendar",
@@ -71,6 +173,11 @@
     "placeholders": [
       "{}"
     ]
+  },
+  "ap_restored": {
+    "where": "reply after the owner restores a cancelled appointment",
+    "who": "the owner",
+    "placeholders": []
   },
   "ap_sales_voided": {
     "where": "notice: the appointment of a call judged a sales call was cancelled",
@@ -88,6 +195,13 @@
     "where": "why the SMS to the caller was not sent, shown to the owner",
     "who": "the owner",
     "placeholders": []
+  },
+  "ap_sms_cancelled": {
+    "where": "appointment SMS to the caller: the owner cancelled it",
+    "who": "the caller",
+    "placeholders": [
+      "{}"
+    ]
   },
   "ap_sms_cannot": {
     "where": "appointment card and SMS result: the number cannot get SMS",
@@ -108,6 +222,21 @@
   },
   "ap_sms_hi_owner": {
     "where": "greeting of the appointment SMS to the caller, with the owner name",
+    "who": "the caller",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_sms_kept": {
+    "where": "appointment SMS to the caller: the change is declined and the earlier time stands",
+    "who": "the caller",
+    "placeholders": [
+      "{new}",
+      "{old}"
+    ]
+  },
+  "ap_sms_moved": {
+    "where": "appointment SMS to the caller: its new time",
     "who": "the caller",
     "placeholders": [
       "{}"
@@ -149,6 +278,20 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ap_sms_remind": {
+    "where": "appointment SMS to the caller: reminder of the coming time",
+    "who": "the caller",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_sms_restored": {
+    "where": "appointment SMS to the caller: a cancelled appointment stands after all",
+    "who": "the caller",
+    "placeholders": [
+      "{}"
+    ]
+  },
   "ap_sms_sent": {
     "where": "result of the SMS to the caller, shown to the owner",
     "who": "the owner",
@@ -171,8 +314,25 @@
     "who": "the owner",
     "placeholders": []
   },
+  "ap_unheard": {
+    "where": "summary line and card: booked, but the call ended before the AI said so",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "ap_untold": {
+    "where": "notice, summary line and card: written into the calendar late, the caller was not told it is booked",
+    "who": "the owner",
+    "placeholders": []
+  },
   "ap_void_failed": {
     "where": "notice: a calendar event that no longer stands could not be deleted",
+    "who": "the owner",
+    "placeholders": [
+      "{}"
+    ]
+  },
+  "ap_voided": {
+    "where": "summary line: the event of a call that does not count was deleted from the calendar",
     "who": "the owner",
     "placeholders": [
       "{}"
