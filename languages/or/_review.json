@@ -9926,6 +9926,566 @@
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
       "back": "If all your SIMs are from one region, this is not needed. An empty box will use the name or number above."
+    },
+    "console.f_opening": {
+      "status": "ai_draft",
+      "back": "Opening sentence"
+    },
+    "console.f_opening_now": {
+      "status": "ai_draft",
+      "back": "Now: {who}"
+    },
+    "console.f_opening_ph": {
+      "status": "ai_draft",
+      "back": "e.g. Hello, I am an AI assistant. Please speak."
+    },
+    "console.f_opening_ai": {
+      "status": "ai_draft",
+      "back": "This sentence has not said that you are an AI. Add that."
+    },
+    "console.b_opening_hear": {
+      "status": "ai_draft",
+      "back": "Listen"
+    },
+    "console.ph_boot_wait": {
+      "status": "ai_draft",
+      "back": "The phone just turned on. Please wait."
+    },
+    "console.f_appt_cancel_notice": {
+      "status": "ai_draft",
+      "back": "Cancel ahead"
+    },
+    "console.f_appt_cancel_none": {
+      "status": "ai_draft",
+      "back": "No limit"
+    },
+    "console.f_appt_cancel_unit": {
+      "status": "ai_draft",
+      "back": "Unit"
+    },
+    "console.bo_stays": {
+      "status": "ai_draft",
+      "back": "Keep"
+    },
+    "console.bo_stays_q": {
+      "status": "ai_draft",
+      "back": "Keep this appointment?"
+    },
+    "console.bo_kept": {
+      "status": "ai_draft",
+      "back": "Appointment kept"
+    },
+    "console.bo_wants_cancel": {
+      "status": "ai_draft",
+      "back": "They want to cancel"
+    },
+    "console.bo_wants_cancel_late": {
+      "status": "ai_draft",
+      "back": "They want to cancel (the cancellation time is up)"
+    },
+    "console.faq_add": {
+      "status": "ai_draft",
+      "back": "Add one"
+    },
+    "console.faq_added": {
+      "status": "ai_draft",
+      "back": "New ones: {n}"
+    },
+    "console.faq_addons": {
+      "status": "ai_draft",
+      "back": "Extras / add-ons"
+    },
+    "console.faq_addr_h": {
+      "status": "ai_draft",
+      "back": "If filled in, everyone who calls can ask."
+    },
+    "console.faq_address": {
+      "status": "ai_draft",
+      "back": "Address"
+    },
+    "console.faq_answer": {
+      "status": "ai_draft",
+      "back": "Answer"
+    },
+    "console.faq_appt_off": {
+      "status": "ai_draft",
+      "back": "Appointments are off. The times apply after you turn them on."
+    },
+    "console.faq_back_edit": {
+      "status": "ai_draft",
+      "back": "Go back to edit"
+    },
+    "console.faq_bad_lines": {
+      "status": "ai_draft",
+      "back": "These lines don't make sense. Fix them, then save."
+    },
+    "console.faq_closed": {
+      "status": "ai_draft",
+      "back": "Closed day"
+    },
+    "console.faq_confirm": {
+      "status": "ai_draft",
+      "back": "Check the import"
+    },
+    "console.faq_contacts": {
+      "status": "ai_draft",
+      "back": "Contacts only"
+    },
+    "console.faq_copy_hours": {
+      "status": "ai_draft",
+      "back": "Fill in like opening hours"
+    },
+    "console.faq_count": {
+      "status": "ai_draft",
+      "back": "Items: {n}"
+    },
+    "console.faq_count_exp": {
+      "status": "ai_draft",
+      "back": "Items: {n} · expired: {e}"
+    },
+    "console.faq_del_title": {
+      "status": "ai_draft",
+      "back": "Delete this item?"
+    },
+    "console.faq_delete_missing": {
+      "status": "ai_draft",
+      "back": "Delete those too"
+    },
+    "console.faq_deleted": {
+      "status": "ai_draft",
+      "back": "Deleted: {n}"
+    },
+    "console.faq_detail": {
+      "status": "ai_draft",
+      "back": "Explanation"
+    },
+    "console.faq_discard_title": {
+      "status": "ai_draft",
+      "back": "Discard the changes?"
+    },
+    "console.faq_empty": {
+      "status": "ai_draft",
+      "back": "Nothing yet"
+    },
+    "console.faq_err_big": {
+      "status": "ai_draft",
+      "back": "The file is too big. Make it smaller, then import."
+    },
+    "console.faq_err_changed": {
+      "status": "ai_draft",
+      "back": "The data was just changed. Check it, then save."
+    },
+    "console.faq_err_date": {
+      "status": "ai_draft",
+      "back": "Write the date as 2027-02-05."
+    },
+    "console.faq_err_many": {
+      "status": "ai_draft",
+      "back": "Too many. Nothing was saved."
+    },
+    "console.faq_err_name": {
+      "status": "ai_draft",
+      "back": "Enter a name."
+    },
+    "console.faq_err_newer": {
+      "status": "ai_draft",
+      "back": "Update Bageo first."
+    },
+    "console.faq_err_share": {
+      "status": "ai_draft",
+      "back": "No app can take this. Copy it."
+    },
+    "console.faq_err_text": {
+      "status": "ai_draft",
+      "back": "The file can't be read. Use a plain text file."
+    },
+    "console.faq_err_time": {
+      "status": "ai_draft",
+      "back": "Write the time as 09:00."
+    },
+    "console.faq_expired": {
+      "status": "ai_draft",
+      "back": "Expired"
+    },
+    "console.faq_fix": {
+      "status": "ai_draft",
+      "back": "Fill in"
+    },
+    "console.faq_format_newer": {
+      "status": "ai_draft",
+      "back": "This text is newer than this version of Bageo. It was not saved."
+    },
+    "console.faq_from": {
+      "status": "ai_draft",
+      "back": "Start date"
+    },
+    "console.faq_go_on": {
+      "status": "ai_draft",
+      "back": "Go turn it on"
+    },
+    "console.faq_go_see": {
+      "status": "ai_draft",
+      "back": "Go look"
+    },
+    "console.faq_group": {
+      "status": "ai_draft",
+      "back": "Category"
+    },
+    "console.faq_guide": {
+      "status": "ai_draft",
+      "back": "Note for the AI"
+    },
+    "console.faq_hol_open": {
+      "status": "ai_draft",
+      "back": "Open as usual"
+    },
+    "console.faq_hol_other": {
+      "status": "ai_draft",
+      "back": "A separate explanation"
+    },
+    "console.faq_holiday": {
+      "status": "ai_draft",
+      "back": "Public holiday"
+    },
+    "console.faq_hours": {
+      "status": "ai_draft",
+      "back": "Opening hours"
+    },
+    "console.faq_hours_default": {
+      "status": "ai_draft",
+      "back": "Right now the default is Mon–Fri 09:00–15:00"
+    },
+    "console.faq_hours_skip": {
+      "status": "ai_draft",
+      "back": "The time periods are more complex"
+    },
+    "console.faq_import_hint": {
+      "status": "ai_draft",
+      "back": "Paste the text the AI arranged. Check prices before saving."
+    },
+    "console.faq_include_ct": {
+      "status": "ai_draft",
+      "back": "Include contacts-only items"
+    },
+    "console.faq_incomplete": {
+      "status": "ai_draft",
+      "back": "The copy may be incomplete. Look at the last item"
+    },
+    "console.faq_info": {
+      "status": "ai_draft",
+      "back": "Basic info"
+    },
+    "console.faq_keep_n": {
+      "status": "ai_draft",
+      "back": "Not in the file, these will stay: {n}"
+    },
+    "console.faq_last_order": {
+      "status": "ai_draft",
+      "back": "Last order"
+    },
+    "console.faq_late": {
+      "status": "ai_draft",
+      "back": "If late, how long to hold"
+    },
+    "console.faq_line": {
+      "status": "ai_draft",
+      "back": "Line: {n}"
+    },
+    "console.faq_modified": {
+      "status": "ai_draft",
+      "back": "Changed: {n}"
+    },
+    "console.faq_more": {
+      "status": "ai_draft",
+      "back": "More"
+    },
+    "console.faq_more_appt": {
+      "status": "ai_draft",
+      "back": "More appointment settings"
+    },
+    "console.faq_name": {
+      "status": "ai_draft",
+      "back": "Item name"
+    },
+    "console.faq_not_applied": {
+      "status": "ai_draft",
+      "back": "These were not applied"
+    },
+    "console.faq_nothing": {
+      "status": "ai_draft",
+      "back": "Nothing to undo."
+    },
+    "console.faq_omitted": {
+      "status": "ai_draft",
+      "back": "The AI can't see: {n}"
+    },
+    "console.faq_other_rules": {
+      "status": "ai_draft",
+      "back": "Other rules"
+    },
+    "console.faq_outside": {
+      "status": "ai_draft",
+      "back": "Appointment times fall outside opening hours"
+    },
+    "console.faq_parking": {
+      "status": "ai_draft",
+      "back": "Parking"
+    },
+    "console.faq_part_off": {
+      "status": "ai_draft",
+      "back": "The questions were saved. Not all time off was added."
+    },
+    "console.faq_part_set": {
+      "status": "ai_draft",
+      "back": "The questions were saved. Settings were not saved."
+    },
+    "console.faq_payment": {
+      "status": "ai_draft",
+      "back": "Payment"
+    },
+    "console.faq_pending_n": {
+      "status": "ai_draft",
+      "back": "Appointments on these days: {n}"
+    },
+    "console.faq_period": {
+      "status": "ai_draft",
+      "back": "Time period"
+    },
+    "console.faq_pick": {
+      "status": "ai_draft",
+      "back": "Choose a file"
+    },
+    "console.faq_pick_cancel": {
+      "status": "ai_draft",
+      "back": "File choice was cancelled."
+    },
+    "console.faq_price_chg": {
+      "status": "ai_draft",
+      "back": "Prices changed"
+    },
+    "console.faq_price_lines": {
+      "status": "ai_draft",
+      "back": "Prices, one per line"
+    },
+    "console.faq_prices": {
+      "status": "ai_draft",
+      "back": "Prices"
+    },
+    "console.faq_q_count": {
+      "status": "ai_draft",
+      "back": "Questions: {n}"
+    },
+    "console.faq_qa": {
+      "status": "ai_draft",
+      "back": "Common questions"
+    },
+    "console.faq_qa_ph": {
+      "status": "ai_draft",
+      "back": "e.g. Where do we meet to hand over the item?"
+    },
+    "console.faq_question": {
+      "status": "ai_draft",
+      "back": "Question"
+    },
+    "console.faq_readonly": {
+      "status": "ai_draft",
+      "back": "For now it can only be viewed."
+    },
+    "console.faq_reason": {
+      "status": "ai_draft",
+      "back": "Reason"
+    },
+    "console.faq_refuse": {
+      "status": "ai_draft",
+      "back": "Don't answer"
+    },
+    "console.faq_refuse_add": {
+      "status": "ai_draft",
+      "back": "Add one item"
+    },
+    "console.faq_rejected": {
+      "status": "ai_draft",
+      "back": "These settings can't be changed from here"
+    },
+    "console.faq_returns": {
+      "status": "ai_draft",
+      "back": "Returns and exchanges"
+    },
+    "console.faq_rules": {
+      "status": "ai_draft",
+      "back": "Appointment rules"
+    },
+    "console.faq_save_file": {
+      "status": "ai_draft",
+      "back": "Save file"
+    },
+    "console.faq_save_in": {
+      "status": "ai_draft",
+      "back": "Save"
+    },
+    "console.faq_save_part": {
+      "status": "ai_draft",
+      "back": "First save the ones that are clear"
+    },
+    "console.faq_see_which": {
+      "status": "ai_draft",
+      "back": "See which ones"
+    },
+    "console.faq_set_chg": {
+      "status": "ai_draft",
+      "back": "Settings that will change"
+    },
+    "console.faq_share_body": {
+      "status": "ai_draft",
+      "back": "The data will go outside the phone. Check who gets it."
+    },
+    "console.faq_share_go": {
+      "status": "ai_draft",
+      "back": "Share"
+    },
+    "console.faq_share_title": {
+      "status": "ai_draft",
+      "back": "Share to another app?"
+    },
+    "console.faq_shop_hint": {
+      "status": "ai_draft",
+      "back": "If you have a shop, turn on shop mode."
+    },
+    "console.faq_slow": {
+      "status": "ai_draft",
+      "back": "The data is long. Replies may be slower."
+    },
+    "console.faq_step1": {
+      "status": "ai_draft",
+      "back": "Give the note to the AI you use"
+    },
+    "console.faq_step2": {
+      "status": "ai_draft",
+      "back": "Add a menu, price list, or note"
+    },
+    "console.faq_step3": {
+      "status": "ai_draft",
+      "back": "Paste the result here"
+    },
+    "console.faq_title": {
+      "status": "ai_draft",
+      "back": "What people ask"
+    },
+    "console.faq_to_public": {
+      "status": "ai_draft",
+      "back": "Will become open to everyone"
+    },
+    "console.faq_undo": {
+      "status": "ai_draft",
+      "back": "Undo this import"
+    },
+    "console.faq_undo_kept": {
+      "status": "ai_draft",
+      "back": "Changes made afterwards will stay."
+    },
+    "console.faq_unknown": {
+      "status": "ai_draft",
+      "back": "Fields that weren't understood"
+    },
+    "console.faq_unreadable": {
+      "status": "ai_draft",
+      "back": "This data can't be read. It can be filled in again."
+    },
+    "console.faq_unseen": {
+      "status": "ai_draft",
+      "back": "The AI can't see this"
+    },
+    "console.faq_unsure": {
+      "status": "ai_draft",
+      "back": "The price isn't clear"
+    },
+    "console.faq_until": {
+      "status": "ai_draft",
+      "back": "End date"
+    },
+    "console.faq_unused": {
+      "status": "ai_draft",
+      "back": "The current method of answering calls doesn't use this data."
+    },
+    "console.faq_assumed": {
+      "status": "ai_draft",
+      "back": "Treated as only for contacts"
+    },
+    "console.faq_guide_h": {
+      "status": "ai_draft",
+      "back": "Give it to the AI you use, then paste the result here."
+    },
+    "console.faq_guide_now": {
+      "status": "ai_draft",
+      "back": "Together with the current data"
+    },
+    "console.faq_guide_old": {
+      "status": "ai_draft",
+      "back": "Tidy the old text"
+    },
+    "console.faq_guide_old_ask": {
+      "status": "ai_draft",
+      "back": "The old text will go to an outside AI."
+    },
+    "console.faq_has_contacts": {
+      "status": "ai_draft",
+      "back": "Includes contacts-only items."
+    },
+    "console.faq_no_delete": {
+      "status": "ai_draft",
+      "back": "They cannot be deleted together this time."
+    },
+    "console.faq_overwrite": {
+      "status": "ai_draft",
+      "back": "Write over by replacing"
+    },
+    "console.faq_reason_edit": {
+      "status": "ai_draft",
+      "back": "Change the reason"
+    },
+    "console.faq_why_long": {
+      "status": "ai_draft",
+      "back": "Too long. It was not kept in."
+    },
+    "console.faq_why_range": {
+      "status": "ai_draft",
+      "back": "Out of range."
+    },
+    "notify.er_quote_left": {
+      "status": "ai_draft",
+      "back": "They stated a price and cut the call. It may already have been written down. Please check at the shop."
+    },
+    "notify.ap_done_nothing": {
+      "status": "ai_draft",
+      "back": "Finished, nothing to do"
+    },
+    "notify.ap_stays": {
+      "status": "ai_draft",
+      "back": "Appointment kept"
+    },
+    "notify.ap_offline_long": {
+      "status": "ai_draft",
+      "back": "The phone was offline a long time. Waiting for you."
+    },
+    "notify.ap_wants_cancel": {
+      "status": "ai_draft",
+      "back": "Wants to cancel"
+    },
+    "notify.ap_late_cancel": {
+      "status": "ai_draft",
+      "back": "{who} {when}: the time limit for cancelling has passed. Waiting for your decision."
+    },
+    "notify.ap_late_kept": {
+      "status": "ai_draft",
+      "back": "{who} {when}: they now say it stays as before."
+    },
+    "notify.ap_late_why": {
+      "status": "ai_draft",
+      "back": "The time limit for cancelling has passed. Waiting for your decision."
+    },
+    "notify.ap_said_in_time": {
+      "status": "ai_draft",
+      "back": "It was said before the deadline ended. Waiting for your decision."
     }
   }
 }
