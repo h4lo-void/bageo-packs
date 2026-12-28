@@ -9933,6 +9933,566 @@
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
       "back": "No need to fill in if all your SIMs come from the same region. A blank field will use the name or number above."
+    },
+    "console.f_opening": {
+      "status": "ai_checked",
+      "back": "Opening sentence"
+    },
+    "console.f_opening_now": {
+      "status": "ai_checked",
+      "back": "Now: {who}"
+    },
+    "console.f_opening_ph": {
+      "status": "ai_checked",
+      "back": "e.g. Hello, this is an AI assistant. Go ahead."
+    },
+    "console.f_opening_ai": {
+      "status": "ai_checked",
+      "back": "This sentence does not say that you are an AI. Better add that."
+    },
+    "console.b_opening_hear": {
+      "status": "ai_checked",
+      "back": "Preview"
+    },
+    "console.ph_boot_wait": {
+      "status": "ai_checked",
+      "back": "The phone just turned on. Wait a moment."
+    },
+    "console.f_appt_cancel_notice": {
+      "status": "ai_checked",
+      "back": "Cancel ahead"
+    },
+    "console.f_appt_cancel_none": {
+      "status": "ai_checked",
+      "back": "No limit"
+    },
+    "console.f_appt_cancel_unit": {
+      "status": "ai_checked",
+      "back": "Unit"
+    },
+    "console.bo_stays": {
+      "status": "ai_checked",
+      "back": "Keep"
+    },
+    "console.bo_stays_q": {
+      "status": "ai_checked",
+      "back": "Keep this appointment?"
+    },
+    "console.bo_kept": {
+      "status": "ai_checked",
+      "back": "Appointment kept"
+    },
+    "console.bo_wants_cancel": {
+      "status": "ai_checked",
+      "back": "They want to cancel"
+    },
+    "console.bo_wants_cancel_late": {
+      "status": "ai_checked",
+      "back": "They want to cancel (past the cancellation deadline)"
+    },
+    "console.faq_add": {
+      "status": "ai_checked",
+      "back": "Add one item"
+    },
+    "console.faq_added": {
+      "status": "ai_checked",
+      "back": "Added: {n}"
+    },
+    "console.faq_addons": {
+      "status": "ai_draft",
+      "back": "Add-ons"
+    },
+    "console.faq_addr_h": {
+      "status": "ai_checked",
+      "back": "Once filled in, anyone who calls can ask about it."
+    },
+    "console.faq_address": {
+      "status": "ai_checked",
+      "back": "Address"
+    },
+    "console.faq_answer": {
+      "status": "ai_checked",
+      "back": "Answer"
+    },
+    "console.faq_appt_off": {
+      "status": "ai_checked",
+      "back": "Appointments are off. The time periods apply only after you turn them on."
+    },
+    "console.faq_back_edit": {
+      "status": "ai_checked",
+      "back": "Go back to edit"
+    },
+    "console.faq_bad_lines": {
+      "status": "ai_checked",
+      "back": "Can't make sense of these lines. Fix them, then save."
+    },
+    "console.faq_closed": {
+      "status": "ai_checked",
+      "back": "Shop closed day"
+    },
+    "console.faq_confirm": {
+      "status": "ai_checked",
+      "back": "Check the import"
+    },
+    "console.faq_contacts": {
+      "status": "ai_checked",
+      "back": "Contacts only"
+    },
+    "console.faq_copy_hours": {
+      "status": "ai_checked",
+      "back": "Fill in from opening hours"
+    },
+    "console.faq_count": {
+      "status": "ai_checked",
+      "back": "Items: {n}"
+    },
+    "console.faq_count_exp": {
+      "status": "ai_checked",
+      "back": "Items: {n} · expired: {e}"
+    },
+    "console.faq_del_title": {
+      "status": "ai_checked",
+      "back": "Delete this item?"
+    },
+    "console.faq_delete_missing": {
+      "status": "ai_checked",
+      "back": "Delete those too"
+    },
+    "console.faq_deleted": {
+      "status": "ai_checked",
+      "back": "Removed: {n}"
+    },
+    "console.faq_detail": {
+      "status": "ai_checked",
+      "back": "Explanation"
+    },
+    "console.faq_discard_title": {
+      "status": "ai_checked",
+      "back": "Discard the changes?"
+    },
+    "console.faq_empty": {
+      "status": "ai_checked",
+      "back": "No data yet"
+    },
+    "console.faq_err_big": {
+      "status": "ai_checked",
+      "back": "The file is too big. Make it smaller, then import."
+    },
+    "console.faq_err_changed": {
+      "status": "ai_checked",
+      "back": "The data was just changed. Check it, then save."
+    },
+    "console.faq_err_date": {
+      "status": "ai_checked",
+      "back": "Write the date as 2027-02-05."
+    },
+    "console.faq_err_many": {
+      "status": "ai_checked",
+      "back": "Too many. It was not saved."
+    },
+    "console.faq_err_name": {
+      "status": "ai_checked",
+      "back": "Enter a name."
+    },
+    "console.faq_err_newer": {
+      "status": "ai_checked",
+      "back": "Update Bageo first."
+    },
+    "console.faq_err_share": {
+      "status": "ai_checked",
+      "back": "No app can receive this. Copy it instead."
+    },
+    "console.faq_err_text": {
+      "status": "ai_checked",
+      "back": "Can't read the file. Use a plain text file."
+    },
+    "console.faq_err_time": {
+      "status": "ai_checked",
+      "back": "Write the time as 09:00."
+    },
+    "console.faq_expired": {
+      "status": "ai_checked",
+      "back": "Expired"
+    },
+    "console.faq_fix": {
+      "status": "ai_checked",
+      "back": "Fill in the missing part"
+    },
+    "console.faq_format_newer": {
+      "status": "ai_checked",
+      "back": "This text is newer than this version of Bageo. It was not saved."
+    },
+    "console.faq_from": {
+      "status": "ai_checked",
+      "back": "Start date"
+    },
+    "console.faq_go_on": {
+      "status": "ai_checked",
+      "back": "Go turn it on"
+    },
+    "console.faq_go_see": {
+      "status": "ai_checked",
+      "back": "Go look"
+    },
+    "console.faq_group": {
+      "status": "ai_checked",
+      "back": "Category"
+    },
+    "console.faq_guide": {
+      "status": "ai_checked",
+      "back": "Note for the AI"
+    },
+    "console.faq_hol_open": {
+      "status": "ai_checked",
+      "back": "Open as usual"
+    },
+    "console.faq_hol_other": {
+      "status": "ai_draft",
+      "back": "Explain separately"
+    },
+    "console.faq_holiday": {
+      "status": "ai_checked",
+      "back": "Public holidays"
+    },
+    "console.faq_hours": {
+      "status": "ai_checked",
+      "back": "Opening hours"
+    },
+    "console.faq_hours_default": {
+      "status": "ai_checked",
+      "back": "Right now it is the default Mon–Fri 09:00–15:00"
+    },
+    "console.faq_hours_skip": {
+      "status": "ai_checked",
+      "back": "The time periods are complex"
+    },
+    "console.faq_import_hint": {
+      "status": "ai_checked",
+      "back": "Paste the text the AI arranged. Check prices before saving."
+    },
+    "console.faq_include_ct": {
+      "status": "ai_checked",
+      "back": "Include contacts-only items"
+    },
+    "console.faq_incomplete": {
+      "status": "ai_checked",
+      "back": "The copy may be incomplete. Look at the last item"
+    },
+    "console.faq_info": {
+      "status": "ai_checked",
+      "back": "Basic info"
+    },
+    "console.faq_keep_n": {
+      "status": "ai_checked",
+      "back": "Not in the file, but they will stay: {n}"
+    },
+    "console.faq_last_order": {
+      "status": "ai_draft",
+      "back": "Last time to order"
+    },
+    "console.faq_late": {
+      "status": "ai_checked",
+      "back": "If they are late, how long to hold the seat"
+    },
+    "console.faq_line": {
+      "status": "ai_checked",
+      "back": "Line: {n}"
+    },
+    "console.faq_modified": {
+      "status": "ai_checked",
+      "back": "Changed: {n}"
+    },
+    "console.faq_more": {
+      "status": "ai_checked",
+      "back": "More"
+    },
+    "console.faq_more_appt": {
+      "status": "ai_checked",
+      "back": "More appointment settings"
+    },
+    "console.faq_name": {
+      "status": "ai_checked",
+      "back": "Item name"
+    },
+    "console.faq_not_applied": {
+      "status": "ai_checked",
+      "back": "These were not applied"
+    },
+    "console.faq_nothing": {
+      "status": "ai_checked",
+      "back": "Nothing to undo."
+    },
+    "console.faq_omitted": {
+      "status": "ai_checked",
+      "back": "The AI can't see: {n}"
+    },
+    "console.faq_other_rules": {
+      "status": "ai_checked",
+      "back": "Other rules"
+    },
+    "console.faq_outside": {
+      "status": "ai_checked",
+      "back": "Bookable times fall outside opening hours"
+    },
+    "console.faq_parking": {
+      "status": "ai_checked",
+      "back": "Parking"
+    },
+    "console.faq_part_off": {
+      "status": "ai_checked",
+      "back": "The questions were saved. Not all time off was added."
+    },
+    "console.faq_part_set": {
+      "status": "ai_checked",
+      "back": "The questions were saved. Settings were not saved."
+    },
+    "console.faq_payment": {
+      "status": "ai_checked",
+      "back": "Payment"
+    },
+    "console.faq_pending_n": {
+      "status": "ai_checked",
+      "back": "Appointments on these days: {n}"
+    },
+    "console.faq_period": {
+      "status": "ai_checked",
+      "back": "Time period"
+    },
+    "console.faq_pick": {
+      "status": "ai_checked",
+      "back": "Choose a file"
+    },
+    "console.faq_pick_cancel": {
+      "status": "ai_checked",
+      "back": "File choice cancelled."
+    },
+    "console.faq_price_chg": {
+      "status": "ai_checked",
+      "back": "Prices changed"
+    },
+    "console.faq_price_lines": {
+      "status": "ai_checked",
+      "back": "Prices, one per line"
+    },
+    "console.faq_prices": {
+      "status": "ai_checked",
+      "back": "Prices"
+    },
+    "console.faq_q_count": {
+      "status": "ai_checked",
+      "back": "Questions: {n}"
+    },
+    "console.faq_qa": {
+      "status": "ai_checked",
+      "back": "Common questions"
+    },
+    "console.faq_qa_ph": {
+      "status": "ai_draft",
+      "back": "e.g. Where do we meet for the handover?"
+    },
+    "console.faq_question": {
+      "status": "ai_checked",
+      "back": "Question"
+    },
+    "console.faq_readonly": {
+      "status": "ai_checked",
+      "back": "For now you can only look."
+    },
+    "console.faq_reason": {
+      "status": "ai_checked",
+      "back": "Reason"
+    },
+    "console.faq_refuse": {
+      "status": "ai_checked",
+      "back": "Won't answer"
+    },
+    "console.faq_refuse_add": {
+      "status": "ai_checked",
+      "back": "Add one item"
+    },
+    "console.faq_rejected": {
+      "status": "ai_checked",
+      "back": "These settings can't be changed from here"
+    },
+    "console.faq_returns": {
+      "status": "ai_checked",
+      "back": "Returns and exchanges"
+    },
+    "console.faq_rules": {
+      "status": "ai_checked",
+      "back": "Appointment rules"
+    },
+    "console.faq_save_file": {
+      "status": "ai_checked",
+      "back": "Save file"
+    },
+    "console.faq_save_in": {
+      "status": "ai_checked",
+      "back": "Save it"
+    },
+    "console.faq_save_part": {
+      "status": "ai_checked",
+      "back": "Save what can be read first"
+    },
+    "console.faq_see_which": {
+      "status": "ai_checked",
+      "back": "See which ones"
+    },
+    "console.faq_set_chg": {
+      "status": "ai_checked",
+      "back": "Settings that will change"
+    },
+    "console.faq_share_body": {
+      "status": "ai_checked",
+      "back": "The data will leave the phone. Check the recipient first."
+    },
+    "console.faq_share_go": {
+      "status": "ai_checked",
+      "back": "Share"
+    },
+    "console.faq_share_title": {
+      "status": "ai_checked",
+      "back": "Share to another app?"
+    },
+    "console.faq_shop_hint": {
+      "status": "ai_checked",
+      "back": "If you run a shop, turn on shop mode."
+    },
+    "console.faq_slow": {
+      "status": "ai_checked",
+      "back": "The data is long. Replies may be slower."
+    },
+    "console.faq_step1": {
+      "status": "ai_checked",
+      "back": "Send the note to the AI you usually use"
+    },
+    "console.faq_step2": {
+      "status": "ai_checked",
+      "back": "Attach a menu, price list, or notes"
+    },
+    "console.faq_step3": {
+      "status": "ai_checked",
+      "back": "Paste the result back"
+    },
+    "console.faq_title": {
+      "status": "ai_checked",
+      "back": "Things often asked"
+    },
+    "console.faq_to_public": {
+      "status": "ai_checked",
+      "back": "Will become public"
+    },
+    "console.faq_undo": {
+      "status": "ai_checked",
+      "back": "Undo this import"
+    },
+    "console.faq_undo_kept": {
+      "status": "ai_checked",
+      "back": "Changes already made stay."
+    },
+    "console.faq_unknown": {
+      "status": "ai_checked",
+      "back": "Fields that couldn't be read"
+    },
+    "console.faq_unreadable": {
+      "status": "ai_checked",
+      "back": "This data can't be read. You can fill in a new one."
+    },
+    "console.faq_unseen": {
+      "status": "ai_checked",
+      "back": "The AI can't see this"
+    },
+    "console.faq_unsure": {
+      "status": "ai_checked",
+      "back": "The price isn't clear"
+    },
+    "console.faq_until": {
+      "status": "ai_checked",
+      "back": "End date"
+    },
+    "console.faq_unused": {
+      "status": "ai_checked",
+      "back": "The current way of answering calls doesn't use this data."
+    },
+    "console.faq_assumed": {
+      "status": "ai_checked",
+      "back": "Treated as contacts only"
+    },
+    "console.faq_guide_h": {
+      "status": "ai_checked",
+      "back": "Send it to the AI you usually use, then paste the result back."
+    },
+    "console.faq_guide_now": {
+      "status": "ai_checked",
+      "back": "Together with the current data"
+    },
+    "console.faq_guide_old": {
+      "status": "ai_checked",
+      "back": "Take the old text to tidy it"
+    },
+    "console.faq_guide_old_ask": {
+      "status": "ai_checked",
+      "back": "The old text will be sent to an outside AI."
+    },
+    "console.faq_has_contacts": {
+      "status": "ai_checked",
+      "back": "Includes contacts-only items."
+    },
+    "console.faq_no_delete": {
+      "status": "ai_checked",
+      "back": "These cannot be deleted together this time."
+    },
+    "console.faq_overwrite": {
+      "status": "ai_checked",
+      "back": "Overwrite"
+    },
+    "console.faq_reason_edit": {
+      "status": "ai_checked",
+      "back": "Edit the reason"
+    },
+    "console.faq_why_long": {
+      "status": "ai_checked",
+      "back": "Too long. It was left out."
+    },
+    "console.faq_why_range": {
+      "status": "ai_checked",
+      "back": "Out of range."
+    },
+    "notify.er_quote_left": {
+      "status": "ai_checked",
+      "back": "They stated a price and hung up. It may already be written down. Please check with the shop."
+    },
+    "notify.ap_done_nothing": {
+      "status": "ai_checked",
+      "back": "Finished, nothing to do"
+    },
+    "notify.ap_stays": {
+      "status": "ai_checked",
+      "back": "Appointment kept"
+    },
+    "notify.ap_offline_long": {
+      "status": "ai_checked",
+      "back": "The phone was offline too long. Waiting for you."
+    },
+    "notify.ap_wants_cancel": {
+      "status": "ai_checked",
+      "back": "They want to cancel"
+    },
+    "notify.ap_late_cancel": {
+      "status": "ai_checked",
+      "back": "{who} {when}: past the cancellation deadline. Waiting for you to decide."
+    },
+    "notify.ap_late_kept": {
+      "status": "ai_checked",
+      "back": "{who} {when}: they now say to keep it as it was."
+    },
+    "notify.ap_late_why": {
+      "status": "ai_checked",
+      "back": "Past the cancellation deadline. Waiting for you to decide."
+    },
+    "notify.ap_said_in_time": {
+      "status": "ai_checked",
+      "back": "Said so before the deadline. Waiting for you to decide."
     }
   }
 }
