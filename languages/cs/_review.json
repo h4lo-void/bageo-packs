@@ -3536,21 +3536,9 @@
       "status": "ai_checked",
       "back": "When a call settles a date, the summary gets a calendar link."
     },
-    "console.f_appt_mode": {
-      "status": "ai_checked",
-      "back": "Appointments"
-    },
-    "console.f_appt_mode_h": {
-      "status": "ai_checked",
-      "back": "With “Ask me first”, decide under “To do” on the Calls page or in the notification."
-    },
     "console.appt_off": {
       "status": "ai_checked",
       "back": "Off"
-    },
-    "console.appt_confirm": {
-      "status": "ai_checked",
-      "back": "Ask first"
     },
     "console.f_appt_sms": {
       "status": "ai_checked",
@@ -9370,10 +9358,6 @@
       "status": "ai_checked",
       "back": "Set this on the phone"
     },
-    "console.f_appt_cal_only": {
-      "status": "ai_checked",
-      "back": "Calendar checking works only in the standalone phone app"
-    },
     "console.tab_bookings": {
       "status": "ai_checked",
       "back": "Appointments"
@@ -9929,10 +9913,6 @@
     "console.m_nset_all_off": {
       "status": "ai_checked",
       "back": "Calls keep ringing and Telegram stays unchanged. No other notifications, not even AI questions."
-    },
-    "console.ts_custom_shop": {
-      "status": "ai_checked",
-      "back": "Your own instructions are used, so the talk style and shop mode will not apply."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10497,6 +10477,146 @@
     "notify.ap_said_in_time": {
       "status": "ai_checked",
       "back": "They said it before the cancellation deadline expired. Waiting for you."
+    },
+    "console.appt_pc_cal": {
+      "status": "ai_checked",
+      "back": "AI books appointments by the calendar on this computer"
+    },
+    "console.appt_pc_direct_h": {
+      "status": "ai_checked",
+      "back": "The appointment is booked at once and you get a notification."
+    },
+    "console.appt_pc_off_b": {
+      "status": "ai_checked",
+      "back": "Remaining appointments: {n}. They won't be deleted."
+    },
+    "console.appt_pc_off_unknown": {
+      "status": "ai_checked",
+      "back": "Appointments already booked won't be deleted."
+    },
+    "console.bo_view_month": {
+      "status": "ai_checked",
+      "back": "Month"
+    },
+    "console.bo_view_week": {
+      "status": "ai_checked",
+      "back": "Week"
+    },
+    "console.bo_view_day": {
+      "status": "ai_checked",
+      "back": "Day"
+    },
+    "console.bo_view_list": {
+      "status": "ai_checked",
+      "back": "List"
+    },
+    "console.bo_views": {
+      "status": "ai_checked",
+      "back": "Calendar view"
+    },
+    "console.bo_prev": {
+      "status": "ai_checked",
+      "back": "Earlier"
+    },
+    "console.bo_next": {
+      "status": "ai_checked",
+      "back": "Later"
+    },
+    "console.bo_st_past": {
+      "status": "ai_checked",
+      "back": "Took place / past"
+    },
+    "console.bo_list_none": {
+      "status": "ai_checked",
+      "back": "Nothing in this period."
+    },
+    "console.bo_drag_h": {
+      "status": "ai_checked",
+      "back": "Dragging a booking changes its time."
+    },
+    "console.bo_own_add": {
+      "status": "ai_checked",
+      "back": "Add event"
+    },
+    "console.bo_own_edit": {
+      "status": "ai_checked",
+      "back": "Edit event"
+    },
+    "console.bo_own_mark": {
+      "status": "ai_checked",
+      "back": "My event"
+    },
+    "console.bo_own_h": {
+      "status": "ai_checked",
+      "back": "The AI avoids this time and tells no one the name."
+    },
+    "console.bo_own_name": {
+      "status": "ai_checked",
+      "back": "Name (optional)"
+    },
+    "console.bo_own_allday": {
+      "status": "ai_checked",
+      "back": "All day"
+    },
+    "console.bo_own_start": {
+      "status": "ai_checked",
+      "back": "Start"
+    },
+    "console.bo_own_end": {
+      "status": "ai_checked",
+      "back": "End"
+    },
+    "console.bo_own_taken": {
+      "status": "ai_checked",
+      "back": "You already have bookings at this time:"
+    },
+    "console.bo_own_force": {
+      "status": "ai_checked",
+      "back": "Add anyway"
+    },
+    "console.bo_own_deleted": {
+      "status": "ai_checked",
+      "back": "Event deleted."
+    },
+    "console.bo_own_undo": {
+      "status": "ai_checked",
+      "back": "Undo"
+    },
+    "console.bo_own_err_time": {
+      "status": "ai_checked",
+      "back": "Set the end after the start."
+    },
+    "console.bo_own_err_long": {
+      "status": "ai_checked",
+      "back": "Shorten it to at most 31 days."
+    },
+    "console.bo_own_err_name": {
+      "status": "ai_checked",
+      "back": "Shorten the name to 80 characters."
+    },
+    "console.bo_own_err_many": {
+      "status": "ai_checked",
+      "back": "Too many events. Delete old ones first."
+    },
+    "console.bo_own_err_gone": {
+      "status": "ai_checked",
+      "back": "This event no longer exists. Tap “Cancel”."
+    },
+    "console.bo_own_err_range": {
+      "status": "ai_checked",
+      "back": "Pick a time from the last 30 days to 5 years ahead."
+    },
+    "console.bo_own_lost": {
+      "status": "ai_checked",
+      "back": "Some calendar data couldn't be read. Check your bookings and events. Until then, the AI only holds times until you confirm them."
+    },
+    "console.bo_own_seen": {
+      "status": "ai_checked",
+      "back": "Checked"
+    },
+    "notify.s_numbers_said": {
+      "status": "ai_checked",
+      "back": "Numbers mentioned in the call: {} (caller's number: {})"
     }
   }
 }

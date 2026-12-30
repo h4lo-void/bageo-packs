@@ -548,11 +548,6 @@
     "who": "the owner",
     "placeholders": []
   },
-  "appt_confirm": {
-    "where": "an appointment card. English: Ask me first",
-    "who": "the owner",
-    "placeholders": []
-  },
   "appt_direct": {
     "where": "a label or sentence in the console. English: Book right away",
     "who": "the owner",
@@ -585,6 +580,28 @@
   },
   "appt_off": {
     "where": "an appointment card. English: Off",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "appt_pc_cal": {
+    "where": "booking settings on the computer console; the AI books from the computer's own calendar. English: AI books from this computer's calendar",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "appt_pc_direct_h": {
+    "where": "booking settings on the computer console, whose only calendar is the computer's own. English: Booked at once, and you are told.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "appt_pc_off_b": {
+    "where": "booking settings on the computer console, whose only calendar is the computer's own. English: {n} appointments remain. They are not deleted.",
+    "who": "the owner",
+    "placeholders": [
+      "{n}"
+    ]
+  },
+  "appt_pc_off_unknown": {
+    "where": "booking settings on the computer console, whose only calendar is the computer's own. English: Appointments already made are not deleted.",
     "who": "the owner",
     "placeholders": []
   },
@@ -1316,6 +1333,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "bo_drag_h": {
+    "where": "Bookings tab (web console): hint under the calendar. English: Drag a booking to change its time.",
+    "who": "the owner",
+    "placeholders": []
+  },
   "bo_empty_cal": {
     "where": "Bookings tab of the phone app. English: When someone calls to book, the AI checks your calendar and lists it here.",
     "who": "the owner",
@@ -1423,6 +1445,11 @@
     "who": "the owner",
     "placeholders": []
   },
+  "bo_list_none": {
+    "where": "Bookings tab (web console): list view with no booking in the dates shown. English: Nothing in this period.",
+    "who": "the owner",
+    "placeholders": []
+  },
   "bo_more_n": {
     "where": "Bookings tab: a button showing the other waiting bookings; {n} is how many. English: {n} more",
     "who": "the owner",
@@ -1432,6 +1459,11 @@
   },
   "bo_new_time": {
     "where": "Bookings tab of the phone app. English: New time",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_next": {
+    "where": "Bookings tab (web console): arrow button: the period after the one shown. English: Later",
     "who": "the owner",
     "placeholders": []
   },
@@ -1492,8 +1524,113 @@
     "who": "the owner",
     "placeholders": []
   },
+  "bo_own_add": {
+    "where": "Bookings tab (web console): button and dialog title: add the owner's own calendar event. English: Add event",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_allday": {
+    "where": "Bookings tab (web console): switch and calendar text: the event lasts all day. English: All day",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_deleted": {
+    "where": "Bookings tab (web console): notice after deleting, next to an Undo button. English: Event deleted.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_edit": {
+    "where": "Bookings tab (web console): dialog title: change the owner's own event. English: Edit event",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_end": {
+    "where": "Bookings tab (web console): field: when the event ends. English: Ends",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_gone": {
+    "where": "Bookings tab (web console): error: the event being saved or deleted no longer exists. English: This event is gone. Press “Cancel”.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_long": {
+    "where": "Bookings tab (web console): error: the event is longer than 31 days. English: Shorten it to 31 days or less.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_many": {
+    "where": "Bookings tab (web console): error: the limit of saved events is reached. English: Too many events. Delete old ones first.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_name": {
+    "where": "Bookings tab (web console): error: the name is too long. English: Shorten the name to 80 characters.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_range": {
+    "where": "Bookings tab (web console): error: the time is too long ago or too far ahead. English: Pick a time from the last 30 days to 5 years ahead.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_err_time": {
+    "where": "Bookings tab (web console): error: the end is not after the start, or a time is missing. English: Set the end after the start.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_force": {
+    "where": "Bookings tab (web console): button: save the event although it overlaps a booking. English: Add anyway",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_h": {
+    "where": "Bookings tab (web console): one line in the own-event dialog: the AI will not book this time and never says the name to callers. English: The AI avoids this time and keeps the name private.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_lost": {
+    "where": "Bookings tab (web console): warning above the calendar: the file with the owner's events or bookings was damaged, so the AI only holds times until the owner has checked. English: Some calendar data couldn't be read. Check your bookings and events. Until then, the AI only holds times for you to confirm.",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_mark": {
+    "where": "Bookings tab (web console): label on the calendar that tells the owner's own event apart from a customer booking. English: My event",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_name": {
+    "where": "Bookings tab (web console): field: optional name of the event. English: Name (optional)",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_seen": {
+    "where": "Bookings tab (web console): button on that warning: the owner has checked the calendar. English: I've checked",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_start": {
+    "where": "Bookings tab (web console): field: when the event starts. English: Starts",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_taken": {
+    "where": "Bookings tab (web console): shown above the list of customer bookings the event overlaps. English: Already booked at this time:",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_own_undo": {
+    "where": "Bookings tab (web console): button: put the just-deleted event back. English: Undo",
+    "who": "the owner",
+    "placeholders": []
+  },
   "bo_owner_changed": {
     "where": "Bookings tab of the phone app. English: Time changed by you",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_prev": {
+    "where": "Bookings tab (web console): arrow button: the period before the one shown. English: Earlier",
     "who": "the owner",
     "placeholders": []
   },
@@ -1569,6 +1706,11 @@
   },
   "bo_st_not_in_cal": {
     "where": "Bookings tab of the phone app. English: Not in calendar",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_st_past": {
+    "where": "Bookings tab (web console): state of a booking whose time has passed. English: Past",
     "who": "the owner",
     "placeholders": []
   },
@@ -1680,6 +1822,31 @@
   },
   "bo_view_cal": {
     "where": "Bookings tab of the phone app. English: View in calendar",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_view_day": {
+    "where": "Bookings tab (web console): button showing the calendar by day. English: Day",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_view_list": {
+    "where": "Bookings tab (web console): button showing the bookings as a list. English: List",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_view_month": {
+    "where": "Bookings tab (web console): button showing the calendar by month. English: Month",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_view_week": {
+    "where": "Bookings tab (web console): button showing the calendar by week. English: Week",
+    "who": "the owner",
+    "placeholders": []
+  },
+  "bo_views": {
+    "where": "Bookings tab (web console): screen-reader name of the group of month / week / day / list buttons. English: Calendar view",
     "who": "the owner",
     "placeholders": []
   },
@@ -4594,11 +4761,6 @@
     "who": "the owner",
     "placeholders": []
   },
-  "f_appt_cal_only": {
-    "where": "a label or sentence in the console. English: Calendar checking works only in the standalone phone app",
-    "who": "the owner",
-    "placeholders": []
-  },
   "f_appt_cal_watch": {
     "where": "a label or sentence in the console. English: Check these",
     "who": "the owner",
@@ -4676,16 +4838,6 @@
   },
   "f_appt_len": {
     "where": "a label or sentence in the console. English: Length",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "f_appt_mode": {
-    "where": "a label or sentence in the console. English: Appointments",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "f_appt_mode_h": {
-    "where": "a label or sentence in the console. English: With “Ask me first”, decide under “To do” on the Calls page or in the notification.",
     "who": "the owner",
     "placeholders": []
   },
@@ -10030,11 +10182,6 @@
   },
   "ts_custom": {
     "where": "a label or sentence in the console. English: Your own prompt is in use, so the talk style is not applied.",
-    "who": "the owner",
-    "placeholders": []
-  },
-  "ts_custom_shop": {
-    "where": "Phone app, Settings > Speaking, under Talk style when the owner's own prompt is in use. English: Your own prompt is in use, so the talk style and shop mode are not applied.",
     "who": "the owner",
     "placeholders": []
   },
