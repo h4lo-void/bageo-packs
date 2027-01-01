@@ -4556,7 +4556,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write a second option that works for you. The AI will not say yes to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9040,7 +9040,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Will ask you"
+      "back": "Details not decided yet"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9184,7 +9184,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI will ask you first and won't accept anything on its own."
+      "back": "The AI says yes only to what you have written. If it is not possible, the reason is written in the result."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9904,7 +9904,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls do ring and Telegram stays as it is. No other notification, not even AI’s questions."
+      "back": "Calls do ring and Telegram stays as it is. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10609,6 +10609,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers said on the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole text, including verification codes, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not permitted, so nothing is forwarded. Tap the switch to permit it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is forwarded right now."
     }
   }
 }

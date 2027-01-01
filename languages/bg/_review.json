@@ -4547,7 +4547,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also add a fallback option that suits you. The AI will not agree to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9031,7 +9031,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "To ask you (3rd sg.)"
+      "back": "Details still not settled"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9175,7 +9175,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI will ask you first and won't agree to anything on its own."
+      "back": "The AI agrees only to what you wrote. If it is not possible, the result says why."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9895,7 +9895,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls keep ringing, and Telegram stays unchanged. No other notifications, not even AI questions."
+      "back": "Calls keep ringing and Telegram stays unchanged. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10600,6 +10600,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers said in the call: {} (incoming number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forwarding of received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole text, including verification codes, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not allowed, so nothing is forwarded. Tap the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. For now nothing is forwarded."
     }
   }
 }

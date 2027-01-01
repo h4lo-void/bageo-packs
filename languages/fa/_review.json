@@ -4559,7 +4559,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write the second option that suits you. The AI does not agree to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9043,7 +9043,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "To ask you (3rd sg.)"
+      "back": "Undecided details"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9187,7 +9187,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and doesn't agree to anything on its own."
+      "back": "The AI agrees only to what you have written. If it is not possible, the reason appears in the result."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9907,7 +9907,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls still ring and Telegram stays as before. No other notification comes, not even AI questions."
+      "back": "Calls still ring and Telegram stays as before. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10612,6 +10612,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers said on the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Send received texts on to the channels"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The full text, even verification codes, is sent to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not allowed, so nothing is sent on. Tap the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. For now nothing is sent on."
     }
   }
 }

@@ -4554,7 +4554,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write a fallback that suits you. The AI agrees to nothing else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9039,7 +9039,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Ask you"
+      "back": "Undecided points"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9183,7 +9183,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and doesn't agree to anything on its own."
+      "back": "The AI agrees only to what you wrote. If it is not possible, the result says why."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9903,7 +9903,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Phone calls keep ringing and Telegram is unchanged. No other notifications, not even questions from AI."
+      "back": "Calls keep ringing and Telegram is unchanged. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10608,6 +10608,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers mentioned in the call: {} (called from: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole text, verification codes too, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not allowed and so nothing is forwarded. Press the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "First set up a notification channel. Nothing is forwarded now."
     }
   }
 }

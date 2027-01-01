@@ -898,7 +898,7 @@
     "er_need_pick": "Velg en kontakt, eller skriv et nummer.",
     "er_task": "Hva som skal ordnes",
     "er_task_ph": "Eksempel: i morgen kl. 19, 4 personer, navn Lee",
-    "er_task_h": "AI-en spør deg her hvis den er usikker.",
+    "er_task_h": "Skriv også hva du ellers kan godta. AI-en sier ikke ja til noe annet.",
     "er_identity": "Ring som",
     "er_id_assistant": "Assistenten til {name}",
     "er_id_owner": "{name} personlig",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Det er endret. Trykk «Start samtalen» igjen.",
     "er_err_model_unreachable": "Får ikke kontakt med AI-modellen akkurat nå. Prøv igjen om litt.",
     "d_tr_nosvc": "Les denne samtalen slik den ble sagt, eller oversett den på telefonen.",
-    "er_brief_ask": "Spør deg",
+    "er_brief_ask": "Ikke avklart ennå",
     "er_brief_ask_only": "Bare spørre",
     "er_brief_may": "AI-en kan bestemme selv",
     "er_brief_task": "Hva skal gjøres",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Legg til",
     "f_er_sim_contact": "Annet navn eller nummer per SIM-region (valgfritt)",
     "f_er_sim_remove": "Fjern",
-    "er_brief_asks_first": "AI-en spør deg først og sier ikke ja til noe på egen hånd.",
+    "er_brief_asks_first": "AI-en sier bare ja til det du har skrevet. Går ikke det, står grunnen i resultatet.",
     "sms_c_paid_number": "betalings- eller servicenummer",
     "sms_c_abroad": "utenlandsk nummer, ingen automatisk SMS",
     "sms_c_limit": "varslet for mange ganger",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Varslene «{name}» er av, så telefonen ringer ikke.",
     "imp_ring_off_go": "Varselinnstillinger",
     "m_nset_all": "Alle telefonvarsler",
-    "m_nset_all_off": "Anrop ringer fortsatt, og Telegram er som før. Ingen andre varsler, heller ikke AI-spørsmål.",
+    "m_nset_all_off": "Anrop ringer fortsatt, og Telegram er som før. Andre varsler er av.",
     "f_er_sim_contact_h": "Ikke nødvendig hvis alle SIM-kort er fra samme region. Tomme felt bruker navnet eller nummeret ovenfor.",
     "f_opening": "Åpningssetning",
     "f_opening_now": "Nå: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Denne hendelsen finnes ikke lenger. Trykk på «Avbryt».",
     "bo_own_err_range": "Velg et tidspunkt fra de siste 30 dagene til 5 år frem i tid.",
     "bo_own_lost": "Noen kalenderdata kunne ikke leses. Sjekk avtalene og hendelsene dine. Inntil da holder AI-en bare av tider som du må bekrefte.",
-    "bo_own_seen": "Jeg har sjekket"
+    "bo_own_seen": "Jeg har sjekket",
+    "f_sms_fwd": "Videresend mottatte tekstmeldinger",
+    "f_sms_fwd_h": "Hele meldingen, også bekreftelseskoder, sendes til varslingskanalene dine.",
+    "sms_fwd_noperm": "Appen får ikke motta tekstmeldinger, så ingenting videresendes. Trykk på bryteren for å tillate det.",
+    "sms_fwd_nochan": "Sett opp en varslingskanal først. Ingenting videresendes nå."
   }
 }

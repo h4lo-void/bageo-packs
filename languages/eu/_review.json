@@ -4560,7 +4560,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write the second option that works for you. The AI will not accept anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9048,7 +9048,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Ask you"
+      "back": "Details not decided yet"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9192,7 +9192,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and doesn't accept anything on its own."
+      "back": "The AI accepts only what you wrote. If it is impossible, the result says why."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9912,7 +9912,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls keep ringing, and Telegram stays the same. There are no other notifications, not even the AI’s questions."
+      "back": "Calls keep ringing, and Telegram stays the same. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10617,6 +10617,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers said on the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole message, including verification codes, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "There is no permission to receive texts, and nothing is forwarded. To allow it, press the switch."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is forwarded now."
     }
   }
 }

@@ -898,7 +898,7 @@
     "er_need_pick": "Trieu un contacte o escriviu un número.",
     "er_task": "De què s'ha d'encarregar",
     "er_task_ph": "Exemple: demà a les 19 h, grup de 4, nom Lee",
-    "er_task_h": "L'AI us ho pregunta aquí si no ho té clar.",
+    "er_task_h": "Afegiu-hi les alternatives que us vagin bé. L'AI no acceptarà res més.",
     "er_identity": "Truca com a",
     "er_id_assistant": "Assistent de {name}",
     "er_id_owner": "{name} en persona",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Ha canviat. Torneu a prémer «Inicia la trucada».",
     "er_err_model_unreachable": "Ara mateix no es pot contactar amb el model d'AI. Torneu-ho a provar d'aquí a un moment.",
     "d_tr_nosvc": "Llegiu aquesta trucada tal com s'ha dit, o traduïu-la al telèfon.",
-    "er_brief_ask": "Preguntar-vos",
+    "er_brief_ask": "Detalls per decidir",
     "er_brief_ask_only": "Només preguntar",
     "er_brief_may": "L'AI pot decidir",
     "er_brief_task": "Què cal fer",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Afegeix",
     "f_er_sim_contact": "Nom o número diferent segons la regió de la SIM (opcional)",
     "f_er_sim_remove": "Elimina",
-    "er_brief_asks_first": "L'AI us pregunta primer i no accepta res pel seu compte.",
+    "er_brief_asks_first": "L'AI només accepta el que heu escrit. Si no és possible, el resultat diu per què.",
     "sms_c_paid_number": "número de pagament o de servei",
     "sms_c_abroad": "número a l'estranger, no s'envia sol",
     "sms_c_limit": "avisat massa vegades",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Les notificacions «{name}» estan desactivades, així que el telèfon no sonarà.",
     "imp_ring_off_go": "Configuració de notificacions",
     "m_nset_all": "Totes les notificacions del telèfon",
-    "m_nset_all_off": "Les trucades segueixen sonant i Telegram no canvia. Cap altra notificació, ni tan sols les preguntes de la IA.",
+    "m_nset_all_off": "Les trucades segueixen sonant i Telegram no canvia. Les altres notificacions estan desactivades.",
     "f_er_sim_contact_h": "No cal si totes les vostres SIM són d'una mateixa regió. Un camp buit fa servir el nom o el número de dalt.",
     "f_opening": "Primera frase",
     "f_opening_now": "Ara: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Aquest esdeveniment ja no hi és. Premeu «Cancel·la».",
     "bo_own_err_range": "Trieu una hora entre els últims 30 dies i d'aquí a 5 anys.",
     "bo_own_lost": "No s'han pogut llegir algunes dades del calendari. Reviseu les cites i els esdeveniments. Fins llavors, la IA només reserva hores perquè les confirmeu.",
-    "bo_own_seen": "Ja ho he revisat"
+    "bo_own_seen": "Ja ho he revisat",
+    "f_sms_fwd": "Reenvia els SMS rebuts",
+    "f_sms_fwd_h": "El text sencer, inclosos els codis de verificació, va als vostres canals de notificació.",
+    "sms_fwd_noperm": "No es permet rebre SMS, així que no es reenvia res. Toqueu l'interruptor per permetre-ho.",
+    "sms_fwd_nochan": "Primer configureu un canal de notificació. Ara no es reenvia res."
   }
 }

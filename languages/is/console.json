@@ -898,7 +898,7 @@
     "er_need_pick": "Veldu tengilið eða sláðu inn númer.",
     "er_task": "Hvað á að sjá um",
     "er_task_ph": "Dæmi: á morgun kl. 19, 4 manns, nafn Lee",
-    "er_task_h": "AI spyr þig hér ef hún er ekki viss.",
+    "er_task_h": "Skrifaðu líka varakost sem hentar þér. AI samþykkir ekkert annað.",
     "er_identity": "Hringja sem",
     "er_id_assistant": "Aðstoðarmaður {name}",
     "er_id_owner": "{name} persónulega",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Þetta breyttist. Ýttu aftur á „Hefja símtal“.",
     "er_err_model_unreachable": "Ekki næst í AI-líkanið í augnablikinu. Reyndu aftur eftir augnablik.",
     "d_tr_nosvc": "Lestu þetta símtal eins og það var sagt, eða þýddu það í símanum.",
-    "er_brief_ask": "Spyrja þig",
+    "er_brief_ask": "Óákveðin atriði",
     "er_brief_ask_only": "Spyrja aðeins",
     "er_brief_may": "AI-ið má ákveða",
     "er_brief_task": "Hvað á að gera",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Bæta við",
     "f_er_sim_contact": "Annað nafn eða númer eftir SIM-svæði (valfrjálst)",
     "f_er_sim_remove": "Fjarlægja",
-    "er_brief_asks_first": "AI-ið spyr þig fyrst og samþykkir ekkert upp á eigin spýtur.",
+    "er_brief_asks_first": "AI samþykkir aðeins það sem þú skrifaðir. Ef það er ekki hægt segir niðurstaðan hvers vegna.",
     "sms_c_paid_number": "greitt eða þjónustunúmer",
     "sms_c_abroad": "númer erlendis, ekki sent sjálfkrafa",
     "sms_c_limit": "sagt of oft",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Slökkt er á tilkynningum „{name}“, svo síminn hringir ekki.",
     "imp_ring_off_go": "Tilkynningastillingar",
     "m_nset_all": "Allar tilkynningar símans",
-    "m_nset_all_off": "Símtöl hringja áfram og Telegram er óbreytt. Engar aðrar tilkynningar, ekki einu sinni spurningar frá AI.",
+    "m_nset_all_off": "Símtöl hringja áfram og Telegram er óbreytt. Slökkt er á öðrum tilkynningum.",
     "f_er_sim_contact_h": "Óþarfi ef öll SIM-kortin eru af sama svæði. Auður reitur notar nafnið eða númerið hér að ofan.",
     "f_opening": "Upphafssetning",
     "f_opening_now": "Nú: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Þessi viðburður er ekki lengur til. Ýttu á „Hætta við“.",
     "bo_own_err_range": "Veldu tíma frá síðustu 30 dögum og allt að 5 ár fram í tímann.",
     "bo_own_lost": "Ekki tókst að lesa hluta af dagatalinu. Athugaðu tímapantanir og viðburði. Þangað til tekur AI tíma aðeins frá svo þú getir staðfest þá.",
-    "bo_own_seen": "Ég er búin(n) að athuga"
+    "bo_own_seen": "Ég er búin(n) að athuga",
+    "f_sms_fwd": "Áframsenda móttekin SMS",
+    "f_sms_fwd_h": "Allur textinn, líka staðfestingarkóðar, fer á tilkynningarrásirnar þínar.",
+    "sms_fwd_noperm": "Ekki er leyft að taka á móti SMS og því er ekkert áframsent. Ýttu á rofann til að leyfa það.",
+    "sms_fwd_nochan": "Settu fyrst upp tilkynningarrás. Ekkert er áframsent núna."
   }
 }

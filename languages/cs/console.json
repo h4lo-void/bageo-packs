@@ -898,7 +898,7 @@
     "er_need_pick": "Vyberte kontakt, nebo zadejte číslo.",
     "er_task": "Co má vyřídit",
     "er_task_ph": "Například: zítra 19:00, 4 osoby, jméno Lee",
-    "er_task_h": "Když si AI není jistá, zeptá se vás tady.",
+    "er_task_h": "Připište i náhradní možnost, která vám vyhovuje. S ničím jiným AI nebude souhlasit.",
     "er_identity": "Volat jako",
     "er_id_assistant": "Asistent uživatele {name}",
     "er_id_owner": "{name} osobně",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "To se změnilo. Stiskněte znovu „Zahájit hovor“.",
     "er_err_model_unreachable": "Model AI se teď nedaří kontaktovat. Zkuste to za chvíli znovu.",
     "d_tr_nosvc": "Přečtěte si tento hovor tak, jak zazněl, nebo si ho přeložte v telefonu.",
-    "er_brief_ask": "Zeptat se vás",
+    "er_brief_ask": "Zatím nerozhodnuto",
     "er_brief_ask_only": "Jen se zeptat",
     "er_brief_may": "AI může rozhodnout",
     "er_brief_task": "Co udělat",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Přidat",
     "f_er_sim_contact": "Jiné jméno nebo číslo podle regionu SIM (volitelné)",
     "f_er_sim_remove": "Odebrat",
-    "er_brief_asks_first": "AI se vás nejdřív zeptá a sama s ničím nesouhlasí.",
+    "er_brief_asks_first": "AI souhlasí jen s tím, co jste napsali. Když to nejde, výsledek řekne proč.",
     "sms_c_paid_number": "placené nebo servisní číslo",
     "sms_c_abroad": "zahraniční číslo, SMS se neposílá automaticky",
     "sms_c_limit": "upozorněno příliš mnohokrát",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Oznámení „{name}“ jsou vypnutá, takže telefon nebude zvonit.",
     "imp_ring_off_go": "Nastavení oznámení",
     "m_nset_all": "Všechna oznámení telefonu",
-    "m_nset_all_off": "Hovory dál zvoní a Telegram zůstává beze změny. Žádná další oznámení, ani otázky AI.",
+    "m_nset_all_off": "Hovory dál zvoní a Telegram zůstává beze změny. Ostatní oznámení jsou vypnutá.",
     "f_er_sim_contact_h": "Není potřeba, pokud jsou všechny vaše SIM z jednoho regionu. Prázdné pole použije jméno nebo číslo výše.",
     "f_opening": "Úvodní věta",
     "f_opening_now": "Teď: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Tato událost už neexistuje. Klepněte na „Zrušit“.",
     "bo_own_err_range": "Vyberte čas od posledních 30 dnů do 5 let dopředu.",
     "bo_own_lost": "Některá data kalendáře se nepodařilo načíst. Zkontrolujte své termíny a události. Do té doby AI časy jen podrží, než je potvrdíte.",
-    "bo_own_seen": "Zkontrolováno"
+    "bo_own_seen": "Zkontrolováno",
+    "f_sms_fwd": "Přeposílat přijaté SMS",
+    "f_sms_fwd_h": "Celý text včetně ověřovacích kódů jde do vašich kanálů oznámení.",
+    "sms_fwd_noperm": "Příjem SMS není povolený, takže se nic nepřeposílá. Povolíte ho klepnutím na přepínač.",
+    "sms_fwd_nochan": "Nejdřív nastavte kanál oznámení. Zatím se nic nepřeposílá."
   }
 }

@@ -898,7 +898,7 @@
     "er_need_pick": "Pasirinkite kontaktą arba įveskite numerį.",
     "er_task": "Ką reikia sutvarkyti",
     "er_task_ph": "Pavyzdys: rytoj 19 val., 4 asmenys, vardas Lee",
-    "er_task_h": "Jei AI nebus tikras, paklaus jūsų čia.",
+    "er_task_h": "Parašykite ir jums tinkantį atsarginį variantą. Su niekuo kitu AI nesutiks.",
     "er_identity": "Skambinti kaip",
     "er_id_assistant": "{name} asistentas",
     "er_id_owner": "Pats {name}",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Tai pasikeitė. Dar kartą paspauskite „Pradėti skambutį“.",
     "er_err_model_unreachable": "AI modelio dabar pasiekti nepavyksta. Po akimirkos bandykite vėl.",
     "d_tr_nosvc": "Skaitykite šį skambutį kaip pasakyta arba išverskite telefone.",
-    "er_brief_ask": "Paklausti jūsų",
+    "er_brief_ask": "Dar nenuspręsta",
     "er_brief_ask_only": "Tik klausti",
     "er_brief_may": "Gali nuspręsti AI",
     "er_brief_task": "Ką daryti",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Pridėti",
     "f_er_sim_contact": "Kitas vardas arba numeris pagal SIM regioną (nebūtina)",
     "f_er_sim_remove": "Pašalinti",
-    "er_brief_asks_first": "AI pirmiausia jūsų paklaus ir pats su niekuo nesutiks.",
+    "er_brief_asks_first": "AI sutinka tik su tuo, ką parašėte. Jei tai neįmanoma, rezultate nurodoma priežastis.",
     "sms_c_paid_number": "mokamas arba paslaugos numeris",
     "sms_c_abroad": "užsienio numeris, SMS nesiunčiama automatiškai",
     "sms_c_limit": "pranešta per daug kartų",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "„{name}“ pranešimai išjungti, todėl telefonas neskambės.",
     "imp_ring_off_go": "Pranešimų nustatymai",
     "m_nset_all": "Visi telefono pranešimai",
-    "m_nset_all_off": "Skambučiai vis tiek skamba, o Telegram nesikeičia. Kitų pranešimų nėra, net AI klausimų.",
+    "m_nset_all_off": "Skambučiai vis tiek skamba, o Telegram nesikeičia. Kiti pranešimai išjungti.",
     "f_er_sim_contact_h": "Nereikia, jei visos jūsų SIM kortelės yra iš vieno regiono. Tuščiame lauke naudojamas viršuje esantis vardas arba numeris.",
     "f_opening": "Įžanginė frazė",
     "f_opening_now": "Dabar: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Šio įvykio nebėra. Paspauskite „Atšaukti“.",
     "bo_own_err_range": "Pasirinkite laiką nuo paskutinių 30 dienų iki 5 metų į priekį.",
     "bo_own_lost": "Dalies kalendoriaus duomenų nepavyko nuskaityti. Patikrinkite savo susitikimus ir įvykius. Iki tol AI tik laikinai rezervuoja laiką, kol patvirtinsite.",
-    "bo_own_seen": "Patikrinau"
+    "bo_own_seen": "Patikrinau",
+    "f_sms_fwd": "Persiųsti gautas SMS",
+    "f_sms_fwd_h": "Visas tekstas, įskaitant patvirtinimo kodus, siunčiamas į jūsų pranešimų kanalus.",
+    "sms_fwd_noperm": "Gauti SMS neleidžiama, todėl niekas nepersiunčiama. Palieskite jungiklį, kad leistumėte.",
+    "sms_fwd_nochan": "Pirmiausia nustatykite pranešimų kanalą. Dabar niekas nepersiunčiama."
   }
 }

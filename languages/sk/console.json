@@ -903,7 +903,7 @@
     "er_need_pick": "Vyberte kontakt alebo zadajte číslo.",
     "er_task": "Čo treba vybaviť",
     "er_task_ph": "Príklad: zajtra o 19:00, 4 osoby, meno Lee",
-    "er_task_h": "Ak si AI nie je istá, spýta sa vás tu.",
+    "er_task_h": "Pripíšte aj náhradnú možnosť, ktorá vám vyhovuje. S ničím iným AI nebude súhlasiť.",
     "er_identity": "Volať ako",
     "er_id_assistant": "asistent osoby {name}",
     "er_id_owner": "{name} osobne",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Systém stíšil toto upozornenie.",
     "er_err_model_unreachable": "S modelom AI sa teraz nedá spojiť. Skúste to o chvíľu znova.",
     "d_tr_nosvc": "Prečítajte si tento hovor v pôvodnom znení alebo si ho preložte v telefóne.",
-    "er_brief_ask": "Opýta sa vás",
+    "er_brief_ask": "Zatiaľ nerozhodnuté",
     "er_brief_ask_only": "Len sa pýta",
     "er_brief_may": "AI môže rozhodnúť",
     "er_brief_task": "Čo treba urobiť",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Pridať",
     "f_er_sim_contact": "Iné meno alebo číslo podľa regiónu SIM (voliteľné)",
     "f_er_sim_remove": "Odstrániť",
-    "er_brief_asks_first": "AI sa vás najprv opýta a sama s ničím nesúhlasí.",
+    "er_brief_asks_first": "AI súhlasí len s tým, čo ste napísali. Ak to nejde, výsledok povie prečo.",
     "sms_c_paid_number": "platené alebo servisné číslo",
     "sms_c_abroad": "číslo v zahraničí, bez automatickej SMS",
     "sms_c_limit": "oznámené príliš často",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Upozornenia „{name}“ sú vypnuté, takže telefón nezazvoní.",
     "imp_ring_off_go": "Nastavenia upozornení",
     "m_nset_all": "Všetky upozornenia telefónu",
-    "m_nset_all_off": "Hovory stále zvonia a Telegram zostáva bez zmeny. Žiadne iné upozornenia, ani otázky AI.",
+    "m_nset_all_off": "Hovory stále zvonia a Telegram zostáva bez zmeny. Ostatné upozornenia sú vypnuté.",
     "f_er_sim_contact_h": "Netreba, ak sú všetky vaše SIM z jedného regiónu. Prázdne pole použije meno alebo číslo vyššie.",
     "f_opening": "Úvodná veta",
     "f_opening_now": "Teraz: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Táto udalosť už neexistuje. Stlačte „Zrušiť“.",
     "bo_own_err_range": "Vyberte čas od posledných 30 dní do 5 rokov dopredu.",
     "bo_own_lost": "Niektoré údaje kalendára sa nepodarilo prečítať. Skontrolujte svoje termíny a udalosti. Dovtedy AI časy len podrží, kým ich nepotvrdíte.",
-    "bo_own_seen": "Skontrolované"
+    "bo_own_seen": "Skontrolované",
+    "f_sms_fwd": "Preposielať prijaté SMS",
+    "f_sms_fwd_h": "Celý text vrátane overovacích kódov ide do vašich kanálov upozornení.",
+    "sms_fwd_noperm": "Príjem SMS nie je povolený, takže sa nič nepreposiela. Povolíte ho ťuknutím na prepínač.",
+    "sms_fwd_nochan": "Najprv nastavte kanál upozornení. Zatiaľ sa nič nepreposiela."
   }
 }

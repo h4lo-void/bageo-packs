@@ -4579,7 +4579,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write the second option that suits you. The AI does not accept anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9071,7 +9071,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Will ask you (3rd sg.)"
+      "back": "Things not decided yet"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9215,7 +9215,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and doesn't accept anything on its own."
+      "back": "The AI accepts only what you wrote. If it is not possible, the reason is written in the result."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9935,7 +9935,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls still ring, Telegram doesn't change. There are no other notifications, including AI questions."
+      "back": "Calls still ring, Telegram does not change. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10640,6 +10640,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers said in the call: {} (calling number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward incoming texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole message, including verification codes, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Nothing is forwarded because receiving texts is not allowed. Touch the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is being forwarded right now."
     }
   }
 }

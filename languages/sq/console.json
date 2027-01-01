@@ -903,7 +903,7 @@
     "er_need_pick": "Zgjidhni një kontakt ose shkruani një numër.",
     "er_task": "Çfarë duhet kryer",
     "er_task_ph": "Shembull: nesër 19:00, 4 persona, emri Lee",
-    "er_task_h": "AI ju pyet këtu nëse s'është i sigurt.",
+    "er_task_h": "Shkruani edhe zgjedhjen e dytë që ju përshtatet. AI nuk do të pranojë asgjë tjetër.",
     "er_identity": "Telefono si",
     "er_id_assistant": "Asistenti i {name}",
     "er_id_owner": "{name} vetë",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Sistemi e ka heshtur këtë njoftim.",
     "er_err_model_unreachable": "Modeli i AI nuk arrihet tani. Provoni pas pak.",
     "d_tr_nosvc": "Lexojeni këtë thirrje siç u tha, ose përkthejeni në telefon.",
-    "er_brief_ask": "Ju pyet",
+    "er_brief_ask": "Hollësi ende të pavendosura",
     "er_brief_ask_only": "Vetëm pyet",
     "er_brief_may": "AI mund të vendosë",
     "er_brief_task": "Çfarë të bëhet",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Shto",
     "f_er_sim_contact": "Emër ose numër tjetër sipas rajonit të SIM-it (opsionale)",
     "f_er_sim_remove": "Hiq",
-    "er_brief_asks_first": "AI ju pyet së pari dhe nuk pranon asgjë vetë.",
+    "er_brief_asks_first": "AI pranon vetëm atë që keni shkruar. Nëse nuk është e mundur, rezultati tregon arsyen.",
     "sms_c_paid_number": "numër me pagesë ose shërbimi",
     "sms_c_abroad": "numër jashtë, pa SMS automatike",
     "sms_c_limit": "njoftuar shumë herë",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Njoftimet «{name}» janë joaktive, ndaj telefoni nuk do të bjerë.",
     "imp_ring_off_go": "Cilësimet e njoftimeve",
     "m_nset_all": "Të gjitha njoftimet e telefonit",
-    "m_nset_all_off": "Telefonatat vazhdojnë të bien dhe Telegram mbetet siç është. Asnjë njoftim tjetër, as pyetjet e AI.",
+    "m_nset_all_off": "Telefonatat vazhdojnë të bien dhe Telegram mbetet siç është. Njoftimet e tjera janë joaktive.",
     "f_er_sim_contact_h": "Nuk nevojitet nëse të gjitha kartat tuaja SIM janë nga i njëjti rajon. Një fushë bosh përdor emrin ose numrin më sipër.",
     "f_opening": "Fraza e hapjes",
     "f_opening_now": "Tani: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Kjo ngjarje nuk është më. Shtypni «Anulo».",
     "bo_own_err_range": "Zgjidhni një kohë nga 30 ditët e fundit deri në 5 vjet përpara.",
     "bo_own_lost": "Disa të dhëna të kalendarit nuk u lexuan dot. Kontrolloni takimet dhe ngjarjet tuaja. Deri atëherë, AI vetëm i mban oraret të rezervuara derisa t'i konfirmoni.",
-    "bo_own_seen": "I kontrollova"
+    "bo_own_seen": "I kontrollova",
+    "f_sms_fwd": "Përcill SMS-të e marra",
+    "f_sms_fwd_h": "Teksti i plotë, përfshirë kodet e verifikimit, shkon te kanalet tuaja të njoftimeve.",
+    "sms_fwd_noperm": "Marrja e SMS-ve nuk lejohet, prandaj asgjë nuk përcillet. Prekni çelësin për ta lejuar.",
+    "sms_fwd_nochan": "Konfiguroni më parë një kanal njoftimi. Tani asgjë nuk përcillet."
   }
 }

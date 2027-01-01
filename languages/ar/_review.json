@@ -4554,7 +4554,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Add any alternative that suits you. The AI will not agree to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9063,7 +9063,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Asks you (3rd sg.)"
+      "back": "Details not settled yet"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9207,7 +9207,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and doesn't agree to anything on its own."
+      "back": "The AI agrees only to what you wrote. If that is not possible, the result explains why."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9927,7 +9927,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls still ring and Telegram is as before. No other notifications, even AI questions."
+      "back": "Calls still ring and Telegram is as it was. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10632,6 +10632,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers mentioned in the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward incoming text messages"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The full message text, with verification codes, is sent to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving messages is not allowed, so nothing is forwarded. Press the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is forwarded now."
     }
   }
 }

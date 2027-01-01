@@ -4583,7 +4583,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write the second choice you are willing to take. The AI will not agree to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -9068,7 +9068,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Ask you"
+      "back": "Matters not decided yet"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9212,7 +9212,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and will not agree to anything on its own."
+      "back": "The AI agrees only to what you wrote. If it can't, the result explains the cause."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9932,7 +9932,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls still ring and Telegram is unchanged. There are no other notifications, and none for AI questions either."
+      "back": "Calls still ring and Telegram does not change. Other notifications are turned off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10637,6 +10637,22 @@
     "notify.s_numbers_said": {
       "status": "ai_checked",
       "back": "Numbers mentioned on the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole content of the text, including verification codes, is sent to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not allowed yet, so nothing is forwarded. Tap the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is forwarded now."
     }
   }
 }

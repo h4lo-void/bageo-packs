@@ -903,7 +903,7 @@
     "er_need_pick": "Hãy chọn một liên hệ hoặc nhập số.",
     "er_task": "Việc cần nhờ",
     "er_task_ph": "Ví dụ: mai 7 giờ tối, 4 người, tên Lê",
-    "er_task_h": "Nếu chưa chắc, AI hỏi bạn tại đây.",
+    "er_task_h": "Hãy ghi cả phương án thứ hai bạn chấp nhận được. AI sẽ không đồng ý điều gì khác.",
     "er_identity": "Gọi với tư cách",
     "er_id_assistant": "Trợ lý của {name}",
     "er_id_owner": "Chính {name}",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Hệ thống đã tắt tiếng thông báo này.",
     "er_err_model_unreachable": "Không kết nối được với mô hình AI lúc này. Hãy thử lại sau giây lát.",
     "d_tr_nosvc": "Đọc cuộc gọi này theo lời gốc, hoặc dịch ngay trên điện thoại.",
-    "er_brief_ask": "Sẽ hỏi bạn",
+    "er_brief_ask": "Chi tiết chưa quyết định",
     "er_brief_ask_only": "Chỉ hỏi",
     "er_brief_may": "AI được tự quyết định",
     "er_brief_task": "Việc cần làm",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Thêm",
     "f_er_sim_contact": "Tên hoặc số khác theo khu vực SIM (không bắt buộc)",
     "f_er_sim_remove": "Xóa",
-    "er_brief_asks_first": "AI sẽ hỏi bạn trước và không tự đồng ý điều gì.",
+    "er_brief_asks_first": "AI chỉ đồng ý với những gì bạn đã viết. Nếu không được, kết quả sẽ nêu lý do.",
     "sms_c_paid_number": "số trả phí hoặc dịch vụ",
     "sms_c_abroad": "số nước ngoài, không tự nhắn",
     "sms_c_limit": "đã báo quá nhiều lần",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Thông báo “{name}” đang tắt nên điện thoại sẽ không đổ chuông.",
     "imp_ring_off_go": "Cài đặt thông báo",
     "m_nset_all": "Tất cả thông báo điện thoại",
-    "m_nset_all_off": "Cuộc gọi vẫn đổ chuông và Telegram không đổi. Không có thông báo nào khác, kể cả câu hỏi của AI.",
+    "m_nset_all_off": "Cuộc gọi vẫn đổ chuông và Telegram không đổi. Các thông báo khác đang tắt.",
     "f_er_sim_contact_h": "Không cần thiết nếu tất cả SIM đều thuộc cùng một khu vực. Ô để trống sẽ dùng tên hoặc số ở trên.",
     "f_opening": "Câu mở đầu",
     "f_opening_now": "Hiện tại: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Việc riêng này không còn nữa. Hãy bấm “Hủy”.",
     "bo_own_err_range": "Hãy chọn thời gian từ 30 ngày trước đến 5 năm tới.",
     "bo_own_lost": "Không đọc được một số dữ liệu lịch. Hãy kiểm tra lịch hẹn và việc riêng của bạn. Trước khi bạn kiểm tra, AI chỉ giữ giờ để chờ bạn xác nhận.",
-    "bo_own_seen": "Tôi đã kiểm tra"
+    "bo_own_seen": "Tôi đã kiểm tra",
+    "f_sms_fwd": "Chuyển tiếp SMS nhận được",
+    "f_sms_fwd_h": "Toàn bộ nội dung, kể cả mã xác minh, được gửi đến các kênh thông báo của bạn.",
+    "sms_fwd_noperm": "Chưa cho phép nhận SMS nên không có gì được chuyển tiếp. Chạm vào công tắc để cho phép.",
+    "sms_fwd_nochan": "Hãy thiết lập kênh thông báo trước. Hiện không có gì được chuyển tiếp."
   }
 }

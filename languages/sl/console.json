@@ -903,7 +903,7 @@
     "er_need_pick": "Izberite stik ali vpišite številko.",
     "er_task": "Kaj je treba urediti",
     "er_task_ph": "Primer: jutri ob 19.00, 4 osebe, ime Lee",
-    "er_task_h": "Če AI ni prepričan, vas vpraša tukaj.",
+    "er_task_h": "Dopišite še rezervno možnost, ki vam ustreza. Na nič drugega AI ne bo pristal.",
     "er_identity": "Pokliči kot",
     "er_id_assistant": "pomočnik osebe {name}",
     "er_id_owner": "{name} osebno",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Sistem je utišal to obvestilo.",
     "er_err_model_unreachable": "Modela AI trenutno ni mogoče doseči. Poskusite čez trenutek.",
     "d_tr_nosvc": "Preberite ta klic v izvirniku ali ga prevedite v telefonu.",
-    "er_brief_ask": "Vpraša vas",
+    "er_brief_ask": "Še neodločeno",
     "er_brief_ask_only": "Samo vpraša",
     "er_brief_may": "AI lahko odloči",
     "er_brief_task": "Kaj urediti",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Dodaj",
     "f_er_sim_contact": "Drugo ime ali številka glede na regijo SIM (izbirno)",
     "f_er_sim_remove": "Odstrani",
-    "er_brief_asks_first": "AI vas najprej vpraša in sam od sebe ne pristane na nič.",
+    "er_brief_asks_first": "AI pristane samo na to, kar ste napisali. Če to ni mogoče, v rezultatu piše, zakaj.",
     "sms_c_paid_number": "plačljiva ali storitvena številka",
     "sms_c_abroad": "številka v tujini, brez samodejnega SMS",
     "sms_c_limit": "obveščeno prevečkrat",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Obvestila »{name}« so izklopljena, zato telefon ne bo zvonil.",
     "imp_ring_off_go": "Nastavitve obvestil",
     "m_nset_all": "Vsa obvestila telefona",
-    "m_nset_all_off": "Klici še vedno zvonijo, Telegram ostane nespremenjen. Drugih obvestil ni, tudi vprašanj AI ne.",
+    "m_nset_all_off": "Klici še vedno zvonijo, Telegram ostane nespremenjen. Druga obvestila so izklopljena.",
     "f_er_sim_contact_h": "Ni potrebno, če so vse vaše kartice SIM iz iste regije. Prazno polje uporabi ime ali številko zgoraj.",
     "f_opening": "Uvodni stavek",
     "f_opening_now": "Zdaj: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Tega dogodka ni več. Pritisnite »Prekliči«.",
     "bo_own_err_range": "Izberite čas od zadnjih 30 dni do 5 let vnaprej.",
     "bo_own_lost": "Nekaterih podatkov koledarja ni bilo mogoče prebrati. Preverite svoje termine in dogodke. Do takrat AI termine samo zadrži, dokler jih ne potrdite.",
-    "bo_own_seen": "Preverjeno"
+    "bo_own_seen": "Preverjeno",
+    "f_sms_fwd": "Posreduj prejete SMS-e",
+    "f_sms_fwd_h": "Celotno besedilo, tudi potrditvene kode, gre v vaše kanale za obvestila.",
+    "sms_fwd_noperm": "Prejemanje SMS-ov ni dovoljeno, zato se nič ne posreduje. Tapnite stikalo, da ga dovolite.",
+    "sms_fwd_nochan": "Najprej nastavite kanal za obvestila. Zdaj se nič ne posreduje."
   }
 }

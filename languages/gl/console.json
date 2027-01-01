@@ -898,7 +898,7 @@
     "er_need_pick": "Escolla un contacto ou escriba un número.",
     "er_task": "De que encargarse",
     "er_task_ph": "Exemplo: mañá ás 19 h, grupo de 4, nome Lee",
-    "er_task_h": "A AI pregúntalle aquí se non o ten claro.",
+    "er_task_h": "Engada as alternativas que lle sirvan. A AI non aceptará nada máis.",
     "er_identity": "Chamar como",
     "er_id_assistant": "Asistente de {name}",
     "er_id_owner": "{name} en persoa",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Iso cambiou. Prema de novo «Iniciar a chamada».",
     "er_err_model_unreachable": "Non se pode contactar co modelo de AI agora mesmo. Ténteo nun momento.",
     "d_tr_nosvc": "Lea esta chamada tal como se dixo, ou tradúzaa no teléfono.",
-    "er_brief_ask": "Preguntarlle",
+    "er_brief_ask": "Detalles sen decidir",
     "er_brief_ask_only": "Só preguntar",
     "er_brief_may": "A AI pode decidir",
     "er_brief_task": "Que hai que facer",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Engadir",
     "f_er_sim_contact": "Nome ou número distinto segundo a rexión da SIM (opcional)",
     "f_er_sim_remove": "Quitar",
-    "er_brief_asks_first": "A AI pregúntalle primeiro e non acepta nada pola súa conta.",
+    "er_brief_asks_first": "A AI só acepta o que vostede escribiu. Se non é posible, o resultado di por que.",
     "sms_c_paid_number": "número de pago ou de servizo",
     "sms_c_abroad": "número no estranxeiro, non se envía automaticamente",
     "sms_c_limit": "avisado demasiadas veces",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Os avisos de «{name}» están desactivados, así que o teléfono non soará.",
     "imp_ring_off_go": "Configuración das notificacións",
     "m_nset_all": "Todas as notificacións do teléfono",
-    "m_nset_all_off": "As chamadas seguen soando e Telegram non cambia. Non hai outros avisos, nin sequera as preguntas da IA.",
+    "m_nset_all_off": "As chamadas seguen soando e Telegram non cambia. Os demais avisos están desactivados.",
     "f_er_sim_contact_h": "Non fai falta se todas as súas SIM son dunha mesma rexión. Un campo baleiro usa o nome ou o número de arriba.",
     "f_opening": "Primeira frase",
     "f_opening_now": "Agora: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Este evento xa non está. Prema «Cancelar».",
     "bo_own_err_range": "Escolla unha hora entre os últimos 30 días e dentro de 5 anos.",
     "bo_own_lost": "Non se puideron ler algúns datos do calendario. Comprobe as súas citas e eventos. Ata entón, a IA só reserva horas para que vostede as confirme.",
-    "bo_own_seen": "Xa o comprobei"
+    "bo_own_seen": "Xa o comprobei",
+    "f_sms_fwd": "Reenviar os SMS recibidos",
+    "f_sms_fwd_h": "O texto completo, incluídos os códigos de verificación, vai ás súas canles de notificación.",
+    "sms_fwd_noperm": "Non se permite recibir SMS, así que non se reenvía nada. Toque o interruptor para permitilo.",
+    "sms_fwd_nochan": "Configure primeiro unha canle de notificación. Agora non se reenvía nada."
   }
 }

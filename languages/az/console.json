@@ -898,7 +898,7 @@
     "er_need_pick": "Kontakt seçin və ya nömrə yazın.",
     "er_task": "Həll ediləcək iş",
     "er_task_ph": "Məsələn: sabah 19:00, 4 nəfər, ad Lee",
-    "er_task_h": "Əmin olmayanda AI sizdən burada soruşur.",
+    "er_task_h": "Sizə uyğun ikinci variantı da yazın. AI başqa heç nəyə razılaşmayacaq.",
     "er_identity": "Kimin adından zəng",
     "er_id_assistant": "{name} adlı şəxsin köməkçisi",
     "er_id_owner": "{name} şəxsən özü",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Bu dəyişib. Yenidən «Zəngə başla» basın.",
     "er_err_model_unreachable": "AI modeli ilə indi əlaqə yaratmaq olmur. Bir az sonra yenidən cəhd edin.",
     "d_tr_nosvc": "Bu zəngi deyildiyi kimi oxuyun və ya telefonda tərcümə edin.",
-    "er_brief_ask": "Sizdən soruşulsun",
+    "er_brief_ask": "Hələ qərar verilməmiş məqamlar",
     "er_brief_ask_only": "Yalnız soruşmaq",
     "er_brief_may": "AI qərar verə bilər",
     "er_brief_task": "Nə etməli",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Əlavə et",
     "f_er_sim_contact": "SIM bölgəsinə görə fərqli ad və ya nömrə (istəyə bağlı)",
     "f_er_sim_remove": "Sil",
-    "er_brief_asks_first": "AI əvvəlcə sizdən soruşur və heç nəyə özü razılaşmır.",
+    "er_brief_asks_first": "AI yalnız yazdıqlarınıza razılaşır. Mümkün olmasa, nəticədə səbəbi yazılır.",
     "sms_c_paid_number": "ödənişli və ya xidmət nömrəsi",
     "sms_c_abroad": "xarici nömrə, avtomatik yazılmır",
     "sms_c_limit": "çox dəfə bildirilib",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "«{name}» bildirişləri bağlıdır, ona görə telefon zəng çalmayacaq.",
     "imp_ring_off_go": "Bildiriş ayarları",
     "m_nset_all": "Bütün telefon bildirişləri",
-    "m_nset_all_off": "Zənglər yenə də çalınır, Telegram dəyişmir. Başqa bildiriş yoxdur, hətta AI sualları da.",
+    "m_nset_all_off": "Zənglər yenə də çalınır, Telegram dəyişmir. Digər bildirişlər bağlıdır.",
     "f_er_sim_contact_h": "Bütün SIM kartlarınız bir bölgədəndirsə, lazım deyil. Boş sahə yuxarıdakı ad və ya nömrədən istifadə edir.",
     "f_opening": "Açılış cümləsi",
     "f_opening_now": "İndi: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Bu hadisə artıq yoxdur. «Ləğv et» düyməsini basın.",
     "bo_own_err_range": "Son 30 gün ilə növbəti 5 il arasında bir vaxt seçin.",
     "bo_own_lost": "Bəzi təqvim məlumatları oxunmadı. Görüşlərinizi və hadisələrinizi yoxlayın. O vaxta qədər AI vaxtı yalnız müvəqqəti saxlayır, təsdiqi siz verirsiniz.",
-    "bo_own_seen": "Yoxladım"
+    "bo_own_seen": "Yoxladım",
+    "f_sms_fwd": "Gələn SMS-ləri ötür",
+    "f_sms_fwd_h": "SMS-in tam mətni, təsdiq kodları da daxil olmaqla, bildiriş kanallarınıza göndərilir.",
+    "sms_fwd_noperm": "SMS qəbuluna icazə yoxdur, ona görə heç nə ötürülmür. İcazə vermək üçün açara toxunun.",
+    "sms_fwd_nochan": "Əvvəlcə bildiriş kanalı qurun. Hazırda heç nə ötürülmür."
   }
 }

@@ -898,7 +898,7 @@
     "er_need_pick": "Válasszon névjegyet, vagy írjon be egy számot.",
     "er_task": "Elintézendő ügy",
     "er_task_ph": "Példa: holnap 19:00, 4 fő, név Lee",
-    "er_task_h": "Az AI itt kérdezi Önt, ha nem biztos.",
+    "er_task_h": "Írja le azt a másik lehetőséget is, amely megfelel Önnek. Az AI másba nem egyezik bele.",
     "er_identity": "Hívó szerepe",
     "er_id_assistant": "{name} asszisztense",
     "er_id_owner": "{name} személyesen",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Ez megváltozott. Nyomja meg újra: „Hívás indítása”.",
     "er_err_model_unreachable": "Az AI-modell jelenleg nem érhető el. Próbálja újra egy pillanat múlva.",
     "d_tr_nosvc": "Olvassa ezt a hívást az elhangzott szavakkal, vagy fordítsa le a telefonon.",
-    "er_brief_ask": "Önt kérdezi",
+    "er_brief_ask": "Még eldöntetlen részletek",
     "er_brief_ask_only": "Csak kérdez",
     "er_brief_may": "Az AI dönthet",
     "er_brief_task": "Mi a teendő",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Hozzáadás",
     "f_er_sim_contact": "Eltérő név vagy szám SIM-régió szerint (opcionális)",
     "f_er_sim_remove": "Eltávolítás",
-    "er_brief_asks_first": "Az AI először Önt kérdezi, és semmit sem fogad el a saját szakállára.",
+    "er_brief_asks_first": "Az AI csak abba egyezik bele, amit Ön leírt. Ha ez nem lehetséges, az eredmény megírja, miért.",
     "sms_c_paid_number": "fizetős vagy szolgáltatási szám",
     "sms_c_abroad": "külföldi szám, nincs automatikus SMS",
     "sms_c_limit": "túl sokszor értesítve",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "A(z) „{name}” értesítései ki vannak kapcsolva, ezért a telefon nem csörög.",
     "imp_ring_off_go": "Értesítési beállítások",
     "m_nset_all": "Az összes telefonos értesítés",
-    "m_nset_all_off": "A hívások továbbra is csörögnek, a Telegram változatlan. Más értesítés nincs, az AI kérdései sem.",
+    "m_nset_all_off": "A hívások továbbra is csörögnek, a Telegram változatlan. A többi értesítés ki van kapcsolva.",
     "f_er_sim_contact_h": "Nem szükséges, ha minden SIM-kártya ugyanabból a régióból való. Üres mező esetén a fenti név vagy szám érvényes.",
     "f_opening": "Nyitómondat",
     "f_opening_now": "Most: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Ez az esemény már nincs meg. Nyomja meg: „Mégse”.",
     "bo_own_err_range": "Az elmúlt 30 nap és a következő 5 év közötti időt válasszon.",
     "bo_own_lost": "A naptár egy részét nem sikerült beolvasni. Nézze át az időpontokat és az eseményeket. Addig az AI csak fenntartja az időpontokat, amíg Ön meg nem erősíti őket.",
-    "bo_own_seen": "Átnéztem"
+    "bo_own_seen": "Átnéztem",
+    "f_sms_fwd": "Beérkezett SMS-ek továbbítása",
+    "f_sms_fwd_h": "A teljes szöveg, az ellenőrző kódokkal együtt, az Ön értesítési csatornáira megy.",
+    "sms_fwd_noperm": "Az SMS-ek fogadása nincs engedélyezve, ezért semmi sem továbbítódik. Engedélyezéshez koppintson a kapcsolóra.",
+    "sms_fwd_nochan": "Előbb állítson be egy értesítési csatornát. Most semmi sem továbbítódik."
   }
 }

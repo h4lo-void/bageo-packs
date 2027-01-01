@@ -898,7 +898,7 @@
     "er_need_pick": "Izvēlieties kontaktu vai ievadiet numuru.",
     "er_task": "Kas jānokārto",
     "er_task_ph": "Piemērs: rīt plkst. 19.00, 4 personas, vārds Lee",
-    "er_task_h": "Ja AI nebūs drošs, tas pajautās jums šeit.",
+    "er_task_h": "Uzrakstiet arī rezerves variantu, kas jums der. Nekam citam AI nepiekritīs.",
     "er_identity": "Zvanīt kā",
     "er_id_assistant": "{name} asistents",
     "er_id_owner": "{name} personīgi",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Tas mainījās. Nospiediet “Sākt zvanu” vēlreiz.",
     "er_err_model_unreachable": "AI modeli šobrīd neizdodas sasniegt. Pēc brīža mēģiniet vēlreiz.",
     "d_tr_nosvc": "Lasiet šo zvanu kā teikts, vai tulkojiet to tālrunī.",
-    "er_brief_ask": "Jautāt jums",
+    "er_brief_ask": "Vēl neizlemtais",
     "er_brief_ask_only": "Tikai jautāt",
     "er_brief_may": "AI var izlemt",
     "er_brief_task": "Kas jādara",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Pievienot",
     "f_er_sim_contact": "Cits vārds vai numurs pēc SIM reģiona (neobligāti)",
     "f_er_sim_remove": "Noņemt",
-    "er_brief_asks_first": "AI vispirms jums jautā un pats nekam nepiekrīt.",
+    "er_brief_asks_first": "AI piekrīt tikai tam, ko uzrakstījāt. Ja tas nav iespējams, rezultātā norādīts iemesls.",
     "sms_c_paid_number": "maksas vai pakalpojuma numurs",
     "sms_c_abroad": "numurs ārzemēs, īsziņa netiek sūtīta automātiski",
     "sms_c_limit": "paziņots pārāk bieži",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "„{name}“ paziņojumi ir izslēgti, tāpēc tālrunis nezvanīs.",
     "imp_ring_off_go": "Paziņojumu iestatījumi",
     "m_nset_all": "Visi tālruņa paziņojumi",
-    "m_nset_all_off": "Zvani joprojām zvana, un Telegram paliek nemainīgs. Citu paziņojumu nav, pat ne AI jautājumu.",
+    "m_nset_all_off": "Zvani joprojām zvana, un Telegram paliek nemainīgs. Pārējie paziņojumi ir izslēgti.",
     "f_er_sim_contact_h": "Nav vajadzīgs, ja visas jūsu SIM kartes ir no viena reģiona. Tukšā laukā tiek izmantots augstāk norādītais vārds vai numurs.",
     "f_opening": "Sākuma frāze",
     "f_opening_now": "Tagad: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Šī notikuma vairs nav. Nospiediet “Atcelt”.",
     "bo_own_err_range": "Izvēlieties laiku no pēdējām 30 dienām līdz 5 gadiem uz priekšu.",
     "bo_own_lost": "Daļu kalendāra datu neizdevās nolasīt. Pārbaudiet savas tikšanās un notikumus. Līdz tam AI laiku tikai rezervē, līdz jūs to apstiprināsiet.",
-    "bo_own_seen": "Pārbaudīju"
+    "bo_own_seen": "Pārbaudīju",
+    "f_sms_fwd": "Pārsūtīt saņemtās īsziņas",
+    "f_sms_fwd_h": "Viss īsziņas teksts, arī apstiprinājuma kodi, nonāk jūsu paziņojumu kanālos.",
+    "sms_fwd_noperm": "Īsziņu saņemšana nav atļauta, tāpēc nekas netiek pārsūtīts. Pieskarieties slēdzim, lai atļautu.",
+    "sms_fwd_nochan": "Vispirms iestatiet paziņojumu kanālu. Pašlaik nekas netiek pārsūtīts."
   }
 }

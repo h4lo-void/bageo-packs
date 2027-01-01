@@ -903,7 +903,7 @@
     "er_need_pick": "Välj en kontakt eller skriv ett nummer.",
     "er_task": "Vad som ska ordnas",
     "er_task_ph": "Exempel: i morgon kl. 19, 4 personer, namn Lee",
-    "er_task_h": "AI:n frågar dig här om den är osäker.",
+    "er_task_h": "Skriv också vad du annars kan tänka dig. AI:n går inte med på något annat.",
     "er_identity": "Ring som",
     "er_id_assistant": "Assistent åt {name}",
     "er_id_owner": "{name} själv",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Systemet har tystat den här aviseringen.",
     "er_err_model_unreachable": "AI-modellen kan inte nås just nu. Försök igen om en stund.",
     "d_tr_nosvc": "Läs det här samtalet som det sades, eller översätt det i telefonen.",
-    "er_brief_ask": "Frågar dig",
+    "er_brief_ask": "Inte bestämt än",
     "er_brief_ask_only": "Frågar bara",
     "er_brief_may": "AI får bestämma själv",
     "er_brief_task": "Vad ska göras",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Lägg till",
     "f_er_sim_contact": "Annat namn eller nummer per SIM-region (valfritt)",
     "f_er_sim_remove": "Ta bort",
-    "er_brief_asks_first": "AI:n frågar dig först och går inte med på något på egen hand.",
+    "er_brief_asks_first": "AI:n går bara med på det du har skrivit. Om det inte går står orsaken i resultatet.",
     "sms_c_paid_number": "betalt eller servicenummer",
     "sms_c_abroad": "utlandsnummer, inget automatiskt sms",
     "sms_c_limit": "meddelat för ofta",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Aviseringarna för ”{name}” är av, så telefonen ringer inte.",
     "imp_ring_off_go": "Aviseringsinställningar",
     "m_nset_all": "Alla telefonaviseringar",
-    "m_nset_all_off": "Samtal ringer fortfarande och Telegram är oförändrat. Inga andra aviseringar, inte ens AI-frågor.",
+    "m_nset_all_off": "Samtal ringer fortfarande och Telegram är oförändrat. Andra aviseringar är av.",
     "f_er_sim_contact_h": "Behövs inte om alla dina SIM-kort är från en region. Ett tomt fält använder namnet eller numret ovan.",
     "f_opening": "Öppningsfras",
     "f_opening_now": "Nu: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Den här händelsen finns inte längre. Tryck på ”Avbryt”.",
     "bo_own_err_range": "Välj en tid från de senaste 30 dagarna till 5 år framåt.",
     "bo_own_lost": "Vissa kalenderdata kunde inte läsas. Kolla dina bokningar och händelser. Tills dess håller AI:n bara tider som du får bekräfta.",
-    "bo_own_seen": "Jag har kollat"
+    "bo_own_seen": "Jag har kollat",
+    "f_sms_fwd": "Vidarebefordra mottagna sms",
+    "f_sms_fwd_h": "Hela texten, även verifieringskoder, skickas till dina aviseringskanaler.",
+    "sms_fwd_noperm": "Appen får inte ta emot sms, så inget vidarebefordras. Tryck på reglaget för att tillåta det.",
+    "sms_fwd_nochan": "Ställ först in en aviseringskanal. Inget vidarebefordras nu."
   }
 }

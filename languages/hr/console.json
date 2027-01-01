@@ -898,7 +898,7 @@
     "er_need_pick": "Odaberite kontakt ili upišite broj.",
     "er_task": "Što treba obaviti",
     "er_task_ph": "Primjer: sutra u 19 h, 4 osobe, ime Lee",
-    "er_task_h": "AI vas ovdje pita ako nije siguran.",
+    "er_task_h": "Dopišite i drugu mogućnost koja vam odgovara. AI neće pristati ni na što drugo.",
     "er_identity": "Nazovi kao",
     "er_id_assistant": "Asistent osobe {name}",
     "er_id_owner": "{name} osobno",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "To se promijenilo. Pritisnite ponovno „Pokreni poziv”.",
     "er_err_model_unreachable": "Model AI trenutačno nije dostupan. Pokušajte ponovno za trenutak.",
     "d_tr_nosvc": "Pročitajte ovaj poziv kako je izgovoren ili ga prevedite na telefonu.",
-    "er_brief_ask": "Pitati vas",
+    "er_brief_ask": "Još neodlučeno",
     "er_brief_ask_only": "Samo pitati",
     "er_brief_may": "AI može odlučiti",
     "er_brief_task": "Što učiniti",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Dodaj",
     "f_er_sim_contact": "Drugo ime ili broj prema SIM regiji (neobavezno)",
     "f_er_sim_remove": "Ukloni",
-    "er_brief_asks_first": "AI vas prvo pita i ništa ne prihvaća sam.",
+    "er_brief_asks_first": "AI pristaje samo na ono što ste napisali. Ako to nije moguće, u rezultatu piše zašto.",
     "sms_c_paid_number": "plaćeni ili servisni broj",
     "sms_c_abroad": "broj u inozemstvu, bez automatskog SMS-a",
     "sms_c_limit": "obaviješteno previše puta",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Obavijesti „{name}” su isključene, pa telefon neće zvoniti.",
     "imp_ring_off_go": "Postavke obavijesti",
     "m_nset_all": "Sve obavijesti telefona",
-    "m_nset_all_off": "Pozivi i dalje zvone, a Telegram ostaje isti. Nema drugih obavijesti, čak ni pitanja AI-ja.",
+    "m_nset_all_off": "Pozivi i dalje zvone, a Telegram ostaje isti. Ostale obavijesti su isključene.",
     "f_er_sim_contact_h": "Nije potrebno ako su sve vaše SIM kartice iz iste regije. Prazno polje koristi ime ili broj iznad.",
     "f_opening": "Uvodna rečenica",
     "f_opening_now": "Sada: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Ovog događaja više nema. Pritisnite „Odustani”.",
     "bo_own_err_range": "Odaberite vrijeme od zadnjih 30 dana do 5 godina unaprijed.",
     "bo_own_lost": "Neki podaci kalendara ne mogu se pročitati. Provjerite svoje termine i događaje. Dotad AI samo zadržava termine dok ih ne potvrdite.",
-    "bo_own_seen": "Provjereno"
+    "bo_own_seen": "Provjereno",
+    "f_sms_fwd": "Prosljeđuj primljene SMS-ove",
+    "f_sms_fwd_h": "Cijeli tekst, zajedno s kodovima za potvrdu, ide u vaše kanale obavijesti.",
+    "sms_fwd_noperm": "Primanje SMS-ova nije dopušteno pa se ništa ne prosljeđuje. Dodirnite prekidač da ga dopustite.",
+    "sms_fwd_nochan": "Najprije postavite kanal obavijesti. Zasad se ništa ne prosljeđuje."
   }
 }

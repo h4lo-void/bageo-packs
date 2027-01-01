@@ -903,7 +903,7 @@
     "er_need_pick": "Wybierz kontakt albo wpisz numer.",
     "er_task": "Co załatwić",
     "er_task_ph": "Przykład: jutro 19:00, 4 osoby, nazwisko Lee",
-    "er_task_h": "AI pyta Cię tutaj, gdy nie jest pewne.",
+    "er_task_h": "Dopisz też, co jeszcze Ci pasuje. Na nic innego AI się nie zgodzi.",
     "er_identity": "Dzwoń jako",
     "er_id_assistant": "Asystent użytkownika {name}",
     "er_id_owner": "{name} osobiście",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "System wyciszył to powiadomienie.",
     "er_err_model_unreachable": "Nie da się teraz połączyć z modelem AI. Spróbuj ponownie za chwilę.",
     "d_tr_nosvc": "Przeczytaj tę rozmowę w oryginalnym brzmieniu albo przetłumacz ją w telefonie.",
-    "er_brief_ask": "Zapyta cię",
+    "er_brief_ask": "Jeszcze nieustalone",
     "er_brief_ask_only": "Tylko pyta",
     "er_brief_may": "AI może zdecydować",
     "er_brief_task": "Co zrobić",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Dodaj",
     "f_er_sim_contact": "Inne nazwisko lub numer według regionu karty SIM (opcjonalnie)",
     "f_er_sim_remove": "Usuń",
-    "er_brief_asks_first": "AI najpierw Cię zapyta i samo na nic się nie zgodzi.",
+    "er_brief_asks_first": "AI zgadza się tylko na to, co napiszesz. Jeśli się nie uda, powód będzie w wyniku.",
     "sms_c_paid_number": "numer płatny lub usługowy",
     "sms_c_abroad": "numer zagraniczny, SMS nie jest wysyłany automatycznie",
     "sms_c_limit": "powiadomiono zbyt wiele razy",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Powiadomienia „{name}” są wyłączone, więc telefon nie zadzwoni.",
     "imp_ring_off_go": "Ustawienia powiadomień",
     "m_nset_all": "Wszystkie powiadomienia telefonu",
-    "m_nset_all_off": "Połączenia nadal dzwonią, a Telegram bez zmian. Żadnych innych powiadomień, nawet pytań AI.",
+    "m_nset_all_off": "Połączenia nadal dzwonią, a Telegram bez zmian. Inne powiadomienia są wyłączone.",
     "f_er_sim_contact_h": "Nie jest potrzebne, jeśli wszystkie Twoje karty SIM są z jednego regionu. Puste pole używa nazwiska lub numeru powyżej.",
     "f_opening": "Zdanie na start",
     "f_opening_now": "Teraz: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Tego wydarzenia już nie ma. Naciśnij „Anuluj”.",
     "bo_own_err_range": "Wybierz czas od ostatnich 30 dni do 5 lat naprzód.",
     "bo_own_lost": "Nie udało się odczytać części danych kalendarza. Sprawdź swoje terminy i wydarzenia. Do tego czasu AI tylko wstępnie rezerwuje terminy do Twojego potwierdzenia.",
-    "bo_own_seen": "Sprawdzone"
+    "bo_own_seen": "Sprawdzone",
+    "f_sms_fwd": "Przekazuj odebrane SMS-y",
+    "f_sms_fwd_h": "Cała treść, razem z kodami weryfikacyjnymi, trafia do Twoich kanałów powiadomień.",
+    "sms_fwd_noperm": "Odbieranie SMS-ów nie jest dozwolone, więc nic nie jest przekazywane. Dotknij przełącznika, aby zezwolić.",
+    "sms_fwd_nochan": "Najpierw ustaw kanał powiadomień. Na razie nic nie jest przekazywane."
   }
 }

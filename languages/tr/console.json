@@ -903,7 +903,7 @@
     "er_need_pick": "Bir kişi seçin veya bir numara yazın.",
     "er_task": "Ne halledilecek",
     "er_task_ph": "Örnek: yarın 19.00, 4 kişilik, ad Lee",
-    "er_task_h": "Emin değilse yapay zekâ size burada sorar.",
+    "er_task_h": "Size uyan ikinci seçeneği de yazın. Yapay zekâ başka hiçbir şeyi kabul etmez.",
     "er_identity": "Arama kimliği",
     "er_id_assistant": "{name} adlı kişinin asistanı",
     "er_id_owner": "Bizzat {name}",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Sistem bu bildirimi sessize aldı.",
     "er_err_model_unreachable": "Yapay zekâ modeline şu an ulaşılamıyor. Biraz sonra tekrar deneyin.",
     "d_tr_nosvc": "Bu aramayı söylendiği gibi okuyun veya telefonda çevirin.",
-    "er_brief_ask": "Size soracak",
+    "er_brief_ask": "Henüz kararlaştırılmayanlar",
     "er_brief_ask_only": "Yalnızca sorar",
     "er_brief_may": "Yapay zekâ karar verebilir",
     "er_brief_task": "Ne yapılacak",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Ekle",
     "f_er_sim_contact": "SIM bölgesine göre farklı ad veya numara (isteğe bağlı)",
     "f_er_sim_remove": "Kaldır",
-    "er_brief_asks_first": "Yapay zekâ önce size sorar, kendiliğinden hiçbir şeyi kabul etmez.",
+    "er_brief_asks_first": "Yapay zekâ yalnızca yazdıklarınızı kabul eder. Mümkün değilse nedeni sonuçta yazar.",
     "sms_c_paid_number": "ücretli veya servis numarası",
     "sms_c_abroad": "yurt dışı numarası, otomatik mesaj yok",
     "sms_c_limit": "çok sık bildirildi",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "“{name}” bildirimleri kapalı, bu yüzden telefon çalmaz.",
     "imp_ring_off_go": "Bildirim ayarları",
     "m_nset_all": "Tüm telefon bildirimleri",
-    "m_nset_all_off": "Aramalar yine çalar, Telegram değişmez. Yapay zekâ soruları dahil başka bildirim olmaz.",
+    "m_nset_all_off": "Aramalar yine çalar, Telegram değişmez. Diğer bildirimler kapalı.",
     "f_er_sim_contact_h": "Tüm SIM kartlarınız tek bir bölgedense gerekmez. Boş bırakılan alan yukarıdaki adı veya numarayı kullanır.",
     "f_opening": "Açılış cümlesi",
     "f_opening_now": "Şimdi: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Bu etkinlik artık yok. “İptal” düğmesine basın.",
     "bo_own_err_range": "Son 30 gün ile önümüzdeki 5 yıl arasında bir zaman seçin.",
     "bo_own_lost": "Bazı takvim verileri okunamadı. Randevularınızı ve etkinliklerinizi kontrol edin. O zamana kadar yapay zekâ saatleri yalnızca ayırır, onayı size bırakır.",
-    "bo_own_seen": "Kontrol ettim"
+    "bo_own_seen": "Kontrol ettim",
+    "f_sms_fwd": "Gelen SMS'leri ilet",
+    "f_sms_fwd_h": "Doğrulama kodları dahil mesajın tamamı bildirim kanallarınıza gider.",
+    "sms_fwd_noperm": "SMS almaya izin verilmediği için hiçbir şey iletilmiyor. İzin vermek için anahtara dokunun.",
+    "sms_fwd_nochan": "Önce bir bildirim kanalı ayarlayın. Şu anda hiçbir şey iletilmiyor."
   }
 }

@@ -898,7 +898,7 @@
     "er_need_pick": "Pilih kenalan atau taip nombor.",
     "er_task": "Perkara yang perlu diuruskan",
     "er_task_ph": "Contoh: esok 7 ptg, 4 orang, nama Lee",
-    "er_task_h": "AI bertanya anda di sini jika tidak pasti.",
+    "er_task_h": "Tulis juga pilihan kedua yang anda boleh terima. AI tidak akan bersetuju dengan perkara lain.",
     "er_identity": "Hubungi sebagai",
     "er_id_assistant": "Pembantu {name}",
     "er_id_owner": "{name} sendiri",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Itu berubah. Tekan “Mulakan panggilan” sekali lagi.",
     "er_err_model_unreachable": "Model AI tidak dapat dihubungi sekarang. Cuba lagi sebentar lagi.",
     "d_tr_nosvc": "Baca panggilan ini seperti yang disebut, atau terjemahkannya pada telefon.",
-    "er_brief_ask": "Tanya anda",
+    "er_brief_ask": "Butiran yang belum diputuskan",
     "er_brief_ask_only": "Tanya sahaja",
     "er_brief_may": "AI boleh putuskan",
     "er_brief_task": "Apa yang perlu dibuat",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Tambah",
     "f_er_sim_contact": "Nama atau nombor berbeza mengikut wilayah SIM (pilihan)",
     "f_er_sim_remove": "Buang",
-    "er_brief_asks_first": "AI bertanya kepada anda dahulu dan tidak bersetuju dengan apa-apa sendiri.",
+    "er_brief_asks_first": "AI hanya bersetuju dengan apa yang anda tulis. Jika tidak boleh, keputusan menyatakan sebabnya.",
     "sms_c_paid_number": "nombor berbayar atau perkhidmatan",
     "sms_c_abroad": "nombor luar negara, tidak dihantar SMS automatik",
     "sms_c_limit": "sudah terlalu kerap dimaklumkan",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Pemberitahuan “{name}” dimatikan, jadi telefon tidak akan berdering.",
     "imp_ring_off_go": "Tetapan pemberitahuan",
     "m_nset_all": "Semua pemberitahuan telefon",
-    "m_nset_all_off": "Panggilan masih berdering dan Telegram tidak berubah. Tiada pemberitahuan lain, termasuk soalan AI.",
+    "m_nset_all_off": "Panggilan masih berdering dan Telegram tidak berubah. Pemberitahuan lain dimatikan.",
     "f_er_sim_contact_h": "Tidak perlu jika semua SIM anda dari satu wilayah. Ruangan kosong menggunakan nama atau nombor di atas.",
     "f_opening": "Ayat pembuka",
     "f_opening_now": "Kini: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Acara ini sudah tiada. Tekan \"Batal\".",
     "bo_own_err_range": "Pilih masa dari 30 hari lepas hingga 5 tahun akan datang.",
     "bo_own_lost": "Sebahagian data kalendar tidak dapat dibaca. Semak temu janji dan acara anda. Sebelum itu, AI hanya menyimpan slot untuk anda sahkan.",
-    "bo_own_seen": "Saya sudah semak"
+    "bo_own_seen": "Saya sudah semak",
+    "f_sms_fwd": "Majukan SMS yang diterima",
+    "f_sms_fwd_h": "Teks penuh SMS, termasuk kod pengesahan, dihantar ke saluran pemberitahuan anda.",
+    "sms_fwd_noperm": "Penerimaan SMS tidak dibenarkan, jadi tiada apa yang dimajukan. Ketik suis untuk membenarkannya.",
+    "sms_fwd_nochan": "Sediakan saluran pemberitahuan dahulu. Tiada apa yang dimajukan sekarang."
   }
 }

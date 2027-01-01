@@ -898,7 +898,7 @@
     "er_need_pick": "Valitse yhteystieto tai kirjoita numero.",
     "er_task": "Mitä hoidetaan",
     "er_task_ph": "Esimerkki: huomenna klo 19, 4 henkeä, nimi Lee",
-    "er_task_h": "Tekoäly kysyy sinulta tässä, jos ei ole varma.",
+    "er_task_h": "Kirjoita myös sinulle sopiva varavaihtoehto. Tekoäly ei suostu mihinkään muuhun.",
     "er_identity": "Soita nimellä",
     "er_id_assistant": "Henkilön {name} avustaja",
     "er_id_owner": "{name} itse",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Se muuttui. Paina uudelleen ”Aloita puhelu”.",
     "er_err_model_unreachable": "Tekoälymalliin ei saada yhteyttä juuri nyt. Yritä hetken kuluttua uudelleen.",
     "d_tr_nosvc": "Lue tämä puhelu sellaisenaan tai käännä se puhelimessa.",
-    "er_brief_ask": "Kysytään sinulta",
+    "er_brief_ask": "Vielä avoimet asiat",
     "er_brief_ask_only": "Vain kysytään",
     "er_brief_may": "Tekoäly saa päättää",
     "er_brief_task": "Mitä tehdään",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Lisää",
     "f_er_sim_contact": "Eri nimi tai numero SIM-alueen mukaan (valinnainen)",
     "f_er_sim_remove": "Poista",
-    "er_brief_asks_first": "Tekoäly kysyy sinulta ensin eikä suostu mihinkään omin päin.",
+    "er_brief_asks_first": "Tekoäly suostuu vain siihen, mitä kirjoitit. Jos se ei onnistu, tulos kertoo syyn.",
     "sms_c_paid_number": "maksullinen tai palvelunumero",
     "sms_c_abroad": "ulkomainen numero, ei automaattista viestiä",
     "sms_c_limit": "ilmoitettu liian usein",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Kohteen ”{name}” ilmoitukset ovat pois päältä, joten puhelin ei soi.",
     "imp_ring_off_go": "Ilmoitusasetukset",
     "m_nset_all": "Kaikki puhelimen ilmoitukset",
-    "m_nset_all_off": "Puhelut soivat yhä ja Telegram pysyy ennallaan. Muita ilmoituksia ei tule, ei edes tekoälyn kysymyksiä.",
+    "m_nset_all_off": "Puhelut soivat yhä ja Telegram pysyy ennallaan. Muut ilmoitukset ovat pois päältä.",
     "f_er_sim_contact_h": "Ei tarvita, jos kaikki SIM-korttisi ovat samalta alueelta. Tyhjä kenttä käyttää yllä olevaa nimeä tai numeroa.",
     "f_opening": "Avauslause",
     "f_opening_now": "Nyt: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Tätä tapahtumaa ei enää ole. Paina ”Peruuta”.",
     "bo_own_err_range": "Valitse aika viimeisten 30 päivän ja seuraavien 5 vuoden väliltä.",
     "bo_own_lost": "Osaa kalenterin tiedoista ei voitu lukea. Tarkista varauksesi ja tapahtumasi. Siihen asti tekoäly vain pitää ajat varattuina, kunnes vahvistat ne.",
-    "bo_own_seen": "Tarkistettu"
+    "bo_own_seen": "Tarkistettu",
+    "f_sms_fwd": "Välitä saapuneet tekstiviestit",
+    "f_sms_fwd_h": "Koko viesti vahvistuskoodeineen lähetetään ilmoituskanavillesi.",
+    "sms_fwd_noperm": "Tekstiviestien vastaanottoa ei ole sallittu, joten mitään ei välitetä. Salli se napauttamalla kytkintä.",
+    "sms_fwd_nochan": "Määritä ensin ilmoituskanava. Nyt mitään ei välitetä."
   }
 }

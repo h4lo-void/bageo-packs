@@ -898,7 +898,7 @@
     "er_need_pick": "Scegli un contatto o digita un numero.",
     "er_task": "Di cosa occuparsi",
     "er_task_ph": "Esempio: domani alle 19, 4 persone, nome Lee",
-    "er_task_h": "Se non è sicura, l'AI te lo chiede qui.",
+    "er_task_h": "Aggiungi le alternative che ti vanno bene. L'AI non accetterà altro.",
     "er_identity": "Chiama come",
     "er_id_assistant": "Assistente di {name}",
     "er_id_owner": "{name} in persona",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "È cambiato. Premi di nuovo «Avvia la chiamata».",
     "er_err_model_unreachable": "Impossibile raggiungere il modello AI in questo momento. Riprova tra poco.",
     "d_tr_nosvc": "Leggi questa chiamata così come detta, o traducila sul telefono.",
-    "er_brief_ask": "Da chiederti",
+    "er_brief_ask": "Dettagli da decidere",
     "er_brief_ask_only": "Solo chiedere",
     "er_brief_may": "L'AI può decidere",
     "er_brief_task": "Cosa fare",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Aggiungi",
     "f_er_sim_contact": "Nome o numero diverso per regione SIM (opzionale)",
     "f_er_sim_remove": "Rimuovi",
-    "er_brief_asks_first": "L'AI ti chiede prima e non accetta nulla di sua iniziativa.",
+    "er_brief_asks_first": "L'AI accetta solo quello che hai scritto. Se non è possibile, il risultato dice perché.",
     "sms_c_paid_number": "numero a pagamento o di servizio",
     "sms_c_abroad": "numero estero, niente SMS automatico",
     "sms_c_limit": "avvisato troppe volte",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Gli avvisi «{name}» sono disattivati, quindi il telefono non squilla.",
     "imp_ring_off_go": "Impostazioni notifiche",
     "m_nset_all": "Tutte le notifiche del telefono",
-    "m_nset_all_off": "Le chiamate squillano comunque e Telegram resta com'è. Nessun altro avviso, nemmeno le domande dell'AI.",
+    "m_nset_all_off": "Le chiamate squillano comunque e Telegram resta com'è. Gli altri avvisi sono disattivati.",
     "f_er_sim_contact_h": "Non serve se tutte le tue SIM sono della stessa regione. Un campo vuoto usa il nome o il numero qui sopra.",
     "f_opening": "Prima frase",
     "f_opening_now": "Ora: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Questo impegno non c'è più. Premi «Annulla».",
     "bo_own_err_range": "Scegli un orario tra gli ultimi 30 giorni e i prossimi 5 anni.",
     "bo_own_lost": "Alcuni dati del calendario non sono leggibili. Controlla appuntamenti e impegni. Fino ad allora, l'AI tiene solo riservati gli orari in attesa della tua conferma.",
-    "bo_own_seen": "Ho controllato"
+    "bo_own_seen": "Ho controllato",
+    "f_sms_fwd": "Inoltra gli SMS ricevuti",
+    "f_sms_fwd_h": "Il testo completo, codici di verifica compresi, arriva ai tuoi canali di notifica.",
+    "sms_fwd_noperm": "La ricezione degli SMS non è consentita, quindi non viene inoltrato nulla. Tocca l'interruttore per consentirla.",
+    "sms_fwd_nochan": "Configura prima un canale di notifica. Ora non viene inoltrato nulla."
   }
 }

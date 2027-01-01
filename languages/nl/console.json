@@ -898,7 +898,7 @@
     "er_need_pick": "Kies een contact of typ een nummer.",
     "er_task": "Wat moet er geregeld worden",
     "er_task_ph": "Voorbeeld: morgen 19:00, 4 personen, naam Lee",
-    "er_task_h": "De AI vraagt het je hier als hij het niet zeker weet.",
+    "er_task_h": "Schrijf er ook bij wat anders mag. Met iets anders gaat de AI niet akkoord.",
     "er_identity": "Bellen als",
     "er_id_assistant": "Assistent van {name}",
     "er_id_owner": "{name} zelf",
@@ -1778,7 +1778,7 @@
     "er_err_stale": "Dat is veranderd. Druk nog eens op “Start oproep”.",
     "er_err_model_unreachable": "Het AI-model is nu niet bereikbaar. Probeer het zo opnieuw.",
     "d_tr_nosvc": "Lees dit gesprek zoals het gezegd is, of vertaal het op de telefoon.",
-    "er_brief_ask": "Jou vragen",
+    "er_brief_ask": "Nog niet beslist",
     "er_brief_ask_only": "Alleen vragen",
     "er_brief_may": "AI mag zelf beslissen",
     "er_brief_task": "Wat te doen",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Toevoegen",
     "f_er_sim_contact": "Andere naam of ander nummer per simkaartregio (optioneel)",
     "f_er_sim_remove": "Verwijderen",
-    "er_brief_asks_first": "De AI vraagt jou eerst en gaat nergens zelf mee akkoord.",
+    "er_brief_asks_first": "De AI gaat alleen akkoord met wat jij hebt geschreven. Lukt dat niet, dan staat de reden in het resultaat.",
     "sms_c_paid_number": "betaald of servicenummer",
     "sms_c_abroad": "nummer in het buitenland, geen automatische sms",
     "sms_c_limit": "te vaak bericht",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Meldingen van “{name}” staan uit, dus de telefoon gaat niet over.",
     "imp_ring_off_go": "Meldingsinstellingen",
     "m_nset_all": "Alle telefoonmeldingen",
-    "m_nset_all_off": "Oproepen gaan nog over en Telegram blijft hetzelfde. Geen andere meldingen, ook geen AI-vragen.",
+    "m_nset_all_off": "Oproepen gaan nog over en Telegram blijft hetzelfde. Andere meldingen staan uit.",
     "f_er_sim_contact_h": "Niet nodig als al je simkaarten uit één regio komen. Een leeg veld gebruikt de naam of het nummer hierboven.",
     "f_opening": "Openingszin",
     "f_opening_now": "Nu: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Dit agenda-item is er niet meer. Druk op “Annuleren”.",
     "bo_own_err_range": "Kies een tijd vanaf 30 dagen geleden tot 5 jaar vooruit.",
     "bo_own_lost": "Sommige agendagegevens zijn niet leesbaar. Check je afspraken en agenda-items. Tot die tijd houdt de AI tijden alleen vast tot jij ze bevestigt.",
-    "bo_own_seen": "Ik heb het gecheckt"
+    "bo_own_seen": "Ik heb het gecheckt",
+    "f_sms_fwd": "Ontvangen sms'jes doorsturen",
+    "f_sms_fwd_h": "De hele tekst, ook verificatiecodes, gaat naar je meldingskanalen.",
+    "sms_fwd_noperm": "De app mag geen sms'jes ontvangen, dus er wordt niets doorgestuurd. Tik op de schakelaar om dit toe te staan.",
+    "sms_fwd_nochan": "Stel eerst een meldingskanaal in. Er wordt nu niets doorgestuurd."
   }
 }

@@ -903,7 +903,7 @@
     "er_need_pick": "Alege un contact sau scrie un număr.",
     "er_task": "Ce trebuie rezolvat",
     "er_task_ph": "Exemplu: mâine la 19:00, 4 persoane, numele Lee",
-    "er_task_h": "AI te întreabă aici dacă nu este sigur.",
+    "er_task_h": "Adaugă și varianta de rezervă care îți convine. AI nu va accepta altceva.",
     "er_identity": "Sună drept",
     "er_id_assistant": "Asistentul lui {name}",
     "er_id_owner": "{name} personal",
@@ -1778,7 +1778,7 @@
     "m_nset_w_sound": "Sistemul a pus pe silențios această notificare.",
     "er_err_model_unreachable": "Modelul AI nu poate fi contactat acum. Încearcă peste câteva clipe.",
     "d_tr_nosvc": "Citește acest apel așa cum a fost spus sau tradu-l pe telefon.",
-    "er_brief_ask": "Te întreabă",
+    "er_brief_ask": "Detalii nehotărâte încă",
     "er_brief_ask_only": "Doar întreabă",
     "er_brief_may": "AI poate decide",
     "er_brief_task": "Ce e de făcut",
@@ -1814,7 +1814,7 @@
     "f_er_sim_add": "Adaugă",
     "f_er_sim_contact": "Alt nume sau număr după regiunea SIM (opțional)",
     "f_er_sim_remove": "Elimină",
-    "er_brief_asks_first": "AI te întreabă mai întâi și nu acceptă nimic de la sine.",
+    "er_brief_asks_first": "AI acceptă doar ce ai scris. Dacă nu se poate, rezultatul spune de ce.",
     "sms_c_paid_number": "număr cu plată sau de servicii",
     "sms_c_abroad": "număr în străinătate, fără SMS automat",
     "sms_c_limit": "anunțat de prea multe ori",
@@ -1965,7 +1965,7 @@
     "imp_ring_off": "Notificările „{name}” sunt oprite, deci telefonul nu va suna.",
     "imp_ring_off_go": "Setări notificări",
     "m_nset_all": "Toate notificările telefonului",
-    "m_nset_all_off": "Apelurile încă sună, iar Telegram rămâne neschimbat. Nicio altă notificare, nici măcar întrebările AI.",
+    "m_nset_all_off": "Apelurile încă sună, iar Telegram rămâne neschimbat. Celelalte notificări sunt oprite.",
     "f_er_sim_contact_h": "Nu e nevoie dacă toate SIM-urile tale sunt dintr-o singură regiune. Un câmp gol folosește numele sau numărul de mai sus.",
     "f_opening": "Prima frază",
     "f_opening_now": "Acum: {who}",
@@ -2131,6 +2131,10 @@
     "bo_own_err_gone": "Evenimentul ăsta nu mai există. Apasă „Anulează”.",
     "bo_own_err_range": "Alege o dată din ultimele 30 de zile până la 5 ani de acum înainte.",
     "bo_own_lost": "Unele date din calendar nu au putut fi citite. Verifică-ți programările și evenimentele. Până atunci, AI-ul doar rezervă temporar orele, până le confirmi.",
-    "bo_own_seen": "Am verificat"
+    "bo_own_seen": "Am verificat",
+    "f_sms_fwd": "Redirecționează SMS-urile primite",
+    "f_sms_fwd_h": "Textul complet, inclusiv codurile de verificare, ajunge pe canalele tale de notificări.",
+    "sms_fwd_noperm": "Primirea SMS-urilor nu este permisă, așa că nu se redirecționează nimic. Atinge comutatorul ca s-o permiți.",
+    "sms_fwd_nochan": "Configurează mai întâi un canal de notificări. Acum nu se redirecționează nimic."
   }
 }
