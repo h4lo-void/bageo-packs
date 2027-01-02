@@ -3546,21 +3546,9 @@
       "status": "ai_checked",
       "back": "When a call settles a date, the summary gets a calendar link."
     },
-    "console.f_appt_mode": {
-      "status": "ai_checked",
-      "back": "Appointments"
-    },
-    "console.f_appt_mode_h": {
-      "status": "ai_checked",
-      "back": "With “Ask me first”, decide under “To do” on the Calls page or in the notification."
-    },
     "console.appt_off": {
       "status": "ai_checked",
       "back": "Off"
-    },
-    "console.appt_confirm": {
-      "status": "ai_checked",
-      "back": "Ask me first"
     },
     "console.f_appt_sms": {
       "status": "ai_checked",
@@ -4585,7 +4573,7 @@
     },
     "console.er_task_h": {
       "status": "ai_checked",
-      "back": "The AI asks you here if it isn't sure."
+      "back": "Also write the second choice that is okay with you. The AI will not agree to anything else."
     },
     "console.er_identity": {
       "status": "ai_checked",
@@ -4825,7 +4813,7 @@
     },
     "console.er_tell_ph": {
       "status": "ai_checked",
-      "back": "e.g. Tell them 8 pm works too"
+      "back": "e.g. Allergy to nuts"
     },
     "console.er_tell_sent": {
       "status": "ai_checked",
@@ -6920,6 +6908,14 @@
       "status": "ai_checked",
       "back": "Off: incoming texts aren't saved. Booking replies still go out."
     },
+    "console.f_caller_num": {
+      "status": "ai_checked",
+      "back": "Send the caller's number to Gemini"
+    },
+    "console.f_caller_num_h": {
+      "status": "ai_checked",
+      "back": "Checks the number they leave to be called back. Off: a number heard wrong is not corrected."
+    },
     "console.upd_check_bageo": {
       "status": "ai_checked",
       "back": "Check if there is a new Bageo"
@@ -8202,7 +8198,7 @@
     },
     "console.mcp_actions_h": {
       "status": "ai_checked",
-      "back": "Things to do, answers, phone mode, lists."
+      "back": "Things to do, phone mode, lists."
     },
     "console.m_nset_btn_sound_on": {
       "status": "ai_checked",
@@ -9070,7 +9066,7 @@
     },
     "console.er_brief_ask": {
       "status": "ai_checked",
-      "back": "Will ask you"
+      "back": "Details not yet decided"
     },
     "console.er_brief_ask_only": {
       "status": "ai_checked",
@@ -9214,7 +9210,7 @@
     },
     "console.er_brief_asks_first": {
       "status": "ai_checked",
-      "back": "The AI asks you first and won't agree to anything on its own."
+      "back": "The AI agrees only to what you wrote. If it cannot be done, the result tells why."
     },
     "notify.n_interrupted": {
       "status": "ai_checked",
@@ -9379,10 +9375,6 @@
     "console.appt_cal_phone": {
       "status": "ai_checked",
       "back": "Set this on the phone"
-    },
-    "console.f_appt_cal_only": {
-      "status": "ai_checked",
-      "back": "Checking the calendar works only in the standalone phone app"
     },
     "console.tab_bookings": {
       "status": "ai_checked",
@@ -9938,11 +9930,7 @@
     },
     "console.m_nset_all_off": {
       "status": "ai_checked",
-      "back": "Calls still ring and Telegram is unchanged. No other notifications, not even the AI's questions."
-    },
-    "console.ts_custom_shop": {
-      "status": "ai_checked",
-      "back": "Your own prompt is used, so the talk style and shop mode are not applied."
+      "back": "Calls still ring and Telegram is unchanged. Other notifications are off."
     },
     "console.f_er_sim_contact_h": {
       "status": "ai_checked",
@@ -10507,6 +10495,162 @@
     "notify.ap_said_in_time": {
       "status": "ai_draft",
       "back": "They said this before the cancellation deadline. Waiting for you."
+    },
+    "console.appt_pc_cal": {
+      "status": "ai_checked",
+      "back": "The AI books based on this computer's calendar"
+    },
+    "console.appt_pc_direct_h": {
+      "status": "ai_checked",
+      "back": "Booked right away, and you are informed."
+    },
+    "console.appt_pc_off_b": {
+      "status": "ai_checked",
+      "back": "Remaining appointments: {n}. These will not be deleted."
+    },
+    "console.appt_pc_off_unknown": {
+      "status": "ai_checked",
+      "back": "Appointments already booked will not be deleted."
+    },
+    "console.bo_view_month": {
+      "status": "ai_checked",
+      "back": "Month"
+    },
+    "console.bo_view_week": {
+      "status": "ai_checked",
+      "back": "Week"
+    },
+    "console.bo_view_day": {
+      "status": "ai_checked",
+      "back": "Day"
+    },
+    "console.bo_view_list": {
+      "status": "ai_checked",
+      "back": "List"
+    },
+    "console.bo_views": {
+      "status": "ai_draft",
+      "back": "Calendar view"
+    },
+    "console.bo_prev": {
+      "status": "ai_draft",
+      "back": "Previous"
+    },
+    "console.bo_next": {
+      "status": "ai_checked",
+      "back": "Next"
+    },
+    "console.bo_st_past": {
+      "status": "ai_checked",
+      "back": "Already past"
+    },
+    "console.bo_list_none": {
+      "status": "ai_checked",
+      "back": "Nothing in this period."
+    },
+    "console.bo_drag_h": {
+      "status": "ai_checked",
+      "back": "Drag the appointment to change the time."
+    },
+    "console.bo_own_add": {
+      "status": "ai_checked",
+      "back": "Add a schedule item"
+    },
+    "console.bo_own_edit": {
+      "status": "ai_checked",
+      "back": "Change the schedule item"
+    },
+    "console.bo_own_mark": {
+      "status": "ai_checked",
+      "back": "My schedule item"
+    },
+    "console.bo_own_h": {
+      "status": "ai_checked",
+      "back": "The AI avoids this time and does not tell the name."
+    },
+    "console.bo_own_name": {
+      "status": "ai_checked",
+      "back": "Name (optional)"
+    },
+    "console.bo_own_allday": {
+      "status": "ai_checked",
+      "back": "All day"
+    },
+    "console.bo_own_start": {
+      "status": "ai_checked",
+      "back": "Starts"
+    },
+    "console.bo_own_end": {
+      "status": "ai_checked",
+      "back": "Ends"
+    },
+    "console.bo_own_taken": {
+      "status": "ai_checked",
+      "back": "There is already an appointment at this time:"
+    },
+    "console.bo_own_force": {
+      "status": "ai_checked",
+      "back": "Add anyway"
+    },
+    "console.bo_own_deleted": {
+      "status": "ai_checked",
+      "back": "The schedule item has been deleted."
+    },
+    "console.bo_own_undo": {
+      "status": "ai_checked",
+      "back": "Bring back"
+    },
+    "console.bo_own_err_time": {
+      "status": "ai_checked",
+      "back": "Set the end after the start."
+    },
+    "console.bo_own_err_long": {
+      "status": "ai_checked",
+      "back": "Shorten it to 31 days or less."
+    },
+    "console.bo_own_err_name": {
+      "status": "ai_checked",
+      "back": "Shorten the name to 80 characters."
+    },
+    "console.bo_own_err_many": {
+      "status": "ai_checked",
+      "back": "Too many schedule items. Delete the old ones first."
+    },
+    "console.bo_own_err_gone": {
+      "status": "ai_checked",
+      "back": "This schedule item is gone. Press “Cancel”."
+    },
+    "console.bo_own_err_range": {
+      "status": "ai_checked",
+      "back": "Pick a time from the last 30 days until the next 5 years."
+    },
+    "console.bo_own_lost": {
+      "status": "ai_checked",
+      "back": "Some calendar data can't be read. Check your appointments and schedule items. Until then, the AI only holds times for you to confirm."
+    },
+    "console.bo_own_seen": {
+      "status": "ai_checked",
+      "back": "I have checked it"
+    },
+    "notify.s_numbers_said": {
+      "status": "ai_checked",
+      "back": "Numbers said on the call: {} (caller's number: {})"
+    },
+    "console.f_sms_fwd": {
+      "status": "ai_checked",
+      "back": "Forward the received texts"
+    },
+    "console.f_sms_fwd_h": {
+      "status": "ai_checked",
+      "back": "The whole text, including verification codes, goes to your notification channels."
+    },
+    "console.sms_fwd_noperm": {
+      "status": "ai_checked",
+      "back": "Receiving texts is not allowed, so nothing is forwarded. Tap the switch to allow it."
+    },
+    "console.sms_fwd_nochan": {
+      "status": "ai_checked",
+      "back": "Set up a notification channel first. Nothing is forwarded now."
     }
   }
 }
